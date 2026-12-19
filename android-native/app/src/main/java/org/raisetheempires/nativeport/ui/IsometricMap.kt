@@ -6,8 +6,6 @@ import androidx.compose.foundation.gestures.detectTransformGestures
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
-import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
@@ -36,10 +34,10 @@ fun IsometricMap(
     onCellTap: (Int, Int) -> Unit,
     onObjectTap: (SceneObject) -> Unit
 ) {
-    var scale by remember(camera) { mutableFloatStateOf(camera.zoom) }
+    var scale by remember(camera) { mutableStateOf(camera.zoom) }
     var pan by remember { mutableStateOf(Offset.Zero) }
     var canvasSize by remember { mutableStateOf(IntSize.Zero) }
-    var timeMs by remember { mutableLongStateOf(0L) }
+    var timeMs by remember { mutableStateOf(0L) }
     val animated = remember(scene) { scene.objects.any { it.sprite?.overlay != null } }
     if (animated) {
         LaunchedEffect(Unit) {

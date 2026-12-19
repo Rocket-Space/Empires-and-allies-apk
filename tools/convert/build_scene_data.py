@@ -15,9 +15,21 @@ ROADS_MANIFEST = ASSETS / "roads" / "manifest.json"
 def main() -> int:
     root = ET.parse(SETTINGS / "gameSettings.xml").getroot()
     farm_size = None
+    camera = {"x": 57, "y": 58, "zoom": 0.5, "min_zoom": 0.25, "max_zoom": 1.0}
     for node in root.iter():
         if node.tag == "settings":
             farm_size = node.get("farmSize")
+            position = node.get("cameraStartingPosition")
+            if position:
+                camera["x"], camera["y"] = (int(value) for value in position.split(","))
+            zooms = (node.get("zoomValues") or "").split(",")
+            index = int(node.get("zoomDefaultIndex") or 0)
+            if zooms and 0 <= index < len(zooms) and zooms[index]:
+                camera["zoom"] = float(zooms[index])
+            if node.get("minZoom"):
+                camera["min_zoom"] = float(node.get("minZoom"))
+            if node.get("maxZoom"):
+                camera["max_zoom"] = float(node.get("maxZoom"))
     terrain_manifest = json.loads(TERRAIN_MANIFEST.read_text())
     roads_manifest = json.loads(ROADS_MANIFEST.read_text())
     islands = []
@@ -38,6 +50,7 @@ def main() -> int:
         "cell_size": 64,
         "map_size": int(farm_size or 112),
         "tile_span": 4,
+        "camera": camera,
         "tilesets": terrain_manifest["tilesets"],
         "islands": islands,
     }

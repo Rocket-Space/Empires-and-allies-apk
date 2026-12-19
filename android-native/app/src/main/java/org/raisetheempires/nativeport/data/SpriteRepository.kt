@@ -23,19 +23,19 @@ class SpriteRepository(context: Context, entries: List<SpriteEntry>) {
     fun image(symbol: String?): ImageBitmap? {
         if (symbol == null) return null
         val names = files[symbol] ?: return null
-        return cached("extracted:$symbol") { decode(names, "extracted")?.asImageBitmap() }
+        return cached("extracted:$symbol") { decode("extracted", names)?.asImageBitmap() }
     }
 
     fun asset(baseDir: String, names: List<String>): ImageBitmap? {
         if (names.isEmpty()) return null
-        return cached("$baseDir:${names.joinToString("|")}") { decode(names, baseDir)?.asImageBitmap() }
+        return cached("$baseDir:${names.joinToString("|")}") { decode(baseDir, names)?.asImageBitmap() }
     }
 
     fun frames(baseDir: String, names: List<String>, frameWidth: Int, frameHeight: Int): List<ImageBitmap> {
         if (names.isEmpty() || frameWidth <= 0 || frameHeight <= 0) return emptyList()
         val key = "$baseDir:${names.joinToString("|")}:$frameWidth:$frameHeight"
         frameCache[key]?.let { return it }
-        val sheet = decode(names, baseDir) ?: return emptyList()
+        val sheet = decode(baseDir, names) ?: return emptyList()
         val result = ArrayList<ImageBitmap>()
         val columns = sheet.width / frameWidth
         val rows = sheet.height / frameHeight

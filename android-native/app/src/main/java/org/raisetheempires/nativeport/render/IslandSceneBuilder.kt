@@ -1,5 +1,8 @@
 package org.raisetheempires.nativeport.render
 
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.asAndroidBitmap
+import androidx.compose.ui.graphics.asImageBitmap
 import org.raisetheempires.nativeport.data.AnimationAsset
 import org.raisetheempires.nativeport.data.AnimationDef
 import org.raisetheempires.nativeport.data.IslandItem
@@ -105,12 +108,31 @@ class IslandSceneBuilder(
             ?: item.images.firstOrNull { it.name == "b3_n" && it.url != null }
             ?: item.images.firstOrNull { it.url != null }
         val symbol = symbolOf(imageDef?.url) ?: item.symbol
-        val base = sprites.image(symbol) ?: return null
+        val baseImage = sprites.image(symbol) ?: return null
+        val base = composite(baseImage, item)
         val (offsetX, offsetY) = IsoGeometry.parsePair(imageDef?.offset ?: item.offset)
         val imageOffsetX = -base.width / 2f + offsetX
         val imageOffsetY = -base.height + item.height * IsoGeometry.CELL + offsetY
         val overlay = buildOverlay(imageDef, imageOffsetX, imageOffsetY)
         return ObjectSprite(base, imageOffsetX, imageOffsetY, overlay)
+    }
+
+    private fun composite(base: ImageBitmap, item: IslandItem): ImageBitmap {
+        if (item.additionalImages.isEmpty()) return base
+        val layers = item.additionalImages.mapNotNull { additional ->
+            val symbol = symbolOf(additional.url) ?: return@mapNotNull null
+            val bitmap = sprites.image(symbol)?.asAndroidBitmap() ?: return@mapNotNull null
+            val (offsetX, offsetY) = IsoGeometry.parsePair(additional.offset)
+            val (skewX, skewY) = IsoGeometry.parsePair(additional.skew)
+            SpriteRepository.Layer(
+                bitmap = bitmap,
+                x = offsetX,
+                y = base.height - bitmap.height + offsetY,
+                skewX = skewX,
+                skewY = skewY
+            )
+        }
+        return sprites.compose(base.asAndroidBitmap(), layers).asImageBitmap()
     }
 
     private fun buildOverlay(image: ItemImageData?, offsetX: Float, offsetY: Float): SpriteOverlay? {
