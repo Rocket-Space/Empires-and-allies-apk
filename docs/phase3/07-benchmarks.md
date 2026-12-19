@@ -27,11 +27,11 @@ Número de elementos visibles con cámara centrada en (57,58), viewport 1080x192
 
 | Zoom | Tiles de terreno visibles | Objetos visibles | Draw calls |
 | --- | --- | --- | --- |
-| 0,25 | 703 / 784 | 507 / 507 | 1.210 |
-| 0,50 (por defecto) | 336 / 784 | 322 / 507 | 658 |
-| 1,00 | 102 / 784 | 80 / 507 | 182 |
+| 0,25 | 442 / 784 | 348 / 507 | 790 |
+| 0,50 (por defecto) | 160 / 784 | 196 / 507 | 356 |
+| 1,00 | 51 / 784 | 54 / 507 | 105 |
 
-Con 720x1280 y zoom 0,5: 165 tiles y 107 objetos (272 draw calls).
+Con 720x1280: 273 tiles y 259 objetos a zoom 0,25; 88 y 76 a zoom 0,5; 30 y 40 a zoom 1,0.
 
 El culling reduce el caso por defecto a la mitad. Con zoom mínimo se dibuja casi todo, que es el peor caso.
 

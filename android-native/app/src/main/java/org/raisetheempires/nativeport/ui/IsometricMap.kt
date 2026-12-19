@@ -73,7 +73,7 @@ fun IsometricMap(
                     if (hit != null) {
                         onObjectTap(hit)
                     } else {
-                        val cell = transform.toWorld(offset)
+                        val cell = transform.toCell(offset)
                         onCellTap(floor(cell.x).toInt(), floor(cell.y).toInt())
                     }
                 }

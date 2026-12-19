@@ -86,7 +86,8 @@ class IslandSceneBuilder(
                         footprintH = footprintH,
                         depth = depth,
                         sprite = sprite,
-                        state = obj.state
+                        state = obj.state,
+                        layer = item?.let { layerFor(it) } ?: SceneLayer.ENVIRONMENT
                     ),
                     depth,
                     index.toLong()
@@ -94,6 +95,12 @@ class IslandSceneBuilder(
             )
         }
         return stableDepthOrder(entries)
+    }
+
+    private fun layerFor(item: IslandItem): SceneLayer = when {
+        item.type == "building" -> SceneLayer.BUILDINGS
+        item.images.any { image -> image.animations.isNotEmpty() } -> SceneLayer.UNITS
+        else -> SceneLayer.ENVIRONMENT
     }
 
     private fun spriteFor(item: IslandItem): ObjectSprite? {

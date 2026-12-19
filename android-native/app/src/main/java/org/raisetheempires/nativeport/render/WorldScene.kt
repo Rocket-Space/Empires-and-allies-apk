@@ -27,11 +27,15 @@ data class ScreenRect(val left: Float, val top: Float, val right: Float, val bot
     }
 }
 
-data class CameraTransform(val origin: Offset, val zoom: Float) {
-    fun toScreen(point: IsoPoint): Offset = Offset(origin.x + point.x * zoom, origin.y + point.y * zoom)
+data class CameraTransform(val origin: Offset, val zoom: Float) {    fun toScreen(point: IsoPoint): Offset = Offset(origin.x + point.x * zoom, origin.y + point.y * zoom)
 
-    fun toWorld(screen: Offset): IsoPoint =
+    fun toProjected(screen: Offset): IsoPoint =
         IsoPoint((screen.x - origin.x) / zoom, (screen.y - origin.y) / zoom)
+
+    fun toCell(screen: Offset): IsoPoint {
+        val projected = toProjected(screen)
+        return IsoGeometry.unproject(projected.x, projected.y)
+    }
 
     companion object {
         fun create(viewport: Size, center: Offset, pan: Offset, zoom: Float): CameraTransform {
@@ -109,7 +113,8 @@ data class SceneObject(
     val footprintH: Float,
     val depth: Float,
     val sprite: ObjectSprite?,
-    val state: String = "Idle"
+    val state: String = "Idle",
+    val layer: SceneLayer = SceneLayer.ENVIRONMENT
 ) {
     fun container(): IsoPoint = IsoGeometry.project(cellX, cellY, z)
 
@@ -151,7 +156,7 @@ class WorldScene(
     val objects: List<SceneObject>
 ) {
     fun hitTest(transform: CameraTransform, point: Offset): SceneObject? {
-        val world = transform.toWorld(point)
+        val world = transform.toProjected(point)
         for (index in objects.indices.reversed()) {
             val objectBounds = objects[index].bounds()
             if (objectBounds.contains(world.x, world.y)) return objects[index]

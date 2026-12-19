@@ -13,7 +13,7 @@ CELL = 64.0
 
 
 def project(x: float, y: float, z: float = 0.0) -> tuple[float, float]:
-    return ((x - y) * CELL / 2.0, (x + y) * CELL / 2.0 - z)
+    return ((x - y) * CELL, (x + y) * CELL / 2.0 - z)
 
 
 def parse_pair(raw: str | None) -> tuple[float, float]:

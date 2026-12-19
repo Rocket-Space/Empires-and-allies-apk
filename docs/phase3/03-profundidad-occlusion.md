@@ -96,3 +96,19 @@ Las claves se calculan con la misma fórmula documentada. Las pruebas puras se e
 - El hit-test nativo usa la caja del sprite, no el canal alfa con umbral 200 (`pickingAlphaThreshold`). Es una aproximación: puede seleccionar un objeto en una esquina transparente.
 - No se reproduce el orden inestable exacto de Flash para claves iguales; se usa un orden estable documentado.
 - No se ha comparado todavía con una captura del cliente original en dispositivo; la geometría se ha derivado del código AS3 y validado con la composición reproducible de `docs/phase3/captures/isla-inicial.png`.
+
+## 8. Sistema de capas nativo
+
+La escena se organiza en grupos y capas (`SceneLayer.kt`):
+
+| Grupo | Orden | Política | Capas |
+| --- | --- | --- | --- |
+| BACKGROUND | 0 | Orden fijo | WATER, TERRAIN, TRANSITIONS, ROADS |
+| PAVING | 1 | Ordenado por profundidad | PAVING |
+| WORLD | 2 | Ordenado por profundidad | ENVIRONMENT, BUILDINGS, UNITS |
+| FOREGROUND | 3 | Ordenado por profundidad | EFFECTS |
+| UI | 4 | Orden fijo | SELECTION, HUD |
+
+La regla clave es que ENVIRONMENT, BUILDINGS y UNITS comparten el grupo WORLD y se ordenan juntos por `screenY`. No hay una capa rígida de "edificios encima de árboles": un árbol y un edificio se intercalan según la misma clave, igual que en el cliente original. Las capas son etiquetas semánticas para depuración y para poder mover un elemento de grupo si una escena concreta lo requiere; no imponen un orden entre sí dentro de WORLD.
+
+PAVING va antes que WORLD porque el cliente usa dos `QuadSpatialManager` y coloca primero la lista de pavimento. BACKGROUND va debajo de todo, y UI encima.

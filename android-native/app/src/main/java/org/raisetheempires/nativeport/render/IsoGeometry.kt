@@ -10,10 +10,10 @@ object IsoGeometry {
     const val CELL = 64f
 
     fun project(cellX: Float, cellY: Float, z: Float = 0f): IsoPoint =
-        IsoPoint((cellX - cellY) * CELL / 2f, (cellX + cellY) * CELL / 2f - z)
+        IsoPoint((cellX - cellY) * CELL, (cellX + cellY) * CELL / 2f - z)
 
     fun unproject(screenX: Float, screenY: Float, originX: Float = 0f, originY: Float = 0f): IsoPoint {
-        val sx = (screenX - originX) / (CELL / 2f)
+        val sx = (screenX - originX) / CELL
         val sy = (screenY - originY) / (CELL / 2f)
         return IsoPoint((sx + sy) / 2f, (sy - sx) / 2f)
     }

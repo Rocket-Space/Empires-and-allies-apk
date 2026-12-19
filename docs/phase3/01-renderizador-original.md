@@ -54,7 +54,7 @@ space.x = x / 2 + y + z
 space.y = y - x / 2 + z
 ```
 
-`as3isolib/geom/IsoMath.as` expone `isoToScreen` y `screenToIso` con esa transformación (líneas 35-59). El diamante de una celda mide 64 px de ancho y 32 px de alto: avanzar una celda en `x` mueve +64 en pantalla X y +32 en pantalla Y; avanzar en `y` mueve -64 y +32. La altura `z` resta en pantalla Y.
+`as3isolib/geom/IsoMath.as` expone `isoToScreen` y `screenToIso` con esa transformación (líneas 35-59). El diamante de una celda mide 128 px de ancho y 64 px de alto: avanzar una celda en `x` mueve +64 en pantalla X y +32 en pantalla Y; avanzar en `y` mueve -64 y +32. La altura `z` resta en pantalla Y.
 
 ### 2.3 Contenedores de vista
 

@@ -14,10 +14,10 @@ class IsoGeometryTest {
         val south = IsoGeometry.project(0f, 1f)
         assertEquals(0f, origin.x, epsilon)
         assertEquals(0f, origin.y, epsilon)
-        assertEquals(32f, east.x, epsilon)
-        assertEquals(16f, east.y, epsilon)
-        assertEquals(-32f, south.x, epsilon)
-        assertEquals(16f, south.y, epsilon)
+        assertEquals(64f, east.x, epsilon)
+        assertEquals(32f, east.y, epsilon)
+        assertEquals(-64f, south.x, epsilon)
+        assertEquals(32f, south.y, epsilon)
     }
 
     @Test

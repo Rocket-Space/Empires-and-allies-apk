@@ -56,8 +56,13 @@ class SpriteRepository(context: Context, entries: List<SpriteEntry>) {
         canvas.drawBitmap(base, 0f, 0f, null)
         for (layer in layers) {
             val matrix = Matrix()
-            matrix.setSkew(layer.skewX, layer.skewY)
-            matrix.postTranslate(layer.x, layer.y)
+            matrix.setValues(
+                floatArrayOf(
+                    1f, layer.skewX, layer.x,
+                    layer.skewY, 1f, layer.y,
+                    0f, 0f, 1f
+                )
+            )
             canvas.drawBitmap(layer.bitmap, matrix, Paint(Paint.ANTI_ALIAS_FLAG))
         }
         return out

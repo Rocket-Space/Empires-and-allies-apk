@@ -6,11 +6,14 @@ Fecha: 2026-12-19. Rama: `master`.
 
 ```bash
 python3 tools/render/render_island.py \
+  --width 1080 --height 1600 --zoom 0.25 \
+  --out docs/phase3/captures/isla-vista-general.png
+python3 tools/render/render_island.py \
   --width 1080 --height 1600 --zoom 0.5 \
   --out docs/phase3/captures/isla-inicial.png
 ```
 
-Resultado: `docs/phase3/captures/isla-inicial.png`.
+Resultados: `docs/phase3/captures/isla-vista-general.png` (zoom mínimo, mapa completo) e `isla-inicial.png` (zoom por defecto).
 
 Composición: 784 tiles de terreno, 32 celdas de carretera y 505 objetos con sprite (507 objetos totales; 2 unidades sin símbolo resuelto). Cámara centrada en `cameraStartingPosition = (57,58)`, zoom por defecto `0.5` (`zoomValues = 1.0,0.5,0.25`, índice 1).
 

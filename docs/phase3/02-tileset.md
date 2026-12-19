@@ -68,7 +68,7 @@ No se renombra el símbolo a "grass" ni "water": el identificador original es la
 
 - Cada bitmap mide 512x256.
 - Cada `pos` del XML de islas avanza 4 celdas (`Island.createBoundingRect` multiplica por 4).
-- Un bloque de 4x4 celdas proyecta exactamente 512x256 píxeles: ancho `2 * 4 * 64 = 512`, alto `4 * 32 = 256`.
+- Un bloque de 4x4 celdas proyecta exactamente 512x256 píxeles: ancho `2 * 4 * 64 = 512`, alto `4 * 64 = 256`.
 - El ancla original es arriba-centro: la esquina superior del bloque de 4x4 cae en el vértice superior del diamante del bitmap.
 
 Fórmula de colocación:
