@@ -1,0 +1,3082 @@
+[
+ {
+  "swf": "Bldg_Buildup.swf",
+  "symbol": "Bldg_Bld_2x2_lvl1_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "tag_id": 20,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 285,
+  "height": 162,
+  "files": [
+   "Bldg_Bld_2x2_lvl1_SW.png.jpg",
+   "Bldg_Bld_2x2_lvl1_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Bldg_Buildup.swf",
+  "symbol": "Bldg_Bld_2x2_lvl2_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "tag_id": 18,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 285,
+  "height": 162,
+  "files": [
+   "Bldg_Bld_2x2_lvl2_SW.png.jpg",
+   "Bldg_Bld_2x2_lvl2_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Bldg_Buildup.swf",
+  "symbol": "Bldg_Bld_2x2_lvl3_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "tag_id": 16,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 285,
+  "height": 162,
+  "files": [
+   "Bldg_Bld_2x2_lvl3_SW.png.jpg",
+   "Bldg_Bld_2x2_lvl3_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Icons.swf",
+  "symbol": "Bldg_Dwe_OrangeIsleHouse_Lvl01_SW_Icon.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Icons.swf",
+  "tag_id": 78,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Bldg_Dwe_OrangeIsleHouse_Lvl01_SW_Icon.png.jpg",
+   "Bldg_Dwe_OrangeIsleHouse_Lvl01_SW_Icon.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Dwe_OrangeIsleHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "png",
+  "width": 278,
+  "height": 163,
+  "files": [
+   "Bldg_Dwe_OrangeIsleHouse_Lvl01_SW.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "AirFighterLvl01_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 321,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "AirFighterLvl01_48.png.jpg",
+   "AirFighterLvl01_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "AluminumStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 315,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "AluminumStack_01_60.png.jpg",
+   "AluminumStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "AluminumStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 314,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "AluminumStack_02_60.png.jpg",
+   "AluminumStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "AluminumStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 313,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "AluminumStack_03_60.png.jpg",
+   "AluminumStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "AluminumStack_04_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 312,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "AluminumStack_04_60.png.jpg",
+   "AluminumStack_04_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "AluminumStack_05_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 311,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "AluminumStack_05_60.png.jpg",
+   "AluminumStack_05_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "AluminumStack_06_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 310,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "AluminumStack_06_60.png.jpg",
+   "AluminumStack_06_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Aluminum_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 319,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Aluminum_24.png.jpg",
+   "Aluminum_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Aluminum_32.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 318,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Aluminum_32.png.jpg",
+   "Aluminum_32.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Aluminum_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 317,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Aluminum_42.png.jpg",
+   "Aluminum_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Aluminum_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 316,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Aluminum_60.png.jpg",
+   "Aluminum_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "ArmyFactoryLvl01_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 306,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "ArmyFactoryLvl01_48.png.jpg",
+   "ArmyFactoryLvl01_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "BluePrintSet_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 296,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "BluePrintSet_48.png.jpg",
+   "BluePrintSet_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CV_Duke_50.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 219,
+  "status": "extracted",
+  "kind": "jpeg",
+  "files": [
+   "CV_Duke_50.png.jpg"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign01_BattleMap_79.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 285,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 62,
+  "height": 62,
+  "files": [
+   "Campaign01_BattleMap_79.png.jpg",
+   "Campaign01_BattleMap_79.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign01_Menu_36.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 284,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 36,
+  "height": 36,
+  "files": [
+   "Campaign01_Menu_36.png.jpg",
+   "Campaign01_Menu_36.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign02_BattleMap_79.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 283,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 62,
+  "height": 62,
+  "files": [
+   "Campaign02_BattleMap_79.png.jpg",
+   "Campaign02_BattleMap_79.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign02_Menu_36.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 281,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 36,
+  "height": 36,
+  "files": [
+   "Campaign02_Menu_36.png.jpg",
+   "Campaign02_Menu_36.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign03_BattleMap_62.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign03_Menu_36.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CoinStack_01_60.PNG",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 241,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CoinStack_01_60.PNG.jpg",
+   "CoinStack_01_60.PNG.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CoinStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 241,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CoinStack_01_60.png.jpg",
+   "CoinStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CoinStack_02_60.PNG",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 240,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CoinStack_02_60.PNG.jpg",
+   "CoinStack_02_60.PNG.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CoinStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 240,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CoinStack_02_60.png.jpg",
+   "CoinStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CoinStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 239,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CoinStack_03_60.png.jpg",
+   "CoinStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Coins_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 244,
+  "status": "extracted",
+  "kind": "png",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Coins_24.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Coins_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 243,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Coins_42.png.jpg",
+   "Coins_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Coins_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 242,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Coins_60.png.jpg",
+   "Coins_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "ConsumablesExocet01_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 238,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "ConsumablesExocet01_48.png.jpg",
+   "ConsumablesExocet01_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CopperStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 233,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CopperStack_01_60.png.jpg",
+   "CopperStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CopperStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 232,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CopperStack_02_60.png.jpg",
+   "CopperStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CopperStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 231,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CopperStack_03_60.png.jpg",
+   "CopperStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CopperStack_04_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 230,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CopperStack_04_60.png.jpg",
+   "CopperStack_04_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CopperStack_05_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 229,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CopperStack_05_60.png.jpg",
+   "CopperStack_05_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CopperStack_06_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 228,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "CopperStack_06_60.png.jpg",
+   "CopperStack_06_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Copper_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 237,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Copper_24.png.jpg",
+   "Copper_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Copper_32.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 236,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Copper_32.png.jpg",
+   "Copper_32.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Copper_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 235,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Copper_42.png.jpg",
+   "Copper_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Copper_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 234,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Copper_60.png.jpg",
+   "Copper_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CrateQuestionL_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 227,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "CrateQuestionL_96.png.jpg",
+   "CrateQuestionL_96.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CrateQuestionM_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 226,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "CrateQuestionM_96.png.jpg",
+   "CrateQuestionM_96.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CrateQuestionS_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 225,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "CrateQuestionS_96.png.jpg",
+   "CrateQuestionS_96.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "CrossCP.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 220,
+  "status": "extracted",
+  "kind": "jpeg",
+  "files": [
+   "CrossCP.png.jpg"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Cross_Gov_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 221,
+  "status": "extracted",
+  "kind": "png",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Cross_Gov_60.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Decoration_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 213,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Decoration_48.png.jpg",
+   "Decoration_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "DominanceFog_Gray_01_50.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 210,
+  "status": "extracted",
+  "kind": "png",
+  "width": 50,
+  "height": 50,
+  "files": [
+   "DominanceFog_Gray_01_50.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "DominanceGlobe_62.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 208,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 62,
+  "height": 62,
+  "files": [
+   "DominanceGlobe_62.png.jpg",
+   "DominanceGlobe_62.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "DominanceStar_36.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 207,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 36,
+  "height": 36,
+  "files": [
+   "DominanceStar_36.png.jpg",
+   "DominanceStar_36.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "DooberShower_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "ElementZ_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 200,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "ElementZ_42.png.jpg",
+   "ElementZ_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "ElementZ_90.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 199,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 90,
+  "height": 90,
+  "files": [
+   "ElementZ_90.png.jpg",
+   "ElementZ_90.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "EmpirePoints_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 198,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "EmpirePoints_42.png.jpg",
+   "EmpirePoints_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "EmpirePoints_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 197,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "EmpirePoints_60.png.jpg",
+   "EmpirePoints_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "EmpirePoints_90.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 195,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 90,
+  "height": 90,
+  "files": [
+   "EmpirePoints_90.png.jpg",
+   "EmpirePoints_90.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "EnergyBattery02_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 190,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "EnergyBattery02_48.png.jpg",
+   "EnergyBattery02_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Energy_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 194,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Energy_24.png.jpg",
+   "Energy_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Energy_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 193,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Energy_42.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Energy_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 192,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Energy_60.png.jpg",
+   "Energy_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Energy_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 191,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Energy_96.png.jpg",
+   "Energy_96.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Exclamation_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 189,
+  "status": "extracted",
+  "kind": "png",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Exclamation_48.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Expansion_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 188,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Expansion_48.png.jpg",
+   "Expansion_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Farm01_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 186,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Farm01_48.png.jpg",
+   "Farm01_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "FireBullet_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 183,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "FireBullet_01_60.png.jpg",
+   "FireBullet_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "FireBullet_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 182,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "FireBullet_02_60.png.jpg",
+   "FireBullet_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Food_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GiftChest_90.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 178,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 90,
+  "height": 90,
+  "files": [
+   "GiftChest_90.png.jpg",
+   "GiftChest_90.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GoldStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 172,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "GoldStack_01_60.png.jpg",
+   "GoldStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GoldStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 171,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "GoldStack_02_60.png.jpg",
+   "GoldStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GoldStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 170,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "GoldStack_03_60.png.jpg",
+   "GoldStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GoldStack_04_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 169,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "GoldStack_04_60.png.jpg",
+   "GoldStack_04_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GoldStack_05_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 168,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "GoldStack_05_60.png.jpg",
+   "GoldStack_05_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GoldStack_06_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 167,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "GoldStack_06_60.png.jpg",
+   "GoldStack_06_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GoldStar_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 166,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "GoldStar_42.png.jpg",
+   "GoldStar_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Gold_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 176,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Gold_24.png.jpg",
+   "Gold_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Gold_32.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 175,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Gold_32.png.jpg",
+   "Gold_32.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Gold_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 174,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Gold_42.png.jpg",
+   "Gold_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Gold_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 173,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Gold_60.png.jpg",
+   "Gold_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GreenEnergy_01_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GuitarPicLighthouseLanter_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 157,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "GuitarPicLighthouseLanter_42.png.jpg",
+   "GuitarPicLighthouseLanter_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GuitarPic_DeepSeaDrill_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 164,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "GuitarPic_DeepSeaDrill_42.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GuitarPic_Energy_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 163,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "GuitarPic_Energy_48.png.jpg",
+   "GuitarPic_Energy_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GuitarPic_Potofore_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 162,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "GuitarPic_Potofore_42.png.jpg",
+   "GuitarPic_Potofore_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GuitarPic_Volcano_Reskin.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Guitarpic_WorldGames_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 159,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Guitarpic_WorldGames_42.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "HC_Jillian_50.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 155,
+  "status": "extracted",
+  "kind": "jpeg",
+  "files": [
+   "HC_Jillian_50.png.jpg"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Idle_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 150,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Idle_48.png.jpg",
+   "Idle_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Idle_50.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 149,
+  "status": "extracted",
+  "kind": "png",
+  "width": 50,
+  "height": 50,
+  "files": [
+   "Idle_50.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "IronStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 142,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "IronStack_01_60.png.jpg",
+   "IronStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "IronStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 141,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "IronStack_02_60.png.jpg",
+   "IronStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "IronStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 140,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "IronStack_03_60.png.jpg",
+   "IronStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "IronStack_04_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 139,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "IronStack_04_60.png.jpg",
+   "IronStack_04_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "IronStack_05_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 138,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "IronStack_05_60.png.jpg",
+   "IronStack_05_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "IronStack_06_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 137,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "IronStack_06_60.png.jpg",
+   "IronStack_06_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Iron_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 146,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Iron_24.png.jpg",
+   "Iron_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Iron_32.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 145,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Iron_32.png.jpg",
+   "Iron_32.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Iron_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 144,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Iron_42.png.jpg",
+   "Iron_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Iron_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 143,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Iron_60.png.jpg",
+   "Iron_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "LandAntiTankLvl01_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 136,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "LandAntiTankLvl01_48.png.jpg",
+   "LandAntiTankLvl01_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "LibertyBond_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 134,
+  "status": "extracted",
+  "kind": "png",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "LibertyBond_24.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "LibertyBond_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 133,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "LibertyBond_48.png.jpg",
+   "LibertyBond_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "LiveCombat_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MW2ZoeCP.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 114,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 50,
+  "height": 50,
+  "files": [
+   "MW2ZoeCP.png.jpg",
+   "MW2ZoeCP.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MegaUnitClassIcons_Arm_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 124,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "MegaUnitClassIcons_Arm_42.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MegaUnitClassIcons_Head_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 122,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "MegaUnitClassIcons_Head_42.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MegaUnitClassIcons_Shoulder_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 120,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "MegaUnitClassIcons_Shoulder_42.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MoneyBagStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 117,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "MoneyBagStack_01_60.png.jpg",
+   "MoneyBagStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MoneyBagStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 116,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "MoneyBagStack_02_60.png.jpg",
+   "MoneyBagStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MoneyBagStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 115,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "MoneyBagStack_03_60.png.jpg",
+   "MoneyBagStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "MoneyBag_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 118,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "MoneyBag_42.png.jpg",
+   "MoneyBag_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "NeighborOneCP.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 113,
+  "status": "extracted",
+  "kind": "jpeg",
+  "files": [
+   "NeighborOneCP.png.jpg"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Nuke_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 112,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Nuke_42.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "OilStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 107,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "OilStack_01_60.png.jpg",
+   "OilStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "OilStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 106,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "OilStack_02_60.png.jpg",
+   "OilStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "OilStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 105,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "OilStack_03_60.png.jpg",
+   "OilStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "OilStack_04_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 104,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "OilStack_04_60.png.jpg",
+   "OilStack_04_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "OilStack_05_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 103,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "OilStack_05_60.png.jpg",
+   "OilStack_05_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "OilStack_06_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 102,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "OilStack_06_60.png.jpg",
+   "OilStack_06_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Oil_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 111,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Oil_24.png.jpg",
+   "Oil_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Oil_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 110,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Oil_42.png.jpg",
+   "Oil_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Oil_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 108,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Oil_60.png.jpg",
+   "Oil_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "OrangeIsleHouse_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 100,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "OrangeIsleHouse_48.png.jpg",
+   "OrangeIsleHouse_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "PVP_36.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 87,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 36,
+  "height": 36,
+  "files": [
+   "PVP_36.png.jpg",
+   "PVP_36.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "ParliamentBldg_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 99,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "ParliamentBldg_48.png.jpg",
+   "ParliamentBldg_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "PowerUpIcon01_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 88,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "PowerUpIcon01_42.png.jpg",
+   "PowerUpIcon01_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "RedHeart_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 80,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "RedHeart_01_60.png.jpg",
+   "RedHeart_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "SeaArtLvl01_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 79,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "SeaArtLvl01_48.png.jpg",
+   "SeaArtLvl01_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "SituationMapOver_50.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 75,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 50,
+  "height": 50,
+  "files": [
+   "SituationMapOver_50.png.jpg",
+   "SituationMapOver_50.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "SituationMap_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 76,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "SituationMap_48.png.jpg",
+   "SituationMap_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Star_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 72,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Star_60.png.jpg",
+   "Star_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Star_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": null,
+  "status": "missing"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "SurvivorMode_62.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 54,
+  "status": "extracted",
+  "kind": "png",
+  "width": 62,
+  "height": 62,
+  "files": [
+   "SurvivorMode_62.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "TitanPlating_01_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 44,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "TitanPlating_01_42.png.jpg",
+   "TitanPlating_01_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "TitanPlating_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 43,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "TitanPlating_01_60.png.jpg",
+   "TitanPlating_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "TreasureVaultGuitarPic_01_50.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 42,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 50,
+  "height": 50,
+  "files": [
+   "TreasureVaultGuitarPic_01_50.png.jpg",
+   "TreasureVaultGuitarPic_01_50.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UnlimitedEnergy01_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 26,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "UnlimitedEnergy01_42.png.jpg",
+   "UnlimitedEnergy01_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UnlimitedEnergy02_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 25,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "UnlimitedEnergy02_42.png.jpg",
+   "UnlimitedEnergy02_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UnlimitedEnergy03_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 24,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "UnlimitedEnergy03_42.png.jpg",
+   "UnlimitedEnergy03_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UraniumStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 19,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "UraniumStack_01_60.png.jpg",
+   "UraniumStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UraniumStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 18,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "UraniumStack_02_60.png.jpg",
+   "UraniumStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UraniumStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "UraniumStack_03_60.png.jpg",
+   "UraniumStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UraniumStack_04_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 16,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "UraniumStack_04_60.png.jpg",
+   "UraniumStack_04_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UraniumStack_05_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 15,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "UraniumStack_05_60.png.jpg",
+   "UraniumStack_05_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "UraniumStack_06_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 14,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "UraniumStack_06_60.png.jpg",
+   "UraniumStack_06_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Uranium_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 23,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Uranium_24.png.jpg",
+   "Uranium_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Uranium_32.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 22,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Uranium_32.png.jpg",
+   "Uranium_32.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Uranium_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 21,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Uranium_42.png.jpg",
+   "Uranium_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Uranium_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 20,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Uranium_60.png.jpg",
+   "Uranium_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WarChest_Closed_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WarChest_Closed_60.png.jpg",
+   "WarChest_Closed_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WarChest_Opened_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 12,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WarChest_Opened_60.png.jpg",
+   "WarChest_Opened_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WoodStack_01_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WoodStack_01_60.png.jpg",
+   "WoodStack_01_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WoodStack_02_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WoodStack_02_60.png.jpg",
+   "WoodStack_02_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WoodStack_03_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WoodStack_03_60.png.jpg",
+   "WoodStack_03_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WoodStack_04_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WoodStack_04_60.png.jpg",
+   "WoodStack_04_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WoodStack_05_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 2,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WoodStack_05_60.png.jpg",
+   "WoodStack_05_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "WoodStack_06_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "WoodStack_06_60.png.jpg",
+   "WoodStack_06_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Wood_24.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 24,
+  "height": 24,
+  "files": [
+   "Wood_24.png.jpg",
+   "Wood_24.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Wood_42.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "Wood_42.png.jpg",
+   "Wood_42.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Wood_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Wood_48.png.jpg",
+   "Wood_48.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Wood_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 60,
+  "height": 60,
+  "files": [
+   "Wood_60.png.jpg",
+   "Wood_60.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "buff_02_50.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 286,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 50,
+  "height": 50,
+  "files": [
+   "buff_02_50.png.jpg",
+   "buff_02_50.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_artillery_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 276,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_artillery_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_artillery_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 275,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_artillery_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_artillery_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 274,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_artillery_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_attackShips_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 273,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_attackShips_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_attackShips_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 272,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_attackShips_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_attackShips_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 271,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_attackShips_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_battleship_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 270,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_battleship_card_icon_blue.png.jpg",
+   "class_battleship_card_icon_blue.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_battleship_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 269,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_battleship_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_battleship_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 268,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_battleship_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_bomberAircraft_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 267,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_bomberAircraft_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_bomberAircraft_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 266,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_bomberAircraft_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_bomberAircraft_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 265,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_bomberAircraft_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_carrier_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 264,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_carrier_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_carrier_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 263,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_carrier_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_carrier_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 262,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_carrier_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_fighterAircraft_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 261,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_fighterAircraft_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_fighterAircraft_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 260,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_fighterAircraft_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_fighterAircraft_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 259,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_fighterAircraft_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_groundAttackAircraft_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 258,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_groundAttackAircraft_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_groundAttackAircraft_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 257,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_groundAttackAircraft_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_groundAttackAircraft_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 256,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_groundAttackAircraft_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_inafntry_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 255,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_inafntry_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_inafntry_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 254,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_inafntry_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_infantry_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 253,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_infantry_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_secondaryAbility_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 251,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_secondaryAbility_card_icon_blue.png.jpg",
+   "class_secondaryAbility_card_icon_blue.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_secondaryAbility_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 250,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_secondaryAbility_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_secondaryAbility_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 249,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_secondaryAbility_icon_red.png.jpg",
+   "class_secondaryAbility_icon_red.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_tank_card_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 248,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "class_tank_card_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_tank_icon_blue.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 247,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_tank_icon_blue.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "class_tank_icon_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 246,
+  "status": "extracted",
+  "kind": "png",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "class_tank_icon_red.png.png"
+  ]
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "icon_energy.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 152,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "icon_energy.png.jpg",
+   "icon_energy.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Bldg_Dwe_TileHouse_Lvl01_D_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 43,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 233,
+  "height": 160,
+  "files": [
+   "Bldg_Dwe_TileHouse_Lvl01_D_SW.png.jpg",
+   "Bldg_Dwe_TileHouse_Lvl01_D_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Bldg_Pro_ArmyFactory_Lvl01_D_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 42,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 271,
+  "height": 186,
+  "files": [
+   "Bldg_Pro_ArmyFactory_Lvl01_D_SW.png.jpg",
+   "Bldg_Pro_ArmyFactory_Lvl01_D_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_Bush_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 35,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 47,
+  "height": 35,
+  "files": [
+   "Prop_Bush_01_SW.png.jpg",
+   "Prop_Bush_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_CoconutTree1x1_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 33,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 149,
+  "height": 122,
+  "files": [
+   "Prop_CoconutTree1x1_01_SW.png.jpg",
+   "Prop_CoconutTree1x1_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_CoconutTree2x2_04_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 32,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 255,
+  "height": 184,
+  "files": [
+   "Prop_CoconutTree2x2_04_SW.png.jpg",
+   "Prop_CoconutTree2x2_04_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_CoconutTree_03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 34,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 105,
+  "height": 108,
+  "files": [
+   "Prop_CoconutTree_03_SW.png.jpg",
+   "Prop_CoconutTree_03_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_MushroomTree1x1_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 20,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 207,
+  "height": 109,
+  "files": [
+   "Prop_MushroomTree1x1_01_SW.png.jpg",
+   "Prop_MushroomTree1x1_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_MushroomTree2x2_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 19,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 263,
+  "height": 193,
+  "files": [
+   "Prop_MushroomTree2x2_01_SW.png.jpg",
+   "Prop_MushroomTree2x2_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_MushroomTree_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 21,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 157,
+  "height": 107,
+  "files": [
+   "Prop_MushroomTree_01_SW.png.jpg",
+   "Prop_MushroomTree_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_OakTree1x1_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 180,
+  "height": 120,
+  "files": [
+   "Prop_OakTree1x1_01_SW.png.jpg",
+   "Prop_OakTree1x1_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_OakTree2x2_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 16,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 280,
+  "height": 171,
+  "files": [
+   "Prop_OakTree2x2_01_SW.png.jpg",
+   "Prop_OakTree2x2_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_OakTree_05_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 18,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 129,
+  "height": 116,
+  "files": [
+   "Prop_OakTree_05_SW.png.jpg",
+   "Prop_OakTree_05_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_PalmTree1x1_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 180,
+  "height": 113,
+  "files": [
+   "Prop_PalmTree1x1_01_SW.png.jpg",
+   "Prop_PalmTree1x1_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_PalmTree2x2_04_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 12,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 267,
+  "height": 183,
+  "files": [
+   "Prop_PalmTree2x2_04_SW.png.jpg",
+   "Prop_PalmTree2x2_04_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_PalmTree_03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 14,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 104,
+  "height": 105,
+  "files": [
+   "Prop_PalmTree_03_SW.png.jpg",
+   "Prop_PalmTree_03_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_Plant01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 11,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 51,
+  "height": 36,
+  "files": [
+   "Prop_Plant01_SW.png.jpg",
+   "Prop_Plant01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_Rock_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 220,
+  "height": 99,
+  "files": [
+   "Prop_Rock_01_SW.png.jpg",
+   "Prop_Rock_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_Rock_02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 134,
+  "height": 98,
+  "files": [
+   "Prop_Rock_02_SW.png.jpg",
+   "Prop_Rock_02_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_Rock_03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 220,
+  "height": 99,
+  "files": [
+   "Prop_Rock_03_SW.png.jpg",
+   "Prop_Rock_03_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_Rock_04_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 134,
+  "height": 98,
+  "files": [
+   "Prop_Rock_04_SW.png.jpg",
+   "Prop_Rock_04_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_ScaryTree1x1_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 194,
+  "height": 122,
+  "files": [
+   "Prop_ScaryTree1x1_01_SW.png.jpg",
+   "Prop_ScaryTree1x1_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_ScaryTree2x2_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 283,
+  "height": 181,
+  "files": [
+   "Prop_ScaryTree2x2_01_SW.png.jpg",
+   "Prop_ScaryTree2x2_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_ScaryTree_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 150,
+  "height": 109,
+  "files": [
+   "Prop_ScaryTree_01_SW.png.jpg",
+   "Prop_ScaryTree_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_SpruceTree1x1_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 2,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 166,
+  "height": 120,
+  "files": [
+   "Prop_SpruceTree1x1_01_SW.png.jpg",
+   "Prop_SpruceTree1x1_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_SpruceTree2x2_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 239,
+  "height": 173,
+  "files": [
+   "Prop_SpruceTree2x2_01_SW.png.jpg",
+   "Prop_SpruceTree2x2_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Props.swf",
+  "symbol": "Prop_SpruceTree_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 98,
+  "height": 111,
+  "files": [
+   "Prop_SpruceTree_01_SW.png.jpg",
+   "Prop_SpruceTree_01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "PvpGeneralAssetGroup_UI.swf",
+  "symbol": "CoolDownTime_32.png",
+  "source": "assets/sol_assets_octdict/assets/game/PvpGeneralAssetGroup_UI.swf",
+  "tag_id": 15,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "CoolDownTime_32.png.png"
+  ]
+ },
+ {
+  "swf": "PvpGeneralAssetGroup_UI.swf",
+  "symbol": "ImmunityShield_32.png",
+  "source": "assets/sol_assets_octdict/assets/game/PvpGeneralAssetGroup_UI.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 32,
+  "height": 32,
+  "files": [
+   "ImmunityShield_32.png.jpg",
+   "ImmunityShield_32.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Units_Land_Icons.swf",
+  "symbol": "Unit_Land_AntiTank_Infantry_Lvl01_SW_Icon.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Icons.swf",
+  "tag_id": 57,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Unit_Land_AntiTank_Infantry_Lvl01_SW_Icon.png.jpg",
+   "Unit_Land_AntiTank_Infantry_Lvl01_SW_Icon.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "Units_Land_Icons.swf",
+  "symbol": "Unit_Land_Art_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Icons.swf",
+  "tag_id": 51,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Unit_Land_Art_Lvl01_SW.png.jpg",
+   "Unit_Land_Art_Lvl01_SW.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "roads.swf",
+  "symbol": "road_bricks_pink.png",
+  "source": "assets/sol_assets_octdict/assets/game/roads/roads.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 128,
+  "height": 64,
+  "files": [
+   "road_bricks_pink.png.jpg",
+   "road_bricks_pink.png.alpha.png"
+  ]
+ },
+ {
+  "swf": "roads.swf",
+  "symbol": "road_bricks_red.png",
+  "source": "assets/sol_assets_octdict/assets/game/roads/roads.swf",
+  "tag_id": 16,
+  "status": "extracted",
+  "kind": "png",
+  "width": 128,
+  "height": 64,
+  "files": [
+   "road_bricks_red.png.png"
+  ]
+ }
+]
