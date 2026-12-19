@@ -1,1 +1,2 @@
-# Empty on purpose for MVP.
+-keep class org.raisetheempires.nativeport.engine.NativeEngine { *; }
+-keepclasseswithmembernames class * { native <methods>; }
