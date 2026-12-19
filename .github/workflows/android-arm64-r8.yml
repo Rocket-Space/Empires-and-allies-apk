@@ -4,11 +4,13 @@ on:
   workflow_dispatch:
   push:
     branches:
-      - main
+      - master
     paths:
       - "android-native/**"
       - ".github/workflows/android-arm64-r8.yml"
   pull_request:
+    branches:
+      - master
     paths:
       - "android-native/**"
       - ".github/workflows/android-arm64-r8.yml"
@@ -32,6 +34,8 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
+        with:
+          packages: "platform-tools platforms;android-34 build-tools;34.0.0"
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
