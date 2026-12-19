@@ -7,6 +7,23 @@
 "z": 0.5,
 "symbol": "road_bricks_pink.png",
 "offset": "0,0",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/roads/roads.swf/road_bricks_pink.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/roads/roads.swf/road_bricks_pink.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "decoration"
 },
@@ -18,6 +35,23 @@
 "z": 0.5,
 "symbol": "road_bricks_red.png",
 "offset": "0,0",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/roads/roads.swf/road_bricks_red.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/roads/roads.swf/road_bricks_red.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "decoration"
 },
@@ -29,6 +63,73 @@
 "z": 1.5,
 "symbol": "Bldg_Bld_2x2_lvl3_SW.png",
 "offset": "0,0",
+"images": [
+{
+"name": "ConFence",
+"url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl1_SW.png",
+"offset": "8,2",
+"skew": null,
+"animations": [
+{
+"name": "Bldg_Bld_2x2_lvl1_Anim",
+"anchor": "134.0,96.0"
+}
+]
+},
+{
+"name": "DirtLot",
+"url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl2_SW.png",
+"offset": "8,2",
+"skew": null,
+"animations": [
+{
+"name": "Bldg_Bld_2x2_lvl2_Anim",
+"anchor": "134.0,96.0"
+}
+]
+},
+{
+"name": "Foundation",
+"url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl3_SW.png",
+"offset": "8,2",
+"skew": null,
+"animations": [
+{
+"name": "Bldg_Bld_2x2_lvl3_Anim",
+"anchor": "134.0,96.0"
+}
+]
+},
+{
+"name": "b3_n",
+"url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl3_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "b4_n",
+"url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl3_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "sw",
+"url": "assets/game/buildings/Buildings_Start.swf/Bldg_Dwe_OrangeIsleHouse_Lvl01_SW.png",
+"offset": "8,-1",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/buildings/Buildings_Icons.swf/Bldg_Dwe_OrangeIsleHouse_Lvl01_SW_Icon.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "building",
 "subtype": "residential"
 },
@@ -40,6 +141,30 @@
 "z": 0.5,
 "symbol": "Prop_Plant01_SW.png",
 "offset": "1,-20",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_Plant01_SW.png",
+"offset": "1,-20",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_Plant01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -51,6 +176,30 @@
 "z": 1.0,
 "symbol": "Prop_CoconutTree_03_SW.png",
 "offset": "27,-15",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_CoconutTree_03_SW.png",
+"offset": "27,-15",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_CoconutTree_03_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -62,6 +211,30 @@
 "z": 1.0,
 "symbol": "Prop_CoconutTree1x1_01_SW.png",
 "offset": "15,-7",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_CoconutTree1x1_01_SW.png",
+"offset": "15,-7",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_CoconutTree1x1_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -73,6 +246,30 @@
 "z": 2.0,
 "symbol": "Prop_CoconutTree2x2_04_SW.png",
 "offset": "17,-15",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_CoconutTree2x2_04_SW.png",
+"offset": "17,-15",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_CoconutTree2x2_04_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -84,6 +281,30 @@
 "z": 1.0,
 "symbol": "Prop_PalmTree_03_SW.png",
 "offset": "37,-19",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_PalmTree_03_SW.png",
+"offset": "37,-19",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_PalmTree_03_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -95,6 +316,30 @@
 "z": 1.0,
 "symbol": "Prop_PalmTree1x1_01_SW.png",
 "offset": "5,-13",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_PalmTree1x1_01_SW.png",
+"offset": "5,-13",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_PalmTree1x1_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -106,6 +351,30 @@
 "z": 2.0,
 "symbol": "Prop_PalmTree2x2_04_SW.png",
 "offset": "-6,-5",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_PalmTree2x2_04_SW.png",
+"offset": "-6,-5",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_PalmTree2x2_04_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -117,6 +386,30 @@
 "z": 1.0,
 "symbol": "Prop_OakTree_05_SW.png",
 "offset": "20,-19",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_OakTree_05_SW.png",
+"offset": "20,-19",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_OakTree_05_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -128,6 +421,30 @@
 "z": 1.0,
 "symbol": "Prop_OakTree1x1_01_SW.png",
 "offset": "27,-10",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_OakTree1x1_01_SW.png",
+"offset": "27,-10",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_OakTree1x1_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -139,6 +456,30 @@
 "z": 2.0,
 "symbol": "Prop_OakTree2x2_01_SW.png",
 "offset": "19,-28",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_OakTree2x2_01_SW.png",
+"offset": "19,-28",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_OakTree2x2_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -150,6 +491,30 @@
 "z": 1.0,
 "symbol": "Prop_MushroomTree_01_SW.png",
 "offset": "17,-22",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_MushroomTree_01_SW.png",
+"offset": "17,-22",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_MushroomTree_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -161,6 +526,30 @@
 "z": 1.0,
 "symbol": "Prop_MushroomTree1x1_01_SW.png",
 "offset": "26,-15",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_MushroomTree1x1_01_SW.png",
+"offset": "26,-15",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_MushroomTree1x1_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -172,6 +561,30 @@
 "z": 2.0,
 "symbol": "Prop_MushroomTree2x2_01_SW.png",
 "offset": "18,-13",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_MushroomTree2x2_01_SW.png",
+"offset": "18,-13",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_MushroomTree2x2_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -183,6 +596,30 @@
 "z": 1.0,
 "symbol": "Prop_ScaryTree_01_SW.png",
 "offset": "22,-20",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_ScaryTree_01_SW.png",
+"offset": "22,-20",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_ScaryTree_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -194,6 +631,30 @@
 "z": 1.0,
 "symbol": "Prop_ScaryTree1x1_01_SW.png",
 "offset": "8,-11",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_ScaryTree1x1_01_SW.png",
+"offset": "8,-11",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_ScaryTree1x1_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -205,6 +666,30 @@
 "z": 1.0,
 "symbol": "Prop_ScaryTree2x2_01_SW.png",
 "offset": "15,-14",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_ScaryTree2x2_01_SW.png",
+"offset": "15,-14",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_ScaryTree2x2_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -216,6 +701,30 @@
 "z": 1.0,
 "symbol": "Prop_SpruceTree_01_SW.png",
 "offset": "24,-23",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_SpruceTree_01_SW.png",
+"offset": "24,-23",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_SpruceTree_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -227,6 +736,30 @@
 "z": 1.0,
 "symbol": "Prop_SpruceTree1x1_01_SW.png",
 "offset": "19,-16",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_SpruceTree1x1_01_SW.png",
+"offset": "19,-16",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_SpruceTree1x1_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -238,6 +771,30 @@
 "z": 1.0,
 "symbol": "Prop_SpruceTree2x2_01_SW.png",
 "offset": "7,-10",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_SpruceTree2x2_01_SW.png",
+"offset": "7,-10",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_SpruceTree2x2_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -249,6 +806,30 @@
 "z": 1.0,
 "symbol": "Prop_Bush_01_SW.png",
 "offset": "1,-21",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_Bush_01_SW.png",
+"offset": "1,-21",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_Bush_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_HandSaw",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "plant"
 },
@@ -260,6 +841,30 @@
 "z": 1.0,
 "symbol": "Prop_Rock_01_SW.png",
 "offset": "-7,-19",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_Rock_01_SW.png",
+"offset": "-7,-19",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_Rock_01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_Shovel",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "rock"
 },
@@ -271,6 +876,30 @@
 "z": 1.0,
 "symbol": "Prop_Rock_02_SW.png",
 "offset": "2,-23",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_Rock_02_SW.png",
+"offset": "2,-23",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_Rock_02_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_Shovel",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "rock"
 },
@@ -282,6 +911,30 @@
 "z": 1.0,
 "symbol": "Prop_Rock_03_SW.png",
 "offset": "-7,-19",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_Rock_03_SW.png",
+"offset": "-7,-19",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_Rock_03_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_Shovel",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "rock"
 },
@@ -293,6 +946,30 @@
 "z": 1.0,
 "symbol": "Prop_Rock_04_SW.png",
 "offset": "2,-23",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Prop_Rock_04_SW.png",
+"offset": "2,-23",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Prop_Rock_04_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_Shovel",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "rock"
 },
@@ -304,6 +981,30 @@
 "z": 2.0,
 "symbol": "Bldg_Dwe_TileHouse_Lvl01_D_SW.png",
 "offset": "4,-8",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Bldg_Dwe_TileHouse_Lvl01_D_SW.png",
+"offset": "4,-8",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Bldg_Dwe_TileHouse_Lvl01_D_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_Shovel",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "prop"
 },
@@ -315,6 +1016,30 @@
 "z": 2.0,
 "symbol": "Bldg_Pro_ArmyFactory_Lvl01_D_SW.png",
 "offset": "4,-8",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/props/Props.swf/Bldg_Pro_ArmyFactory_Lvl01_D_SW.png",
+"offset": "4,-8",
+"skew": null,
+"animations": []
+},
+{
+"name": "icon",
+"url": "assets/game/props/Props.swf/Bldg_Pro_ArmyFactory_Lvl01_D_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+},
+{
+"name": "cursor",
+"url": "Cursor_Shovel",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "prop"
 },
@@ -326,6 +1051,96 @@
 "z": 1.0,
 "symbol": null,
 "offset": "0,-31",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/characters/CombatRootCharacter_SW.png",
+"offset": "0,-31",
+"skew": null,
+"animations": [
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW",
+"anchor": "42.0,82.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW",
+"anchor": "52.0,62.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW",
+"anchor": "12.0,72.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW",
+"anchor": "22.0,52.0"
+}
+]
+},
+{
+"name": "sw_run",
+"url": "assets/game/characters/CombatRootCharacter_SW.png",
+"offset": "0,-31",
+"skew": null,
+"animations": [
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW",
+"anchor": "60.0,107.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW",
+"anchor": "40.0,87.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW",
+"anchor": "50.0,67.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW",
+"anchor": "10.0,77.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW",
+"anchor": "20.0,57.0"
+}
+]
+},
+{
+"name": "ne_run",
+"url": "assets/game/characters/CombatRootCharacter_SW.png",
+"offset": "0,-31",
+"skew": null,
+"animations": [
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE",
+"anchor": "56.0,107.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE",
+"anchor": "36.0,87.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE",
+"anchor": "46.0,67.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE",
+"anchor": "6.0,77.0"
+},
+{
+"name": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE",
+"anchor": "16.0,57.0"
+}
+]
+},
+{
+"name": "icon",
+"url": "assets/game/units/Units_Land_Icons.swf/Unit_Land_AntiTank_Infantry_Lvl01_SW_Icon.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "army"
 },
@@ -337,6 +1152,52 @@
 "z": 1.0,
 "symbol": null,
 "offset": "-2,-4",
+"images": [
+{
+"name": "sw",
+"url": "assets/game/characters/CombatRootCharacter_SW.png",
+"offset": "-2,-4",
+"skew": null,
+"animations": [
+{
+"name": "Unit_Land_Art_Lvl01_IDLA_SW",
+"anchor": "26.0,44.0"
+}
+]
+},
+{
+"name": "ne_run",
+"url": "assets/game/characters/CombatRootCharacter_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": [
+{
+"name": "Unit_Land_Art_Lvl01_RUNA_NE",
+"anchor": "33.0,41.0"
+}
+]
+},
+{
+"name": "sw_run",
+"url": "assets/game/characters/CombatRootCharacter_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": [
+{
+"name": "Unit_Land_Art_Lvl01_RUNA_SW",
+"anchor": "27.0,50.0"
+}
+]
+},
+{
+"name": "icon",
+"url": "assets/game/units/Units_Land_Icons.swf/Unit_Land_Art_Lvl01_SW.png",
+"offset": "0,0",
+"skew": null,
+"animations": []
+}
+],
+"additional_images": [],
 "type": "Buildable",
 "subtype": "army"
 }

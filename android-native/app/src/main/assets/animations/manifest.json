@@ -1,0 +1,173 @@
+{
+ "Bldg_Bld_2x2_lvl1_Anim": {
+  "symbol": "Bldg_Bld_2x2_lvl1_Anim_SW_Anim.png",
+  "tag_id": 21,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 637,
+  "height": 606,
+  "files": [
+   "Bldg_Bld_2x2_lvl1_Anim_SW_Anim.png.jpg",
+   "Bldg_Bld_2x2_lvl1_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl1_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "fps": 15.0,
+  "num_frames": 41,
+  "frame_width": 91.0,
+  "frame_height": 101.0,
+  "root": "23.0,90.0"
+ },
+ "Bldg_Bld_2x2_lvl2_Anim": {
+  "symbol": "Bldg_Bld_2x2_lvl2_Anim_SW_Anim.png",
+  "tag_id": 19,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 728,
+  "height": 413,
+  "files": [
+   "Bldg_Bld_2x2_lvl2_Anim_SW_Anim.png.jpg",
+   "Bldg_Bld_2x2_lvl2_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl2_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "fps": 15.0,
+  "num_frames": 51,
+  "frame_width": 91.0,
+  "frame_height": 59.0,
+  "root": "64.0,40.0"
+ },
+ "Bldg_Bld_2x2_lvl3_Anim": {
+  "symbol": "Bldg_Bld_2x2_lvl3_Anim_SW_Anim.png",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 666,
+  "height": 522,
+  "files": [
+   "Bldg_Bld_2x2_lvl3_Anim_SW_Anim.png.jpg",
+   "Bldg_Bld_2x2_lvl3_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_2x2_lvl3_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "fps": 30.0,
+  "num_frames": 31,
+  "frame_width": 111.0,
+  "frame_height": 87.0,
+  "root": "46.0,62.0"
+ },
+ "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW": {
+  "symbol": "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW_Anim.png",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 372,
+  "height": 354,
+  "files": [
+   "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW_Anim.png.jpg",
+   "Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/units/Units_Land_Start.swf/Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Start.swf",
+  "fps": 30.0,
+  "num_frames": 32,
+  "frame_width": 62.0,
+  "frame_height": 59.0,
+  "root": "22.0,52.0"
+ },
+ "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE": {
+  "symbol": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE_Anim.png",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 265,
+  "height": 260,
+  "files": [
+   "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE_Anim.png.jpg",
+   "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/units/Units_Land_Start.swf/Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Start.swf",
+  "fps": 30.0,
+  "num_frames": 20,
+  "frame_width": 53.0,
+  "frame_height": 65.0,
+  "root": "16.0,57.0"
+ },
+ "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW": {
+  "symbol": "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW_Anim.png",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 330,
+  "height": 252,
+  "files": [
+   "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW_Anim.png.jpg",
+   "Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/units/Units_Land_Start.swf/Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Start.swf",
+  "fps": 30.0,
+  "num_frames": 20,
+  "frame_width": 66.0,
+  "frame_height": 63.0,
+  "root": "20.0,57.0"
+ },
+ "Unit_Land_Art_Lvl01_IDLA_SW": {
+  "symbol": "Unit_Land_Art_Lvl01_IDLA_SW_Anim.png",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 348,
+  "height": 220,
+  "files": [
+   "Unit_Land_Art_Lvl01_IDLA_SW_Anim.png.jpg",
+   "Unit_Land_Art_Lvl01_IDLA_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/units/Units_Land_Start.swf/Unit_Land_Art_Lvl01_IDLA_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Start.swf",
+  "fps": 15.0,
+  "num_frames": 16,
+  "frame_width": 87.0,
+  "frame_height": 55.0,
+  "root": "26.0,44.0"
+ },
+ "Unit_Land_Art_Lvl01_RUNA_NE": {
+  "symbol": "Unit_Land_Art_Lvl01_RUNA_NE_Anim.png",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 380,
+  "height": 228,
+  "files": [
+   "Unit_Land_Art_Lvl01_RUNA_NE_Anim.png.jpg",
+   "Unit_Land_Art_Lvl01_RUNA_NE_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/units/Units_Land_Start.swf/Unit_Land_Art_Lvl01_RUNA_NE_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Start.swf",
+  "fps": 30.0,
+  "num_frames": 20,
+  "frame_width": 76.0,
+  "frame_height": 57.0,
+  "root": "33.0,41.0"
+ },
+ "Unit_Land_Art_Lvl01_RUNA_SW": {
+  "symbol": "Unit_Land_Art_Lvl01_RUNA_SW_Anim.png",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 405,
+  "height": 244,
+  "files": [
+   "Unit_Land_Art_Lvl01_RUNA_SW_Anim.png.jpg",
+   "Unit_Land_Art_Lvl01_RUNA_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/units/Units_Land_Start.swf/Unit_Land_Art_Lvl01_RUNA_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/units/Units_Land_Start.swf",
+  "fps": 30.0,
+  "num_frames": 20,
+  "frame_width": 81.0,
+  "frame_height": 61.0,
+  "root": "27.0,50.0"
+ }
+}

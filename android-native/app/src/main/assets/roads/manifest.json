@@ -1,0 +1,235 @@
+{
+ "swf": "assets/game/roads/roads.swf",
+ "source": "assets/sol_assets_octdict/assets/game/roads/roads.swf",
+ "sha256": "8e488846a518d1915a3397e18b8ab11fe96cc40ffdb692838b999ca483ed31c3",
+ "junctions": {
+  "0": {
+   "symbol": "road_X_SW.png",
+   "tag_id": 1,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_X_SW.png.jpg",
+    "road_X_SW.png.alpha.png"
+   ]
+  },
+  "1": {
+   "symbol": "road_corner_N.png",
+   "tag_id": 14,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_corner_N.png.jpg",
+    "road_corner_N.png.alpha.png"
+   ]
+  },
+  "2": {
+   "symbol": "road_corner_W.png",
+   "tag_id": 12,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_corner_W.png.jpg",
+    "road_corner_W.png.alpha.png"
+   ]
+  },
+  "3": {
+   "symbol": "road_corner_S.png",
+   "tag_id": 13,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_corner_S.png.jpg",
+    "road_corner_S.png.alpha.png"
+   ]
+  },
+  "4": {
+   "symbol": "road_corner_E.png",
+   "tag_id": 15,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_corner_E.png.jpg",
+    "road_corner_E.png.alpha.png"
+   ]
+  },
+  "5": {
+   "symbol": "road_t_NE.png",
+   "tag_id": 5,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_t_NE.png.jpg",
+    "road_t_NE.png.alpha.png"
+   ]
+  },
+  "6": {
+   "symbol": "road_t_SE.png",
+   "tag_id": 3,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_t_SE.png.jpg",
+    "road_t_SE.png.alpha.png"
+   ]
+  },
+  "7": {
+   "symbol": "road_t_SW.png",
+   "tag_id": 2,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_t_SW.png.jpg",
+    "road_t_SW.png.alpha.png"
+   ]
+  },
+  "8": {
+   "symbol": "road_t_NW.png",
+   "tag_id": 4,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_t_NW.png.jpg",
+    "road_t_NW.png.alpha.png"
+   ]
+  },
+  "9": {
+   "symbol": "road_X_SW.png",
+   "tag_id": 1,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_X_SW.png.jpg",
+    "road_X_SW.png.alpha.png"
+   ]
+  },
+  "10": {
+   "symbol": "road_straight_SW.png",
+   "tag_id": 6,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_straight_SW.png.jpg",
+    "road_straight_SW.png.alpha.png"
+   ]
+  },
+  "11": {
+   "symbol": "road_straight_SE.png",
+   "tag_id": 7,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_straight_SE.png.jpg",
+    "road_straight_SE.png.alpha.png"
+   ]
+  },
+  "12": {
+   "symbol": "road_end_SW.png",
+   "tag_id": 8,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_end_SW.png.jpg",
+    "road_end_SW.png.alpha.png"
+   ]
+  },
+  "13": {
+   "symbol": "road_end_NW.png",
+   "tag_id": 10,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_end_NW.png.jpg",
+    "road_end_NW.png.alpha.png"
+   ]
+  },
+  "14": {
+   "symbol": "road_end_NE.png",
+   "tag_id": 11,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_end_NE.png.jpg",
+    "road_end_NE.png.alpha.png"
+   ]
+  },
+  "15": {
+   "symbol": "road_end_SE.png",
+   "tag_id": 9,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 130,
+   "height": 66,
+   "files": [
+    "road_end_SE.png.jpg",
+    "road_end_SE.png.alpha.png"
+   ]
+  }
+ },
+ "decorations": {
+  "road_bricks_beige.png": {
+   "symbol": "road_bricks_beige.png",
+   "tag_id": 18,
+   "status": "extracted",
+   "kind": "png",
+   "width": 128,
+   "height": 64,
+   "files": [
+    "road_bricks_beige.png.png"
+   ]
+  },
+  "road_bricks_pink.png": {
+   "symbol": "road_bricks_pink.png",
+   "tag_id": 17,
+   "status": "extracted",
+   "kind": "jpeg3",
+   "width": 128,
+   "height": 64,
+   "files": [
+    "road_bricks_pink.png.jpg",
+    "road_bricks_pink.png.alpha.png"
+   ]
+  },
+  "road_bricks_red.png": {
+   "symbol": "road_bricks_red.png",
+   "tag_id": 16,
+   "status": "extracted",
+   "kind": "png",
+   "width": 128,
+   "height": 64,
+   "files": [
+    "road_bricks_red.png.png"
+   ]
+  }
+ }
+}

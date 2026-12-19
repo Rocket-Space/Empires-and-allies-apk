@@ -78,7 +78,29 @@ def main() -> int:
             "placeable": item.get("placeable") == "true",
             "cost": {k: int(v) for k, v in (cost.attrib.items() if cost is not None else []) if k in RESOURCES},
             "state_machine": machine_name,
-            "images": [{"name": img.get("name"), "url": img.get("url"), "offset": img.get("offset", "0,0")} for img in images],
+            "images": [
+                {
+                    "name": img.get("name"),
+                    "url": img.get("url"),
+                    "offset": img.get("offset", "0,0"),
+                    "skew": img.get("skew"),
+                    "animations": [
+                        {"name": anim.get("name"), "anchor": anim.get("anchorPoint")}
+                        for anim in img.findall("animation")
+                    ],
+                }
+                for img in images
+            ],
+            "additional_images": [
+                {
+                    "name": img.get("name"),
+                    "url": img.get("url"),
+                    "offset": img.get("offset", "0,0"),
+                    "skew": img.get("skew"),
+                    "add_rare": img.get("addRare") == "true",
+                }
+                for img in item.findall("additionalImage")
+            ],
         }
     island = json.loads((ROOT / "allies" / "initial-island.json").read_text())
     island_names = sorted({obj["itemName"] for obj in island["objects"]})
@@ -113,6 +135,8 @@ def main() -> int:
                 "z": item["z"],
                 "symbol": symbol,
                 "offset": world_image["offset"] if world_image else "0,0",
+                "images": item["images"],
+                "additional_images": item["additional_images"],
                 "type": item["type"],
                 "subtype": item["subtype"],
             })

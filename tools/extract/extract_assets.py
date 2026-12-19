@@ -36,10 +36,11 @@ def png_rgba(width: int, height: int, pixels: bytes) -> bytes:
     return b"\x89PNG\r\n\x1a\n" + png_chunk(b"IHDR", header) + png_chunk(b"IDAT", zlib.compress(raw, 9)) + png_chunk(b"IEND", b"")
 
 
-def png_gray(width: int, height: int, pixels: bytes) -> bytes:
-    raw = b"".join(b"\x00" + pixels[y * width:(y + 1) * width] for y in range(height))
-    header = struct.pack(">IIBBBBB", width, height, 8, 0, 0, 0, 0)
-    return b"\x89PNG\r\n\x1a\n" + png_chunk(b"IHDR", header) + png_chunk(b"IDAT", zlib.compress(raw, 9)) + png_chunk(b"IEND", b"")
+def png_alpha(width: int, height: int, pixels: bytes) -> bytes:
+    rgba = bytearray()
+    for alpha in pixels:
+        rgba += bytes((255, 255, 255, alpha))
+    return png_rgba(width, height, bytes(rgba))
 
 
 def sanitize(name: str) -> str:
@@ -185,7 +186,7 @@ def main() -> int:
                 width, height = jpeg_size(jpeg)
                 if len(alpha) != width * height:
                     raise ValueError(f"alpha {len(alpha)} != {width}x{height}")
-                (TARGET / f"{stem}.alpha.png").write_bytes(png_gray(width, height, alpha))
+                (TARGET / f"{stem}.alpha.png").write_bytes(png_alpha(width, height, alpha))
                 record.update({"status": "extracted", "kind": "jpeg3", "width": width, "height": height, "files": [f"{stem}.jpg", f"{stem}.alpha.png"]})
             elif tag.code == 21:
                 jpeg = tag.payload[2:]

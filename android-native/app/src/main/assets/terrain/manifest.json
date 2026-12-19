@@ -1,0 +1,180 @@
+{
+ "tilesets": {
+  "Island3_TileSet": {
+   "swf": "assets/game/terrain/Island3_Tileset_ENV.swf",
+   "source": "assets/sol_assets_octdict/assets/game/terrain/Island3_Tileset_ENV.swf",
+   "sha256": "b4aac9cbfa21ad3a65c0179bfc606b7f6f6eea6f6e77893d977a58a38953b9c5",
+   "tiles": {
+    "Beach0003": {
+     "symbol": "Beach0003.png",
+     "tag_id": 13,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0003.png.jpg"
+     ],
+     "pattern": "W,W,W,W,W,W,W,W,L,L,W,W,L,L,W,W"
+    },
+    "Beach0001": {
+     "symbol": "Beach0001.png",
+     "tag_id": 15,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0001.png.jpg"
+     ],
+     "pattern": "W,W,W,W,W,W,N,W,W,N,L,L,W,W,L,L"
+    },
+    "Beach0005": {
+     "symbol": "Beach0005.png",
+     "tag_id": 11,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0005.png.jpg",
+      "Beach0005.png.alpha.png"
+     ],
+     "pattern": "L,L,W,W,L,L,W,W,W,N,W,W,W,W,W,W"
+    },
+    "Beach0007": {
+     "symbol": "Beach0007.png",
+     "tag_id": 9,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0007.png.jpg"
+     ],
+     "pattern": "W,W,L,L,W,N,L,L,W,N,N,W,W,W,W,W"
+    },
+    "Beach0004": {
+     "symbol": "Beach0004.png",
+     "tag_id": 12,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0004.png.jpg"
+     ],
+     "pattern": "L,L,W,W,L,L,W,W,L,L,W,W,L,L,W,W"
+    },
+    "Beach0008": {
+     "symbol": "Beach0008.png",
+     "tag_id": 8,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0008.png.jpg"
+     ],
+     "pattern": "W,W,L,L,W,W,L,L,W,W,L,L,W,W,L,L"
+    },
+    "Beach0006": {
+     "symbol": "Beach0006.png",
+     "tag_id": 10,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0006.png.jpg"
+     ],
+     "pattern": "L,L,L,L,L,L,L,L,W,W,W,W,W,W,W,W"
+    },
+    "Beach0002": {
+     "symbol": "Beach0002.png",
+     "tag_id": 14,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0002.png.jpg"
+     ],
+     "pattern": "W,W,W,W,W,W,W,W,L,L,L,L,L,L,L,L"
+    },
+    "Beach0011": {
+     "symbol": "Beach0011.png",
+     "tag_id": 5,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0011.png.jpg"
+     ],
+     "pattern": "L,L,L,L,L,L,L,L,L,L,N,W,L,L,W,W"
+    },
+    "Beach0013": {
+     "symbol": "Beach0013.png",
+     "tag_id": 3,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0013.png.jpg"
+     ],
+     "pattern": "W,W,L,L,W,N,L,L,L,L,L,L,L,L,L,L"
+    },
+    "Beach0010": {
+     "symbol": "Beach0010.png",
+     "tag_id": 6,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0010.png.jpg"
+     ],
+     "pattern": "L,L,W,W,L,L,W,W,L,L,L,L,L,L,L,L"
+    },
+    "Beach0012": {
+     "symbol": "Beach0012.png",
+     "tag_id": 4,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0012.png.jpg"
+     ],
+     "pattern": "L,L,L,L,L,L,L,L,W,N,L,L,W,W,L,L"
+    },
+    "Beach0009": {
+     "symbol": "Beach0009.png",
+     "tag_id": 7,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0009.png.jpg"
+     ],
+     "pattern": "L,L,L,L,L,L,L,L,L,L,L,L,L,L,L,L"
+    },
+    "Beach0014": {
+     "symbol": "Beach0014.png",
+     "tag_id": 2,
+     "status": "extracted",
+     "kind": "jpeg",
+     "width": 512,
+     "height": 256,
+     "files": [
+      "Beach0014.png.jpg"
+     ],
+     "pattern": "W,W,W,W,W,W,W,W,W,W,W,W,W,W,W,W"
+    }
+   }
+  }
+ }
+}
