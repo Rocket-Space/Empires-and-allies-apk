@@ -7,12 +7,14 @@ on:
       - master
     paths:
       - "android-native/**"
+      - "native/**"
       - ".github/workflows/android-arm64-r8.yml"
   pull_request:
     branches:
       - master
     paths:
       - "android-native/**"
+      - "native/**"
       - ".github/workflows/android-arm64-r8.yml"
 
 jobs:
@@ -32,10 +34,32 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
+      - name: Set up Android SDK and NDK
         uses: android-actions/setup-android@v3
         with:
-          packages: "platform-tools platforms;android-34 build-tools;34.0.0"
+          packages: "platform-tools platforms;android-34 build-tools;34.0.0 ndk;26.1.10909125"
+
+      - name: Set up Rust
+        run: rustup target add aarch64-linux-android
+        working-directory: ${{ github.workspace }}
+
+      - name: Test Rust workspace
+        run: cargo test --workspace --locked
+        working-directory: ${{ github.workspace }}/native
+
+      - name: Build Rust ARM64
+        run: |
+          TOOLCHAIN="$ANDROID_SDK_ROOT/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64"
+          export PATH="$TOOLCHAIN/bin:$PATH"
+          export CC_aarch64_linux_android="$TOOLCHAIN/bin/aarch64-linux-android24-clang"
+          export CXX_aarch64_linux_android="$TOOLCHAIN/bin/aarch64-linux-android24-clang++"
+          export AR_aarch64_linux_android="$TOOLCHAIN/bin/llvm-ar"
+          export RANLIB_aarch64_linux_android="$TOOLCHAIN/bin/llvm-ranlib"
+          export CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER="$TOOLCHAIN/bin/aarch64-linux-android24-clang"
+          cargo build --release --locked -p empires-ffi --target aarch64-linux-android
+          mkdir -p android-native/app/src/main/jniLibs/arm64-v8a
+          cp target/aarch64-linux-android/release/libempires_ffi.so android-native/app/src/main/jniLibs/arm64-v8a/
+        working-directory: ${{ github.workspace }}/native
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
@@ -45,8 +69,13 @@ jobs:
       - name: Build arm64-v8a release APK with R8
         run: gradle :app:assembleRelease
 
+      - name: Generate SHA-256
+        run: sha256sum app/build/outputs/apk/release/*.apk > app/build/outputs/apk/release/SHA256SUMS.txt
+
       - name: Upload release APK
         uses: actions/upload-artifact@v4
         with:
           name: app-arm64-v8a-release
-          path: android-native/app/build/outputs/apk/release/*.apk
+          path: |
+            android-native/app/build/outputs/apk/release/*.apk
+            android-native/app/build/outputs/apk/release/SHA256SUMS.txt
