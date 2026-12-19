@@ -58,4 +58,5 @@ dependencies {
     implementation("androidx.compose.ui:ui-tooling-preview:1.6.8")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.6.3")
     debugImplementation("androidx.compose.ui:ui-tooling:1.6.8")
+    testImplementation("junit:junit:4.13.2")
 }

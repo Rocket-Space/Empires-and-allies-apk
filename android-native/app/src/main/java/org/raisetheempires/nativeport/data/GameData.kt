@@ -22,6 +22,8 @@ data class IslandItem(
     val z: Float = 0f,
     val symbol: String? = null,
     val offset: String = "0,0",
+    val images: List<ItemImageData> = emptyList(),
+    @SerialName("additional_images") val additionalImages: List<AdditionalImageData> = emptyList(),
     val type: String? = null,
     val subtype: String? = null
 )
@@ -72,6 +74,14 @@ class GameData(private val context: Context) {
     fun islandItems(): List<IslandItem> = json.decodeFromString(read("game-data/island-items.json"))
 
     fun sprites(): List<SpriteEntry> = json.decodeFromString(read("extracted/manifest.json"))
+
+    fun terrain(): TerrainData = json.decodeFromString(read("game-data/terrain.json"))
+
+    fun roads(): RoadData = json.decodeFromString(read("game-data/roads.json"))
+
+    fun animations(): Map<String, AnimationDef> = json.decodeFromString(read("game-data/animations.json"))
+
+    fun animationAssets(): Map<String, AnimationAsset> = json.decodeFromString(read("animations/manifest.json"))
 
     fun snapshot(raw: String): Snapshot = json.decodeFromString(raw)
 

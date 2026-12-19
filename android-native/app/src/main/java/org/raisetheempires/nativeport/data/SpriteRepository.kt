@@ -4,6 +4,7 @@ import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
 import android.graphics.Canvas
+import android.graphics.Matrix
 import android.graphics.Paint
 import android.graphics.PorterDuff
 import android.graphics.PorterDuffXfermode
@@ -17,33 +18,80 @@ class SpriteRepository(context: Context, entries: List<SpriteEntry>) {
         .groupBy { it.symbol }
         .mapValues { (_, list) -> list.first().files }
     private val cache = HashMap<String, ImageBitmap?>()
+    private val frameCache = HashMap<String, List<ImageBitmap>>()
 
     fun image(symbol: String?): ImageBitmap? {
         if (symbol == null) return null
-        if (cache.containsKey(symbol)) return cache[symbol]
-        val result = decode(symbol)
-        cache[symbol] = result
+        val names = files[symbol] ?: return null
+        return cached("extracted:$symbol") { decode(names, "extracted")?.asImageBitmap() }
+    }
+
+    fun asset(baseDir: String, names: List<String>): ImageBitmap? {
+        if (names.isEmpty()) return null
+        return cached("$baseDir:${names.joinToString("|")}") { decode(names, baseDir)?.asImageBitmap() }
+    }
+
+    fun frames(baseDir: String, names: List<String>, frameWidth: Int, frameHeight: Int): List<ImageBitmap> {
+        if (names.isEmpty() || frameWidth <= 0 || frameHeight <= 0) return emptyList()
+        val key = "$baseDir:${names.joinToString("|")}:$frameWidth:$frameHeight"
+        frameCache[key]?.let { return it }
+        val sheet = decode(names, baseDir) ?: return emptyList()
+        val result = ArrayList<ImageBitmap>()
+        val columns = sheet.width / frameWidth
+        val rows = sheet.height / frameHeight
+        for (row in 0 until rows) {
+            for (column in 0 until columns) {
+                val frame = Bitmap.createBitmap(sheet, column * frameWidth, row * frameHeight, frameWidth, frameHeight)
+                result.add(frame.asImageBitmap())
+            }
+        }
+        frameCache[key] = result
         return result
     }
 
-    private fun decode(symbol: String): ImageBitmap? {
-        val names = files[symbol] ?: return null
-        val png = names.firstOrNull { it.endsWith(".png") && !it.endsWith(".alpha.png") }
-        if (png != null) {
-            return open("extracted/$png")?.asImageBitmap()
+    fun compose(base: Bitmap, layers: List<Layer>): Bitmap {
+        if (layers.isEmpty()) return base
+        val out = Bitmap.createBitmap(base.width, base.height, Bitmap.Config.ARGB_8888)
+        val canvas = Canvas(out)
+        canvas.drawBitmap(base, 0f, 0f, null)
+        for (layer in layers) {
+            val matrix = Matrix()
+            matrix.setSkew(layer.skewX, layer.skewY)
+            matrix.postTranslate(layer.x, layer.y)
+            canvas.drawBitmap(layer.bitmap, matrix, Paint(Paint.ANTI_ALIAS_FLAG))
         }
-        val jpg = names.firstOrNull { it.endsWith(".jpg") } ?: return null
-        val base = open("extracted/$jpg") ?: return null
-        val alphaName = names.firstOrNull { it.endsWith(".alpha.png") }
-        if (alphaName == null) return base.asImageBitmap()
-        val alpha = open("extracted/$alphaName") ?: return base.asImageBitmap()
+        return out
+    }
+
+    fun decode(baseDir: String, names: List<String>): Bitmap? {
+        val png = names.firstOrNull { it.lowercase().endsWith(".png") && !it.lowercase().endsWith(".alpha.png") }
+        if (png != null) return open("$baseDir/$png")
+        val jpg = names.firstOrNull { it.lowercase().endsWith(".jpg") } ?: return null
+        val base = open("$baseDir/$jpg") ?: return null
+        val alphaName = names.firstOrNull { it.lowercase().endsWith(".alpha.png") } ?: return base
+        val alpha = open("$baseDir/$alphaName") ?: return base
         val out = Bitmap.createBitmap(base.width, base.height, Bitmap.Config.ARGB_8888)
         val canvas = Canvas(out)
         canvas.drawBitmap(base, 0f, 0f, null)
         canvas.drawBitmap(alpha, 0f, 0f, Paint().apply { xfermode = PorterDuffXfermode(PorterDuff.Mode.DST_IN) })
-        return out.asImageBitmap()
+        return out
+    }
+
+    private fun cached(key: String, load: () -> ImageBitmap?): ImageBitmap? {
+        if (cache.containsKey(key)) return cache[key]
+        val value = load()
+        cache[key] = value
+        return value
     }
 
     private fun open(name: String): Bitmap? =
         runCatching { assets.open(name).use { BitmapFactory.decodeStream(it) } }.getOrNull()
+
+    data class Layer(
+        val bitmap: Bitmap,
+        val x: Float = 0f,
+        val y: Float = 0f,
+        val skewX: Float = 0f,
+        val skewY: Float = 0f
+    )
 }

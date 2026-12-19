@@ -26,10 +26,12 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 import org.raisetheempires.nativeport.data.BuildingDef
 import org.raisetheempires.nativeport.data.GameData
+import org.raisetheempires.nativeport.data.IslandRepository
 import org.raisetheempires.nativeport.data.Snapshot
 import org.raisetheempires.nativeport.data.SpriteRepository
-import org.raisetheempires.nativeport.data.WorldObject
+import org.raisetheempires.nativeport.data.mergeIslandObjects
 import org.raisetheempires.nativeport.engine.NativeEngine
+import org.raisetheempires.nativeport.render.IslandSceneBuilder
 import java.io.File
 
 private val PALETTE = listOf("Small Island Hut", "Farm", "Executive Mansion", "Barracks 01", "Town Hall", "Oil Derrick")
@@ -38,7 +40,17 @@ private val PALETTE = listOf("Small Island Hut", "Farm", "Executive Mansion", "B
 fun GameScreen(context: Context) {
     val data = remember { GameData(context) }
     val sprites = remember { SpriteRepository(context, data.sprites()) }
+    val islandRepository = remember { IslandRepository(context) }
+    val island = remember { islandRepository.loadIsland() }
+    val initial = remember { islandRepository.loadInitialIsland() }
     val islandItems = remember { data.islandItems().associateBy { it.id } }
+    val terrain = remember { data.terrain() }
+    val roads = remember { data.roads() }
+    val animations = remember { data.animations() }
+    val animationAssets = remember { data.animationAssets() }
+    val sceneBuilder = remember {
+        IslandSceneBuilder(sprites, terrain, roads, animations, animationAssets, islandItems)
+    }
     val buildings = remember { data.buildings() }
     val engine = remember {
         NativeEngine(
@@ -48,13 +60,15 @@ fun GameScreen(context: Context) {
         )
     }
     var snapshot by remember { mutableStateOf(Snapshot()) }
-    var selected by remember { mutableStateOf<WorldObject?>(null) }
+    var selectedUid by remember { mutableStateOf<Long?>(null) }
     var buildDef by remember { mutableStateOf<BuildingDef?>(null) }
     var status by remember { mutableStateOf("Iniciando") }
+    val merged = remember(snapshot.objects) { mergeIslandObjects(initial, snapshot.objects) }
+    val scene = remember(merged) { sceneBuilder.build(merged.objects, island.roads) }
+    val selected = selectedUid?.let { merged.selectable[it] }
 
     fun refresh() {
         snapshot = data.snapshot(engine.snapshot())
-        selected = selected?.let { old -> snapshot.objects.firstOrNull { it.uid == old.uid } }
     }
 
     fun run(raw: String) {
@@ -96,17 +110,16 @@ fun GameScreen(context: Context) {
             Text("Objetos ${snapshot.objects.size}", color = Color.White)
         }
         IsometricMap(
-            objects = snapshot.objects,
-            islandItems = islandItems,
-            sprites = sprites,
-            selectedUid = selected?.uid,
+            scene = scene,
+            camera = terrain.camera,
+            selectedUid = selectedUid,
             modifier = Modifier.fillMaxWidth().weight(1f),
             onCellTap = { x, y ->
                 val def = buildDef
-                if (def != null) run(engine.place(def.id, x, y)) else selected = null
+                if (def != null) run(engine.place(def.id, x, y)) else selectedUid = null
             },
             onObjectTap = {
-                selected = it
+                selectedUid = it.uid
                 buildDef = null
             }
         )
@@ -126,7 +139,14 @@ fun GameScreen(context: Context) {
                 status = if (engine.load()) "Cargado" else "Sin guardado"
                 refresh()
             }) { Text("Cargar") }
-            Button(onClick = { selected?.let { run(engine.collect(it.uid)) } ?: run { status = "Selecciona un edificio" } }) { Text("Recolectar") }
+            Button(onClick = {
+                val target = selected
+                if (target == null || target.uid <= 0) {
+                    status = "Selecciona un edificio del motor"
+                } else {
+                    run(engine.collect(target.uid))
+                }
+            }) { Text("Recolectar") }
             Button(onClick = { run(engine.advance(30_000)) }) { Text("+30 s") }
         }
         Text(status, color = Color(0xFFB7D5E8))

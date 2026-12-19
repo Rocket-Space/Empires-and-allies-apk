@@ -17,3 +17,4 @@ coverage.xml
 test-results.xml
 __pycache__/
 *.pyc
+/android-native/.gradle/
