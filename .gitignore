@@ -1,6 +1,8 @@
 /dist*/
 /.idea
 /build/
+/native/target/
+/android-native/app/src/main/jniLibs/
 /*.spec
 *.rar
 /log.txt

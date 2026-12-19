@@ -1,0 +1,12 @@
+[package]
+name = "empires-buildings"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+empires-world = { path = "../world" }
+empires-economy = { path = "../economy" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }

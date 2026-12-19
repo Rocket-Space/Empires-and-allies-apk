@@ -1,0 +1,17 @@
+[package]
+name = "empires-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+empires-sim = { path = "../sim" }
+empires-save = { path = "../save" }
+empires-buildings = { path = "../buildings" }
+empires-economy = { path = "../economy" }
+empires-world = { path = "../world" }
+serde_json = { workspace = true }
+jni = { workspace = true }
