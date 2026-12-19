@@ -59,6 +59,7 @@ El renderizador de referencia usa las mismas fórmulas que el código Kotlin: pr
 
 ## 4. Observaciones de la captura
 
+- Validación de coordenadas: los 507 objetos y las 32 celdas de carretera caen dentro de celdas de tierra definidas por las islas de `gameSettings` (0 fuera). Es una comprobación objetiva de que la interpretación `pos * 4` y las coordenadas de guardado son correctas.
 - La silueta de las cinco islas coincide con los datos de `gameSettings`: el agua rodea los bloques, y las playas aparecen en los bordes declarados.
 - El grupo de edificios y la plaza de ladrillo se sitúan alrededor de (54-62, 51-63), coherente con las carreteras y la cámara.
 - Los árboles y rocas se distribuyen por las islas sin desplazamientos sistemáticos.
