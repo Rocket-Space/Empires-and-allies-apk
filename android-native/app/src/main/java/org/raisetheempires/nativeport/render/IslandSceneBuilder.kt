@@ -150,6 +150,7 @@ class IslandSceneBuilder(
         val frameWidth = definition.frameWidth.roundToInt()
         val frameHeight = definition.frameHeight.roundToInt()
         val frames = sprites.frames("animations", asset.files, frameWidth, frameHeight)
+            .let { if (definition.numFrames > 0) it.take(definition.numFrames) else it }
         if (frames.isEmpty()) return null
         val (anchorX, anchorY) = IsoGeometry.parsePair(reference.anchor)
         val (rootX, rootY) = IsoGeometry.parsePair(definition.root)

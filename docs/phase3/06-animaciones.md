@@ -36,15 +36,15 @@ Las 9 animaciones son:
 
 | Animación | Hoja | Fotogramas | FPS | Tamaño de fotograma |
 | --- | --- | --- | --- | --- |
-| Bldg_Bld_2x2_lvl1_Anim | 637x606 | 41 | - | 91x101 |
-| Bldg_Bld_2x2_lvl2_Anim | 728x413 | 51 | - | 91x59 |
-| Bldg_Bld_2x2_lvl3_Anim | 666x522 | 31 | - | 111x87 |
-| Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW | 372x354 | 32 | - | 62x59 |
-| Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE | 265x260 | 20 | - | 53x65 |
-| Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW | 330x252 | 20 | - | 66x63 |
-| Unit_Land_Art_Lvl01_IDLA_SW | 348x220 | 16 | - | 87x55 |
-| Unit_Land_Art_Lvl01_RUNA_NE | 380x228 | 20 | - | 76x57 |
-| Unit_Land_Art_Lvl01_RUNA_SW | 405x244 | 20 | - | 81x61 |
+| Bldg_Bld_2x2_lvl1_Anim | 637x606 | 41 | 15 | 91x101 |
+| Bldg_Bld_2x2_lvl2_Anim | 728x413 | 51 | 15 | 91x59 |
+| Bldg_Bld_2x2_lvl3_Anim | 666x522 | 31 | 30 | 111x87 |
+| Unit_Land_AntiTank_Infantry_Lvl01_IDLA_SW | 372x354 | 32 | 30 | 62x59 |
+| Unit_Land_AntiTank_Infantry_Lvl01_RUNA_NE | 265x260 | 20 | 30 | 53x65 |
+| Unit_Land_AntiTank_Infantry_Lvl01_RUNA_SW | 330x252 | 20 | 30 | 66x63 |
+| Unit_Land_Art_Lvl01_IDLA_SW | 348x220 | 16 | 15 | 87x55 |
+| Unit_Land_Art_Lvl01_RUNA_NE | 380x228 | 20 | 30 | 76x57 |
+| Unit_Land_Art_Lvl01_RUNA_SW | 405x244 | 20 | 30 | 81x61 |
 
 Los fps figuran en `game-data/animations.json`; el manifiesto de extracción conserva dimensiones y número de fotogramas.
 

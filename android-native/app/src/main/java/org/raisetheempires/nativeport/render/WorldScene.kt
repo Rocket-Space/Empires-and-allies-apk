@@ -73,7 +73,7 @@ data class RoadChunk(
 ) {
     fun bounds(): ScreenRect {
         val top = IsoGeometry.project(cellX.toFloat(), cellY.toFloat())
-        return ScreenRect.fromSize(top.x - IsoGeometry.CELL / 2f, top.y, width, height)
+        return ScreenRect.fromSize(top.x - IsoGeometry.CELL, top.y, width, height)
     }
 }
 

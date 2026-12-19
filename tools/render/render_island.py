@@ -167,7 +167,7 @@ def main() -> int:
         if sprite is None:
             continue
         top = project(x, y)
-        paste(canvas, sprite, top[0] - CELL / 2, top[1], args.zoom, origin)
+        paste(canvas, sprite, top[0] - CELL, top[1], args.zoom, origin)
 
     drawables = []
     for index, obj in enumerate(island.get("objects") or []):

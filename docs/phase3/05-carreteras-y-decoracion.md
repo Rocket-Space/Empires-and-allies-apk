@@ -62,7 +62,7 @@ bitmap.x = p.x - 64
 bitmap.y = p.y
 ```
 
-El tile de 130x66 se ancla arriba-centro con un desplazamiento de 1 px respecto al centro exacto (65 - 64). Se reproduce tal cual: `RoadChunk.bounds()` usa `project(x, y).x - 32` y `project(x, y).y`.
+El tile de 130x66 se ancla arriba-centro con un desplazamiento de 1 px respecto al centro exacto (65 - 64). Se reproduce tal cual: `RoadChunk.bounds()` usa `project(x, y).x - 64` y `project(x, y).y`.
 
 ## 4. Isla inicial
 
