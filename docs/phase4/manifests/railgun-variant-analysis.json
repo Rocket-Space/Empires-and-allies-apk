@@ -1,0 +1,2924 @@
+{
+ "targets": 24,
+ "summary": {
+  "STRUCTURAL_CANDIDATE": 24,
+  "VISUAL_VARIANT": 0,
+  "RELATED_BUT_NOT_EQUIVALENT": 0
+ },
+ "hypothesis_12_plus_12": {
+  "name_mapping": "confirmada por sufijo",
+  "resource_equivalence": "no demostrada",
+  "reason": "La correspondencia numerica 12+12 se cumple por sufijo, pero no hay evidencia visual ni de codigo de equivalencia."
+ },
+ "as3_evidence": [
+  {
+   "file": "core/gameobjects/UnitItem.as",
+   "class": "UnitItem",
+   "method": "getWeapons",
+   "line": 343,
+   "finding": "Devuelve las armas declaradas en image/weapon con id, anchor, delay y target. No construye nombres de FX."
+  },
+  {
+   "file": "core/managers/weaponManager/WeaponManager.as",
+   "class": "WeaponManager",
+   "method": "getFiringFX / getHitFX / getWaterMissFX / getAirMissFX / getLandMissFX",
+   "line": 31,
+   "finding": "Lee firingfx, hitfx, misswaterfx, missairfx y misslandfx del XML de armas. Es una b\u00fasqueda literal por id."
+  },
+  {
+   "file": "core/managers/FXManager/FXManager.as",
+   "class": "FXManager",
+   "method": "getFXAnim",
+   "line": 30,
+   "finding": "Traduce el id de FX a su atributo anim. No aplica transformaciones de color."
+  },
+  {
+   "file": "core/managers/animationManager/AnimationManager.as",
+   "class": "AnimationManager",
+   "method": "getAnimation",
+   "line": 41,
+   "finding": "Obtiene la hoja de sprites de la animaci\u00f3n por nombre."
+  },
+  {
+   "file": "core/worlds/battleWorld/BattleUnit.as",
+   "class": "BattleUnit",
+   "method": "playWeaponEffects",
+   "line": 1076,
+   "finding": "Encadena weapon.id -> getFiringFX -> FXManager.getFXAnim -> animaci\u00f3n. No selecciona variantes por nivel ni color."
+  },
+  {
+   "file": "core/entities/components/UIControllerComponent.as",
+   "class": "UIControllerComponent",
+   "method": "updateColorTransform",
+   "line": 215,
+   "finding": "Usa ColorTransform para estados de UI (selecci\u00f3n, protecci\u00f3n). No interviene en FX de armas."
+  },
+  {
+   "file": "rendering/rendering2d/MovieComponent.as",
+   "class": "MovieComponent",
+   "method": "updateColor",
+   "line": 214,
+   "finding": "Aplica color a pel\u00edculas 2D. No hay ninguna ruta de color para RailGun."
+  }
+ ],
+ "metadata": {
+  "RailGun_Fire_Air_NE": {
+   "symbol": "RailGun_Fire_Air_NE",
+   "tag_id": 698,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    604,
+    645,
+    646,
+    656,
+    697
+   ],
+   "rotated_children": 2,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    1038,
+    603
+   ]
+  },
+  "RailGun_Yellow_Fire_Air_NE": {
+   "symbol": "RailGun_Yellow_Fire_Air_NE",
+   "tag_id": 1176,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    1082,
+    1123,
+    1124,
+    1134,
+    1175
+   ],
+   "rotated_children": 2,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    1028,
+    620
+   ]
+  },
+  "RailGun_Fire_Air_SW": {
+   "symbol": "RailGun_Fire_Air_SW",
+   "tag_id": 743,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    604,
+    645,
+    646,
+    701,
+    742
+   ],
+   "rotated_children": 2,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    1065,
+    545
+   ]
+  },
+  "RailGun_Yellow_Fire_Air_SW": {
+   "symbol": "RailGun_Yellow_Fire_Air_SW",
+   "tag_id": 1221,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    1082,
+    1123,
+    1124,
+    1179,
+    1220
+   ],
+   "rotated_children": 2,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    1065,
+    545
+   ]
+  },
+  "RailGun_Fire_NE": {
+   "symbol": "RailGun_Fire_NE",
+   "tag_id": 699,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    604,
+    645,
+    646,
+    656,
+    697
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    872,
+    819
+   ]
+  },
+  "RailGun_Yellow_Fire_NE": {
+   "symbol": "RailGun_Yellow_Fire_NE",
+   "tag_id": 1177,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    1082,
+    1123,
+    1124,
+    1134,
+    1175
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    858,
+    831
+   ]
+  },
+  "RailGun_Fire_SW": {
+   "symbol": "RailGun_Fire_SW",
+   "tag_id": 744,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    604,
+    645,
+    646,
+    701,
+    742
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    1092,
+    163
+   ]
+  },
+  "RailGun_Yellow_Fire_SW": {
+   "symbol": "RailGun_Yellow_Fire_SW",
+   "tag_id": 1222,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 1,
+   "direct_children": 2,
+   "dependency_count": 5,
+   "dependencies": [
+    1082,
+    1123,
+    1124,
+    1179,
+    1220
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    1092,
+    163
+   ]
+  },
+  "RailGun_Hit_NE": {
+   "symbol": "RailGun_Hit_NE",
+   "tag_id": 654,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 30,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 2,
+   "best_frame_size": [
+    1099,
+    571
+   ]
+  },
+  "RailGun_Yellow_Hit_NE": {
+   "symbol": "RailGun_Yellow_Hit_NE",
+   "tag_id": 1132,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 30,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 2,
+   "best_frame_size": [
+    1099,
+    571
+   ]
+  },
+  "RailGun_Hit_SW": {
+   "symbol": "RailGun_Hit_SW",
+   "tag_id": 650,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 30,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 2,
+   "best_frame_size": [
+    1097,
+    589
+   ]
+  },
+  "RailGun_Yellow_Hit_SW": {
+   "symbol": "RailGun_Yellow_Hit_SW",
+   "tag_id": 1128,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 30,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 2,
+   "best_frame_size": [
+    1097,
+    589
+   ]
+  },
+  "RailGun_Miss_Air_NE": {
+   "symbol": "RailGun_Miss_Air_NE",
+   "tag_id": 651,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 20,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    998,
+    503
+   ]
+  },
+  "RailGun_Yellow_Miss_Air_NE": {
+   "symbol": "RailGun_Yellow_Miss_Air_NE",
+   "tag_id": 1129,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 20,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    998,
+    503
+   ]
+  },
+  "RailGun_Miss_Air_SW": {
+   "symbol": "RailGun_Miss_Air_SW",
+   "tag_id": 648,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 20,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    993,
+    518
+   ]
+  },
+  "RailGun_Yellow_Miss_Air_SW": {
+   "symbol": "RailGun_Yellow_Miss_Air_SW",
+   "tag_id": 1126,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 20,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    993,
+    518
+   ]
+  },
+  "RailGun_Miss_Land_NE": {
+   "symbol": "RailGun_Miss_Land_NE",
+   "tag_id": 652,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 240,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    998,
+    503
+   ]
+  },
+  "RailGun_Yellow_Miss_Land_NE": {
+   "symbol": "RailGun_Yellow_Miss_Land_NE",
+   "tag_id": 1130,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 240,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    998,
+    503
+   ]
+  },
+  "RailGun_Miss_Land_SW": {
+   "symbol": "RailGun_Miss_Land_SW",
+   "tag_id": 647,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 240,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    993,
+    518
+   ]
+  },
+  "RailGun_Yellow_Miss_Land_SW": {
+   "symbol": "RailGun_Yellow_Miss_Land_SW",
+   "tag_id": 1125,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 240,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    993,
+    518
+   ]
+  },
+  "RailGun_Miss_Water_NE": {
+   "symbol": "RailGun_Miss_Water_NE",
+   "tag_id": 653,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 33,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    998,
+    503
+   ]
+  },
+  "RailGun_Yellow_Miss_Water_NE": {
+   "symbol": "RailGun_Yellow_Miss_Water_NE",
+   "tag_id": 1131,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 33,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    998,
+    503
+   ]
+  },
+  "RailGun_Miss_Water_SW": {
+   "symbol": "RailGun_Miss_Water_SW",
+   "tag_id": 649,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 33,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    604,
+    645,
+    646
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    993,
+    518
+   ]
+  },
+  "RailGun_Yellow_Miss_Water_SW": {
+   "symbol": "RailGun_Yellow_Miss_Water_SW",
+   "tag_id": 1127,
+   "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "frames": 33,
+   "direct_children": 1,
+   "dependency_count": 3,
+   "dependencies": [
+    1082,
+    1123,
+    1124
+   ],
+   "rotated_children": 1,
+   "alpha_values": [
+    1.0
+   ],
+   "color_mult": [
+    [
+     1.0,
+     1.0,
+     1.0
+    ]
+   ],
+   "best_frame": 0,
+   "best_frame_size": [
+    993,
+    518
+   ]
+  }
+ },
+ "results": {
+  "Plant_RailGun_Fire_Air_NE": {
+   "target": "Plant_RailGun_Fire_Air_NE",
+   "family": "plant",
+   "suffix": "Fire_Air_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Fire_Air_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Fire_Air_NE",
+    "tag_id": 698,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     656,
+     697
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1038,
+     603
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_Air_NE (unico disponible)",
+     "best_frame_size": [
+      1038,
+      603
+     ],
+     "frames": 1
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_Air_NE",
+    "tag_id": 698,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     656,
+     697
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1038,
+     603
+    ]
+   }
+  },
+  "Plant_RailGun_Fire_Air_SW": {
+   "target": "Plant_RailGun_Fire_Air_SW",
+   "family": "plant",
+   "suffix": "Fire_Air_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Fire_Air_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Fire_Air_SW",
+    "tag_id": 743,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     701,
+     742
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1065,
+     545
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_Air_SW (unico disponible)",
+     "best_frame_size": [
+      1065,
+      545
+     ],
+     "frames": 1
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_Air_SW",
+    "tag_id": 743,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     701,
+     742
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1065,
+     545
+    ]
+   }
+  },
+  "Plant_RailGun_Fire_NE": {
+   "target": "Plant_RailGun_Fire_NE",
+   "family": "plant",
+   "suffix": "Fire_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Fire_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Fire_NE",
+    "tag_id": 699,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     656,
+     697
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     872,
+     819
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_NE (unico disponible)",
+     "best_frame_size": [
+      872,
+      819
+     ],
+     "frames": 1
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_NE",
+    "tag_id": 699,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     656,
+     697
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     872,
+     819
+    ]
+   }
+  },
+  "Plant_RailGun_Fire_SW": {
+   "target": "Plant_RailGun_Fire_SW",
+   "family": "plant",
+   "suffix": "Fire_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Fire_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Fire_SW",
+    "tag_id": 744,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     701,
+     742
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1092,
+     163
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_SW (unico disponible)",
+     "best_frame_size": [
+      1092,
+      163
+     ],
+     "frames": 1
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_SW",
+    "tag_id": 744,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     701,
+     742
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1092,
+     163
+    ]
+   }
+  },
+  "Plant_RailGun_Hit_NE": {
+   "target": "Plant_RailGun_Hit_NE",
+   "family": "plant",
+   "suffix": "Hit_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Hit_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Hit_NE",
+    "tag_id": 654,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1099,
+     571
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Hit_NE (unico disponible)",
+     "best_frame_size": [
+      1099,
+      571
+     ],
+     "frames": 30
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Hit_NE",
+    "tag_id": 654,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1099,
+     571
+    ]
+   }
+  },
+  "Plant_RailGun_Hit_SW": {
+   "target": "Plant_RailGun_Hit_SW",
+   "family": "plant",
+   "suffix": "Hit_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Hit_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Hit_SW",
+    "tag_id": 650,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1097,
+     589
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Hit_SW (unico disponible)",
+     "best_frame_size": [
+      1097,
+      589
+     ],
+     "frames": 30
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Hit_SW",
+    "tag_id": 650,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1097,
+     589
+    ]
+   }
+  },
+  "Plant_RailGun_Miss_Air_NE": {
+   "target": "Plant_RailGun_Miss_Air_NE",
+   "family": "plant",
+   "suffix": "Miss_Air_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Miss_Air_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Miss_Air_NE",
+    "tag_id": 651,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Air_NE (unico disponible)",
+     "best_frame_size": [
+      998,
+      503
+     ],
+     "frames": 20
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Air_NE",
+    "tag_id": 651,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   }
+  },
+  "Plant_RailGun_Miss_Air_SW": {
+   "target": "Plant_RailGun_Miss_Air_SW",
+   "family": "plant",
+   "suffix": "Miss_Air_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Miss_Air_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Miss_Air_SW",
+    "tag_id": 648,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Air_SW (unico disponible)",
+     "best_frame_size": [
+      993,
+      518
+     ],
+     "frames": 20
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Air_SW",
+    "tag_id": 648,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   }
+  },
+  "Plant_RailGun_Miss_Land_NE": {
+   "target": "Plant_RailGun_Miss_Land_NE",
+   "family": "plant",
+   "suffix": "Miss_Land_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Miss_Land_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Miss_Land_NE",
+    "tag_id": 652,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Land_NE (unico disponible)",
+     "best_frame_size": [
+      998,
+      503
+     ],
+     "frames": 240
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Land_NE",
+    "tag_id": 652,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   }
+  },
+  "Plant_RailGun_Miss_Land_SW": {
+   "target": "Plant_RailGun_Miss_Land_SW",
+   "family": "plant",
+   "suffix": "Miss_Land_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Miss_Land_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Miss_Land_SW",
+    "tag_id": 647,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Land_SW (unico disponible)",
+     "best_frame_size": [
+      993,
+      518
+     ],
+     "frames": 240
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Land_SW",
+    "tag_id": 647,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   }
+  },
+  "Plant_RailGun_Miss_Water_NE": {
+   "target": "Plant_RailGun_Miss_Water_NE",
+   "family": "plant",
+   "suffix": "Miss_Water_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Miss_Water_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Miss_Water_NE",
+    "tag_id": 653,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Water_NE (unico disponible)",
+     "best_frame_size": [
+      998,
+      503
+     ],
+     "frames": 33
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Water_NE",
+    "tag_id": 653,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   }
+  },
+  "Plant_RailGun_Miss_Water_SW": {
+   "target": "Plant_RailGun_Miss_Water_SW",
+   "family": "plant",
+   "suffix": "Miss_Water_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "candidate": "RailGun_Miss_Water_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Miss_Water_SW",
+    "tag_id": 649,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "low",
+   "assessment": "role_candidate_only",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Water_SW (unico disponible)",
+     "best_frame_size": [
+      993,
+      518
+     ],
+     "frames": 33
+    }
+   ],
+   "differences": [
+    "No existe ninguna variante Plant renderizable en el repositorio."
+   ],
+   "justification": "Mismo sufijo y misma funcion de animacion, pero arma distinta (Plant_RailGun frente a RailGun). No hay recurso Plant para comparar.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Water_SW",
+    "tag_id": 649,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   }
+  },
+  "RailGun_White_Fire_Air_NE": {
+   "target": "RailGun_White_Fire_Air_NE",
+   "family": "white",
+   "suffix": "Fire_Air_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Fire_Air_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Fire_Air_NE",
+    "tag_id": 1176,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     1082,
+     1123,
+     1124,
+     1134,
+     1175
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1028,
+     620
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_Air_NE vs RailGun_Yellow_Fire_Air_NE",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0011,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_Air_NE",
+    "tag_id": 698,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     656,
+     697
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1038,
+     603
+    ]
+   }
+  },
+  "RailGun_White_Fire_Air_SW": {
+   "target": "RailGun_White_Fire_Air_SW",
+   "family": "white",
+   "suffix": "Fire_Air_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Fire_Air_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Fire_Air_SW",
+    "tag_id": 1221,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     1082,
+     1123,
+     1124,
+     1179,
+     1220
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1065,
+     545
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_Air_SW vs RailGun_Yellow_Fire_Air_SW",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0025,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_Air_SW",
+    "tag_id": 743,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     701,
+     742
+    ],
+    "rotated_children": 2,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1065,
+     545
+    ]
+   }
+  },
+  "RailGun_White_Fire_NE": {
+   "target": "RailGun_White_Fire_NE",
+   "family": "white",
+   "suffix": "Fire_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Fire_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Fire_NE",
+    "tag_id": 1177,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     1082,
+     1123,
+     1124,
+     1134,
+     1175
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     858,
+     831
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_NE vs RailGun_Yellow_Fire_NE",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0007,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_NE",
+    "tag_id": 699,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     656,
+     697
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     872,
+     819
+    ]
+   }
+  },
+  "RailGun_White_Fire_SW": {
+   "target": "RailGun_White_Fire_SW",
+   "family": "white",
+   "suffix": "Fire_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Fire_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Fire_SW",
+    "tag_id": 1222,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     1082,
+     1123,
+     1124,
+     1179,
+     1220
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1092,
+     163
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Fire_SW vs RailGun_Yellow_Fire_SW",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.003,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Fire_SW",
+    "tag_id": 744,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 1,
+    "direct_children": 2,
+    "dependency_count": 5,
+    "dependencies": [
+     604,
+     645,
+     646,
+     701,
+     742
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     1092,
+     163
+    ]
+   }
+  },
+  "RailGun_White_Hit_NE": {
+   "target": "RailGun_White_Hit_NE",
+   "family": "white",
+   "suffix": "Hit_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Hit_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Hit_NE",
+    "tag_id": 1132,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1099,
+     571
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Hit_NE vs RailGun_Yellow_Hit_NE",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Hit_NE",
+    "tag_id": 654,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1099,
+     571
+    ]
+   }
+  },
+  "RailGun_White_Hit_SW": {
+   "target": "RailGun_White_Hit_SW",
+   "family": "white",
+   "suffix": "Hit_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Hit_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Hit_SW",
+    "tag_id": 1128,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1097,
+     589
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Hit_SW vs RailGun_Yellow_Hit_SW",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Hit_SW",
+    "tag_id": 650,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 30,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 2,
+    "best_frame_size": [
+     1097,
+     589
+    ]
+   }
+  },
+  "RailGun_White_Miss_Air_NE": {
+   "target": "RailGun_White_Miss_Air_NE",
+   "family": "white",
+   "suffix": "Miss_Air_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Miss_Air_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Miss_Air_NE",
+    "tag_id": 1129,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Air_NE vs RailGun_Yellow_Miss_Air_NE",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Air_NE",
+    "tag_id": 651,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   }
+  },
+  "RailGun_White_Miss_Air_SW": {
+   "target": "RailGun_White_Miss_Air_SW",
+   "family": "white",
+   "suffix": "Miss_Air_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Miss_Air_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Miss_Air_SW",
+    "tag_id": 1126,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Air_SW vs RailGun_Yellow_Miss_Air_SW",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Air_SW",
+    "tag_id": 648,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 20,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   }
+  },
+  "RailGun_White_Miss_Land_NE": {
+   "target": "RailGun_White_Miss_Land_NE",
+   "family": "white",
+   "suffix": "Miss_Land_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Miss_Land_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Miss_Land_NE",
+    "tag_id": 1130,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Land_NE vs RailGun_Yellow_Miss_Land_NE",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Land_NE",
+    "tag_id": 652,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   }
+  },
+  "RailGun_White_Miss_Land_SW": {
+   "target": "RailGun_White_Miss_Land_SW",
+   "family": "white",
+   "suffix": "Miss_Land_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Miss_Land_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Miss_Land_SW",
+    "tag_id": 1125,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Land_SW vs RailGun_Yellow_Miss_Land_SW",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Land_SW",
+    "tag_id": 647,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 240,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   }
+  },
+  "RailGun_White_Miss_Water_NE": {
+   "target": "RailGun_White_Miss_Water_NE",
+   "family": "white",
+   "suffix": "Miss_Water_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Miss_Water_NE",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Miss_Water_NE",
+    "tag_id": 1131,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Water_NE vs RailGun_Yellow_Miss_Water_NE",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Water_NE",
+    "tag_id": 653,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     998,
+     503
+    ]
+   }
+  },
+  "RailGun_White_Miss_Water_SW": {
+   "target": "RailGun_White_Miss_Water_SW",
+   "family": "white",
+   "suffix": "Miss_Water_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "candidate": "RailGun_Yellow_Miss_Water_SW",
+   "candidate_metadata": {
+    "symbol": "RailGun_Yellow_Miss_Water_SW",
+    "tag_id": 1127,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     1082,
+     1123,
+     1124
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   },
+   "classification": "STRUCTURAL_CANDIDATE",
+   "confidence": "medium",
+   "assessment": "likely_color_variant",
+   "evidence_code": [
+    "Sin referencias literales a RailGun/Plant_RailGun/RailGun_White/RailGun_Yellow en AS3.",
+    "Seleccion generica: UnitItem.getWeapons -> WeaponManager -> FXManager -> AnimationManager.",
+    "No existe ninguna ruta AS3 que genere variantes de color de FX."
+   ],
+   "evidence_visual": [
+    {
+     "pair": "RailGun_Miss_Water_SW vs RailGun_Yellow_Miss_Water_SW",
+     "frames_equal": true,
+     "children_equal": true,
+     "dependency_jaccard": 0.0,
+     "alpha_iou": 0.0,
+     "mean_rgb_difference": 0.0
+    }
+   ],
+   "differences": [
+    "Los grafos de dependencias son disjuntos: el amarillo es arte paralelo, no una transformacion de la base.",
+    "Frames y numero de hijos coinciden con la base para el mismo sufijo.",
+    "El recurso White no esta disponible; no se compara su imagen."
+   ],
+   "justification": "Mismo sufijo y paridad de frames/hijos con la variante base. El candidato amarillo usa arte propio, no simbolos compartidos con la base.",
+   "base_metadata": {
+    "symbol": "RailGun_Miss_Water_SW",
+    "tag_id": 649,
+    "swf": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+    "frames": 33,
+    "direct_children": 1,
+    "dependency_count": 3,
+    "dependencies": [
+     604,
+     645,
+     646
+    ],
+    "rotated_children": 1,
+    "alpha_values": [
+     1.0
+    ],
+    "color_mult": [
+     [
+      1.0,
+      1.0,
+      1.0
+     ]
+    ],
+    "best_frame": 0,
+    "best_frame_size": [
+     993,
+     518
+    ]
+   }
+  }
+ }
+}
