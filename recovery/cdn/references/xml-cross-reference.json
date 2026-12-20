@@ -1,0 +1,351 @@
+{
+ "sources": [
+  "115de5a3a19b_en_US.xml",
+  "1d493861b0d0_gameSettings.xml",
+  "29829f213b4b_gameSettings.xml",
+  "453c23285c7e_gameSettings.xml",
+  "656d615df3f9_gameSettings.xml",
+  "91f7d0589d0d_en_US.xml",
+  "a5eaa6698cf2_en_US.xml",
+  "c28bcc7bcd62_gameSettings.xml",
+  "cce1f56f5d46_gameSettings.xml",
+  "en_US.xml",
+  "gameSettings.xml",
+  "questSettings.xml"
+ ],
+ "distinct_libraries": 300,
+ "top_libraries": [
+  [
+   "Contracts_Icons_0.swf",
+   2483
+  ],
+  [
+   "Bldg_Buildup.swf",
+   2436
+  ],
+  [
+   "Weapon_FX.swf",
+   1564
+  ],
+  [
+   "GeneralAssetGroup_UI.swf",
+   1456
+  ],
+  [
+   "Units_Air.swf",
+   1245
+  ],
+  [
+   "Quests_Icons_0.swf",
+   1173
+  ],
+  [
+   "Units_Land.swf",
+   1059
+  ],
+  [
+   "Crops_Start.swf",
+   952
+  ],
+  [
+   "Units_Sea.swf",
+   924
+  ],
+  [
+   "Seasons_August.swf",
+   858
+  ],
+  [
+   "Villains01.swf",
+   790
+  ],
+  [
+   "ConsumablesUI.swf",
+   764
+  ],
+  [
+   "Crops.swf",
+   748
+  ],
+  [
+   "Decorations.swf",
+   746
+  ],
+  [
+   "Seasons_September.swf",
+   721
+  ],
+  [
+   "Decorations_Icons.swf",
+   719
+  ],
+  [
+   "Props.swf",
+   677
+  ],
+  [
+   "Buildings_Icons.swf",
+   552
+  ],
+  [
+   "Seasons_July.swf",
+   547
+  ],
+  [
+   "BattleSounds.swf",
+   547
+  ],
+  [
+   "Buildables_Icons_0.swf",
+   466
+  ],
+  [
+   "Buildings_Civic.swf",
+   458
+  ],
+  [
+   "Units_Air_Icons.swf",
+   365
+  ],
+  [
+   "Units_Sea_Icons.swf",
+   365
+  ],
+  [
+   "Units_Land_Icons.swf",
+   360
+  ],
+  [
+   "AvatarBill.swf",
+   327
+  ],
+  [
+   "Buildings_Buildables.swf",
+   252
+  ],
+  [
+   "Buildings_Resource_Lvl03.swf",
+   246
+  ],
+  [
+   "Bldg_Buildup_Buildables.swf",
+   238
+  ],
+  [
+   "Consumables.swf",
+   236
+  ],
+  [
+   "Buildings_Resource_Lvl02.swf",
+   235
+  ],
+  [
+   "Buildings_Production_Lvl02.swf",
+   234
+  ],
+  [
+   "Decorations_Park.swf",
+   229
+  ],
+  [
+   "Buildings_Production_Lvl03.swf",
+   214
+  ],
+  [
+   "Buildings_Start.swf",
+   198
+  ],
+  [
+   "Buildings_Production_Lvl04.swf",
+   195
+  ],
+  [
+   "Buildings_Resource_Lvl01.swf",
+   186
+  ],
+  [
+   "Buildings_Production_Lvl01.swf",
+   174
+  ],
+  [
+   "Decorations_Park_Icons.swf",
+   172
+  ],
+  [
+   "GameSounds_0.swf",
+   165
+  ],
+  [
+   "roads.swf",
+   161
+  ],
+  [
+   "Sounds_UI.swf",
+   158
+  ],
+  [
+   "Seasons_June.swf",
+   132
+  ],
+  [
+   "Crops_Icons.swf",
+   128
+  ],
+  [
+   "merc_cards.swf",
+   112
+  ],
+  [
+   "Units_Land_Start.swf",
+   108
+  ],
+  [
+   "Journal.swf",
+   108
+  ],
+  [
+   "Buildings_Diplomatic.swf",
+   97
+  ],
+  [
+   "Buildings_Production.swf",
+   91
+  ],
+  [
+   "Buildings_Dwellings_Lvl02.swf",
+   77
+  ]
+ ],
+ "missing_libraries_referenced": {
+  "Bldg_Buildup.swf": {
+   "exact_count": 2436,
+   "variant_counts": {
+    "Bldg_Buildup_Buildables.swf": 238,
+    "Bldg_Buildup_4x4.swf": 31
+   }
+  },
+  "Buildables_Icons_0.swf": {
+   "exact_count": 466,
+   "variant_counts": {}
+  },
+  "Buildings_Civic.swf": {
+   "exact_count": 458,
+   "variant_counts": {}
+  },
+  "Buildings_Diplomatic.swf": {
+   "exact_count": 97,
+   "variant_counts": {}
+  },
+  "Buildings_Icons.swf": {
+   "exact_count": 552,
+   "variant_counts": {}
+  },
+  "Buildings_Resource_Lvl02.swf": {
+   "exact_count": 235,
+   "variant_counts": {}
+  },
+  "Buildings_Resource_Lvl03.swf": {
+   "exact_count": 246,
+   "variant_counts": {}
+  },
+  "Buildings_Start.swf": {
+   "exact_count": 198,
+   "variant_counts": {}
+  },
+  "Contracts_Icons_0.swf": {
+   "exact_count": 2483,
+   "variant_counts": {}
+  },
+  "Decorations_Icons.swf": {
+   "exact_count": 719,
+   "variant_counts": {}
+  },
+  "GeneralAssetGroup_UI.swf": {
+   "exact_count": 1456,
+   "variant_counts": {}
+  },
+  "Props.swf": {
+   "exact_count": 677,
+   "variant_counts": {}
+  },
+  "Quests_Icons_0.swf": {
+   "exact_count": 1173,
+   "variant_counts": {}
+  },
+  "Units_Air_Icons.swf": {
+   "exact_count": 365,
+   "variant_counts": {}
+  },
+  "Units_Land.swf": {
+   "exact_count": 1059,
+   "variant_counts": {
+    "Units_Land_Start.swf": 108,
+    "Units_Land_Icons.swf": 360,
+    "Units_Land_Mastery.swf": 28,
+    "Units_Land_Campaign.swf": 14
+   }
+  },
+  "Units_Land_Campaign.swf": {
+   "exact_count": 14,
+   "variant_counts": {}
+  },
+  "Units_Land_Icons.swf": {
+   "exact_count": 360,
+   "variant_counts": {}
+  },
+  "Units_Sea.swf": {
+   "exact_count": 924,
+   "variant_counts": {
+    "Units_Sea_Icons.swf": 365,
+    "Units_Sea_Campaign.swf": 7,
+    "Units_Sea_Mastery.swf": 26
+   }
+  },
+  "Units_Sea_Icons.swf": {
+   "exact_count": 365,
+   "variant_counts": {}
+  },
+  "Villains01.swf": {
+   "exact_count": 790,
+   "variant_counts": {}
+  }
+ },
+ "railgun_symbols_in_manifests": {
+  "Weapon_FX.swf/RailGun_Fire_NE": 7,
+  "Weapon_FX.swf/RailGun_Fire_SW": 7,
+  "Weapon_FX.swf/RailGun_Hit_NE": 7,
+  "Weapon_FX.swf/RailGun_Hit_SW": 7,
+  "Weapon_FX.swf/RailGun_Miss_Water_NE": 7,
+  "Weapon_FX.swf/RailGun_Miss_Water_SW": 7,
+  "Weapon_FX.swf/RailGun_Miss_Land_NE": 7,
+  "Weapon_FX.swf/RailGun_Miss_Land_SW": 7,
+  "Weapon_FX.swf/RailGun_Miss_Air_NE": 7,
+  "Weapon_FX.swf/RailGun_Miss_Air_SW": 7
+ },
+ "railgun_missing_present": {
+  "Plant_RailGun_Fire_Air_NE": 0,
+  "Plant_RailGun_Fire_Air_SW": 0,
+  "Plant_RailGun_Fire_NE": 0,
+  "Plant_RailGun_Fire_SW": 0,
+  "Plant_RailGun_Hit_NE": 0,
+  "Plant_RailGun_Hit_SW": 0,
+  "Plant_RailGun_Miss_Air_NE": 0,
+  "Plant_RailGun_Miss_Air_SW": 0,
+  "Plant_RailGun_Miss_Land_NE": 0,
+  "Plant_RailGun_Miss_Land_SW": 0,
+  "Plant_RailGun_Miss_Water_NE": 0,
+  "Plant_RailGun_Miss_Water_SW": 0,
+  "RailGun_White_Fire_Air_NE": 0,
+  "RailGun_White_Fire_Air_SW": 0,
+  "RailGun_White_Fire_NE": 0,
+  "RailGun_White_Fire_SW": 0,
+  "RailGun_White_Hit_NE": 0,
+  "RailGun_White_Hit_SW": 0,
+  "RailGun_White_Miss_Air_NE": 0,
+  "RailGun_White_Miss_Air_SW": 0,
+  "RailGun_White_Miss_Land_NE": 0,
+  "RailGun_White_Miss_Land_SW": 0,
+  "RailGun_White_Miss_Water_NE": 0,
+  "RailGun_White_Miss_Water_SW": 0
+ }
+}

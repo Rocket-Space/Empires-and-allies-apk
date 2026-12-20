@@ -1,0 +1,4616 @@
+{
+ "repository_swf_count": 873,
+ "repository_symbol_index": [
+  {
+   "path": "assets/ZGame.109338.swf",
+   "sha256": "c8ce2d78cbea4e39c4ae85cd67307d35a992cb0829c3bfedb84464dac975de96",
+   "symbols": 209
+  },
+  {
+   "path": "assets/ZGame.109338_tracer.swf",
+   "sha256": "549dc4fb1c4237488e654bca20dbfa46c1759edf5f906cd0a9bdc022d105dba0",
+   "symbols": 209
+  },
+  {
+   "path": "assets/ZGame.109338_tracer2.swf",
+   "sha256": "e5b4f8ac384b9a51f604d3df897b14c1699ae190e72e0e3a056aa2f3a1b21ef8",
+   "symbols": 209
+  },
+  {
+   "path": "assets/ZGame.109338_tracer2a.swf",
+   "sha256": "86556e266997827b5ce8f51afaea5f0115ab9ce225e4899ceed280fe3a35d5f7",
+   "symbols": 209
+  },
+  {
+   "path": "assets/ZGame.109338_tracer_old.swf",
+   "sha256": "5008b6c7514cb3c2052c1836797708cd5d7f208ddcd14a28b6efce5b0234af46",
+   "symbols": 209
+  },
+  {
+   "path": "assets/cooking/SharedFonts_en_US__7b323.swf",
+   "sha256": "2fd16bb5ca435f676852760190c5abd41a1b2642aeec3d3bc92da5268ba96471",
+   "symbols": 3
+  },
+  {
+   "path": "assets/cooking/cw2_preloader__b27fa.swf",
+   "sha256": "f29198dfce56f90974ac7a06b7abc5d1373321c83217dd7d8070c170d5233d81",
+   "symbols": 2
+  },
+  {
+   "path": "assets/cooking/cw2_runtimeSharedAssets__6f788.swf",
+   "sha256": "663982d0e13b2e348a1e7f78fbb6177a98d045f344b33256e8026973b681b43e",
+   "symbols": 99
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/displays/dialogs/PU_CustomBundle.swf",
+   "sha256": "c19921053883850b34abcbf7ae4b9cd692b7437327066ab7c6b9f08b0fba7f2c",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/displays/dialogs/PU_NameNation.swf",
+   "sha256": "d4c797d70ddda28a7543d836d8933ce0db2c458eda5ff271fa4a3953927572f5",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/displays/dialogs/PU_Pvp_Defeat2.swf",
+   "sha256": "287ea0c63bc9a1b2e1a424c2eab283e285c8229585cf4d7990662bd31487fcf1",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/displays/dialogs/PU_Pvp_Victory2.swf",
+   "sha256": "6a7b6325fd00d374655020e5bc8e972b9f5257c2c88f8def0539ae6a521fa859",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/displays/dialogs/PU_Quests.swf",
+   "sha256": "56357337471561a8b07d6377cf31aa9372f264242ad7a07068a171c3d593b665",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/displays/dialogs/PU_Victory2.swf",
+   "sha256": "256c9efa8d824e4eda7e31f581529c389b5cf3f846a29d5bc9cc98b40fe48c79",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/game/buildings/Bldg_Buildup_Buildables.swf",
+   "sha256": "c99f5008b12341d03c117d9f18753081229ec1e32a17e63efbb7ec97d1a01247",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/game/buildings/Buildings_Start.swf",
+   "sha256": "7bf79a7a306e63f68856b4099234185959fb2f895a778d0480a21b2c989fa684",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/game/combat/CombatUI.swf",
+   "sha256": "f23ea5f63f4a1f016498ace359a9ec4c66d603984c376633b7696b04f10dfd82",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/game/consumables/Consumables.swf",
+   "sha256": "aa99aad76976edaeef2cf8bb9f3960e6da299f3c19fd3870f8906c0307224b0e",
+   "symbols": 20
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/game/crops/Crops_Icons.swf",
+   "sha256": "1f760ff52addfdd0ba2ea60ed0867c827628e2f839ef50b67debbe532e0e1210",
+   "symbols": 19
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/game/crops/Crops_Start.swf",
+   "sha256": "dc0a0d366dfc28e8991337342cf7729bfd1587777a0e859a11f06f8121049fa4",
+   "symbols": 27
+  },
+  {
+   "path": "assets/sol_assets_dict1_only/assets/ui/QuestTooltip.swf",
+   "sha256": "9191a911c503c05d58d24b28e5a03bae1a32b6595bcbce312f6aa5048e5a4bee",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/Alliance_popup.swf",
+   "sha256": "07687c47112394db42a5ed630d9a940858e55ed57b608aacb87b733a0bdebe00",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/BountyCenter_PartsGather.swf",
+   "sha256": "44f78a9accd4794491a4bdbac8295ff258d609031d2ba3b3e36b07ce1a835212",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/Deco_BuildableBatch_02.swf",
+   "sha256": "c92d36148fc7a5f2601700d80a495273d75ff7f477eccdda274e0c58f437a30e",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/Energon_PartsGather.swf",
+   "sha256": "04681ca8761ded1270a39334b700e2a93d459f7be1fc10ac10a3f468593b0f96",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/IslandMayhemBuildable.swf",
+   "sha256": "d43cabc3faac64c5b363e230e246381fb2c8a9835bc3ace80e9b0bfcbdce500e",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/MechLabBundle.swf",
+   "sha256": "a1bcdb785c5e17a3f84a8d5a835734107324bb9d31d9010627fa83770e21d365",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/MiniGame_play.swf",
+   "sha256": "37866a5692f27f27dc0ce7407a645481cbdace337cf12c4ca6b36f24dd27ef16",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/ORIGINAL_PU_QuestManager.swf",
+   "sha256": "7361123503303512db80c198bd75651c030deab7990839913cac21f4ce427f5e",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_AllianceQuestManager.swf",
+   "sha256": "6198c0e85215cac1103e3ca9c2cc74a186fbe77df91340a4aad5a703af5d0af0",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Alliances.swf",
+   "sha256": "7c7017ec659bcba3960af8e4df41da6a837bf54893e38b3003db92dd1760ae70",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_BattleBlitzOptin.swf",
+   "sha256": "84c8fa1213e86db4822c6bea576848d0e4d3f7f3b273501b906fc0dec0c0dacf",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Conversation.swf",
+   "sha256": "e2f7ba7c8021e8d05932b73f5b2b546734a83f7f28569beb6cc37a8ce7226f07",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Crew.swf",
+   "sha256": "4fbb24c3a53f42b9f138ebb565619649f948eceb3c8f92e4a10648b7277b8ea7",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Crew_ZElement.swf",
+   "sha256": "775a0b706dde875b38f1b1588f16035eb5276e4b05b2982c474ce22c6aa99739",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_CustomBundle.swf",
+   "sha256": "eeb40214d9a245e0f372c195883013baabf613ad1ee022094259d731f6a1c95c",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DailyBonus.swf",
+   "sha256": "05779d98e574529df44940098b1f00f00a03d436a12a7858514e453657bcef9e",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DeccoCrew.swf",
+   "sha256": "4161f8e768025440c07cf914105ef7f222f777005f7f92f6881f3ebb5039e25c",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DecoDogPark_PartsGather.swf",
+   "sha256": "5d9154867db9ccdbbd1549af2e51cbc82208226b76ed29ace33f572ffbc295fb",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DecoKitePark_PartsGather.swf",
+   "sha256": "54b5b6e73939574becb0dbcba9b5c2a8d101ee364961d358dae034b6d373e2b0",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DecoNavalClub_PartsGather.swf",
+   "sha256": "83f87f5ede9cd2eec6eb5426b99ffd8168def09e6e56170d961e85b711d2d4b2",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DecoParadeGround_PartsGather.swf",
+   "sha256": "2970d0a0f5faa6246f437a50e337a74a136fe816da74ebf2db2ec4d3f5385dee",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Deco_MI6.swf",
+   "sha256": "533223aaf826af8bf06e55e5d0309564a9e162d431e3252e12333915caef2963",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Defeat_Retreat.swf",
+   "sha256": "ccb435a9d33a29bb05eae3a21546e59ed1747775a664c860160a370baa1288f8",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Defeat_Retreat2.swf",
+   "sha256": "eff3c510068a5ccb0f2ddafc685defd97365b69fd7f40ac6e1056a79ed13f3c7",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DefenseTower.swf",
+   "sha256": "e91827bd40a824ccc415d6da11c83183232a5fb24427a50463d6f751c2858e42",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_EndGameBomber.swf",
+   "sha256": "c2b929e5056a5e16cb4bf7ea61a24b488a73ad265f80c959dba44021b358d748",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Ep_Gift.swf",
+   "sha256": "40bade67c03fd2926be39ba959093cef838236c3723c92f0a934d3058aee9475",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Episode.swf",
+   "sha256": "b4b900baa9946cfe5d9f08376e72d9d041355e98761367976ac18dff1ca34cd4",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Espionage_PartsGather.swf",
+   "sha256": "959b4dec05ea52a58c11e347445093ac12e48b2e277f9b5fca7f97c3a0e74e7e",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_FirstVictory.swf",
+   "sha256": "c73e77edf2bd5240f9aa147750b91d2f5c6d56ed1e458598f829548f7842ee09",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_FlashFeeds.swf",
+   "sha256": "b427fcbec00b1cfd3ec4f9e9eb9e062fe1a795ae91dcab123291f5823157c944",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_FlashSale.swf",
+   "sha256": "60776e15311e0f63e81414c8ccce81f429a6d57aa63c0d48f33ca22b86d9db40",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_FreeGiftPack.swf",
+   "sha256": "2d31348921a9500bcb3173228bc3facc07f567dd79827708bc634fbaa04aae5f",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_GenericPopUp.swf",
+   "sha256": "a171be07fed42072b037f8beb1675ff274f29174d676144e5ab9307bf8dca71a",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_GenericPopUp_Titan.swf",
+   "sha256": "d7e240e79975e6505255880523faa08a2fff2ec241f2ca7af0a96a59df8b7ec6",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Incentive.swf",
+   "sha256": "82ecd7f61cdebc5c0c37ffa468d80b9c53c3b6895ee456b16d537f61cba99c19",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_InviteIdle.swf",
+   "sha256": "148104ad0cd156e45af27e3c31ac5e7aa70d82a26995627b6fbb26f33b211c7e",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Journal.swf",
+   "sha256": "0f68b11c172392fccee9a273dfda36d0a47d1fb7fb9737c8651413fcfa90f974",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Letter.swf",
+   "sha256": "c12a0df1b2d3a17110e201bcc19deeda424324f24a65c5089ccf554ed102b8ea",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_LevelUp.swf",
+   "sha256": "4efaba23b02e376424d87841be551b81648a3fcad5680b6f211a4b8a785b660a",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_LevelUpDominance.swf",
+   "sha256": "1f575bf71c51b02d3608d0588afaaf2a2967fd66623b665a6a289bc0d346a662",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_LightHouse_PartsGather.swf",
+   "sha256": "714c4bd1a0069a9aafa2157dbdab69fb72e353e9c5ebfc9d3689bf312f835352",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ModalPopUp.swf",
+   "sha256": "7d3abf56d761655d3a26edfb27c9e1312a517a6d3f7d62b9bbea2a3a3dded76f",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ModalPopUp_BattleBlitz.swf",
+   "sha256": "144527e6e05fb417835bb932cf8adfc28c998b3fb840d8cdef209095d28868ca",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ModalPopUp_Dominance.swf",
+   "sha256": "4106abcfa0cf0d68ffb3bf3e939a20d6e41d6d78c0924b710e222e58abad1990",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_MysteryUnit_Buildables.swf",
+   "sha256": "799676531cf6449d406bdaad571f137268f8ab7e2ddd99e122de5d235aec1a8d",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_NameNation.swf",
+   "sha256": "d4c797d70ddda28a7543d836d8933ce0db2c458eda5ff271fa4a3953927572f5",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Neighborhood.swf",
+   "sha256": "22a7792109a105efcb92dd458bc441b6896df3f7f292b7ba1f133487b007d870",
+   "symbols": 21
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ObtainRequirementPopup.swf",
+   "sha256": "e58cd0b7aa12fb45fd17ae8f777ef6f8cdd1b43c9ad7132f3973046f50430085",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Palace_Buildables.swf",
+   "sha256": "52ccedabdfafb51a7e5bf842ae0e6a4e5cfc3db875eba62255cddd06dde1b37b",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Pvp_Defeat2.swf",
+   "sha256": "e315fbcdc8e0665d885b7266104fae541099716ccac3244feecfcddec8ead7e2",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Pvp_Defeat3.swf",
+   "sha256": "74ad07781bb62d55094f1b4ef2590369f9fd8de7c8a06b5ee6c15db186b720b3",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Pvp_Immunity.swf",
+   "sha256": "bea64dfa73c133550b38f90b679590bf07258dd3e697ca821b442f2e48d915fc",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Pvp_Ransom.swf",
+   "sha256": "c751aa786cef6e117b82f4e84c64b112c233081fbf1549258df70ba37785f878",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Pvp_Victory.swf",
+   "sha256": "1350403d0c9bab335489f32d458760c464692670a99f67f4e4e0495f806abbe6",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Pvp_Victory2.swf",
+   "sha256": "e451302f30d75cf6a7aa515a031af0830aa6d14777e12c4050015558a1690fd4",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Pvp_Victory3.swf",
+   "sha256": "89e4ffd6c17e01e98340e4b47bbdb29a78d704f41aa9154649e9b61c802ce12c",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_QuestManager.swf",
+   "sha256": "6c8cba308308aa948860de6e79d2b6f7e57088ec8dad07f3255a8f7e3a9569a6",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Quests.swf",
+   "sha256": "e4be9db1aef31438233c3cda77ec050b653ab41e372c90cceff89557bb5a36ad",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_RUXQuests.swf",
+   "sha256": "57ee8c9a17d04f4a7afb3b208b6aa3406311af13a3a785aa51446d8feaf094b8",
+   "symbols": 21
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Ransom_DialogBubble.swf",
+   "sha256": "3b686b8e35e6dec0a93e5c96ddea0e65cf17047810d3a49f9f3cb9f03c255f40",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Requests.swf",
+   "sha256": "4c8e1c6d681b0340f9851f9423126f5b5f25281b0638e00038cf860fbba58914",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_RequestsGifts.swf",
+   "sha256": "ed61a402fa21edb51ba9566824ac8c4dd9b3adfd315c0c3c9c97c55d23ae1ad7",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ResearchImprovement.swf",
+   "sha256": "97a05407bab0db9901cef20a8246ac6758406c55048add01b3ec1664278f1bb0",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ShareComment.swf",
+   "sha256": "5917470726bd87021f0bc039dc35b53ba77de265e769ab4aade1f40c8ac3e9f5",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SlotMachine.swf",
+   "sha256": "06f1855c04d1532c22cec24a50aad85b383ba75219024a2bd497da0666b9d9bb",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SpecialForces_MissionReady.swf",
+   "sha256": "2b1181ad22d9918d628a249c1b6971c5a69459156a2f0212b9024d7a2ebd460c",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SpecialForces_Taunt.swf",
+   "sha256": "a8b20af1d410eca33b0920fe6de0b6e99e793efc11f6f37548ddbcb45097c1e3",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Speech.swf",
+   "sha256": "d6d0653c3f32c543a996563e8a7081751ef9342882e6df0c76861c0ab198421b",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SpeechBlue.swf",
+   "sha256": "c00276889cf74c5eee7bb41db4b48bd38b9b02fe273308ee7a3d8a23bb1218c8",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SpeechRed.swf",
+   "sha256": "587dffccda027fede41e3f4363e05014e9dcc7a94814951dc62b437d1a3bf2b3",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_StarterPack_1Slot.swf",
+   "sha256": "094bff9dbd1ed661f8782f7d9fab863ca889462aba98728fc44795d489447a16",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SurvivalModeEnd.swf",
+   "sha256": "e6c3a0b0e61f5dbcad755304975b71a9806472629ccb7c74ef93b7010ac41b5a",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SurvivalModeIntro.swf",
+   "sha256": "aec5e1395de034adfc05574f885a968eeb6573a17e9c9553fff495d4adb1a8b1",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SurvivalModeWaveTransition.swf",
+   "sha256": "50b0a88a97fa47218d3982564727fc1318d75b93e4e4ab058cf194b161b66ea7",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SurvivalMode_Welcome.swf",
+   "sha256": "7d63beeeded24620504cd1aa8da56337b0cbb3923515a0b53850e9fe7f45a468",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_SurvivalMode_WelcomeElite.swf",
+   "sha256": "023b2665671caa30e47c3909467caee696808a5e46ce9ad8d38eafedf39edeee",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_TreasureVault_Browser.swf",
+   "sha256": "9fb40853c99fb1f4a3364662a0cf2ffbef8424a802acbec419a2da89d4917096",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_TreasureVault_Buildables.swf",
+   "sha256": "46edcf48de374defc2e93059828e48eec14a2be8c47436945572d7b2db90d1da",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_TreasureVault_Reward.swf",
+   "sha256": "9ba00c42de5311eadb8b7d3fb6af58a428fddaab90bfc72e96c2d20495945f7e",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Versus.swf",
+   "sha256": "a835ab5fad33a1056f1238bfeb3160f733741e313975f850b378a124ff5f57d5",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Victory.swf",
+   "sha256": "0aae919329c7d0f1cafbe0106e17213e09cae0d81d2a615bb743cd9b31cdc1c8",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Victory2.swf",
+   "sha256": "36546ab25a26ac028c0b366dbdb79f502463a7315f160f353a0c8699432156df",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_WorldDomination_DefenseInstructions.swf",
+   "sha256": "e0de87d30e37e592ae07626c36312a6aa0740070a07e812a76087b433a777726",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_WorldDomination_Instructions.swf",
+   "sha256": "a37c333ee25c08676eb2eb5d61474f657401a7aecb2eab1daa1c4b17ed7c8dd5",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_WorldGamesMain.swf",
+   "sha256": "c1158e4a674cfbff982e799a012ecaeed94b80f097b4ddeb188e4d391162da61",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ZCollider_Parts.swf",
+   "sha256": "5609dfa2ddb3e19c334cfb29e1eea1a37e4a601b7c81d702205c064da0ebd630",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ZElement_Buildables.swf",
+   "sha256": "53e4d9b19fcfb089dc90c3e9a50f48658db02077f88d698a7d6f2a5e3b7bbb3a",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_battleSelect2.swf",
+   "sha256": "2ea45bf1e0829205078d9765a172fed5f3eb0f2e52d6e608999059f6c4878a4e",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_battleWarning.swf",
+   "sha256": "991bd88b1390d2f324bd727c6d2441271cecf6208683d4eb800a77f0ea54d08b",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PotOfOre_PartsGather.swf",
+   "sha256": "d49be4bdd8727dcfe6cb19097596a7352a1881fb9107c138541fcd92b6035927",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/PrisonCamp_PartsGather.swf",
+   "sha256": "51d8e09905ba89965a677cbfa6074362c3ad48af0978ae84ce24f77dba4348b2",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/WeaponCenter_PartsGather.swf",
+   "sha256": "bc90078b907fdc6ea89e8e4917faa9fff22d830657859c556abd8bd92c12a793",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/WonderHeadquarters.swf",
+   "sha256": "b9bca5d22e81b94d54f9b92dbf6990ade97b9d5663fa3cc58871f2fcc6a905e8",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/dialogs/minigameDialog.swf",
+   "sha256": "b941cb25fa14c1619618d9f4d8d86995c9ff47d338e7694d4c3255dfede2c818",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/megaseries/002/MegaSeries_dialog.swf",
+   "sha256": "eb84dea4d823884bb143bac72280059c1ce1bf61a7b8590afb94e2aa9f2eb307",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/megaseries/002/megaseries_main.swf",
+   "sha256": "c8554bae57c991f27d2071affe9d27345ad967e96a701957cefcb64aef8e95d6",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/megaseries/003/MegaSeries_dialog.swf",
+   "sha256": "e93ea16c63c4381fa10e0c19080c53dc368b024c7ba81e70317cefcad035c81a",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/megaseries/003/megaseries_main.swf",
+   "sha256": "1e15bc081316be7097d6e5a72bc8e8e9c220d4967d2fce284237e15dcc546898",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/megaseries/004/MegaSeries_dialog.swf",
+   "sha256": "dcbdcb1238d46eacec6192239c1f8ec21c052501b48a725b28a4cc8b76ca7ef3",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/megaseries/004/megaseries_main.swf",
+   "sha256": "b5032060503246cc0e4f39d8ae6542c3e507e13fe350dee5930d662fa3e31591",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/020/Miniseries020_Main.swf",
+   "sha256": "b78592807b3ed68d00a0c4ed55cd03d3c38a5bfab4bc572e9b86e9e73c5b976a",
+   "symbols": 21
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/020/Miniseries020_Quests.swf",
+   "sha256": "699f9bbb4636dd168e48f2a244bc1d0ff599277ac6c82ca2f8dcbf53e04c923f",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/022/Miniseries022_Dialog.swf",
+   "sha256": "e021540ecad6a35a60cf6d01f2f3bc8b5c6945e97c33d2158c5696c266f2c852",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/022/Miniseries022_Main.swf",
+   "sha256": "a58218c3991fb5c10b3a053433a6393b83b61f351334e4359fb7af7610d53c75",
+   "symbols": 23
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/022/Miniseries022_Quests.swf",
+   "sha256": "0dd650ff28aa2cf583b11367d886d1dfecedad0201e4535b0a1a1dc21cfae6c7",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/023/Miniseries023_Main.swf",
+   "sha256": "57fa2689ef875256bda5f2f0ed46f5ee097fbdc34f5b7085eeef42d5b6c55d94",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/023/Miniseries023_Quests.swf",
+   "sha256": "ce0bca0cb316fc63235b82ac3c17d397e77affb3fcb6f9e84bf9a4ee462721fc",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/024/Miniseries024_Dialog.swf",
+   "sha256": "5552981a4f70007f89ee9280084157d07b873db2979a4bf7d90f956616a10fe6",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/024/Miniseries024_Main.swf",
+   "sha256": "5b9fccbd70d87b979c49261b4b36b08c3434b71f1404ba12e6aa81386264fe3b",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/025/Miniseries025_Dialog.swf",
+   "sha256": "4474e669df18e6026539a2eb8b7896410dd56cc22acf64d6d6b28e0959d150e1",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/025/Miniseries025_Main.swf",
+   "sha256": "2ba9f3204a3cf1d4f1d08ffa89d6259fcf64de271b64a5acd09d0b2230a1a685",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/025/Miniseries025_Quests.swf",
+   "sha256": "7935d80117383ba8ed5ce0ee69626677a7e592299071bd757ae262e98d5ba43d",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/027/Miniseries027_Dialog.swf",
+   "sha256": "06b49e0b525e2e5626377b9e09ccc93a2f75c7d3046bb2c13cd96649f59f3cba",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/027/Miniseries027_Main.swf",
+   "sha256": "fcff5232d9278cf4d2e8bd4fde519d223f0d17f031b9baa1021c61ce76c267ac",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/027/Miniseries027_Quests.swf",
+   "sha256": "6cc9d32247798b6fff54f78bc2371d1e5a7cd18e4a85c1b86b3d6ec500b978e0",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/028/Miniseries028_Dialog.swf",
+   "sha256": "a36bbca150898b683ed2ddc12753da92b53dd55fdf27c564432773181870a45a",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/028/Miniseries028_Main.swf",
+   "sha256": "ac6aa5a73c5d23bfa3adcb1ebc88abf8f1429e6ab1400bba806f6fc110de5eb2",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/028/Miniseries028_Quests.swf",
+   "sha256": "f2b62a89deb77d14a074a0c63507124caa6c42750fdfd3032c1c9405578afb15",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/030/Miniseries030_Main.swf",
+   "sha256": "8fb2401ffc3225908ec0c3e50450cf6dcf990c48d1159c86df7fb573eefc4593",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/031/Miniseries031_Main.swf",
+   "sha256": "7e68239544bdc5a613a5549935926274ca0b6bf7a8cee05c2fec034e1c0ef774",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/031/Miniseries031_Quests.swf",
+   "sha256": "5ff270dedcf2e450d306cbead7267180f59a050fe5071fde1ecfa3e6d2dd9d81",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/032/Miniseries032_Dialog.swf",
+   "sha256": "fb6a644b58e68c8acbd5bb7ec58146c3772e2f9ffa023cdca5e776fc78446e54",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/032/Miniseries032_Main.swf",
+   "sha256": "1c42e3ab642a4d72ea3240b06ff0a0de923ab456beed9896f932834960012542",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/033/Miniseries033_Main.swf",
+   "sha256": "7d38193cd190c63df41b350b3ee2c11d245222d79d4af31b9b996dd913b84494",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/033/Miniseries033_Quests.swf",
+   "sha256": "baa3ae30b847dd1ea0f69555372defe73ca267a494c2a88ee1079e98b88c5362",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/034/Miniseries034_Main.swf",
+   "sha256": "5243fde80e849e0f69ef64bb2d89dbdc95a179371119d78bafc80a700f2d2eb1",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/034/Miniseries034_Quests.swf",
+   "sha256": "9bd33ce4d371bd99667f884add76041b458130f461a60f677061b97de81ca0a5",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/035/Miniseries035_Main.swf",
+   "sha256": "74bfcfb71e8057158baaa1851b5732154f00dce41ee337e1142516d79198ac86",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/035/Miniseries035_Quests.swf",
+   "sha256": "ece3883ba2b0f486b30bf164dcbbd8f071c4a0949fb6e1bb376d18c229d782f5",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/036/Miniseries036_Dialog.swf",
+   "sha256": "e9b77f5230186fd67687eb7aed6b8a81b82581b0a9d5aba19995848f13929dec",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/036/Miniseries036_Main.swf",
+   "sha256": "23c0d22cfd2326094ff4111247f61537ffdd3e052a69e63fe02842dd3b1bd09e",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/036/Miniseries036_Quests.swf",
+   "sha256": "77c21bc21e1d2c3b1e26437204fdf2d57872583be24517132895d030ed545243",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/037/Miniseries037_Main.swf",
+   "sha256": "3249ac28a53707ba0053775013f127df26f17232953555915846a02838699b5c",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/037/Miniseries037_Quests.swf",
+   "sha256": "fd008cd3a1b7be3bf046509822ce4d4fbff75b71000df7e2be6ef418073ce17f",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/038/MiniSeries_38.swf",
+   "sha256": "a7e92196a8f817ba5a54285f8096bc73945996c4d8324dc49030312522c120af",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/038/Miniseries038_Dialog.swf",
+   "sha256": "f6d0e473971a2cd44564260b1929f92f3f730d12454232111ab048e7a2380dfc",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/039/Miniseries039_Main.swf",
+   "sha256": "e44c531d9412e2455cccc4449f7cc147f8ccddd7c1a333442c4d4b337d960cc7",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/040/MiniSeries_40.swf",
+   "sha256": "1b31ca586507bfcbccbe7610cee441585668cf5f7787ed882365c5ce5071e497",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/040/Miniseries040_Dialog.swf",
+   "sha256": "3bbb9908a3c92807cbebf5aae8af27de35e2b5c167af8f0f529c1f89aa201002",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/040/Miniseries040_Main.swf",
+   "sha256": "8d7773c60707faf1f31a20e3f7db17202ac4ffda1f3bcc2fa9fef80f42b5815d",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/040/Miniseries040_Quests.swf",
+   "sha256": "d747c7afab2da91c9f7e4b586421e36795056dd4c0427a8a2fd3273b0870326a",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/041/MiniSeries_41.swf",
+   "sha256": "64adc4936b27f7e104d2b6001f0597ff08efcdd2a8c786d115058d0f7aa522ae",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/041/Miniseries041_Dialog.swf",
+   "sha256": "6f0eda1f7cf8efc0a4396ca72b089e9cb7ca3e0f442ca74e5d0a61d783b5b4f1",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/041/Miniseries041_Main.swf",
+   "sha256": "d0f3116d0cb2b96654b9e8c51eb8cf8df71eb5a257cd0fce8f5f301c85a5c912",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/041/Miniseries041_Quests.swf",
+   "sha256": "8caad60bd2888778a8572964da05a3af3c630d0e74938ee36dbc03c9e2c47c49",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/042/MiniSeries_42.swf",
+   "sha256": "a8f335f72de288e548009e015faeb3f2b4ce59b97ddbcaf1c3e58ed1b9112d36",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/042/Miniseries042_Dialog.swf",
+   "sha256": "258b37dacb9662f0116c90f52a2709e50fc5dbe56dcb74c6a0d87c0cd9edf3bf",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/042/Miniseries042_FinalReward.swf",
+   "sha256": "bb7d45852f6691ef2a88ccb7e34efed07291c463e17c29e34913e7e2488759eb",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/042/Miniseries042_Main.swf",
+   "sha256": "8c733dd588ac566411463451161a041a2a52a8d8c54f76763afb6a72c3cfdc34",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/042/Miniseries042_Quests.swf",
+   "sha256": "e47c285d4a7a74d7449e42cea49b35994004ef729dd8598a5d86267293302e1c",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/043/MiniSeries_43.swf",
+   "sha256": "f09a4b8a2607593b2279be03bfce04a50b8e859e54ab97c4a32d1b4b61a153a9",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/043/Miniseries043_Dialog.swf",
+   "sha256": "55ef2278426ad10df9521f34254304feac6ba584600810c88cbc5eaa2596ccff",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/043/Miniseries043_Main.swf",
+   "sha256": "90ef887370fc943fe3a993594714f6201665699c1d9f4fa34c3a8180ef63ef55",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/043/Miniseries043_Quests.swf",
+   "sha256": "e94988cd24e8d86701b5632dad1e54472d97d7686faefe6145888fe46ab9492d",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/044/MiniSeries_44.swf",
+   "sha256": "5cf51e42c0d285b9798bd253be1b88d95639405e3b0e72ba47f0600b0d88d3cb",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/044/Miniseries044_Dialog.swf",
+   "sha256": "033aa4eb2d535916f0bc89b2b803564339ed5c119f989cf36b5dce3d67a4d066",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/044/Miniseries044_Main.swf",
+   "sha256": "59a0dc377ad753602faa4829d58662ddb5116478f2dfb473c5e255d9042c3919",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/044/Miniseries044_Quests.swf",
+   "sha256": "63141289d20eefe8997cd87db0cea94d8406062646d102c2ea17899648c2095d",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/045/MiniSeries_45.swf",
+   "sha256": "a0fd2160eaf091b91a467026a32ed3a3f6970003dc006950e5a1eca500dcab97",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/045/Miniseries045_Dialog.swf",
+   "sha256": "c83aef4e86232b5ed1c55731e5a963da679ab58593be4c1d5e9314c1164af467",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/045/Miniseries045_Main.swf",
+   "sha256": "97807a6701a00d5fbb27f828540066019aacd12f27765e99472358e15e30b811",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/045/Miniseries045_Quests.swf",
+   "sha256": "b0e60794b619a71844363c5af419bcae220302bab9a179f7a1523d0325e0893f",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/046/MiniSeries_46.swf",
+   "sha256": "f776ae8fd35f002580b87604e1e83d637e30f18ed52b424e6528350a61ceb754",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/046/Miniseries046_Dialog.swf",
+   "sha256": "28d3948a89c9b67988cc5096d04c5367e22c176fcf5d8f06d0ba74a5bb674365",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/046/Miniseries046_Main.swf",
+   "sha256": "7b9cee1a63c0d7cdde991496a69ce70a0904ffeb0463a9648e238bb2958bded7",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/046/Miniseries046_Quests.swf",
+   "sha256": "d1af77054b7951cef72227cdbf602db97087586fcfa1508723b7d9d0c53fd54d",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/047/MiniSeries_47.swf",
+   "sha256": "57d528b11bb500fa3c0d51b3312b9c379e646b647b53da8ecea07cd228af6fc5",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/047/Miniseries047_Dialog.swf",
+   "sha256": "12f8d778bcc3526bf3600ca74498ce0255867f46f2e4c64dffb6644a3d1b0216",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/047/Miniseries047_Main.swf",
+   "sha256": "8b92ac674aa4f5d7650b00447f3da13af170bb9d3ef26375e5174d55cd866399",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/047/Miniseries047_Quests.swf",
+   "sha256": "600d8385f4543f3465abcac62fb8ac800c496186bb7e6c7828cbfa38ebcdb8ba",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/048/Miniseries048_Main.swf",
+   "sha256": "2200e8f3ee598366f3c9d51d5463a3ccb0d310b88c3bea686197837dfbdb4ce1",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/049/MiniSeries_49.swf",
+   "sha256": "3ebd07e3d7b7407180cfd9e9a98a9f3b3350baa67bdf4da722116b589ca63745",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/049/Miniseries049_Main.swf",
+   "sha256": "dc602f495664552d6220c784563229bdd32d03501aa65e298401481924cfbb55",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/050/MiniSeries_50.swf",
+   "sha256": "9c3c69eef6b2ea427006d817991cbf3939e437d4bced3f51c61d30081fba25b0",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/050/Miniseries050_Dialog.swf",
+   "sha256": "e478470a19e0f169a4049cb4a98f61a6bfd0c8822091de6bc4f12a009495f1e3",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/050/Miniseries050_Main.swf",
+   "sha256": "0a68a4f58e77262de211cc71eb8ddf0de222b944e9a15a937ddf1a65228de366",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/052/MiniSeries_52.swf",
+   "sha256": "2413300e0f2b147ddd1bffcdac197c9e70487510eaa5828b795957b5c94eccc8",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/054/MiniSeries_54.swf",
+   "sha256": "c9c707b3bfac058ef2a886df8b54237fe50ba739dac1f3d455f3b1c67a4803b2",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/057/MiniSeries_57.swf",
+   "sha256": "fa2d0a8c9e13a0d3e9ae1691f81fa48ac9cc74a7d0836edaf74b1881eb0c9d7d",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/miniseries/058/MiniSeries_58.swf",
+   "sha256": "b099ec8b94f4f50c5cdf30c9ac764814e8b8bdd60548aa7cfe9bfa3a035d5e99",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/BattleMap02.swf",
+   "sha256": "43aa96c4486a489655498e08d574b5ac9f7a45cc8cfe31201c1a6703e470233d",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/BattleSetupHudOverlay.swf",
+   "sha256": "c07dd3a73142339017c51b1e824d7db28a556b3c72bae39e7c7a3894e3afa57b",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/BountyCenter.swf",
+   "sha256": "9930c9467c014040d06fe2e7cfefcaeb91031b4a64a123a52619d22be39ca97d",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/CombatConsumableScreen.swf",
+   "sha256": "033ba46c23c6eb635a854f653321134da919521608e81170bef0f06a650e1164",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/FightList.swf",
+   "sha256": "0e7aac79f1005379cd66512cbba2b52dfd0a5d2ce931233946b4c57da77e59e5",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/LEFactoryPartsGather.swf",
+   "sha256": "5848407a0112cb84b0a34dd1f575c389585872d368e376731c68139132101903",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/LEFactoryUnitSelector.swf",
+   "sha256": "f41b32a85d7dde11c7a81b04dad3543a5a6972e6f08bb61355e4e335eb2762d1",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/Leaderboard2.swf",
+   "sha256": "d953641cc322bfd55d6872dd083dfa79fe5d87716580b3a3bde9c0167f9f678a",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/MOTD2.swf",
+   "sha256": "9605433d7f1dc45e69e91c894cbdda17759e5c971dacc103eb96ffa8ea3053e6",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/MOTD_RUX1.swf",
+   "sha256": "267ef58e60758e8083cfc907c3f75c5699ff074101747b05632e84fcd3a5b091",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/MOTD_battleBlitz.swf",
+   "sha256": "53dd2d0e0eaeb6598694ce5d352ffca6199213231c0b01b20e527e217b2146d6",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/Market.swf",
+   "sha256": "9461933ba3ab80fbbec5eaa0eb90f475dfeb6536308f416d396d12a74f62e05d",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/MatchMakingScreen.swf",
+   "sha256": "9ee8e4c475353e7acd87e8317b4d184b09eed306713087ee6aae11dec291ee9c",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/MechCombatSetup.swf",
+   "sha256": "f78b7ac6eb481f058c1e72279fd4bde46ecaa0e5475f8dbea0a078e7881fef87",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/MechLabMain.swf",
+   "sha256": "400f6864b04e970b20ec8dd9dd4ac4d1675d74c8838ae73cd3373a255b3e2b31",
+   "symbols": 55
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/MechLabReward.swf",
+   "sha256": "da59affaf3d0c06bedec073b030dc9815cb16f17f1a3ab376395476a9efb20c8",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/NeighborVisit.swf",
+   "sha256": "5396e874ac900c854dc29f37c788c6c7855ab4d2b9640dbbc2258fe0c9819d44",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OBSOLETE2_BattleSetupHudOverlay.swf",
+   "sha256": "fb0d0d31f1844793c19c5ba332190538d7bf06302cba741e6d87ea94f2992ec7",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OBSOLETE3_BattleSetupHudOverlay.swf",
+   "sha256": "cacc9ccfa320358b4315cccbe2774cc2f5ab328d04f66aee62c44e3402e14444",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OBSOLETE_BattleSetupHudOverlay.swf",
+   "sha256": "50fb357e8914edce5038e5896a51303a988829dff79446b2fdf0624b110df7b9",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OBSOLETE_PickTest.swf",
+   "sha256": "75296dda0249a2eb1c920eba24c35f1add16535aa2136c9a3b84298abd9b4da5",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OBSOLETE_Pvp_PicksAndMisc.swf",
+   "sha256": "351e8ee6250c5e861099e4bd2b98237146b198f02f0ee9736a47f92e0a5270a4",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OLDER_BattleSetupHudOverlay.swf",
+   "sha256": "75cb56fcbf8d90a19c6211339dfdafa4779969a1ab38735f8d9385deda0748b1",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OLDER_Pvp_PicksAndMisc.swf",
+   "sha256": "a4cf82ba8d8259b16d08ba5cf3cb6c905339c5759dad2b1c724fa2a0587d79cc",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/ORIGINAL_BattleSetupHudOverlay.swf",
+   "sha256": "332bc37a2fa3fcdd80045456c591777cc6df39e2b63c908175fb34d9f2737360",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OreMine.swf",
+   "sha256": "03f7cc86b5afd6c533778dad128218698c4d4efd84c9c306a7b7ac289f852cda",
+   "symbols": 23
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/OreMine_Multiplier.swf",
+   "sha256": "fd3e4e7b19f5cc8c62b9b1fd0cf8b0d1ce1914923ed67b4d2dfba838a687232f",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_AirDepot_Browser.swf",
+   "sha256": "04cecae8e215d87634962718a76ad937036bc1b747aa2cb981b7d3cc9087c49a",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_AirDepot_Buildables.swf",
+   "sha256": "4d861f294130453d22321d76545b1895752c644f857ea6555a9b773eeec942a5",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_AirDepot_Popup.swf",
+   "sha256": "605fe7e297f8c7a43bbc5947b015d51c734d36fa29dcdb3d06fa0e73c0f49851",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_ContractMarket.swf",
+   "sha256": "97396e355e29bea570b093084e0be78c1844ca0f6a1dc742f7c971b3e63f7306",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_HealingSurfacingPopup.swf",
+   "sha256": "cfb0ceb366f06ab6bfcc67c967e7c1402e50693bb54c49e37c658dde3c45df25",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_Leaderboard2.swf",
+   "sha256": "b683a64508ab3cf5c4916180c1ba67fcf1590ec057f4649c0bc5b022a777ce32",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_MasteryContract.swf",
+   "sha256": "3a7e73646c892de978b0f69ad433be9da9bdc2d3917b4e48541d2bf2b769602c",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_MasteryHelp.swf",
+   "sha256": "0eb7351353b0c0eb44d02461ad928d37fc410e43a4daf2eb47bb45be63249811",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_MasteryToken.swf",
+   "sha256": "afa7e31e51c4efaf3ce59f666d91e3fe4fe64c5092e12f3d329049b9412b84df",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_ResourceContract.swf",
+   "sha256": "20b012e51e9d808c9faec44165276f872fb7aeba8ccdb0274f472287dbc1488e",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_SpecialForcesParts.swf",
+   "sha256": "399f07faf7262e32b101a4b434492787ce201c7260da8a87ed68948e9e6e69ed",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_TitanLab_PartsGather.swf",
+   "sha256": "0c42a9b0fc9a4b9c5a6295c3cc3d093315db6d8c7bc3dc6ecb5bdbd133383bee",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_UnitPartsGather.swf",
+   "sha256": "2525b9784ccc49c09c7aaf52ff0c54657b112cfb65799e4201472939efefd391",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_UnitsContract.swf",
+   "sha256": "36202c671ba7698131111f086ff357cdbe6e45f60d26c8fd56df53c0b2e249a0",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PU_ZColliderContract.swf",
+   "sha256": "bb2fa12a60be7ad130cd74f0a8fe34502362bcf0b3cbb58bd86817b539068e81",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PVP_GlobalFeedPopup.swf",
+   "sha256": "91631e49f953bafdf7456d01686ea25a977fd46b6f72e15335840e68543983b0",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PVP_LevelUp.swf",
+   "sha256": "aa3018b1b4151b5d2fbbc458f9377712f5f98328441f382e2c50530b6db05ab0",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PVP_ModalPopUp.swf",
+   "sha256": "29fae4e6a9282e1aab7f3df10aaf461530a7287778fbc48b61f4aa151641d214",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/PartsGatherSelectionScreen.swf",
+   "sha256": "25d33c626078a2f57c058092e9f121aa6d3775dc411f5424c7120d6873292001",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/Pvp_PicksAndMisc.swf",
+   "sha256": "c1d7a84cdf777fec2b5cb4b75a4459f8e150e5353ac18c37cf114a16ae6c97e1",
+   "symbols": 31
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/Pvp_Welcome.swf",
+   "sha256": "e83b0bc0ae1b03bb962d03f0e0f85cb559c2026708a84dfceb11269491f1e2f4",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/ResearchUpgradeInProgressScreen.swf",
+   "sha256": "8031ada7c0ad0afc8823f57df7a06bb2cd9e5a5b76ea890a0a8572af4c933905",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/ResearchUpgradeScreen.swf",
+   "sha256": "bcb7d04b5974fb71e7f2f868898fc943bd66a88dc2f8c5e10532c4f380e1d9ea",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/SpecialForcesSelectionScreen.swf",
+   "sha256": "83fc04faff0684b8f5863f7ac7b86dbbf3eeb607cbe4cbccde6e16f46621dd56",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/StrategicMap_v3.swf",
+   "sha256": "b639087fe3709de7d71b63a1440689b3f6ebf0e5ab9006e9a3fa3f5191f9b283",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/TitanLabPartsGatherSelectionScreen.swf",
+   "sha256": "558e15bb350434529a3197f9c0728b352394e26e7e102e59866dfcd8e1b29d0e",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/Titan_ResearchUpgradeInProgressScreen.swf",
+   "sha256": "8031ada7c0ad0afc8823f57df7a06bb2cd9e5a5b76ea890a0a8572af4c933905",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/Titan_ResearchUpgradeScreen.swf",
+   "sha256": "bcb7d04b5974fb71e7f2f868898fc943bd66a88dc2f8c5e10532c4f380e1d9ea",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/parliament_shuck.swf",
+   "sha256": "45f576ec3fc3a8e71966af205ec72eac7c8291f181ec1b942a9168e83a7cff3d",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/displays/screens/parliament_shuck_upgrade.swf",
+   "sha256": "6bb878e19c0643cb133788e5eda99637e0b485cf12177f631fe3f8f86ec77b7f",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+   "sha256": "97fa596a1a4da4abb3aabf82e2d9b203cbd1d6c1b6190cecd66f69ab9abeb711",
+   "symbols": 321
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/OBSOLETE_GeneralAssetGroup_UI.swf",
+   "sha256": "5e9dbef5469959db6a31dd2f03bcfd46be5a124180db2fa0b9866a9fa23d4361",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/OLDER_GeneralAssetGroup_UI.swf",
+   "sha256": "f8305b5d89b2ec74b55d08b23a42dcfb620a4d42ff2f1a69e0fc0143d771a2a1",
+   "symbols": 318
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/PvpGeneralAssetGroup_UI.swf",
+   "sha256": "7fc1046d3d7a688757f6648c591c870833c767b21b770135c4ef8623d9257aee",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/Buildables_DroneCommandCenter_0.swf",
+   "sha256": "19f0e8e2f154cba6abc6dc0363b5294e7b614834f8b237a889107225794f7542",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/Buildables_FarmCamp_0.swf",
+   "sha256": "96df585eb77677c835c4ecabf30369643ae39dc201401dbdd7ae67d05cf1f4ba",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/Buildables_Icons_0.swf",
+   "sha256": "a92f3f69171439c8a852245e32be90a917fde511811ac53b4b68f3125d840e5e",
+   "symbols": 932
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/Buildables_Icons_1.swf",
+   "sha256": "b23e4732ec34c299a096af7bf9d48878c4056fb5b8e12eb68e86f2daf82859fd",
+   "symbols": 81
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/MegaSeries_02.swf",
+   "sha256": "04a2bd2dde6e7e7d636a8c3b5409b778f5df3384e0a5b4983d0f2f421830ee28",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/MegaSeries_03.swf",
+   "sha256": "0c4b95714e39182095cd0544a8de44fe606607ed8ee373ae63ee9fef9f998d25",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/MegaSeries_04.swf",
+   "sha256": "a59c254636eb826ff9adc3f55b634cea325d1f444ae7bb07ac9c291cf90544e2",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/MegaSeries_05.swf",
+   "sha256": "7a084d322357869f6503911d3b8df69387ce1aeefc3fe90effc5956a455204a7",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/MegaSeries_06.swf",
+   "sha256": "f68437c1cbe337e97d0d60e1cc0e18b5882eb3c4e6f969bd22608bf708ee0ab2",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/MegaSeries_07.swf",
+   "sha256": "5faff60d5b46a05d82c5ad3fa8d29572f897f2fd2b8a8b7c64e5aea2404dee6d",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/OBSOLETE_Buildables_Icons_1.swf",
+   "sha256": "356b36e93d3ebcd2b1b5ee47f8c9c83ea24ddbcf779317b3be3cd99de0c36420",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildables/OBSOLETE_MegaSeries_06.swf",
+   "sha256": "bfc4a0c17326cbb05010ed0480f64e1988737afc52142ff19a73fa294da28b1c",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+   "sha256": "1b79b005451d1db72bacd35a6bb6fcea3a0fcf6cd029a0f99f4b5aae36eb4a86",
+   "symbols": 21
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+   "sha256": "19ba635bad2ffb65f9a33583937817d7f4d641bcd9db99f3127b46553faa33bf",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_Buildables.swf",
+   "sha256": "90cf2e60ce411483de91199228e89d7dd9e0e06faf00c5ddcf197c3a73c5c46f",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+   "sha256": "7f4e0c65243eabb106d18ebae946bc1e25ccef09942d527c4abc52310767079a",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+   "sha256": "31cc5acca3d06522f92ab38c3bbf722e4a9f5777e96e6544346be27cc799d5b1",
+   "symbols": 40
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_01.swf",
+   "sha256": "b5d84b6c9e7417f9ffc87e21f3d59de921ad5ab7b5106dd2d30771a1aaccf557",
+   "symbols": 39
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_02.swf",
+   "sha256": "b67d2a82f8c9e502800e8dc0dac023e32425ecede70148881652def482e26a6e",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+   "sha256": "2396fc3bcd5d8e936ed55fdd21312f0a163d5546e9fde8ae69a849ea310d37b1",
+   "symbols": 50
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Diplomatic.swf",
+   "sha256": "a19ead9df70798d1d252bbdf776577121a5b18aa3bce6b3835c0f899300df3e2",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+   "sha256": "39e85504c262cb3cf362589348046c2f28f24f8ed850df016de13b78d2949e0f",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+   "sha256": "10f2b8c86d9f3d7e3d5a26a79f563c5dce75e1581ca546fec02f83e0e4d030a5",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+   "sha256": "06f37a6a153d2696915f95771cbadab874119f563078d5f1a0d1b93413c1ae72",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Icons.swf",
+   "sha256": "dabd521901f0b3fe9b6b40e9810caf4cd55f08161971e48af041ad4e0dc9bd1d",
+   "symbols": 168
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MS_Entry_Point.swf",
+   "sha256": "3036c2d128d075f83eef2621e30f2ca53eec5ac8b19915d242b6af3c293a1907",
+   "symbols": 35
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries001_Entry_Point.swf",
+   "sha256": "fb5b801d3b29f3eb5222f1e5d5780d1db1ee917cce40dda940fe414c2f62c3f1",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries002_Entry_Point.swf",
+   "sha256": "3182e47dc9046d4d2f84dd5f4799ae55af419331f9bd0c01b24c7c0229c58e92",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries003_Entry_Point.swf",
+   "sha256": "fb142e3043044254d69d4177cccee0423a65175c2bc7548334258ff16d0a1d08",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries004_Entry_Point.swf",
+   "sha256": "4d772dfc2890b991c3535bbeaa26fc2c757b9e4cca7060ae2a42f5270ea3e3a1",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries005_Entry_Point.swf",
+   "sha256": "67bb1b46ddb2ca888c48841cf68fd8b131a284bb5a7ee945c446b3ba97d4f30b",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries006_Entry_Point.swf",
+   "sha256": "02d60b67c51acc11a75794e9a849a2a34642133d24cafe49bde946c248409653",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries034_Entry_Point.swf",
+   "sha256": "81de19bd5c7872b6772fe023d927113c05e940b084168ca23544407231a31381",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries035_Entry_Point.swf",
+   "sha256": "d0f5eed8381bf99c68ed61f56a044f2e3a19ffe53c44ac6025da42f7378df1a8",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries036_Entry_Point.swf",
+   "sha256": "d3c869e564f46d1c0ba7f42b6941cddd515de2a347792a1bb46e8d00d0beef21",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries037_Entry_Point.swf",
+   "sha256": "c0ac5b123b684d01df3823d2ed5d0519a95bea3d6107364bf7befa8acdffab9e",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries038_Entry_Point.swf",
+   "sha256": "0e8a5be48e238914f0ce8b41766aca8c1f5dd2fff724899b073eafea75d06ed1",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries039_Entry_Point.swf",
+   "sha256": "3e7eb63fa6e5078d8797b3db4a97126351ec033c14db90e1cdb8cdb6e4be6d1d",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries040_Entry_Point.swf",
+   "sha256": "449bf18a74b3b03d4430d81a3d3e18b6cdcef9428db512af30bf7308df682c3c",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries041_Entry_Point.swf",
+   "sha256": "9128f18139a3ca0e6f26c1644735e1052fff19c7bee17ac3b4bdde2802cbbe89",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries042_Entry_Point.swf",
+   "sha256": "957754572f3a61bfa7d4b14a3e8be83b6fce9d6d026578c45ee4a3d2bc4a3173",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries043_Entry_Point.swf",
+   "sha256": "37a2c7b1c56b0b2961c875ac9d10cdffa62a58f47569996d9ddabf24bc2bbf44",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries044_Entry_Point.swf",
+   "sha256": "d56625f7439a8c1f7fdc7453a1efc1e47b8da09f3eedefe96471d0ac2e963dfb",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries045_Entry_Point.swf",
+   "sha256": "0784fe8e4614fd3b8c91393ca9d126a802a8f3f6e0f6bf5966b31923d6e7dab8",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries046_Entry_Point.swf",
+   "sha256": "04d825cb1a5cdb52f446f256251b4016199bb2a285142022c2fc85578ef71fde",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries047_Entry_Point.swf",
+   "sha256": "7d3095bd39ee380065fffc41da600438693aa5ab7864f97a005d89f12f7fb8e4",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries048_Entry_Point.swf",
+   "sha256": "9f632aca4912b7ab2c5f4b335f04239a954ace29d405104a1315e4502679b752",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries049_Entry_Point.swf",
+   "sha256": "5568902455279c264de45653d45dd3553e7dd50281caa9285a4589c609f677da",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries050_Entry_Point.swf",
+   "sha256": "b2b10775e388a8232fa9f7ba8aad140c1a32b71b569245c95fa0bfacd7bb0192",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries051_Entry_Point.swf",
+   "sha256": "72386ebb673d9375ad5a6c4c41bcfa50c95665732f5388f33d0313e9e28f7fd4",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries052_Entry_Point.swf",
+   "sha256": "42642e36008be7c8b9c9e0e6741b6c10f62adfbdd9b324b0fccbe9b3dd913d25",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MiniSeries053_Entry_Point.swf",
+   "sha256": "824cc12af5716299084eaf54addd27e42f803c55a1121d0758b13ee8ce353ffd",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl01.swf",
+   "sha256": "dc3b42093b3a5f42e3a1faa38b4ad68ff88346f1a78e520c7258a04fa4ca1924",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl02.swf",
+   "sha256": "8426265deddcb92b7ab1dd4b85ace052d018a4b03aa8010cc137dc947026a1f2",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl03.swf",
+   "sha256": "f843e1ff21b13eeed96f78de008449317ec854aa798af225328cf4384fc70966",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl04.swf",
+   "sha256": "d7eec1d1fc0ee9a89ce4d904ecf7c74bc2299af6f787e93874bfb02d0f944c94",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl05.swf",
+   "sha256": "00a79e0cde5ed0b9aae49b40af23dbbbd20612698e3cc0a9cf7fa361bc36d5fb",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl01.swf",
+   "sha256": "5f40d77fc5bd98b5e98e94a31e0abb112c15cc5f11ef0b1364043d6ba6c51c4f",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl02.swf",
+   "sha256": "107c542f2f41b6e344326e612acbcd2e140a8a762a76c092193731fc2994c9e4",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl03.swf",
+   "sha256": "7bd5415ff683b13ebcf43c3ccd3a9fe4dc85143428fd6266e7040da2eec71c0c",
+   "symbols": 19
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl04.swf",
+   "sha256": "1bef0fe1358b87223caa22b11a277fe9c5e668f0738ab780e04921a670dd7fac",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+   "sha256": "1e008e8de864fc69ad12e6ef03b09bf52c586242adbe1dc5a13e323275f02a9f",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/OBSOLETE_Buildings_Civic.swf",
+   "sha256": "e76cf68c219b0e33ce8991e843bc6757299909814624870b618578e1613bbf52",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/OBSOLETE_Buildings_Icons.swf",
+   "sha256": "b24aa878c087297486d8519f1d1db7d40e909c0bc41a0b4a9a46369734bb5094",
+   "symbols": 85
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/buildings/OLDER_Buildings_MS_Entry_Point.swf",
+   "sha256": "cacd97f92b52b406218bd682fc1267b1d64db466c7fa60847070fb1716d63e9b",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/characters/avatar/Bill/AvatarBill.swf",
+   "sha256": "89a7347d3fa4258aca444b3b69564271cccef2a08d58e3b418cd608c8adb8ad3",
+   "symbols": 24
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/characters/mercs/merc_cards.swf",
+   "sha256": "03fc3b2f54799489bdc09ca4d548d747655518d3731e15027c04c25d23ff3028",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundDefault.swf",
+   "sha256": "124433b91226468e039dd9955da464cfd183f60af0334f9aa70f46ea5809c951",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundJungleWar.swf",
+   "sha256": "863b4ebe13bb823a6c842dddae81cad1435065a98af3a8dc0f5a6c6469fe4c8e",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundLava.swf",
+   "sha256": "829eb538f9e9a0ba1efce4ae82e5e71425f899073220382f6aee6e5d4dded5e5",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundSnow.swf",
+   "sha256": "94ffb28442afc92913180bda43b29d572d26a99d2ea52ac9042f330ed49fbc76",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/combat/CombatUI.swf",
+   "sha256": "e65ee450a3c36289ddcbddfd28910af746bf942ad73d4bc411701809921523a1",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf",
+   "sha256": "5c67035cbd76e11c7c375462a62fe3c35128095f59a9e8dfd3d2e3098152a6db",
+   "symbols": 25
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/consumables/ConsumablesUI.swf",
+   "sha256": "4bc73e2e7dfb7b5b22577be155b10f62e97147373d712a7fc522befaf2eb0b68",
+   "symbols": 127
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/consumables/OBSOLETE_ConsumablesUI.swf",
+   "sha256": "0473d18952e93b34631fbb6896024ebdcca86463cd02fcf0038b19d44299b2dd",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/consumables/OLDER_Consumables.swf",
+   "sha256": "c5bf6b1b7f7c6bdfe24f5274fb05ef0170de349edf9dde64c25a1df6ecc11f4d",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/consumables/OLDER_ConsumablesUI.swf",
+   "sha256": "7832ad4ac545ec336191cb38ebdc055240f77a0e516bf187f21ede9cfb056f45",
+   "symbols": 108
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "936adbdc03c3fb8edc1a5aee2e536bd138d79a2ea7192156d6cfa83d10b7e799",
+   "symbols": 269
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/crops/Crops.swf",
+   "sha256": "b9d68d3a71cec9019ad868d6f4462f709624c02e15b749e1bee3ec911cfc9d2c",
+   "symbols": 72
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/crops/Crops_Icons.swf",
+   "sha256": "0da4497147132c56234d933898c6572b920246de755d974701ae38062d865afe",
+   "symbols": 20
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/crops/Crops_Start.swf",
+   "sha256": "f955da4e597be08d95371f0c43a15b478070671d645f3d1b313a0b91da786847",
+   "symbols": 32
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations.swf",
+   "sha256": "5854b7ba5d4641ea4a64fdbf35888f6a2630c13a2098531ec32c2bd394012d2f",
+   "symbols": 149
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_01.swf",
+   "sha256": "e9158a3dafbeec0a72a6a08a958b11f0f557657bc69ff3802f41189efaf963b3",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_02.swf",
+   "sha256": "bd62f06e31548357a8ae5419582337fdd58e5c0f3a3450095573c43121c171c0",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_03.swf",
+   "sha256": "d68fe04953b52c225479719fc3cb8c0579fad61f54700364181c014b5a18f661",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_04.swf",
+   "sha256": "a9e8efd448ba8e2be03071ec89b593d473b0c9de58a4da9e94170d39f2c9cffa",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_05.swf",
+   "sha256": "9a8ccb2cd51b5617e2ff67b99264d4a011afd5ab922f77093df6de5f4da1fed1",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_06.swf",
+   "sha256": "7a47797801c8cc63e833b51da7dbb1a370a899a9676886b90b9aaa1887c60fb0",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_Bonus.swf",
+   "sha256": "e70231f0e4a3f8438c0d2fdb6c77c3c782dc4f8b425c9a9b4f7e53cdc392b842",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_Bonus_01.swf",
+   "sha256": "6a85685d52be5e999fd28e21d200ece3fefef52fadf59446d002f205c5191948",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_Bonus_Icons.swf",
+   "sha256": "03598c5fe30c9b8b59c7f84941e6c38191e520b34655c846f8955fc847dca438",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_Icons.swf",
+   "sha256": "3dcff274b0367e1e5da3dcc9f5259c797a8b71cf734223cc94bb816184e08cfb",
+   "symbols": 144
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_Park.swf",
+   "sha256": "74a954be51679e63c3e31e3e354dac1571ee642e18edc4849aad18a8e0d3d43d",
+   "symbols": 33
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/Decorations_Park_Icons.swf",
+   "sha256": "5a25416b890ee3550e1b6e42d0ff1d1450ce833dfadd0bc498a83f76e40acd11",
+   "symbols": 25
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/OBSOLETE_Decorations_Icons.swf",
+   "sha256": "26be04266699c178ae13a0b4b95262103e5f32d21be673b37f93a2f785421f7e",
+   "symbols": 77
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/decorations/OLDER_Decorations_Icons.swf",
+   "sha256": "0cccc2e8fc0eeb037bc5ff3693c7c3b5c38001788791adf6f0d4ead461004dd7",
+   "symbols": 140
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/fx/FX.swf",
+   "sha256": "88cf75085163432b7cbd7a4ddb67208aab8a843942cf7c4122b6353276927667",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/fx/IslandMayhemFX.swf",
+   "sha256": "8dcadeef01b77725385b30257e2c927b47bef7ce9b6eba11bee6b2602322a93e",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+   "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4",
+   "symbols": 148
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+   "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5",
+   "symbols": 150
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/icons/Clock_HUD_Icon.swf",
+   "sha256": "22316bfe9d09629e03dafdec0d6701fcf206caa1a305f3444b6430c4243dc496",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/props/Props.swf",
+   "sha256": "a17bb019a7f3760968d82a78b8f0d869c65b2f6e95fb4b122cf328a85280c528",
+   "symbols": 44
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/DailyQuestAssets.swf",
+   "sha256": "8068aa887b1c883bb48cbd6742d0c6a9ffc2ae1da477364bcfa0cdb2009d5217",
+   "symbols": 104
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/MOSTLY_OBSOLETE_TOMERGE_Quests_TimedQuest_0.swf",
+   "sha256": "6fd82b8c7edd32e2fe84a204ea0e0518df80ec94de47fed75b2fbd0981d616e8",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/OLDER_Quests_Icons_1.swf",
+   "sha256": "3c466e8f7814aaca7b1b96a824356bf443cbca605e655d129c8932768f0ca223",
+   "symbols": 76
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/OLDER_Quests_MS_0.swf",
+   "sha256": "70d1510ba6cbce5064fd6ac1ea085be4e54ef8b66a87e46b967c5e6aa970cee0",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/OLDER_Quests_TimedQuest_0.swf",
+   "sha256": "8a00746c284ebe4bc0a5ee135456f187ff789fc8eab715ad9d33ce23821c2609",
+   "symbols": 37
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/Quests_CombatCompanions_0.swf",
+   "sha256": "91589d5c1ff3c955ee5d8e9b9db026ca9ecc8097fcc1a88bd2f7f2625e52ccba",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/Quests_FarmCamp_0.swf",
+   "sha256": "7625b9b5d66a56bd24da6d75995532460fa0fad6074bc83b2f0669c482544e31",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "37fd391cb2483c05bd448f08305644aaa8eddaab6421a6395a3d0c5cdb50f120",
+   "symbols": 710
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_1.swf",
+   "sha256": "2ce6b09f345478b4533a408ea67c539b5002544ab27f7a445dd8040c5e23a16c",
+   "symbols": 89
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/Quests_MS_0.swf",
+   "sha256": "47c3674fe8c2b94c5242e3492202b166039dbaa678ef8c0d8e88968fd54ebfa3",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/quests/Quests_TimedQuest_0.swf",
+   "sha256": "0dbdeb03882881721469861843e2a05fdb47e86b75d03ddebbb35003c6ede445",
+   "symbols": 49
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/request2/Request_Icons_0.swf",
+   "sha256": "54b505257838d0b6163a0f7468f4cc7383f47c29b8c3a6d41b3ffe8a2617e93f",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/roads/roads.swf",
+   "sha256": "8e488846a518d1915a3397e18b8ab11fe96cc40ffdb692838b999ca483ed31c3",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_April.swf",
+   "sha256": "0634e5bca3f653806d0a99ececfd2399497731c4d24599390eefe194b84bc548",
+   "symbols": 204
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_August.swf",
+   "sha256": "c8eb76b9d867c77f3149f6a38506ed83d10a80f86991db61488410e722eccac7",
+   "symbols": 126
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_August_2012.swf",
+   "sha256": "a3fc19b58f022855214a0680060000fd47018a523d11478b3a368a30c1234ed8",
+   "symbols": 161
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_December.swf",
+   "sha256": "299cf7f1095073058713fdfd792e015ed05a7f42b56977c28bfb1e069d267b8a",
+   "symbols": 187
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_February.swf",
+   "sha256": "cf862aa85a5823acd153ef212d7656562212805eaaafc22f2dd43cdb2a77cedd",
+   "symbols": 179
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_January.swf",
+   "sha256": "dcd4d0c39e02d8fca534dff1e15fda60111eb06163181b7f28044b076317ab19",
+   "symbols": 147
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_July.swf",
+   "sha256": "8a5723eb4b87dd66726d1e3cb5ed16989043163754ebe36e25ac18be056f8c4c",
+   "symbols": 93
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_July_2012.swf",
+   "sha256": "6708016c863f820b49fd7303c5be67148ac8224bf603062224d1ad77d98db796",
+   "symbols": 201
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_June.swf",
+   "sha256": "f005efabb034044960af4c83a177a236ec6f01cd89e436e370cb5342a24437fc",
+   "symbols": 29
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_June_2012.swf",
+   "sha256": "974e50ac78773bf6a3805069abcbc72e4a9f91ebb5480f2d19bd56ca843cd824",
+   "symbols": 160
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_March.swf",
+   "sha256": "f0cabbf83f45af9f8c613993f6cd35650778cbd6a537bc36df3cb088e48a2737",
+   "symbols": 173
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_May.swf",
+   "sha256": "1960a9993be534ff4b32ad35fc53f9df9bd1b77d986259c131fde353859f9e9d",
+   "symbols": 168
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_November.swf",
+   "sha256": "56251a9ab682014a3998edc140fabb5519db41888b63d5c5f102a411613f4b58",
+   "symbols": 148
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_October.swf",
+   "sha256": "a48a58fbb66753eac980e1f206e8f1f4c6d858a648a933484a648248b01d04a4",
+   "symbols": 91
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_September.swf",
+   "sha256": "8de8d5fc8bf1640d92fa1691b8133f7614f9ca564f6407584fa854aa2f07a1de",
+   "symbols": 160
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/season/Seasons_September_2012.swf",
+   "sha256": "dcb1c595dec101b2eca0afd65cb9525c968c2754ac8764e64f934d529595d9f2",
+   "symbols": 40
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/terrain/Island3_Tileset_ENV.swf",
+   "sha256": "b4aac9cbfa21ad3a65c0179bfc606b7f6f6eea6f6e77893d977a58a38953b9c5",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/OBSOLETE_Units_Air_Icons.swf",
+   "sha256": "bb974a4018012529832c9dc5255adc937313eae866a2ecf1b23756672332532f",
+   "symbols": 32
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/OBSOLETE_Units_Land_Icons.swf",
+   "sha256": "2fa2418c07d10e72887e2dc3cba001c3c4108683d178f2b182a31c4967e06f27",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/OBSOLETE_Units_Sea_Icons.swf",
+   "sha256": "fbd09d8e46cf015151afb5a2759d49bbd06af4c58e9bbee4e90ba1c01945bb42",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/OLDER_Units_Land_Icons.swf",
+   "sha256": "5ea2e12e304e3bd92a21b83b0fec06a31642c23826b06897360cae7d0e552643",
+   "symbols": 64
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/OLDER_Units_Sea_Icons.swf",
+   "sha256": "2df18eeff6f3e009e8985b0de56aadbfc4495c8f53c02bcef0835f847c5c577a",
+   "symbols": 62
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Air.swf",
+   "sha256": "1c1fdf8e821736b462d3108c75cc256742a7eb5775a0832b05862d5cae582425",
+   "symbols": 153
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Air_01.swf",
+   "sha256": "74c6d8d42dcb80e2034745d5b6b62320b09be14fd8e975ca257b66da7848b7ad",
+   "symbols": 64
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Air_Campaign.swf",
+   "sha256": "5ceec78468143eede644134ef495127232c652ff12e7c970f8071e9bb8298b68",
+   "symbols": 94
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Air_Icons.swf",
+   "sha256": "64e9f3679eff7f53f06ccc538edf24a143227e911fd9ce7fab511caae028aebb",
+   "symbols": 70
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Air_LD_01.swf",
+   "sha256": "0a6b201f603cc85908fd7469fbd091d70b72c157f64066b16afd6198f4b1207f",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Air_Mastery.swf",
+   "sha256": "3bbd363a0bd1bad7234653d97073ee694fcff6f5f08d6f455d59943f18a927d3",
+   "symbols": 48
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Campaign_Icons.swf",
+   "sha256": "c9b6525bb4c33c8e3ff65ea5ecefaafb076510788c6c2ecd9f2752f4617098d9",
+   "symbols": 89
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Icons_01.swf",
+   "sha256": "1f344440f53c863e3d4712e9dc06bba66a20dc8fdb853e5f2b3159ffca295a9e",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land.swf",
+   "sha256": "06587b817403a33be9110f218d8aec985bc27639366ca94f6c1a3b288f1ba779",
+   "symbols": 100
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land_01.swf",
+   "sha256": "1b5fd85e8380302b2889fd8ae7e9ac230ef5ff47768b57c5f3b3104e3dcfc5ae",
+   "symbols": 23
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land_02.swf",
+   "sha256": "13f737c491e4c064b5e73b55ca7086b977623c3e68984246e5ec6c25d7e705d5",
+   "symbols": 33
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land_Campaign.swf",
+   "sha256": "41cc26ddebdffc623ad1cbf5149b7c7d51536589fb8ca26bb70b99588458688a",
+   "symbols": 75
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land_Icons.swf",
+   "sha256": "e0372cd2ebdf72b20055594e726ed2b57b73840a1627625ebe894981f2d31b09",
+   "symbols": 68
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land_Mastery.swf",
+   "sha256": "432c6bc95d98d194945dd5b68ebaf3d9cd73b1665e88cc32a75c7cbd205f28c6",
+   "symbols": 35
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land_Mega.swf",
+   "sha256": "1d3401c6d72675a646cf879a32451728ead9a9a44208ce1166a124ee0f056a95",
+   "symbols": 63
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Land_Start.swf",
+   "sha256": "3a0ec7802223e3f5c3c0ef3ca835e8f0d5a21de119819aab7a58e2dbdb3d4a23",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea.swf",
+   "sha256": "16fcb1110ddc48590eb260b54269564b0b5a6a0718797d781ad8810420dccdf8",
+   "symbols": 131
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea_01.swf",
+   "sha256": "417b31d8e3ab24ae903589eb13039a4166a11551ddf89aeef9d08d7800a05074",
+   "symbols": 25
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea_02.swf",
+   "sha256": "8a74be0577247633eea3b50227e430facfe95a4bb4c4244f393f687f275c0aac",
+   "symbols": 35
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea_Campaign.swf",
+   "sha256": "e796961510b523a990f8023fb35c637af684143cb0bae474efad0097a40e3c76",
+   "symbols": 75
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea_Icons.swf",
+   "sha256": "a31ffd4ffb9a997108684ca70a29e0f6464e21c816b3ac963bc9a98880ca2135",
+   "symbols": 67
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea_LD_01.swf",
+   "sha256": "94bea8a4fdbd32a525390ef8bd66a7a10434b270a0681d6192600258043e3121",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea_Mastery.swf",
+   "sha256": "d2ae332d03054b43713904841dce7e779e09e2ef2ca1156b5e3d430ace5bc49e",
+   "symbols": 44
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/Campaign02_Defeats/ArmsDealer_Defeat.swf",
+   "sha256": "0fc5ac2cca7659d730b2fb754a55977eede5ac3d6249846254b5a9b0fa3b45e1",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/Campaign02_Defeats/BetsyLeChomp_Defeat.swf",
+   "sha256": "4dd8e0e488c3680cd137877d06d143b46ce36dcbe8a82be5a025d0e1502b5153",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/Campaign02_Victories/ArmsDealer.swf",
+   "sha256": "0734cdf2ad6751edc7582120ee0c4053d40df1c4aba79f3c5453bc98d529dcda",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/Campaign02_Villains.swf",
+   "sha256": "2e373861a9ffab512c75e9e855ae1d4cbb19671ced624dc910c0113787d8deee",
+   "symbols": 46
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/Villains01.swf",
+   "sha256": "feb923a6df1015563dc6c1d969929980f5479e9d64c51c020ce95a39928f9bc4",
+   "symbols": 133
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_03A.swf",
+   "sha256": "aa186195c853296ba773d022ca2a1edea945a966675d952b68169e1f67d79225",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_05A.swf",
+   "sha256": "68ca703c54226034bf0ad0465ce210232aa43169cf056cb3d54dcd14f2f84444",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_07A.swf",
+   "sha256": "93fb2baaea7ff28cf24d49b18bbb02bdf02faccbca710007c94df6ce6856db32",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_08A.swf",
+   "sha256": "f8bb502292a41167caff994bb18e2dfd20d5ab80d28b04aae990e345e9049329",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_10A.swf",
+   "sha256": "0d4e78fcae5b369a7b2a6ff8507198a4f8bbf6c73c227ceb6270061c2c0d9cab",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_11A.swf",
+   "sha256": "86309723e2be537c79a438d51d1b7b8c4121e322d9fe7e591c7fa0406a6197bf",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_14A.swf",
+   "sha256": "5f3fe85ba9184a578df9528a4da309e8d0f491aa2fa93dfaa14c0702f4576a12",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_15A.swf",
+   "sha256": "54e1096a1ddba270e96f41dcc8688cd86b20e0e0df8ceb47c3b3369a629d9680",
+   "symbols": 0
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/victories/Boss_03_win.swf",
+   "sha256": "85863ff91949e3eb1c41132ffc1aeb67268071f02808d0cd374fe4a0fd562d2a",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/victories/Boss_04_win.swf",
+   "sha256": "f9181fcf80ed926d856c391d6cb898a72a689d232b424c469fe3dac258744427",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/victories/Boss_05_win.swf",
+   "sha256": "a860539d3eeb941a25a3a1795ce1d4f542043a697ff5156e5bb11d4189c60a05",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/victories/Boss_07_win.swf",
+   "sha256": "514f0fb524869e83f5e8d34bfebab3526122356f1f8700456012878e6ee4a282",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/victories/Boss_10_win.swf",
+   "sha256": "578bfda4bd10407541c7b8537c253e324cbaf97f8c0fa2a7d8b9966902b0df69",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/victories/Boss_11_win.swf",
+   "sha256": "6f0781df0b9dddfb5d6ab811215b26cfb6d73fc4dfe65fa7a1736e25864130a5",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/villains/victories/Boss_14_win.swf",
+   "sha256": "f96db04e698d0c5bff91e6b13ca79d1949aa9f49029bfa203305bc4fb39dad25",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/game/visiting/FriendEnergy.swf",
+   "sha256": "39d6c2f80522a5f8d51444d2007746678414f3f22224231f17dd86d62a19723a",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/images/ui/Episodes/Journal.swf",
+   "sha256": "1e48766b9cf6ff703de6dc1ca4b4870fc7b0a565efb965b4858abbbfc8bcfb7d",
+   "symbols": 19
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/sound/game/BattleSounds.swf",
+   "sha256": "a672d7c84c45113fb1efd3de1559ad06f24310c6f9881cf270c61dee8f132809",
+   "symbols": 79
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/sound/game/GameSounds_0.swf",
+   "sha256": "01ecd1cfa8dd1c62874aa062ff73d0096a341609e7d2f0c6129e17244649e506",
+   "symbols": 27
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/sound/game/OLDER_BattleSounds.swf",
+   "sha256": "136bef508b058aaf8db82738dce903dd463895421e3ddf6ab5ecefabf0c73138",
+   "symbols": 77
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/sound/ui/Sounds_UI.swf",
+   "sha256": "e472a0eb5f74bdaca207b59faef65e30de3fb1330a015c917b2670ee50e066b9",
+   "symbols": 24
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/sound/ui/Sounds_UI_GPVP.swf",
+   "sha256": "f0cbb817d216da2604904ca528a19e3de3be76ca6fe5d29c0230e15ac8c466f2",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/DeccoTooltip.swf",
+   "sha256": "d24acd397de2d91408989519612219483e5b463097e964e5aaebae25eb5f2711",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/Hud.swf",
+   "sha256": "7b74ea45dff4109c3a1c5ed9d2473ba74f184801bacd5007c5c63e96a2b4a536",
+   "symbols": 36
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/QuestTooltip.swf",
+   "sha256": "fafd7b75f90ccdf237ef79c764158f7a6c7bc61094006d44df92df315a925737",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/RecentlyPlayed.swf",
+   "sha256": "129f02a9292bf2eb440d92757f64d3d1d7bafeb72cf86cd80818d00cadb3cbf1",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/SaleFlyout.swf",
+   "sha256": "ce62b02e31db1762d772f2257cb518db3f9e614a7aa0df4f11194e1b0b8709a9",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/SpeedUpNotice.swf",
+   "sha256": "6254b7795a13239df79ce9d5468478d983667c73469b527ae7db2299413f9d65",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/ViralNotification.swf",
+   "sha256": "5eefa30bc711a58db9e31531beb93b6c744b1b34a0d30b7a250aeeeaeb7fed70",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_octdict/assets/ui/WorldEvent.swf",
+   "sha256": "9ca048a6731117b05b94477309ec705b0530313d314491280ffd1a3538546772",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_DailyBonus.swf",
+   "sha256": "05779d98e574529df44940098b1f00f00a03d436a12a7858514e453657bcef9e",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_FreeGiftPack.swf",
+   "sha256": "2d31348921a9500bcb3173228bc3facc07f567dd79827708bc634fbaa04aae5f",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_Incentive.swf",
+   "sha256": "82ecd7f61cdebc5c0c37ffa468d80b9c53c3b6895ee456b16d537f61cba99c19",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_LevelUp.swf",
+   "sha256": "4efaba23b02e376424d87841be551b81648a3fcad5680b6f211a4b8a785b660a",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_ModalPopUp.swf",
+   "sha256": "7d3abf56d761655d3a26edfb27c9e1312a517a6d3f7d62b9bbea2a3a3dded76f",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_ModalPopUp_BattleBlitz.swf",
+   "sha256": "144527e6e05fb417835bb932cf8adfc28c998b3fb840d8cdef209095d28868ca",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_NameNation.swf",
+   "sha256": "d4c797d70ddda28a7543d836d8933ce0db2c458eda5ff271fa4a3953927572f5",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_Pvp_Victory.swf",
+   "sha256": "1350403d0c9bab335489f32d458760c464692670a99f67f4e4e0495f806abbe6",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_ShareComment.swf",
+   "sha256": "5917470726bd87021f0bc039dc35b53ba77de265e769ab4aade1f40c8ac3e9f5",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_SlotMachine.swf",
+   "sha256": "06f1855c04d1532c22cec24a50aad85b383ba75219024a2bd497da0666b9d9bb",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_Speech.swf",
+   "sha256": "d6d0653c3f32c543a996563e8a7081751ef9342882e6df0c76861c0ab198421b",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_SurvivalModeIntro.swf",
+   "sha256": "aec5e1395de034adfc05574f885a968eeb6573a17e9c9553fff495d4adb1a8b1",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_SurvivalModeWaveTransition.swf",
+   "sha256": "50b0a88a97fa47218d3982564727fc1318d75b93e4e4ab058cf194b161b66ea7",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_Versus.swf",
+   "sha256": "a835ab5fad33a1056f1238bfeb3160f733741e313975f850b378a124ff5f57d5",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_Victory.swf",
+   "sha256": "0aae919329c7d0f1cafbe0106e17213e09cae0d81d2a615bb743cd9b31cdc1c8",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_old/displays/dialogs/PU_battleWarning.swf",
+   "sha256": "991bd88b1390d2f324bd727c6d2441271cecf6208683d4eb800a77f0ea54d08b",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/CombatConsumableScreen.swf",
+   "sha256": "033ba46c23c6eb635a854f653321134da919521608e81170bef0f06a650e1164",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/Market.swf",
+   "sha256": "9461933ba3ab80fbbec5eaa0eb90f475dfeb6536308f416d396d12a74f62e05d",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/NeighborVisit.swf",
+   "sha256": "5396e874ac900c854dc29f37c788c6c7855ab4d2b9640dbbc2258fe0c9819d44",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/PU_ContractMarket.swf",
+   "sha256": "97396e355e29bea570b093084e0be78c1844ca0f6a1dc742f7c971b3e63f7306",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/PVP_GlobalFeedPopup.swf",
+   "sha256": "91631e49f953bafdf7456d01686ea25a977fd46b6f72e15335840e68543983b0",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/PVP_LevelUp.swf",
+   "sha256": "aa3018b1b4151b5d2fbbc458f9377712f5f98328441f382e2c50530b6db05ab0",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/PVP_ModalPopUp.swf",
+   "sha256": "29fae4e6a9282e1aab7f3df10aaf461530a7287778fbc48b61f4aa151641d214",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_old/displays/screens/StrategicMap_v3.swf",
+   "sha256": "b639087fe3709de7d71b63a1440689b3f6ebf0e5ab9006e9a3fa3f5191f9b283",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Bldg_Buildup.swf",
+   "sha256": "1b79b005451d1db72bacd35a6bb6fcea3a0fcf6cd029a0f99f4b5aae36eb4a86",
+   "symbols": 21
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Diplomatic.swf",
+   "sha256": "a19ead9df70798d1d252bbdf776577121a5b18aa3bce6b3835c0f899300df3e2",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Dwellings_Lvl01.swf",
+   "sha256": "39e85504c262cb3cf362589348046c2f28f24f8ed850df016de13b78d2949e0f",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Dwellings_Lvl02.swf",
+   "sha256": "10f2b8c86d9f3d7e3d5a26a79f563c5dce75e1581ca546fec02f83e0e4d030a5",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Dwellings_Lvl03.swf",
+   "sha256": "06f37a6a153d2696915f95771cbadab874119f563078d5f1a0d1b93413c1ae72",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Production_Lvl03.swf",
+   "sha256": "f843e1ff21b13eeed96f78de008449317ec854aa798af225328cf4384fc70966",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Production_Lvl04.swf",
+   "sha256": "d7eec1d1fc0ee9a89ce4d904ecf7c74bc2299af6f787e93874bfb02d0f944c94",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Resource_Lvl01.swf",
+   "sha256": "5f40d77fc5bd98b5e98e94a31e0abb112c15cc5f11ef0b1364043d6ba6c51c4f",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_old/game/buildings/Buildings_Resource_Lvl02.swf",
+   "sha256": "107c542f2f41b6e344326e612acbcd2e140a8a762a76c092193731fc2994c9e4",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_old/game/characters/avatar/Bill/AvatarBill.swf",
+   "sha256": "89a7347d3fa4258aca444b3b69564271cccef2a08d58e3b418cd608c8adb8ad3",
+   "symbols": 24
+  },
+  {
+   "path": "assets/sol_assets_old/game/combat/CombatBackgroundDefault.swf",
+   "sha256": "124433b91226468e039dd9955da464cfd183f60af0334f9aa70f46ea5809c951",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_old/game/combat/CombatBackgroundJungleWar.swf",
+   "sha256": "863b4ebe13bb823a6c842dddae81cad1435065a98af3a8dc0f5a6c6469fe4c8e",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_old/game/crops/Crops.swf",
+   "sha256": "b9d68d3a71cec9019ad868d6f4462f709624c02e15b749e1bee3ec911cfc9d2c",
+   "symbols": 72
+  },
+  {
+   "path": "assets/sol_assets_old/game/decorations/Decorations_Park.swf",
+   "sha256": "74a954be51679e63c3e31e3e354dac1571ee642e18edc4849aad18a8e0d3d43d",
+   "symbols": 33
+  },
+  {
+   "path": "assets/sol_assets_old/game/decorations/Decorations_Park_Icons.swf",
+   "sha256": "5a25416b890ee3550e1b6e42d0ff1d1450ce833dfadd0bc498a83f76e40acd11",
+   "symbols": 25
+  },
+  {
+   "path": "assets/sol_assets_old/game/fx/FX.swf",
+   "sha256": "88cf75085163432b7cbd7a4ddb67208aab8a843942cf7c4122b6353276927667",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_old/game/props/Props.swf",
+   "sha256": "a17bb019a7f3760968d82a78b8f0d869c65b2f6e95fb4b122cf328a85280c528",
+   "symbols": 44
+  },
+  {
+   "path": "assets/sol_assets_old/game/roads/roads.swf",
+   "sha256": "8e488846a518d1915a3397e18b8ab11fe96cc40ffdb692838b999ca483ed31c3",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_old/game/season/Seasons_August.swf",
+   "sha256": "c8eb76b9d867c77f3149f6a38506ed83d10a80f86991db61488410e722eccac7",
+   "symbols": 126
+  },
+  {
+   "path": "assets/sol_assets_old/game/season/Seasons_July.swf",
+   "sha256": "8a5723eb4b87dd66726d1e3cb5ed16989043163754ebe36e25ac18be056f8c4c",
+   "symbols": 93
+  },
+  {
+   "path": "assets/sol_assets_old/game/season/Seasons_June.swf",
+   "sha256": "f005efabb034044960af4c83a177a236ec6f01cd89e436e370cb5342a24437fc",
+   "symbols": 29
+  },
+  {
+   "path": "assets/sol_assets_old/game/terrain/Island3_Tileset_ENV.swf",
+   "sha256": "b4aac9cbfa21ad3a65c0179bfc606b7f6f6eea6f6e77893d977a58a38953b9c5",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_old/game/units/Units_Land_Start.swf",
+   "sha256": "3a0ec7802223e3f5c3c0ef3ca835e8f0d5a21de119819aab7a58e2dbdb3d4a23",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_old/game/visiting/FriendEnergy.swf",
+   "sha256": "39d6c2f80522a5f8d51444d2007746678414f3f22224231f17dd86d62a19723a",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_old/sound/game/GameSounds_0.swf",
+   "sha256": "01ecd1cfa8dd1c62874aa062ff73d0096a341609e7d2f0c6129e17244649e506",
+   "symbols": 27
+  },
+  {
+   "path": "assets/sol_assets_old/sound/ui/Sounds_UI_GPVP.swf",
+   "sha256": "f0cbb817d216da2604904ca528a19e3de3be76ca6fe5d29c0230e15ac8c466f2",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_old/ui/SpeedUpNotice.swf",
+   "sha256": "6254b7795a13239df79ce9d5468478d983667c73469b527ae7db2299413f9d65",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/003__MegaSeries_dialog_3550cad6daea3133f51ba751e8b7803e.swf",
+   "sha256": "e93ea16c63c4381fa10e0c19080c53dc368b024c7ba81e70317cefcad035c81a",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/BattleSetupHudOverlay_a1f93a889197dc700afc3d402e23cb64.swf",
+   "sha256": "332bc37a2fa3fcdd80045456c591777cc6df39e2b63c908175fb34d9f2737360",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_unknown/BattleSounds_3762f55cba30d998b519e18ab0550c28.swf",
+   "sha256": "136bef508b058aaf8db82738dce903dd463895421e3ddf6ab5ecefabf0c73138",
+   "symbols": 77
+  },
+  {
+   "path": "assets/sol_assets_unknown/Buildables_Icons_1_81ea111ea0d754e53310e7cc67f42205.swf",
+   "sha256": "b23e4732ec34c299a096af7bf9d48878c4056fb5b8e12eb68e86f2daf82859fd",
+   "symbols": 81
+  },
+  {
+   "path": "assets/sol_assets_unknown/Buildings_Civic_6dc8e37b16976132105b5495bffcc047.swf",
+   "sha256": "2396fc3bcd5d8e936ed55fdd21312f0a163d5546e9fde8ae69a849ea310d37b1",
+   "symbols": 50
+  },
+  {
+   "path": "assets/sol_assets_unknown/Buildings_Icons_9dfb94db2d3b8746921ed8988a63a39b.swf",
+   "sha256": "dabd521901f0b3fe9b6b40e9810caf4cd55f08161971e48af041ad4e0dc9bd1d",
+   "symbols": 168
+  },
+  {
+   "path": "assets/sol_assets_unknown/Buildings_MS_Entry_Point_26c57f4c10ad05e7ec213aec85757e9c.swf",
+   "sha256": "cacd97f92b52b406218bd682fc1267b1d64db466c7fa60847070fb1716d63e9b",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/ConsumablesUI_c6965ccf9247920691ff3a23aadab92c.swf",
+   "sha256": "7832ad4ac545ec336191cb38ebdc055240f77a0e516bf187f21ede9cfb056f45",
+   "symbols": 108
+  },
+  {
+   "path": "assets/sol_assets_unknown/Consumables_26c274cce009b8fbded4215cc4256a7f.swf",
+   "sha256": "c5bf6b1b7f7c6bdfe24f5274fb05ef0170de349edf9dde64c25a1df6ecc11f4d",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_unknown/Decorations_Icons_1563b0aa4706b4a19ee06393b374a5a5.swf",
+   "sha256": "0cccc2e8fc0eeb037bc5ff3693c7c3b5c38001788791adf6f0d4ead461004dd7",
+   "symbols": 140
+  },
+  {
+   "path": "assets/sol_assets_unknown/FightList_47f417cb0acfde9e7c879fec5ac183d4.swf",
+   "sha256": "0e7aac79f1005379cd66512cbba2b52dfd0a5d2ce931233946b4c57da77e59e5",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_unknown/GeneralAssetGroup_UI_8ac0b00e1d6bba405c3eadfa43e21c40.swf",
+   "sha256": "f8305b5d89b2ec74b55d08b23a42dcfb620a4d42ff2f1a69e0fc0143d771a2a1",
+   "symbols": 318
+  },
+  {
+   "path": "assets/sol_assets_unknown/Hud_c2b8651a7bc3b569e899c050e576ab48.swf",
+   "sha256": "7b74ea45dff4109c3a1c5ed9d2473ba74f184801bacd5007c5c63e96a2b4a536",
+   "symbols": 36
+  },
+  {
+   "path": "assets/sol_assets_unknown/Leaderboard2_6b85a7ad1891437e093a9f1ea92d43b5.swf",
+   "sha256": "d953641cc322bfd55d6872dd083dfa79fe5d87716580b3a3bde9c0167f9f678a",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/MAYBEOLDER_Buildings_Buildables_c0b887b943162871c0ac5aacbea5a4f8.swf",
+   "sha256": "ad0420f301d27c7106f3dfa9a0265f49e7cfcf816f6e4382e152af33d3e46384",
+   "symbols": 38
+  },
+  {
+   "path": "assets/sol_assets_unknown/MAYBE_NEWER_BattleSetupHudOverlay_a08e0f3cad3be3615592f0f203d0371b.swf",
+   "sha256": "cacc9ccfa320358b4315cccbe2774cc2f5ab328d04f66aee62c44e3402e14444",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_unknown/Miniseries041_Dialog_b943014898d454cdb803afb51d5777c4.swf",
+   "sha256": "6f0eda1f7cf8efc0a4396ca72b089e9cb7ca3e0f442ca74e5d0a61d783b5b4f1",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/Miniseries041_Quests_37b99b357030ceff1d7e8c4a1f5a13c2.swf",
+   "sha256": "8caad60bd2888778a8572964da05a3af3c630d0e74938ee36dbc03c9e2c47c49",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Buildings_MS_Entry_Point_456dd131fd8b077b4d0ad1125616b4f4.swf",
+   "sha256": "3036c2d128d075f83eef2621e30f2ca53eec5ac8b19915d242b6af3c293a1907",
+   "symbols": 35
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Decorations_06_5223e7c253a73d87803b21a9c95f3209.swf",
+   "sha256": "7a47797801c8cc63e833b51da7dbb1a370a899a9676886b90b9aaa1887c60fb0",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Decorations_Icons_f53847f4438b94eebdb86ac11c06e4a0.swf",
+   "sha256": "3dcff274b0367e1e5da3dcc9f5259c797a8b71cf734223cc94bb816184e08cfb",
+   "symbols": 144
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_GeneralAssetGroup_UI_69d17bc127387496bff6a4a5abcc3b36.swf",
+   "sha256": "97fa596a1a4da4abb3aabf82e2d9b203cbd1d6c1b6190cecd66f69ab9abeb711",
+   "symbols": 321
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Miniseries028_Main_643924409226f186dc01607ce6dddc62.swf",
+   "sha256": "ac6aa5a73c5d23bfa3adcb1ebc88abf8f1429e6ab1400bba806f6fc110de5eb2",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Miniseries033_Quests_9265d490a5f104088b142d4db79f6b41.swf",
+   "sha256": "baa3ae30b847dd1ea0f69555372defe73ca267a494c2a88ee1079e98b88c5362",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Miniseries034_Main_699913044654b55c44628d637496860c.swf",
+   "sha256": "5243fde80e849e0f69ef64bb2d89dbdc95a179371119d78bafc80a700f2d2eb1",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Miniseries034_Quests_fc5f830280df671870e684be44360aa0.swf",
+   "sha256": "9bd33ce4d371bd99667f884add76041b458130f461a60f677061b97de81ca0a5",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Miniseries035_Quests_2ec1469920f9007d336c9a70339739dc.swf",
+   "sha256": "ece3883ba2b0f486b30bf164dcbbd8f071c4a0949fb6e1bb376d18c229d782f5",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Miniseries036_Main_18c8e061560055e66df44b734e472b51.swf",
+   "sha256": "23c0d22cfd2326094ff4111247f61537ffdd3e052a69e63fe02842dd3b1bd09e",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Miniseries036_Quests_9b755e369f370fc5b33184e42e723d3f.swf",
+   "sha256": "77c21bc21e1d2c3b1e26437204fdf2d57872583be24517132895d030ed545243",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Quests_Icons_1_fc2bebff7d0e0d052c2e72d5572b85c2.swf",
+   "sha256": "2ce6b09f345478b4533a408ea67c539b5002544ab27f7a445dd8040c5e23a16c",
+   "symbols": 89
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Quests_MS_0_5b3e17150a397ebe7874100359e198df.swf",
+   "sha256": "47c3674fe8c2b94c5242e3492202b166039dbaa678ef8c0d8e88968fd54ebfa3",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Quests_TimedQuest_0_c97579d55b53970d3a4cd91955abe6c3.swf",
+   "sha256": "0dbdeb03882881721469861843e2a05fdb47e86b75d03ddebbb35003c6ede445",
+   "symbols": 49
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Units_Land_Icons_593f0340e1e28fff8c04eabae0e6f22f.swf",
+   "sha256": "e0372cd2ebdf72b20055594e726ed2b57b73840a1627625ebe894981f2d31b09",
+   "symbols": 68
+  },
+  {
+   "path": "assets/sol_assets_unknown/NEWER_Units_Sea_Icons_9584f5d7cb6c3b0d4b422df7feac4cc9.swf",
+   "sha256": "a31ffd4ffb9a997108684ca70a29e0f6464e21c816b3ac963bc9a98880ca2135",
+   "symbols": 67
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_003__megaseries_main_d27a21731b7047180fdec16b37e1a6b6.swf",
+   "sha256": "d928d040a927c08a9444a89c0ce69b149e328456413093b9a2f3d1bd317249da",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_BattleSetupHudOverlay_1a5a999f9f93d972535e96b3ad1afee8.swf",
+   "sha256": "7b1b80b9b35e3e82f37008fab1500fc5c3d864f9f946d596ab5a94e7fc535950",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_BattleSetupHudOverlay_c9bc8e834ab4fca6bb9268d035e2b886.swf",
+   "sha256": "75cb56fcbf8d90a19c6211339dfdafa4779969a1ab38735f8d9385deda0748b1",
+   "symbols": 26
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_BattleSounds_3762f55cba30d998b519e18ab0550c28.swf",
+   "sha256": "136bef508b058aaf8db82738dce903dd463895421e3ddf6ab5ecefabf0c73138",
+   "symbols": 77
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_BattleSounds_760c6696818258a8d42a4650dace0842.swf",
+   "sha256": "e6058f0b63a6d0b6b13227bdfb46096d7ddb0ce3810911e1ee164695d6ec0e42",
+   "symbols": 76
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_00f02532b45602b33842ec4e4671a848.swf",
+   "sha256": "fee334c73d6ee6040072c05851b49181b4f2fa8e0090344d91c427e9acfe5adb",
+   "symbols": 629
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_0377d3f0942d97a6e6b7d294dd350492.swf",
+   "sha256": "4bac99eb295feb8a3fcf2ee7fa447c12d2b0b608a101e61462dc64d751c4e690",
+   "symbols": 558
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_3b6e78ee567cf69dfb53770c4c8abf06.swf",
+   "sha256": "490213e7044425740e88cadc1355995f01df4e25a65d9385f3ec618caa2b27b9",
+   "symbols": 597
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_50c128d78a70d530c19dcffae12a72ca.swf",
+   "sha256": "82c4c87af6b4edd5ce890d042c5a8179574c61fb56a8dbb9b556b64b280e667c",
+   "symbols": 762
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_57b8539eddfae948abc1efea5eb2197d.swf",
+   "sha256": "aadb7f4f3ceb3dbb618697b04d37b39bbf829f5df568b1b89c9e0b15b6d13fba",
+   "symbols": 863
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_6c0f8f04f7d62d93c6244d4fff1d3d8f.swf",
+   "sha256": "a0102e3a4e091b99739375d3ff54e45528ef9cadaae00a857e0a23f074b6db45",
+   "symbols": 621
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_6d0ea65163cea562c10edcde5a0d4c41.swf",
+   "sha256": "e2b72b5b2bac04520597442c8b1e12ace07041940adcc47031b2ca6ded57a549",
+   "symbols": 829
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_7ff82c06bb04097dbc81d891cba5f69e.swf",
+   "sha256": "f63f3ebd54f6775028b17e1da20b903d3b4608944ce1c7e0a66652e523bccc2c",
+   "symbols": 653
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_82cf8a5e89b38e8ea063ed453e0e77ad.swf",
+   "sha256": "9a17b068791a0cae6e6d74b8e5085ae5864776a1ad9c7a861e00c6b327c2b696",
+   "symbols": 721
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_8c110809eca74174b320c9b81f6f685e.swf",
+   "sha256": "ab540084976f6eeb768f1fec160d52ecb79954b7a9c2ad7bc403e65ff038db12",
+   "symbols": 509
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_8f6a8355b7b8e7daaf26d1c93308b4e7.swf",
+   "sha256": "ab2899a44350194723d991bee8ad088cfcab9c2baea93cc489eb29f96af776ca",
+   "symbols": 744
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_9e4956a7dcbfb78c6e1ade3c702fbff7.swf",
+   "sha256": "14d62a5f103e58030d108f2aac391541a5b59302d4b27f8cde518b66d270d6b8",
+   "symbols": 701
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_afdd8dc62296c20f43f87a43ccd83990.swf",
+   "sha256": "afd4fcc7fd72245b75e367374653534c01bcc82a6e1c58d2c75f5830dafebd61",
+   "symbols": 629
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_cab66c814a491096774cccb8afcbbec8.swf",
+   "sha256": "a016d180bb6593c6072063e9804c34a57809506f7ec798b7dd3cb02098909311",
+   "symbols": 719
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_0_fea6c4f61603cf36e8fa116d858b638b.swf",
+   "sha256": "a4be7c2ebebf69cc656371c2ec61ee9051d19017f62bf0395aa082e6e42af471",
+   "symbols": 918
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_1_56c0cc9aff996d9af4456d18fd77114e.swf",
+   "sha256": "2121b181a39e890608b661bcdc75ebee2e3f983f97412299a5be67b62f32ead5",
+   "symbols": 76
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_1_5d6c804675fb6269d3b4eac018c10a48.swf",
+   "sha256": "ddfccca2904c5ea279210e75ba26a227aa37986c2b8d44199e17dc4dd2ed2f60",
+   "symbols": 57
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildables_Icons_1_82b9dcf590757c67cb5537dbdec70028.swf",
+   "sha256": "8546f771556c4cf26ae60f2df3204beb2c7bedba6d33b9779810626033be9654",
+   "symbols": 71
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Bonus_0cb68d8768d12fc19a26e41d83181bb8.swf",
+   "sha256": "e55a9097e5ecc78b67d48bc95a7777493f657232dd8c7e82e370af7275518ef7",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Bonus_7e8bc0c041294b08b0636cd27e677d13.swf",
+   "sha256": "f301f3855c1330f896f7dfb795b990feb2518efc088399d89431e62ed42bfc7b",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_02e7c4a9a1488f25fe0b661243e51f9d.swf",
+   "sha256": "aea59f7f6252f29b779a2fba9722da677905db267aad56b51470a6209d881512",
+   "symbols": 139
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_05581c3ab7189ff3fbb08fc4b5dbb84b.swf",
+   "sha256": "bb403d576585edc31576131f1807be4b9fc5ea906fe4676299f9846eed7c2afe",
+   "symbols": 139
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_189cc15e8e7c13f57eec4461691bf210.swf",
+   "sha256": "1662e866f42e3cd1e77c3992931dfe9e0bc5fb2f7e49e75a47e4ea09f9f4e43c",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_2cbad25c96d32ad7d9a648812b24e321.swf",
+   "sha256": "6d60ec77cbfced7a80b2f7dccf7b688e7fdd5cf6393246a84520c1d7724d4421",
+   "symbols": 145
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_31997c93c6c371660a838c9c933a41d6.swf",
+   "sha256": "71abc4f0307ce708c180fffad96af23d54934f4f0710cd3c3a1626982766ae44",
+   "symbols": 174
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_362d826d387d77371b2f136afc10c43c.swf",
+   "sha256": "25ff621bad67b1e5077dbfc86b516a7d798c9717d4f22ef14b34d61fdc3cdfbf",
+   "symbols": 138
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_50fb71307b18f3444af303cb45613b64.swf",
+   "sha256": "beb77c4750ee7b40104e7e0ecb503b6cf4ccbb432c0afeb4e8e1393b00765ebe",
+   "symbols": 164
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_54eebb5cb5b0351521e5580187ee5596.swf",
+   "sha256": "c9682c652419927982e044c6c13f579e7d3c4ea7566997c90ed5de9552a22d76",
+   "symbols": 154
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_5d340aae507ac4c56dcb97ddfe3e2387.swf",
+   "sha256": "c492116287d8e798761706647face8dfc487db9fc74da84de8ea71805af49a10",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_6ed5fa95fb3b3747a5a2aeed7dfcd3b5.swf",
+   "sha256": "1a04bf775f605ed40f523d6f6b1bab8056557ba9b6b0fbf41f5c6fc2bf7bdac7",
+   "symbols": 162
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_968f9a8547a11b49f6ccf6f778a7ae6b.swf",
+   "sha256": "bba1d8cde4c68744e0ceea7b54f196f7aeebb863736bd1d378ab674f49fed8e8",
+   "symbols": 145
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_9dfb94db2d3b8746921ed8988a63a39b.swf",
+   "sha256": "dabd521901f0b3fe9b6b40e9810caf4cd55f08161971e48af041ad4e0dc9bd1d",
+   "symbols": 168
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_a58e7c29fade60d125dbf56d920199fb.swf",
+   "sha256": "3767a534aa2cb13e03651540cb392f7f9ea852f18ddff03b10c5f98bebcba9b5",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_b8ad14291d2216d5d27704bbcf60c466.swf",
+   "sha256": "f3a18311346595cd02cfcfe960a2e7ff54dce159c6aa6dfe50859a6749adec26",
+   "symbols": 154
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_cf366512ef942729e38f78e1a65f3561.swf",
+   "sha256": "77c24efa348e372a1439bbacbc9bb5e4a63e908562eb40c9b56ec0e91672ae36",
+   "symbols": 140
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_dcdc9a7fb203c5ea97dda9201d36714e.swf",
+   "sha256": "d9b4e1743fc83866519b39d0ac5c8dbe89b2d3bc3defd092b756611a4fda2832",
+   "symbols": 142
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_01_ed0f8de1074909109d11714e55deadb0.swf",
+   "sha256": "f2cda2fa4943d705d7268a2c1af06f6dd2444c5c327796e22f4e44592902ae76",
+   "symbols": 158
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_02_2fb7c79ed538c512bfdc79c3cd7e6cc5.swf",
+   "sha256": "3ab183df2da87724a7de8559f0529b3a2be3f3c556b30cd2d25dad776ce5f093",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_02_40ded45bfceabccbea766c882cf2cb0d.swf",
+   "sha256": "23072fd26ce5d5d6fe1b3cab4f99f4e81bcd6da0c54d4082e95b4ed45b09e25d",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_02_4691618fb220dbf4bb0d8e4ba8f15b9b.swf",
+   "sha256": "96546686313ec1a0e7767e4369582d4bc84c9a67dc6ba10052c8fb2b7af5b854",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_a86634041748a00847920425579f4c4a.swf",
+   "sha256": "db77eeffa415d3a061401ea53e260a5b7208356548e9d37a90839862462ac751",
+   "symbols": 40
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_b7e2467ecf54551b6d7645ece2e5c91b.swf",
+   "sha256": "929d8e92dc8bb5886b0f4b76f9696e028db2154e0064c55ecff391b4cc9af2dc",
+   "symbols": 36
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Buildables_c0b887b943162871c0ac5aacbea5a4f8.swf",
+   "sha256": "ad0420f301d27c7106f3dfa9a0265f49e7cfcf816f6e4382e152af33d3e46384",
+   "symbols": 38
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Icons_274222c68a5a388e9a18d6fa6b536af1.swf",
+   "sha256": "5df92ac32d26b6ab84baf57f631b32836a077dfaff0f8bf5fc965cd884441819",
+   "symbols": 134
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Icons_362d826d387d77371b2f136afc10c43c.swf",
+   "sha256": "25ff621bad67b1e5077dbfc86b516a7d798c9717d4f22ef14b34d61fdc3cdfbf",
+   "symbols": 138
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Icons_50fb71307b18f3444af303cb45613b64.swf",
+   "sha256": "beb77c4750ee7b40104e7e0ecb503b6cf4ccbb432c0afeb4e8e1393b00765ebe",
+   "symbols": 164
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Icons_f13d1fa6e3d2f821f11c19baf676dcc9.swf",
+   "sha256": "52007ab9caef4e31bd12e4380477e4fbec63f094f8b1ffabbbd15593db2a3add",
+   "symbols": 133
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_Icons_fc15c2c31fd2a35932feab1902ee4629.swf",
+   "sha256": "2bf6e1e64e668a028218ea014955691240d1c038b5ab5ed0ef0d42d7d129bab5",
+   "symbols": 164
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_001f68ffb0b1baf47d8bb184c76521a2.swf",
+   "sha256": "1a1e2fbfd4a58a0c464a8c66aaae21382128994508118bc3a4abdc971db94d33",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_26c57f4c10ad05e7ec213aec85757e9c.swf",
+   "sha256": "cacd97f92b52b406218bd682fc1267b1d64db466c7fa60847070fb1716d63e9b",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_33e8b3404f72c21d20cf6a08923df071.swf",
+   "sha256": "51ef68e6c4a92363953bbf2ad4290f7738255e4831fd4d745367c78431c9c1c1",
+   "symbols": 25
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_64982a1901a1b175200c2f33ec67d2aa.swf",
+   "sha256": "253725fa794a6e4da7dd4ce67f0d3e229692d8f3ef51f4bb6b90ca9c3b09d650",
+   "symbols": 20
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_9c792240a7a8ffb131a774dc0d5b3b66.swf",
+   "sha256": "4cf4350cd5c2fd58cf95a846dfaf1602be4042dfb62773f185c60aa15923b940",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_b3a739888f841096b0e1cd596b2007b9.swf",
+   "sha256": "3df80b4be3f70007ed7d0da870800204629de6e26fc375b02fe3e83dc4f3baf1",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_b7b562540ac8a7625ed47383bc24b0d8.swf",
+   "sha256": "ccc0addd6ba4d8570e084d82a01ab3ec77766279b373df7f5c2dbd47a0639abd",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_caad804356a3d9e0f0f0ce1bfb5dd247.swf",
+   "sha256": "17ef84a785704f39bc0edda5cf5ffd7267386b159abd85b4d0e3b2378ae0098a",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Buildings_MS_Entry_Point_daa866685c533a98c547ff1f2072ce05.swf",
+   "sha256": "27e1fca8ab92631dbff621f744be8fc18716a8dfb8a4ede4730b682ecae2e0df",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_CombatUI_c288147f918f4388bc8992e036dc6afc.swf",
+   "sha256": "7a9a2097ec5e49ab97358d0f8fa15596157fc55aa3c8e0a120c2f886cf4cf23d",
+   "symbols": 12
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_ConsumablesUI_917b125ab68c87c7c9880385fc07f09b.swf",
+   "sha256": "bcb0800c48270376891e4e3c13d9284ba15f56fa525832f790d0b576757ae65e",
+   "symbols": 108
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_ConsumablesUI_c6965ccf9247920691ff3a23aadab92c.swf",
+   "sha256": "7832ad4ac545ec336191cb38ebdc055240f77a0e516bf187f21ede9cfb056f45",
+   "symbols": 108
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Consumables_26c274cce009b8fbded4215cc4256a7f.swf",
+   "sha256": "c5bf6b1b7f7c6bdfe24f5274fb05ef0170de349edf9dde64c25a1df6ecc11f4d",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Contracts_Icons_0_66681e7e2df164b329297dc6181c1be9.swf",
+   "sha256": "3c466e8f7814aaca7b1b96a824356bf443cbca605e655d129c8932768f0ca223",
+   "symbols": 76
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Contracts_Icons_0_880a9e677cbd49ef66147569c3fc57c7.swf",
+   "sha256": "41c250119809c88be6bd2514116a38667f3f2ed8831b8765219f263137b87d41",
+   "symbols": 255
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Contracts_Icons_0_97865d1d16f77e062f4872b0aa3781b2.swf",
+   "sha256": "fc35b03848f7bfbdcfd693c5396d71132fa76c60b5ea7276c516f55be56ac22c",
+   "symbols": 263
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_DailyQuestAssets_e0ae2cbba3c719be1d907b54ba25416f.swf",
+   "sha256": "820e858a2a9e0f94b22b6642f7c1950502e6d3ba833740c77b9b060312249677",
+   "symbols": 86
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_DailyQuestAssets_fd6b44ee408b6b0118dc05be006af059.swf",
+   "sha256": "512286674a3bbb9f47807ac1df4d5154b132769d52633ae9919b59bf4066d908",
+   "symbols": 95
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Deco_BuildableBatch_02_5358b80fe7f88f851ed8341c4f0ee209.swf",
+   "sha256": "4ca0e76c189e1fc95c79a1da605306b107b16f27f86fa3058e3844c17d325523",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_01_3e1565c7b92fce04dc887b99a40216d1.swf",
+   "sha256": "b68286000bdfb4aa004781d75fbb877eafa9a02b1c55a122c729fc614ff91d1a",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_03_0919e0489b52381fe48a69f6a2145546.swf",
+   "sha256": "e63a7e3d3621f73489221365955c6d188bd4ead95558f8e2e876c0c525ba0b45",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_03_68db67862ea6d349b5cbda8da3b8306b.swf",
+   "sha256": "625d0f56bbfc9f3deb4dd3cfe3074ce87d50d3cee91ca0e172ce915ae94d8e83",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_03_a9322c4f70e91c0686591df242705358.swf",
+   "sha256": "c3a2505a740eddb072067e73f39943009ac0d83fa4dd30bf75e46306193b7205",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_03_b4a2bc241e3be3b62a70f3c71a3c8e0a.swf",
+   "sha256": "308ee79b9563eae5a0ff1ba4a8d337c38230162421f22dcde7961d24abbe1dda",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_34bf9a95d68e8ca4a2c03f80bf0c48ff.swf",
+   "sha256": "ba484a801c8715f6eb829667830698de1af3fea549958df4ec26cd55745595a6",
+   "symbols": 147
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Bonus_01_e2bf7d260efc38ea0ed1388d69d71201.swf",
+   "sha256": "75eb3c53c6472f2c4795c4749a8481eaf6c883848d2ad05cd943bec4f5555e9b",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Bonus_0c10830214d73b7c03ac7c6ac8e463e9.swf",
+   "sha256": "7fb99ae174c328f5361f0833bfb8f40e87311cc0895541f62e0bfc1afbce10d2",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Bonus_2bd680c8b398cfd85484bb853cf889b6.swf",
+   "sha256": "ec75c12b013ed7d4e66f4d54338fafd122215cc3ab911319e2c459960358ff01",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Bonus_Icons_b394af190326b47f548dc8d8f94134ff.swf",
+   "sha256": "ed9d8b9baee7f16979ba57a427d86476aa940047c7c1609a9920428519aca998",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Bonus_b394af190326b47f548dc8d8f94134ff.swf",
+   "sha256": "ed9d8b9baee7f16979ba57a427d86476aa940047c7c1609a9920428519aca998",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Bonus_f7e30d20f39a4013da3e0224416c0bbf.swf",
+   "sha256": "3a4fc3cc67f9fdda059a1e53de5c22f64cb1293d94b4b6132bab37279f93378e",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_012fe9f606c5e83f290792af6e243847.swf",
+   "sha256": "0d7857597e04a8601ea9e179ec8f9827ea292edb83afe52d3746e85e9d5d2a5b",
+   "symbols": 132
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_1563b0aa4706b4a19ee06393b374a5a5.swf",
+   "sha256": "0cccc2e8fc0eeb037bc5ff3693c7c3b5c38001788791adf6f0d4ead461004dd7",
+   "symbols": 140
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_37621be4951b66405c9bca9453c803d3.swf",
+   "sha256": "befabfa802f729a363a40074b59cd320f88faa4be97cd5cc2a862ff52e30d5dd",
+   "symbols": 118
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_3b1a8b5beef25d8636355a67dfb9b066.swf",
+   "sha256": "e423285ef058fd01f04d40fa9c569e507f4a10431772d6202d1aba8714673ebd",
+   "symbols": 122
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_811e17684935c759b9ecd6ec9c6bf5c8.swf",
+   "sha256": "a5014ac7927ac7fd6a569dd2e9e2a1cc22e65e4de66c70a59cd7f2b1257dfd5f",
+   "symbols": 120
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_88b588798c9b9366a289f3a2acb35fe7.swf",
+   "sha256": "8346628059890de7f0d4f348a0425f40bfc91f2852667f7e9c24adee3e5e55cc",
+   "symbols": 136
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_980c8a3511182bfc5d7e9506ecef82bd.swf",
+   "sha256": "0fd1d7c1cbe4198685986f1fa8d10b5af70cbf281e55a06f8898eaba0be28acb",
+   "symbols": 138
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_b14f266d646ccb11d976a1b24a9a7939.swf",
+   "sha256": "0b8b30baef394a9c3a2397078163e05bdb4d59a776c0a81341a8d557283fed1d",
+   "symbols": 116
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_Icons_bed2995033ecc25436f3fde69fc309e7.swf",
+   "sha256": "a66cf3cbc46521c401b41d8181d10c59dc15553ab5585d6d991cca635f4d1f40",
+   "symbols": 126
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Decorations_a0ee29079bba72919fb2825d9f7ee3f5.swf",
+   "sha256": "c0186c9200c9411db1e1b373ba0998f0b30548aa5709bc501b3ac696ac1abc5a",
+   "symbols": 148
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_EliteSurvivalModeWelcome_bc027394f03c5637af21e7696de278bc.swf",
+   "sha256": "961261a7f050636e7c43ef434439091623ba492643839e63af1f1e95c4074869",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_FightList_53b7c676951420f309771fad9c20d20d.swf",
+   "sha256": "704d5b3f9e7c5e8e6cc746578fd44ac11143d91caa2e722e130f9d34479b6f21",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_124f955acf76735319f8c7e5454b0e90.swf",
+   "sha256": "3741e1d8fecae31e2ed58316b6a1061c64649ae17b7c629da3271c61103a6278",
+   "symbols": 305
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_164fe3fa5bcc61a332408203fffec8db.swf",
+   "sha256": "2606188590c9a6327a20d099a7b92eef291e89acfabd610d4e12f1e353c11552",
+   "symbols": 251
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_28fed912d462fb60d0f6291453bdfb65.swf",
+   "sha256": "4fc6934b8347538ee8d624f39ab992c243d711171626a4ab6641b6017840ef27",
+   "symbols": 276
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_2dcd576acdc3e709f75543f603990c4d.swf",
+   "sha256": "4854f5449556a6b47f5201f3372487bde5803be8641794541518fd8a52b9ffdc",
+   "symbols": 280
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_31953bc5c29df80962d5f9712b57542c.swf",
+   "sha256": "bdba6483f01fcb49504d695190d3263fcb84eea3b506427f7fa2dc7cc438e8e7",
+   "symbols": 269
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_35149634c9004ed5eaa6657828a54cf1.swf",
+   "sha256": "c531a31a173b5c49639b78ed6d2a8c6edafad7559acf73ba51324697a3fd5b2c",
+   "symbols": 267
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_376e7f6d8df10d4e88be14567b1351f8.swf",
+   "sha256": "4ba7b1c6bec461abe9e0a4d9f37bddd84fc6af140dc6fcca0ce0d1c1616c292f",
+   "symbols": 252
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_55f12b6ad155c71c6c2e0318472d7b75.swf",
+   "sha256": "1744e54e920ba54bcc3a13e1d26377afaa3a32b413a4f1c34b4aebe70e9166fa",
+   "symbols": 297
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_5bed6b27427d203ecdecd17d96d266ba.swf",
+   "sha256": "cbdff2ffb6d3d1b258e29ef0612342a2bb44fa5f68c64464b157b8a4273ef7c1",
+   "symbols": 287
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_69f5f0ade949c716130c2c3b39607565.swf",
+   "sha256": "e1d00b0b5607fde8b867e0276022648bb9e33a0ca08c94304986ce9e4cc4ff33",
+   "symbols": 247
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_7ca857cebe7abca8820270d57a0cf8c7.swf",
+   "sha256": "379b50b870b30b30716696f28b1eff989b25b50e982bd08517625ddbaf066be0",
+   "symbols": 257
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_8571403bfe7558e873620ee2d5f2977a.swf",
+   "sha256": "1dfc6ae547605a333484a1b891f59cc4f588244aaf0102d5f752154e917a86e8",
+   "symbols": 253
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_8ac0b00e1d6bba405c3eadfa43e21c40.swf",
+   "sha256": "f8305b5d89b2ec74b55d08b23a42dcfb620a4d42ff2f1a69e0fc0143d771a2a1",
+   "symbols": 318
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_9f98a4e348609d81ca8be80c20631471.swf",
+   "sha256": "a0e376621069a675a24ad697e473982930a690b73d5e74073511f5b5d2f9d158",
+   "symbols": 263
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_a8fa35e6746c1e540231bc40b5f8ad96.swf",
+   "sha256": "b7a9e0c098224da9733a68cc4a57eb03b9d776592ee6505c2a2c218053c304fd",
+   "symbols": 263
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_aac0443a4fa247bd41e8a507c6006879.swf",
+   "sha256": "a69bec6900a22a54562833264819922293d18b9eed486ee9dddffc9cb8dd9970",
+   "symbols": 282
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_b26dd6d3754e036fb86742375750ead3.swf",
+   "sha256": "f966f89be91c1a9e372c2d46a290e5a37807fe8f926d2ec0985b9c414d1a84c7",
+   "symbols": 297
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_dac0a1c2b7a798bb9fcb9ce459bb63ab.swf",
+   "sha256": "0058c1e79da56a21d6b1dbac4109e47b9dabe968067646147a5d3a5181c18b58",
+   "symbols": 269
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_df7836ca1cfd5fe3e7d919ce8cde7af3.swf",
+   "sha256": "9dc446b5f43b12d5445e16d24759b9714d122fb1953f8b49a9c5885898878c5a",
+   "symbols": 256
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_f3dbf51e47d583a30434958447e29c4c.swf",
+   "sha256": "31bd687d67d245a622d8284d299832f94e02923214ccb65017a954ee1e671735",
+   "symbols": 298
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_f50fc6d6d8a67be3af5a0cb09db236df.swf",
+   "sha256": "435c997d1fbeb3ae58fd1d37f906186a6c8d01f4430408aa9e34bcda89804d44",
+   "symbols": 292
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Hud_0927f9d3fbc7950a3625d087ba8298e8.swf",
+   "sha256": "4fbf24419d5456884943e82438de96c3bedf3402c4a657c73d036922a34e50d9",
+   "symbols": 24
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Hud_331828b1b5b9d3eea8fcecba7f725383.swf",
+   "sha256": "483af8b16ed4890dec5fe8afdab72634f778e76d4157106bd464f547d70dc032",
+   "symbols": 23
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Hud_732b8ad1e9fa9f90f3e805195dcb8283.swf",
+   "sha256": "9dccfe91b01e41006cf83ba9246161645dca9ce304342f3a713df2444468977a",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Hud_7758db34644d9b657813992f52c7eeea.swf",
+   "sha256": "bb829ab2e2348c1b2eb395a00c7ad9cf438868786d8a7fc9ef05e849d9f3826a",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Hud_9d34af3bf416e1cb91d8372302decc14.swf",
+   "sha256": "4b884843f23ba472a2d735c37cd4e6a70383687765c2933ea6e3f4e000ef48a5",
+   "symbols": 21
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Hud_c92fbf37efa64ab9444d0a3063b4d507.swf",
+   "sha256": "927563c36ba5ad462a84875d0046eb5406f55002dcc88180229bf850f7616a7f",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Hud_e2a9e401dacde4427013e5886d4c16ba.swf",
+   "sha256": "7c79110a1c3c2c20c0ce26b636efd72b39446e478e1ce0ddd8b7a94ca6b26d9f",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_LEFactoryUnitSelector_33b37084d1e737d55b7c1c4001eeb75c.swf",
+   "sha256": "1784b30850abfe58f9a4d4d7ed1318c070a058a426183605a3dc6fd701448a78",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Leaderboard2_0a1c85e426ce65b4e88b230adead4aaf.swf",
+   "sha256": "3620db341d8cb5ec929aedd0b454871536d1ebfbf6c82a262f6853bc1b096510",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Leaderboard2_15f09636e5744ed24c612bc68759aaf4.swf",
+   "sha256": "473f24db174967c81edc159e25817d71f700f1f7b4bac3e31d20c95977e20a74",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Leaderboard2_4037045573661428f5a8a660fbf90c15.swf",
+   "sha256": "5425676c7bfc5d504459f0b07d8f0fe38b23ccbc2247518851b58558a23a8cbe",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Leaderboard2_9432e0c8f4c446433a4d98403a919e07.swf",
+   "sha256": "37eb37f005a43a45ca7967004bb75a1accac6b876bdb72e92c8460164314c30e",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Leaderboard2_c47f9d99668193ab48310cb00243885f.swf",
+   "sha256": "eb074340e697b2697e02373bc16996f3d171e113574c9b58f5727d3ca44911f0",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_MOTD2_2ca68398f3ed944086c8b3c9a31a8c67.swf",
+   "sha256": "7d9c6650f089a9456950c57bf2de6f5d5c30c36a5f2269373ac76bed8c375e40",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_MechLabMain_0fdbec54c2be15426f630b8f87a4f25c.swf",
+   "sha256": "5b2e663d4a52c5bd4989c1f1524710ece0b0ffe75ab59a76000ffa3496d00093",
+   "symbols": 55
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Miniseries042_Main_cc556b0590251ed5782431e2476b4842.swf",
+   "sha256": "e944f01c1533a7c2bae2d035ab98c08f1952d813fe94c966acbd699b96d30728",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Miniseries043_Main_719a37e2c7d67adcbb8cab1a733e3aed.swf",
+   "sha256": "126917a9f5a12ddd124914435cecba4818b455931e1825cebed63cd963bd1cea",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_AirDepot_Browser_a4318ad1e0801b936f72a9328adcc2a4.swf",
+   "sha256": "89c5f84df9b587e7e0cb76f0328b2815b384dd6ac5481b1fde35e4d0b819400f",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_Defeat_Retreat_ce4c1d1de74ab5bdf7ac3c444cf56510.swf",
+   "sha256": "e1af84c07a4a79eddbc50e425642cc104373b787074b4da1cd8d8edbbbcc48a2",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_Pvp_Victory2_9ca919214eda4d0773afa344e2640a7d.swf",
+   "sha256": "57e60f0f4050390cf00d1984e35eb105d31a91d448d99d98128c9c1efc5be0c3",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_QuestManager_ed48be4af44c9be1fc1c9e5be6a356fd.swf",
+   "sha256": "2f9457eec70797b76b42c0c971eced6bfc911f0273f50fb84acb6a8e9a4ce717",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_Quests_b436169ed2784f345931e024607bd4e7.swf",
+   "sha256": "93142659810728aef866e0ab561216a7ac5ebd28a42ddad6083e47b2cf15f0ca",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_RequestsGifts_21cf7204d6f08144eb6fbd3a7191abc4.swf",
+   "sha256": "853a2b1ffdfe1abd4b693bfb88da44264b8472c65b16ff05b148dbe3351245fd",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_Requests_2b04a20bfe23df00e6371f1bd1bb1a4e.swf",
+   "sha256": "3ef37309b21854078379b256956f2dc804d8c586b4cd4c98ed712f59b779055d",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_Requests_a8add83b3657681aa9a0db926454604d.swf",
+   "sha256": "d10cab0c6080d6bf1e10cc07e6b8de6cd96c7e19bc9073a757ef6bb9e733fa09",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_TreasureVault_Browser_1e26c157dc6e598b3673fb98e0b20350.swf",
+   "sha256": "4a01d9f491e9371d618fdc87248b5c306d93a085c2508b4a698e9b273ba8ae4f",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_TreasureVault_Browser_3c9bb8d9f179a75aa7adb69415f74136.swf",
+   "sha256": "c14afef39fd366fd1988492fa10d3839cb53862bfd3ee54e5336d2f1ea27077e",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_TreasureVault_Browser_651931ee9b7fcb001df66ef572913f17.swf",
+   "sha256": "9fdb68e5392770387ec2d4ccb7782cdb78e67979e6e94d4d1b934530d3d1474a",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_UnitsContract_1d7c7d88bd234f292a223fd14cfba2e0.swf",
+   "sha256": "536d3e431f834423e9e4601755d558e5cc49c7e66d1e67b6b10fb7562cc06005",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PU_UnitsContract_fda5a533f6797b48ad091a8b6957e4fd.swf",
+   "sha256": "eb7149fb2c5afac0a80c9064f572fc6939544135f3df9657fb13b214a64da536",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PartsGatherSelectionScreen_27ca01c7eeddbcf54462360d0d0f6b5f.swf",
+   "sha256": "721f6da34954268db00feda1efb32718f127b2e4b48b1ce54e0518677d3383e4",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PvpGeneralAssetGroup_UI_04f52af2b12ee8c79ad27622064650c2.swf",
+   "sha256": "c4eebb676985599345bd8aae07134b9d8afc48d051eb54fad0a5acfe4e6f77d9",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PvpGeneralAssetGroup_UI_30a930513d729d700802bd91d9d1d861.swf",
+   "sha256": "a25ba9f29b4a1ccd61ef2443faa01c8d2e8a67190780b937453a124e640659a2",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_PvpGeneralAssetGroup_UI_dd9c17b5a1ad2e2404aa8a784c7253d0.swf",
+   "sha256": "a8da7d8c3e957ec522754d1f38100c59e10919a5634048000039d93f1fdc9a11",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Pvp_PicksAndMisc_5c5cff3d10b551190ad0c8ffd0c3098d.swf",
+   "sha256": "4f62f33aed660f350258866350709b348ac79eaac9a1c6e3db2345b4dfc9a401",
+   "symbols": 29
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Pvp_PicksAndMisc_81372d786975f5f2a3bd9aa6b2ab91b4.swf",
+   "sha256": "24524d220dcc602ad93228ede07f14307d857cd4930638fd6a7ef75f088d9e56",
+   "symbols": 28
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Pvp_PicksAndMisc_8c6a6bb8ac9b21c3e51d0a9f797f056b.swf",
+   "sha256": "011eff4271f4c05fcb3821f13871eafb4a9b44d91343bb80beb91133cd86c1c4",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Pvp_PicksAndMisc_910842c78546ee8ad322fd5177c0be43.swf",
+   "sha256": "a4cf82ba8d8259b16d08ba5cf3cb6c905339c5759dad2b1c724fa2a0587d79cc",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_039c68dc1aea86171334a969c651326b.swf",
+   "sha256": "d6500f9a1755a2875df34d379550b67f84968d19799d5f72cbbe0e709575e1cc",
+   "symbols": 596
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_03e32a4f0135344bb4261618f094955f.swf",
+   "sha256": "b06c6d8f7a2f5e762ef6a13002f329bac19c8754b53a0aaf484a0b066bd8182e",
+   "symbols": 614
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_1052ee17a5c5c7e585d98a744e38d3d2.swf",
+   "sha256": "e7a6215446da91a2748d51ae7b3f86e40df718780e08be7ef3efb676c507beba",
+   "symbols": 608
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_26aeba6f72965a686a1e0abb4aa90181.swf",
+   "sha256": "84620a8d41dc3515433f91fffc2926303f519125fc42dcd77b077796ef1d8cc9",
+   "symbols": 573
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_294c957358322812927917dd258c8720.swf",
+   "sha256": "9094182d26b2e37ad0c095f68667b60594f7803043d6ce6f9b652338fb43b02b",
+   "symbols": 710
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_4492435d7aed92fdda51a34c9324ca62.swf",
+   "sha256": "e2e7148f3a1e39d9365846f0c27a932df670f0d34ed394ba163589643d1386e3",
+   "symbols": 566
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_493fdc9b2b5d407f1512b29a4f768dd0.swf",
+   "sha256": "50198e5ed4898fad41729d814a789107d9154f8a3780c9183e707d4a71b17bbb",
+   "symbols": 710
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_5427133c9ff0efcb383db45d03039a84.swf",
+   "sha256": "b7ecff41cecb6152edf7f3dc1ccf45242327907c7a6fa2ee74b795a6732d463d",
+   "symbols": 696
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_685ed8017a2d3bdd9202b8e43b2c1886.swf",
+   "sha256": "7d066450423ffa020b3fae9699f16db2741cb4f48ea71172fa2b4e9daa0e758b",
+   "symbols": 710
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_742a12c086efe582f70e3fc579420753.swf",
+   "sha256": "4ea698c3185b96f541d3957d3f37b1829babc9660e1d9364298f9fd47da6c61f",
+   "symbols": 656
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_86c5e10ce99a0ef079156549325896c4.swf",
+   "sha256": "6dfc8419f2e1ec8448247a6e910c26c89bea2660dc26a37d05816d9abe8f57fb",
+   "symbols": 633
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_a2c99df2e2eb8943ebf461e4d7475135.swf",
+   "sha256": "9531cfb2b58f6d8345ca4ce0863549b9fe492855e18f033357765f3126bf25be",
+   "symbols": 705
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_a3501e009a241ff1d93b60b2c07e7439.swf",
+   "sha256": "8554f7d108cd96238527fdc9c39acf47a0ca2756ba937d4cc3797cac5c2962d3",
+   "symbols": 551
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_a6936d4ec7b2679939642f83634ea440.swf",
+   "sha256": "abd5a352434a1918283fb2938e88114f615684bc6718eae852def19c39fcf38a",
+   "symbols": 705
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_be58e0024a9dcf4db0f8737b6a1e73ce.swf",
+   "sha256": "bd7609124f496a9aed19d5c5606623443a7962f933943b7600d29ff818aa00f8",
+   "symbols": 654
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_bf08585e7bf9d8796d8b2a644e6934db.swf",
+   "sha256": "f6a561e82e85aa68234196e69d0bd0a53df99608faafbfd3f438f55fc745a20e",
+   "symbols": 529
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_c21989bda2f1b1eb5e7dee5d40e58bd7.swf",
+   "sha256": "865a2687f429eb75a37c6579d510cd6e85b9fa4b1e0927d0347888e9467cc1b3",
+   "symbols": 534
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_ca7054530bd7dad7719e0c5d24b3b306.swf",
+   "sha256": "2c14eb00478c97f2bc1e786bd1945745805754c4b47866c0af3976ddb68162eb",
+   "symbols": 664
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_cafbd0eaa30ba9bae964774f7f3ede5a.swf",
+   "sha256": "82914c513a310c31821eef98caf3225fca7347fba0f03675c633336ea322cd77",
+   "symbols": 706
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_cfe3d795911faf3d1a72109ffb446300.swf",
+   "sha256": "4d45f13f07327fb2c6fcf06001ad4c22e1818b90caddf17da7f149b545184495",
+   "symbols": 710
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_d1bcaa92722b582026028601d54893f6.swf",
+   "sha256": "d6c5f5ac80a0179181dfde5a60039ac1e3b7e32ee35d7a67ed68e88fd29e3dd3",
+   "symbols": 566
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_e3662cfb87021a71e6b00f61e16ee489.swf",
+   "sha256": "0134691091637d004b2a5547ee966d533c946ad7621a59922276a891c1f8398c",
+   "symbols": 623
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_0_ffc70287ae57f757cf7a72afe3ca6296.swf",
+   "sha256": "0c8fc11a58716e6867b4ba4fbab7ecca4f9d66f689c1f957e936e031bb5fd060",
+   "symbols": 550
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_1_0c9d9e3bc83e1d01cbf0ef40ddcb3c19.swf",
+   "sha256": "041e351d233a76826e9e86d19d3498ed6f9ed42c90daa0983e33e5a4d705cc98",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_1_2aed7b37554ebe26804e25bc6db11981.swf",
+   "sha256": "66f82037f66d3fb9bed155fdfacdfc03331ac1b95395637d89d4f52eead844ea",
+   "symbols": 21
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_1_318a0d161d6ab096d43c1ca5e193bbf3.swf",
+   "sha256": "32ee139972eeba6727a72909139787a27956ed15c4e4b8e21dcf33e529c074f3",
+   "symbols": 36
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_1_5d6f08ca78b0fe86e0dcc2cae4f6c18a.swf",
+   "sha256": "dc377787bee0670f081434231f1733fc7f4ee57b8862a4ff11d9af554fea23eb",
+   "symbols": 19
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_1_a589ad9e04d9a61e15c3ffdb4fcf3081.swf",
+   "sha256": "357306218d116134a64aa56388517d275be648b821d024016b1d673e779ad921",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_Icons_1_eb2f55e4bedc44134a36aee46d3b1201.swf",
+   "sha256": "ad3081636f66578cc81d221f1a9dd05fca561aff678c7e4ba9c1d30d1c0e602a",
+   "symbols": 33
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0.swf_ff191a27b2ba9a10557303a0fab44a3d.swf",
+   "sha256": "154c72ff352edbf16a0df23c2fba4ceef755cfe3626778c2f432bd5215dfd3dd",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0_26eebb94e70a9c190a743abf6d487304.swf",
+   "sha256": "eb040a06466fb9c93ea40ee5e8979bd35747b30bae2cec3bfec003187df279aa",
+   "symbols": 1
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0_4a8253125de31948ba9bf932d3cbe108.swf",
+   "sha256": "a875c7073bf061b1e8e706e8b2a2a9d754470f5c11af0c1fe84e0f93e0e626b9",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0_7bc562ea7c2c26c2c8a3becb590aa7ae.swf",
+   "sha256": "db7aa34b7c43d3f7790b6ba0ad57406c70f512487053b07ec449e7fecbf8af1a",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0_a0584c84f53b3be73da3a6c79be68213.swf",
+   "sha256": "26853cb767174d09a1292c9de50d74325e774a90b388c377d12deebc82135820",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0_ae3151abe1ccebdc3a0c9512c4f2869f.swf",
+   "sha256": "70d1510ba6cbce5064fd6ac1ea085be4e54ef8b66a87e46b967c5e6aa970cee0",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0_d4b7e6d5af5b51464a26ef69bd2d2d68.swf",
+   "sha256": "f10618a9bf14ff759fcb542cfe01ff3367431a0671368b0e1cb177b3fa14c553",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_MS_0_ff191a27b2ba9a10557303a0fab44a3d.swf",
+   "sha256": "154c72ff352edbf16a0df23c2fba4ceef755cfe3626778c2f432bd5215dfd3dd",
+   "symbols": 7
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_TimedQuest_0_37116f51cec8a9294d9a2b72d46f8be8.swf",
+   "sha256": "dd79814beed853c3c6b0f2241a214df5e786ebd9a5422ac3a083dd6e66a8a9bb",
+   "symbols": 34
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_TimedQuest_0_69171d0ab0a397bad45001bc21453ab3.swf",
+   "sha256": "3c51ad029823bd8bd8453e97b773d85c63a424068409187afab7b51ca2dd9348",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_TimedQuest_0_7913b35188cdc0276cb7ae52292b72d1.swf",
+   "sha256": "3506ec3c9fb98924320d0d37d77b30475e0f36c7f2f768f3b049df41df93c754",
+   "symbols": 25
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_TimedQuest_0_7fe734748f37db47b11aa491097fcf13.swf",
+   "sha256": "63b7c61b7a1e51b1bf85ddf52aa1f37351f2b3aa1110d4743a4e36d2cd9264ee",
+   "symbols": 19
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_TimedQuest_0_c1d3e651253e9ea3a6f791ce3fbe4b76.swf",
+   "sha256": "d79e8b48095486545a7a37a10c7384518a33a992717130e74039b439f4113b51",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_TimedQuest_0_cfc9e68a4bd5d1825a47363f074073da.swf",
+   "sha256": "6c7f4ca9a46ab0788ae9a0ae2d58d0f2c78660512641eef03e590ebba6028993",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Quests_TimedQuest_0_d4d5d2629cfe5c12ecf0a0ff7df4f527.swf",
+   "sha256": "66185c9bee8c5c7da9594e44da219bab096cc1aab7e87178a2a04dc833729129",
+   "symbols": 22
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_SaleFlyout_a3b4fb218c3dd16ed9de2661ab9ed065.swf",
+   "sha256": "d723978fc622cee8179e97d7abb0f031b258abbb16f470abb35c3f5398e44f99",
+   "symbols": 2
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_April_4f3cba7c184e49ceac85a616ede9a6b5.swf",
+   "sha256": "4a70f63cf7f7707ef951c8696a07d68977069c0099fd245ebd68ef39ab502a0b",
+   "symbols": 40
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_April_6e3de73f2e7c2c1949503ddb1a14f539.swf",
+   "sha256": "cf03f922f941e4a886f41d5389776d9f4038cc3f1a6b713bced7d3d337c702cf",
+   "symbols": 84
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_April_cae6b115166613eef9f601f950fe7c46.swf",
+   "sha256": "294d05e1a26e188ece615ed05d5e2cde8cda2acc89202be8d6c2f143f6034738",
+   "symbols": 200
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_April_e82caeb837a90efdcc6e956111b9acaf.swf",
+   "sha256": "4006d15c0b7faac5f28efc1d0847dc5f5a04f4a95fb8dc44ddc5e9c7cbfd377c",
+   "symbols": 160
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_August_2012_28c4c1149ce16f19d0f27c468d0274c8.swf",
+   "sha256": "e0cf9aec572faa540a4386c5b7dd0cf94300be114e00e3de0aef73860f9591e0",
+   "symbols": 40
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_August_2012_3530e209a47b7c8196ef58a8450c2659.swf",
+   "sha256": "9528e6a0704522835849e84af9ba74014cfb70416d7519144537900f86209b78",
+   "symbols": 81
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_February_fac021f31fd17bec75207f534321e6df.swf",
+   "sha256": "5e034517cd57f4ca2ab1c41a311629526c61758bda9a05ef65f6a6c72ea64e68",
+   "symbols": 140
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_January_c289dfb493898b0829af0acdf80281f1.swf",
+   "sha256": "235e0437bbaa4b93b96beb99ad8d3ba1c26811a4ad4bb2e936d7f6e0737bf737",
+   "symbols": 147
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_July_2012_05c41af6157a06b7e68cb2b078b01750.swf",
+   "sha256": "68f88656d85020c8178f54e4d514f7367045972774a5b9f78e0b9ade8f10f3a8",
+   "symbols": 161
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_July_2012_62fa589b77fd78335f5011e2f9130a7b.swf",
+   "sha256": "4e32550667e0346c2f8ffcdd7f3daae3ebfa682df1bb725ed8fe74576dfa82c6",
+   "symbols": 201
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_June_2012_db4af0c38089613c7a0153248e821d8e.swf",
+   "sha256": "37d2aab8fc1187cf8bcfc1780f2279a9a6f75c7a13706f69a648b5e21da6cabf",
+   "symbols": 104
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_March_2377ed7e6e7fd32135dda72903b901c6.swf",
+   "sha256": "4fda573faa7a99646cb4149b66cf13d054d1ac26340d3c9f0b52370c6ec10026",
+   "symbols": 133
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Seasons_May_8801bc420e28ae07dd0f67d54f088c8d.swf",
+   "sha256": "fdf4aea38c41d6f41fc7ad5959d18cd3aaee57e1264fbbecf651ff197bef6bdf",
+   "symbols": 88
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_TitanLabPartsGatherSelectionScreen_f9a18c61a76295f4c5e0228ec0bae0ea.swf",
+   "sha256": "7b202b51ce7018d4e06bc3e10c3ceca41aa665c85ed9b48c9165cdc5e2be26c1",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_01_4de27b42df715ee838048132136b506c.swf",
+   "sha256": "d54aba6ba6e19beeb43a9fe80846e789f31a9e126aedadd64e897653597d57ab",
+   "symbols": 58
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_01_ca7c265a51851548f372d7115ace1f5e.swf",
+   "sha256": "0963bd9cb28850be02ede939a7612690386dd2a3b642a4690bd6a0b93bf6bbcc",
+   "symbols": 51
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Campaign_02e3a3aec80e61e9abe8285942df6796.swf",
+   "sha256": "f41e3957659086eea1a39636ab371a3bd28ffb5e086ea2910b136c7e67a0aded",
+   "symbols": 67
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Campaign_3c88bbaab3aff58b9ece496cb5e630c0.swf",
+   "sha256": "d69b65375b4fc593b7401ce13c157b29aea28b1b1fc647338af8364e5f114df0",
+   "symbols": 85
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Campaign_c2d9368dc3e93fafed9eaaa5287c5470.swf",
+   "sha256": "18d141e7bb0acce0f6c345564c33ae36931b541d07f1e2676ecd4979909b6d76",
+   "symbols": 46
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_165cc2f0647294bcfa5e627b28410cda.swf",
+   "sha256": "5d8db61f282e68afab367959c493cf8183f0a6abef22e26dd3edb3be565d43d0",
+   "symbols": 48
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_2304593895fe067fde657f03fce3a3a7.swf",
+   "sha256": "efbb78bbf2e511c5e9cb7b3673ab83594072d384f41e5c221cda4836250ea4b2",
+   "symbols": 65
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_32da9f1b51d9a9a596eb9443c6b69bff.swf",
+   "sha256": "8d966b5346e631e33c8f428a1998ceaa25cead298d643b2bd0dac963571c4a61",
+   "symbols": 63
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_346ea7737334511de5a085f4f3b3da71.swf",
+   "sha256": "0aeac8eeb72ee7a86548f4b2c1d70f6b3502fb206e9d9acb9279128140a35109",
+   "symbols": 58
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_4219e5783a7b34dbf1fcd1d0f9bede9b.swf",
+   "sha256": "6f7f69a545a418d54df560b783e9983096f4df874187ae91f824e4e6499b6a51",
+   "symbols": 60
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_435cb5994b60be3cda47945272e339ef.swf",
+   "sha256": "b7f9ea4bca6caad75857ebd2b6ec5bc8a9db2f877b6d4e7447af3eb0a48ef217",
+   "symbols": 57
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_4f4df7e3be39e7b0bcc4e7125baebebe.swf",
+   "sha256": "8c8d11b42c63fe4d571afeb057715897933ccd9dd8e8793bbccb6a921f0fa606",
+   "symbols": 50
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_6585a5a63b92c644b6ce3cfa5491273c.swf",
+   "sha256": "68e19b18a53bbd338c55beda6caa83e8596798e2d3bfafe5b0485096581d0766",
+   "symbols": 45
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_76a878dd262652df0413e3c614f6ce9d.swf",
+   "sha256": "f4d8865a07d640f0f8c2691e5629a82144edd3894ef944da5e5dda9d64eb9abf",
+   "symbols": 52
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_9dea1f8340f92d0fd8c1b2127cf76335.swf",
+   "sha256": "77c0564e649b35493d7450b36609856ced08c9cf72f787f48d5e137ef93ddd19",
+   "symbols": 53
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_b867c6300c87df0d9c42b9b18de1bb7a.swf",
+   "sha256": "381d1c898a4a96207f83f688dd91ac140d15455886dd697c446fccb7b6865362",
+   "symbols": 60
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Air_Icons_ee54e57924fbb7a83e83939a252d9592.swf",
+   "sha256": "20bcbe921d655d83ac52ab062c5bc36222d9644a122787d860f6790d30a46d3c",
+   "symbols": 47
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Campaign_Icons_21b5dcd425a17d6c59f566426c7f8187.swf",
+   "sha256": "3e0716db1b10310a65bd8ec2952537a021c74c85357a957e76b43d635b1c33c2",
+   "symbols": 65
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Campaign_Icons_68abd24a436a89782faa9f8e0fed13aa.swf",
+   "sha256": "06da092e2868d391a6ec60511890f4f3990d5acb907ebf2c8f9633c41eba932b",
+   "symbols": 66
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Campaign_Icons_b5e0f039e0cdfdd727585b276b5e25db.swf",
+   "sha256": "efdf0333803eafebc0ab9e859b42817dccd6aeeb3ffe23aef927bfc22167c68b",
+   "symbols": 79
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Campaign_Icons_c71787da06f72ce55c5cf7845e216b27.swf",
+   "sha256": "4137735b1f30b85fb764f7ff769c74c3cd7011d571e33ddef4cc854047e1a482",
+   "symbols": 52
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Icons_01_f8d9e01ffbf9401ef6b5183004dc6900.swf",
+   "sha256": "19d7b3c217bae571ea950ffb571f625f43b5ffb82b7a9b52d467afdc91186eaa",
+   "symbols": 3
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_01_ecfa9d4346322df33cf8aed4ab184440.swf",
+   "sha256": "a312ab5264a461cff748521128984535c911927e792d0a0205cdbd61788dd36e",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_02_5b07e5d064321055e1a30f25e33e724f.swf",
+   "sha256": "ffb131478ab76d845e1f4e587ffeeae95dff294ebf872a3ff3682a777dfc74d4",
+   "symbols": 27
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_02_9491676518ac90771b8a203f8c6236b3.swf",
+   "sha256": "e8912f99c85773d2bedcdce6498a1b8b2a8f6324d29eb45207adc69f889e61ab",
+   "symbols": 23
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_02_b8d7625eb077d70183c53f20f01df163.swf",
+   "sha256": "adc090343b814e37ebc567f2ccb3817164ef4cded19c5ed07592a7ab74185068",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Campaign_22c3bf45f397f437ff06991a94dae2e9.swf",
+   "sha256": "157fb74e87789d04962a80209c4dc87b172fa947af5733e3ce16a629d7070466",
+   "symbols": 70
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Campaign_616916ae59df84368bd100c0b0b70d18.swf",
+   "sha256": "f7e9cb0d349bf0e3b0b6b1552e6f60607e08baec392835a93195d93feaa865ea",
+   "symbols": 70
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Campaign_d5e766b589fe555456683e2add63df2b.swf",
+   "sha256": "000fb0bdceec01981dd0c55c2102e9d569ebce4c0c2cf7eea4f35483587ddf6d",
+   "symbols": 60
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_0b0f2b16a98e62e4e6b4cea5c9f3723f.swf",
+   "sha256": "5837647617ddd5f72e3d7a8e6d70533b184f292526e67bdde7952802a168cfa6",
+   "symbols": 61
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_0e3c483b0a1923e099fe51dd713d8cd4.swf",
+   "sha256": "cb883eded7dd5c9770154f2cf1b68c82db6d49390dc91942e988537f5513a495",
+   "symbols": 54
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_16bfade0c94d83c0ca6c467bc23f456a.swf",
+   "sha256": "78c381e9978c59ef76d1808683c82a8ee99844be284a614eb7ee7ce56dc0b838",
+   "symbols": 54
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_22dbda0a4257bc4054226a2ec24f5399.swf",
+   "sha256": "f2518197e8d6fe5b7e9ebe8b316d098f958ef12ce8d39ff7090dbe6ae9becaf5",
+   "symbols": 62
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_44588dc21b3629ab63b53ab69fc0eff5.swf",
+   "sha256": "787c8a48032d7b763261c73598890309e09a7b9e963e9fff230538bbb5225ed6",
+   "symbols": 59
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_4a71014507729702296a8fd7ca648775.swf",
+   "sha256": "5ea2e12e304e3bd92a21b83b0fec06a31642c23826b06897360cae7d0e552643",
+   "symbols": 64
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_ba02d3d14fe0d618a0f6718b8edcb744.swf",
+   "sha256": "bbdde705e30198c7ed97c3f84a9cf1f94568bcba1bb92fe23ddd821783aeee00",
+   "symbols": 43
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_c9518733f1466466ca2010708f6ccdfa.swf",
+   "sha256": "7686bc23c46dea159bf4369913b9f19faf33875864a8e2529d6fecc27c06b9e6",
+   "symbols": 44
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_cde4c82f64cd87786d9dc7b3c1b8b0b1.swf",
+   "sha256": "22f81ee0ad124b0c9152b419c084cc41e48a54d70bb9a7fb1827de026df1389a",
+   "symbols": 47
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_d1c413b9abf634eadb6331b73c9f3d19.swf",
+   "sha256": "aad8d43b997ef45e02bbab59a998a663f6ce9c9db84f03da0353cc2cd65b95d5",
+   "symbols": 56
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_e588403bc4e1844ec8793ea187ca8a50.swf",
+   "sha256": "1202b2b41c9cdd56248ab4134efa3f1c2e42295a9167d205ce951800922b723e",
+   "symbols": 48
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Icons_f88582fe2cff60c13c3f45bf6ea94193.swf",
+   "sha256": "5b1fc51d851b21749be41964453bcf82a69b62d30d427feca7e3a59f652c4de5",
+   "symbols": 46
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Mega_283ba74c4bb0de56975c922cb838a3bb.swf",
+   "sha256": "424701861e346578a97ee94f3baea3346f19cb1e7dd12e947f0f37e267420743",
+   "symbols": 57
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Mega_90a878e17c034a6127c4eba84138064b.swf",
+   "sha256": "72640a7f5b9a5ccc4bcdc1fd15cca3b68c5bb6dde061a4860f1f0a346d6f50e0",
+   "symbols": 51
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Mega_c88d5974434ae2bbd12ef4dffdcb69a3.swf",
+   "sha256": "1ce901ece8d6155dcd19d457fa1423fe1a4a70d359b6de5e3e5826e9c0b9227d",
+   "symbols": 34
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Mega_e17d7a42af52e0cd32974e98902ba7cd.swf",
+   "sha256": "cd3abd96b00f1db435f60b06b75f6b5c29b1cadbf15672f8d2eb36714b4abd70",
+   "symbols": 45
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Land_Mega_f9ee2d2096e1a3261dddecf941a6ae24.swf",
+   "sha256": "3cba3aafb2b491c755d201b45e852a6551dd5ed08157811ff200cba356a482be",
+   "symbols": 39
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_01_54de2fde16bf7b78436c82e277eb13b8.swf",
+   "sha256": "07373ea29334a1fd8e84232462217a228c60b76d80997371fe62440f01a5c619",
+   "symbols": 8
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_01_7b837763ff0d81f85c1df2c6deddf018.swf",
+   "sha256": "b48afe2cfd8849982d8173b001502d53c57e7a2468c9b0a766b9381ae97b8cbd",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_02_6ea990969493f6308b62bf8324e9d23a.swf",
+   "sha256": "8abd834e8d46dc0f8390757ce53602e1c0f7602fea3fbcf6c448f4a3b6edbdd7",
+   "symbols": 32
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_02_73f5b64d925eceb98b0612796697a8f1.swf",
+   "sha256": "f8c7ff2ff26f549e41ebd88c5ce2a3742e73249d7ec234acee19c6765e60411e",
+   "symbols": 91
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_02_8b3bb5485ca309413d6e0b4604c067a3.swf",
+   "sha256": "e12e74abe85a3318a57e1cddf51ca6cdb8e19278a6dc6bb5b7ee32b77e3f742c",
+   "symbols": 25
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Campaign_3b956b6f0da81d40714044cb4159eb46.swf",
+   "sha256": "b8f976eaa0f28c4e6f45660c01fb26dcc65813a2c0ec816425cde6e7b7851885",
+   "symbols": 72
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_029a9cc6f2f5dbfa8ec375b652a90e9d.swf",
+   "sha256": "720d6cf0e390eaf320595e042b0279f6119ec42aeee0459bc2b0feeac54f7a45",
+   "symbols": 41
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_22425494f6bd95c3e5ea8ee7d139c777.swf",
+   "sha256": "fb90ee2786f7f194f9be5f53799f64cfd6f4748d1f2b7bc3be3a99e071400be0",
+   "symbols": 52
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_6e130f758bd2e069be61ee9a96521334.swf",
+   "sha256": "a9e1b1e3905368b5929f20309dd6a3c21b43eb32ecb7eae460ef21be50936bfa",
+   "symbols": 42
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_7c3cbf956402a470e0a654e36ffcc294.swf",
+   "sha256": "98e5ef116f40d8e05f127e724079cc7be8558e08738dfd3a29fd9ae02ee1e37c",
+   "symbols": 56
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_90e83294018b889ee1181a090fcec2b4.swf",
+   "sha256": "2dacf14bdf3b5b04217df825abb868fe2a0c714acec47d0736506992fa07e77f",
+   "symbols": 49
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_993ef63ccc636d70c3924cdc93d3996e.swf",
+   "sha256": "03090c662b5fc2e4d8260b841f93f6c2001e5cd7895025b349f399b497a8bf55",
+   "symbols": 58
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_b329927a2bde45a99880fd0ad6746e38.swf",
+   "sha256": "46f04e97e09550929326aec4988f6334986606a6971b1c1c6eb8aae53ddfc69b",
+   "symbols": 39
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_c599fec2a89484b1e764498665e4c6ca.swf",
+   "sha256": "2df18eeff6f3e009e8985b0de56aadbfc4495c8f53c02bcef0835f847c5c577a",
+   "symbols": 62
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_cdeef6bd103c18873fb403dc39f6cdb6.swf",
+   "sha256": "85fba4e5951785d2fc2031a110674c2b7d2621e0cd32fb4388d525ab025fbc2d",
+   "symbols": 40
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_d221de1c479d026fe313d4f96c35888a.swf",
+   "sha256": "cd0805d440615694d5ecc894739f4a6f1f63d69a0198239cbeeea6b5a5892104",
+   "symbols": 45
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_da7682405d057558ccf8f363e3ecceb1.swf",
+   "sha256": "8dff7d8c12451903f8f2aa12579b2e424e2e09e933cfcda9c054188a38d94b54",
+   "symbols": 53
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_e1bcf387c2aefcc0cc17a6a0430bb90f.swf",
+   "sha256": "a50d6b97e1955f688028edf7ce860279420d842e8f8e031b5569ce7934f75d58",
+   "symbols": 43
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_e56e3d63b95e5a94f6393dd37e9e177e.swf",
+   "sha256": "fa93098441092dee973eda849cc9da03f1b0a0e2eaba55bffe74931537f8f8b5",
+   "symbols": 44
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_ea405cdb8af246876f833e4e2ca77d9a.swf",
+   "sha256": "f1a75d105b8cc114247fa736357eeec8416b4daa633f4d98ceceb8f738d65985",
+   "symbols": 47
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_Icons_f9e7fcce210fd9d7e26f71ce40e77e42.swf",
+   "sha256": "891ce867a394b8071d4296ee159a0cd4f228c4e8ec594d9784a5ca63261ec492",
+   "symbols": 60
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Units_Sea_b564c9e60f52a5be846c68a7ba7b16da.swf",
+   "sha256": "faa432b2f08b99e4d6460b352c40efe6d006c69bf0423d10bc2664d085a72614",
+   "symbols": 128
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Villains01_9a3394c6e6a17dc3aef97bb2f73cea99.swf",
+   "sha256": "aed017a786b15608b3e16491a79afc6af81bb7d45aa4d4ed71102fc5a3a06514",
+   "symbols": 131
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Villains01_bea1b7cd012d2049231c7e39acf573c6.swf",
+   "sha256": "6db64dbcd9df87e30f46ad1afc112fdd35c072bd8803acfc06bdedc930bbe643",
+   "symbols": 132
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_ViralNotification_2129a192777707c7c7ab35b4f75c30ee.swf",
+   "sha256": "78ee3e959bbf3f8ece8440055976ab825a1c965aafaafcfe2f440fe05d4e3eaa",
+   "symbols": 9
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_ViralNotification_ac77d00204eee65e6e7c7a0d07bfa9f2.swf",
+   "sha256": "9dfc70694e705ec1cae2f885b9511fdaa42913d18e8d3987ee8ea1fab60cd4fa",
+   "symbols": 10
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+   "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8",
+   "symbols": 136
+  },
+  {
+   "path": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+   "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4",
+   "symbols": 148
+  },
+  {
+   "path": "assets/sol_assets_unknown/OTHER_Leaderboard2_15f09636e5744ed24c612bc68759aaf4.swf",
+   "sha256": "473f24db174967c81edc159e25817d71f700f1f7b4bac3e31d20c95977e20a74",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/OTHER_Leaderboard2_c47f9d99668193ab48310cb00243885f.swf",
+   "sha256": "eb074340e697b2697e02373bc16996f3d171e113574c9b58f5727d3ca44911f0",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/OTHER_Leaderboard2_f971211448c288d8d9b395c8e59028d9.swf",
+   "sha256": "da3684ac2212ac07c560809a4da6e4fd2dcb31ecde38f1fd090362d62790f366",
+   "symbols": 15
+  },
+  {
+   "path": "assets/sol_assets_unknown/PU_StarterPack_1Slot_ed2f666da7220a0212b0536ad62a1c4b.swf",
+   "sha256": "094bff9dbd1ed661f8782f7d9fab863ca889462aba98728fc44795d489447a16",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/PU_SurvivalMode_Welcome_07071a16cf75e61a7924a0adfb18d3a6.swf",
+   "sha256": "7d63beeeded24620504cd1aa8da56337b0cbb3923515a0b53850e9fe7f45a468",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/PU_WorldGamesMain_2a54bef8f237d31aabfbdde940210e6c.swf",
+   "sha256": "c1158e4a674cfbff982e799a012ecaeed94b80f097b4ddeb188e4d391162da61",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/PartsGatherSelectionScreen_4b6e42092c6ad10f22e8a3a1020b66f1.swf",
+   "sha256": "25d33c626078a2f57c058092e9f121aa6d3775dc411f5424c7120d6873292001",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_unknown/Pvp_PicksAndMisc_910842c78546ee8ad322fd5177c0be43.swf",
+   "sha256": "a4cf82ba8d8259b16d08ba5cf3cb6c905339c5759dad2b1c724fa2a0587d79cc",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_unknown/Quests_Icons_1_66681e7e2df164b329297dc6181c1be9.swf",
+   "sha256": "3c466e8f7814aaca7b1b96a824356bf443cbca605e655d129c8932768f0ca223",
+   "symbols": 76
+  },
+  {
+   "path": "assets/sol_assets_unknown/Quests_MS_0_ae3151abe1ccebdc3a0c9512c4f2869f.swf",
+   "sha256": "70d1510ba6cbce5064fd6ac1ea085be4e54ef8b66a87e46b967c5e6aa970cee0",
+   "symbols": 13
+  },
+  {
+   "path": "assets/sol_assets_unknown/SAME_Buildings_Civic_6dc8e37b16976132105b5495bffcc047.swf",
+   "sha256": "2396fc3bcd5d8e936ed55fdd21312f0a163d5546e9fde8ae69a849ea310d37b1",
+   "symbols": 50
+  },
+  {
+   "path": "assets/sol_assets_unknown/SAME_FightList_47f417cb0acfde9e7c879fec5ac183d4.swf",
+   "sha256": "0e7aac79f1005379cd66512cbba2b52dfd0a5d2ce931233946b4c57da77e59e5",
+   "symbols": 17
+  },
+  {
+   "path": "assets/sol_assets_unknown/SAME_Miniseries041_Quests_37b99b357030ceff1d7e8c4a1f5a13c2.swf",
+   "sha256": "8caad60bd2888778a8572964da05a3af3c630d0e74938ee36dbc03c9e2c47c49",
+   "symbols": 14
+  },
+  {
+   "path": "assets/sol_assets_unknown/SAME_PU_StarterPack_1Slot_ed2f666da7220a0212b0536ad62a1c4b.swf",
+   "sha256": "094bff9dbd1ed661f8782f7d9fab863ca889462aba98728fc44795d489447a16",
+   "symbols": 4
+  },
+  {
+   "path": "assets/sol_assets_unknown/SAME_PU_SurvivalMode_Welcome_07071a16cf75e61a7924a0adfb18d3a6.swf",
+   "sha256": "7d63beeeded24620504cd1aa8da56337b0cbb3923515a0b53850e9fe7f45a468",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/SAME_Villains01_479de0bb4976488cd87e341f030142f4.swf",
+   "sha256": "feb923a6df1015563dc6c1d969929980f5479e9d64c51c020ce95a39928f9bc4",
+   "symbols": 133
+  },
+  {
+   "path": "assets/sol_assets_unknown/SAME_ViralNotification_3fb7492878ab4b4a84cf54fa91bda8cb.swf",
+   "sha256": "5eefa30bc711a58db9e31531beb93b6c744b1b34a0d30b7a250aeeeaeb7fed70",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/Seasons_September_2012_414f96356afc7f5bf82885a315b7f5d6.swf",
+   "sha256": "dcb1c595dec101b2eca0afd65cb9525c968c2754ac8764e64f934d529595d9f2",
+   "symbols": 40
+  },
+  {
+   "path": "assets/sol_assets_unknown/TOSEEWHERETOPLACE_EliteSurvivalModeWelcome_bc027394f03c5637af21e7696de278bc.swf",
+   "sha256": "961261a7f050636e7c43ef434439091623ba492643839e63af1f1e95c4074869",
+   "symbols": 5
+  },
+  {
+   "path": "assets/sol_assets_unknown/UNKNOWN_04f52af2b12ee8c79ad27622064650c2.swf",
+   "sha256": "c4eebb676985599345bd8aae07134b9d8afc48d051eb54fad0a5acfe4e6f77d9",
+   "symbols": 16
+  },
+  {
+   "path": "assets/sol_assets_unknown/UNKNOWN_UNK_3766f24b587d689f5c796ad7bbc45705.swf",
+   "sha256": "f0cddebefe2483c8b0ec53864b520d999aa2640a7885f18df78f6249935f7b68",
+   "symbols": 6
+  },
+  {
+   "path": "assets/sol_assets_unknown/UNKNOWN_UNK_732b8ad1e9fa9f90f3e805195dcb8283.swf",
+   "sha256": "9dccfe91b01e41006cf83ba9246161645dca9ce304342f3a713df2444468977a",
+   "symbols": 30
+  },
+  {
+   "path": "assets/sol_assets_unknown/UNKNOWN_UNK_7758db34644d9b657813992f52c7eeea.swf",
+   "sha256": "bb829ab2e2348c1b2eb395a00c7ad9cf438868786d8a7fc9ef05e849d9f3826a",
+   "symbols": 18
+  },
+  {
+   "path": "assets/sol_assets_unknown/Units_Air_01_c8d05031245797392774a31092e81932.swf",
+   "sha256": "74c6d8d42dcb80e2034745d5b6b62320b09be14fd8e975ca257b66da7848b7ad",
+   "symbols": 64
+  },
+  {
+   "path": "assets/sol_assets_unknown/Units_Air_Icons_d3111a57dadf9a66ff6565c065b2ee98.swf",
+   "sha256": "64e9f3679eff7f53f06ccc538edf24a143227e911fd9ce7fab511caae028aebb",
+   "symbols": 70
+  },
+  {
+   "path": "assets/sol_assets_unknown/Units_Land_Icons_4a71014507729702296a8fd7ca648775.swf",
+   "sha256": "5ea2e12e304e3bd92a21b83b0fec06a31642c23826b06897360cae7d0e552643",
+   "symbols": 64
+  },
+  {
+   "path": "assets/sol_assets_unknown/Units_Sea_02_636ef4b13bb4becf4a26eb3eac9a5a62.swf",
+   "sha256": "8a74be0577247633eea3b50227e430facfe95a4bb4c4244f393f687f275c0aac",
+   "symbols": 35
+  },
+  {
+   "path": "assets/sol_assets_unknown/Units_Sea_Icons_c599fec2a89484b1e764498665e4c6ca.swf",
+   "sha256": "2df18eeff6f3e009e8985b0de56aadbfc4495c8f53c02bcef0835f847c5c577a",
+   "symbols": 62
+  },
+  {
+   "path": "assets/sol_assets_unknown/Villains01_479de0bb4976488cd87e341f030142f4.swf",
+   "sha256": "feb923a6df1015563dc6c1d969929980f5479e9d64c51c020ce95a39928f9bc4",
+   "symbols": 133
+  },
+  {
+   "path": "assets/sol_assets_unknown/ViralNotification_3fb7492878ab4b4a84cf54fa91bda8cb.swf",
+   "sha256": "5eefa30bc711a58db9e31531beb93b6c744b1b34a0d30b7a250aeeeaeb7fed70",
+   "symbols": 11
+  },
+  {
+   "path": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+   "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4",
+   "symbols": 148
+  },
+  {
+   "path": "assets/sol_assets_unknown/different_Quests_TimedQuest_0_857d69b52a7d023907933d6189997c35.swf",
+   "sha256": "8a00746c284ebe4bc0a5ee135456f187ff789fc8eab715ad9d33ce23821c2609",
+   "symbols": 37
+  },
+  {
+   "path": "assets/sol_assets_unknown/megaseries_main_343f858b862f60ab7efd250544c40336.swf",
+   "sha256": "b5032060503246cc0e4f39d8ae6542c3e507e13fe350dee5930d662fa3e31591",
+   "symbols": 17
+  },
+  {
+   "path": "mods/gameRevision_107829_swf/assets/ZGame.109338_tracer2.swf",
+   "sha256": "57c15dcaa7301b5df2d0d5d5126464d5323be7c5b7a5cbdb0e5d7dfc56dbf184",
+   "symbols": 209
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/ZGame.109338.swf",
+   "sha256": "b336f2625923939badba01aca63fa1f67484b6e918905af5646bad859f141ad2",
+   "symbols": 179
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/ZGame.109338_tracer2.swf",
+   "sha256": "b336f2625923939badba01aca63fa1f67484b6e918905af5646bad859f141ad2",
+   "symbols": 179
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/hashed/04f52af2b12ee8c79ad27622064650c2.swf",
+   "sha256": "c4eebb676985599345bd8aae07134b9d8afc48d051eb54fad0a5acfe4e6f77d9",
+   "symbols": 16
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/hashed/28a5304fd858635c3c327155b93258b7.swf",
+   "sha256": "8e488846a518d1915a3397e18b8ab11fe96cc40ffdb692838b999ca483ed31c3",
+   "symbols": 18
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/hashed/a1e4a51e523beff8a552a9c48c009981.swf",
+   "sha256": "39d6c2f80522a5f8d51444d2007746678414f3f22224231f17dd86d62a19723a",
+   "symbols": 1
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/hashed/a53ebe2e965d38a6beac4c7baa529474.swf",
+   "sha256": "a17bb019a7f3760968d82a78b8f0d869c65b2f6e95fb4b122cf328a85280c528",
+   "symbols": 44
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/hashed/d8507fbd258eb6f4b903f253ddee0c0a.swf",
+   "sha256": "d24acd397de2d91408989519612219483e5b463097e964e5aaebae25eb5f2711",
+   "symbols": 4
+  },
+  {
+   "path": "mods/gameRevision_57372/assets/hashed/f275296946679a0405eabde9aa9668d4.swf",
+   "sha256": "89a7347d3fa4258aca444b3b69564271cccef2a08d58e3b418cd608c8adb8ad3",
+   "symbols": 24
+  }
+ ],
+ "comparisons": [
+  {
+   "recovered": "recovery/cdn/swf/416f66daae6dffda502ece1e186e9682.swf",
+   "sha256": "da150a693e5995a096fbb2943a876e8a7cf43057528545b5631ff38678e33f0f",
+   "size": 178875,
+   "symbols": 6,
+   "best_match": {
+    "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DailyBonus.swf",
+    "sha256": "05779d98e574529df44940098b1f00f00a03d436a12a7858514e453657bcef9e",
+    "exact": false,
+    "shared_symbols": 3,
+    "recovered_symbols": 6,
+    "local_symbols": 3,
+    "jaccard": 0.5,
+    "containment": 0.5,
+    "classification": "VISUAL_CANDIDATE"
+   },
+   "matches": [
+    {
+     "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_DailyBonus.swf",
+     "sha256": "05779d98e574529df44940098b1f00f00a03d436a12a7858514e453657bcef9e",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_Journal.swf",
+     "sha256": "0f68b11c172392fccee9a273dfda36d0a47d1fb7fb9737c8651413fcfa90f974",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ModalPopUp.swf",
+     "sha256": "7d3abf56d761655d3a26edfb27c9e1312a517a6d3f7d62b9bbea2a3a3dded76f",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ModalPopUp_BattleBlitz.swf",
+     "sha256": "144527e6e05fb417835bb932cf8adfc28c998b3fb840d8cdef209095d28868ca",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/displays/dialogs/PU_ModalPopUp_Dominance.swf",
+     "sha256": "4106abcfa0cf0d68ffb3bf3e939a20d6e41d6d78c0924b710e222e58abad1990",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/displays/screens/PVP_ModalPopUp.swf",
+     "sha256": "29fae4e6a9282e1aab7f3df10aaf461530a7287778fbc48b61f4aa151641d214",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/ui/WorldEvent.swf",
+     "sha256": "9ca048a6731117b05b94477309ec705b0530313d314491280ffd1a3538546772",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_old/displays/dialogs/PU_DailyBonus.swf",
+     "sha256": "05779d98e574529df44940098b1f00f00a03d436a12a7858514e453657bcef9e",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_old/displays/dialogs/PU_ModalPopUp.swf",
+     "sha256": "7d3abf56d761655d3a26edfb27c9e1312a517a6d3f7d62b9bbea2a3a3dded76f",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    },
+    {
+     "path": "assets/sol_assets_old/displays/dialogs/PU_ModalPopUp_BattleBlitz.swf",
+     "sha256": "144527e6e05fb417835bb932cf8adfc28c998b3fb840d8cdef209095d28868ca",
+     "exact": false,
+     "shared_symbols": 3,
+     "recovered_symbols": 6,
+     "local_symbols": 3,
+     "jaccard": 0.5,
+     "containment": 0.5,
+     "classification": "VISUAL_CANDIDATE"
+    }
+   ]
+  },
+  {
+   "recovered": "recovery/cdn/swf/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "sha256": "9c75904bbc3872e4c68540b0740c7fdccf7607e3d341ff95ea23045b86c2ee8c",
+   "size": 1030504,
+   "symbols": 107,
+   "best_match": {
+    "path": "assets/sol_assets_unknown/OLDER_Units_Sea_b564c9e60f52a5be846c68a7ba7b16da.swf",
+    "sha256": "faa432b2f08b99e4d6460b352c40efe6d006c69bf0423d10bc2664d085a72614",
+    "exact": false,
+    "shared_symbols": 105,
+    "recovered_symbols": 107,
+    "local_symbols": 128,
+    "jaccard": 0.8077,
+    "containment": 0.9813,
+    "classification": "STRUCTURAL_MATCH"
+   },
+   "matches": [
+    {
+     "path": "assets/sol_assets_unknown/OLDER_Units_Sea_b564c9e60f52a5be846c68a7ba7b16da.swf",
+     "sha256": "faa432b2f08b99e4d6460b352c40efe6d006c69bf0423d10bc2664d085a72614",
+     "exact": false,
+     "shared_symbols": 105,
+     "recovered_symbols": 107,
+     "local_symbols": 128,
+     "jaccard": 0.8077,
+     "containment": 0.9813,
+     "classification": "STRUCTURAL_MATCH"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/game/units/Units_Sea.swf",
+     "sha256": "16fcb1110ddc48590eb260b54269564b0b5a6a0718797d781ad8810420dccdf8",
+     "exact": false,
+     "shared_symbols": 105,
+     "recovered_symbols": 107,
+     "local_symbols": 131,
+     "jaccard": 0.7895,
+     "containment": 0.9813,
+     "classification": "STRUCTURAL_MATCH"
+    }
+   ]
+  },
+  {
+   "recovered": "recovery/cdn/swf/d8353e1698de6696f9f4baa6a08c2fd9.swf",
+   "sha256": "95cc4cd56ece62f99624689226976d507b075147c0f3a40a0bc5ddbfecd479ad",
+   "size": 320376,
+   "symbols": 40,
+   "best_match": {
+    "path": "assets/sol_assets_unknown/OLDER_Seasons_April_4f3cba7c184e49ceac85a616ede9a6b5.swf",
+    "sha256": "4a70f63cf7f7707ef951c8696a07d68977069c0099fd245ebd68ef39ab502a0b",
+    "exact": false,
+    "shared_symbols": 40,
+    "recovered_symbols": 40,
+    "local_symbols": 40,
+    "jaccard": 1.0,
+    "containment": 1.0,
+    "classification": "STRUCTURAL_MATCH"
+   },
+   "matches": [
+    {
+     "path": "assets/sol_assets_unknown/OLDER_Seasons_April_4f3cba7c184e49ceac85a616ede9a6b5.swf",
+     "sha256": "4a70f63cf7f7707ef951c8696a07d68977069c0099fd245ebd68ef39ab502a0b",
+     "exact": false,
+     "shared_symbols": 40,
+     "recovered_symbols": 40,
+     "local_symbols": 40,
+     "jaccard": 1.0,
+     "containment": 1.0,
+     "classification": "STRUCTURAL_MATCH"
+    },
+    {
+     "path": "assets/sol_assets_unknown/OLDER_Seasons_April_6e3de73f2e7c2c1949503ddb1a14f539.swf",
+     "sha256": "cf03f922f941e4a886f41d5389776d9f4038cc3f1a6b713bced7d3d337c702cf",
+     "exact": false,
+     "shared_symbols": 40,
+     "recovered_symbols": 40,
+     "local_symbols": 84,
+     "jaccard": 0.4762,
+     "containment": 1.0,
+     "classification": "STRUCTURAL_MATCH"
+    },
+    {
+     "path": "assets/sol_assets_unknown/OLDER_Seasons_April_e82caeb837a90efdcc6e956111b9acaf.swf",
+     "sha256": "4006d15c0b7faac5f28efc1d0847dc5f5a04f4a95fb8dc44ddc5e9c7cbfd377c",
+     "exact": false,
+     "shared_symbols": 40,
+     "recovered_symbols": 40,
+     "local_symbols": 160,
+     "jaccard": 0.25,
+     "containment": 1.0,
+     "classification": "STRUCTURAL_MATCH"
+    },
+    {
+     "path": "assets/sol_assets_unknown/OLDER_Seasons_April_cae6b115166613eef9f601f950fe7c46.swf",
+     "sha256": "294d05e1a26e188ece615ed05d5e2cde8cda2acc89202be8d6c2f143f6034738",
+     "exact": false,
+     "shared_symbols": 40,
+     "recovered_symbols": 40,
+     "local_symbols": 200,
+     "jaccard": 0.2,
+     "containment": 1.0,
+     "classification": "STRUCTURAL_MATCH"
+    },
+    {
+     "path": "assets/sol_assets_octdict/assets/game/season/Seasons_April.swf",
+     "sha256": "0634e5bca3f653806d0a99ececfd2399497731c4d24599390eefe194b84bc548",
+     "exact": false,
+     "shared_symbols": 40,
+     "recovered_symbols": 40,
+     "local_symbols": 204,
+     "jaccard": 0.1961,
+     "containment": 1.0,
+     "classification": "STRUCTURAL_MATCH"
+    }
+   ]
+  }
+ ]
+}

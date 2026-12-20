@@ -1,0 +1,7 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=zgncdn.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Clength&collapse=urlkey&limit=1000&filter=original%3A.%2AWeapon_FX.%2A",
+ "host": "zgncdn.com",
+ "filter": "original:.*Weapon_FX.*",
+ "entries": [],
+ "captured_at": "2026-12-20T08:56:55+00:00"
+}

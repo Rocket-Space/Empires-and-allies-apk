@@ -1,0 +1,78 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=empire-s.assets.zgncdn.com&matchType=prefix&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Clength&collapse=urlkey&limit=20000",
+ "host": "empire-s.assets.zgncdn.com",
+ "filter": null,
+ "entries": [
+  {
+   "timestamp": "20130205171049",
+   "original": "https://empire-s.assets.zgncdn.com/assets/hashed/26e69a25b77924403d5e886e30d23921.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 19005
+  },
+  {
+   "timestamp": "20130205171043",
+   "original": "https://empire-s.assets.zgncdn.com/assets/hashed/372d07be9ef8d8a50c2774d3e0978318.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18981
+  },
+  {
+   "timestamp": "20130303223514",
+   "original": "http://empire-s.assets.zgncdn.com/assets/hashed/3b5ccc82e43e0430804828fb43b8c4d1.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18937
+  },
+  {
+   "timestamp": "20130205171040",
+   "original": "https://empire-s.assets.zgncdn.com/assets/hashed/467c60ab85b9836bb81ac0cd92921d05.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 21234
+  },
+  {
+   "timestamp": "20130303223518",
+   "original": "http://empire-s.assets.zgncdn.com/assets/hashed/536e3b663ca9d487797a848acb40d0e4.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 25351
+  },
+  {
+   "timestamp": "20130205171037",
+   "original": "https://empire-s.assets.zgncdn.com/assets/hashed/8aa3c05d656f788cec108ec2963a8a20.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 21954
+  },
+  {
+   "timestamp": "20130205171034",
+   "original": "https://empire-s.assets.zgncdn.com/assets/hashed/b29e6a80ad2ffce8edc27da701bce2bc.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17121
+  },
+  {
+   "timestamp": "20130205171046",
+   "original": "https://empire-s.assets.zgncdn.com/assets/hashed/c23ed1b83813572cfdb8432b08366bf0.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 23825
+  },
+  {
+   "timestamp": "20130305022938",
+   "original": "http://empire-s.assets.zgncdn.com/favicon.ico",
+   "statuscode": "403",
+   "mimetype": "application/xml",
+   "length": 545
+  },
+  {
+   "timestamp": "20130205171030",
+   "original": "https://empire-s.assets.zgncdn.com/robots.txt",
+   "statuscode": "403",
+   "mimetype": "application/xml",
+   "length": 546
+  }
+ ],
+ "captured_at": "2026-12-20T07:36:03+00:00"
+}

@@ -1,0 +1,7 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=alterserv.com%2Fforo&matchType=prefix&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Clength&collapse=urlkey&limit=500&filter=original%3A.%2Atopic%3D112%5C..%2A",
+ "host": "alterserv.com/foro",
+ "filter": "original:.*topic=112\\..*",
+ "entries": [],
+ "captured_at": "2026-12-20T08:37:55+00:00"
+}

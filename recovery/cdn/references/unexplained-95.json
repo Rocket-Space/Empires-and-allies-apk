@@ -1,0 +1,1902 @@
+[
+ {
+  "swf": "Buildables_Icons_1.swf",
+  "symbol": "CleaningBrush_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Buildables_Icons_1.swf",
+  "symbol": "FightingBandits_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_BlackMarket_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_University_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_WeaponsDepot_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Diplomatic.swf",
+  "symbol": "Bldg_Dip_Militarybase_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Diplomatic.swf",
+  "symbol": "Bldg_Dip_Mission_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Icons.swf",
+  "symbol": "AWC_AeronauticCradle_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Buildings_Resource_Lvl02.swf",
+  "symbol": "Bldg_Res_Quarry_Lvl02_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Resource_Lvl03.swf",
+  "symbol": "Bldg_Res_Mine_Lvl03_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Resource_Lvl03.swf",
+  "symbol": "Bldg_Res_Quarry_Lvl03_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Res_Mine_Lvl01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Res_Quarry_Lvl01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "BoxOfNails_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "DailyQuestAssets.swf",
+  "symbol": ".png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": true,
+  "as3_string_in_107829": true,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "DailyQuestAssets.swf",
+  "symbol": "Scarlett_Labcoat.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Decorations_06.swf",
+  "symbol": "Deco_VolcanoReskin6_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign03_BattleMap_62.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Campaign03_Menu_36.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "DooberShower_48.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Food_42.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "GuitarPic_Volcano_Reskin.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "LiveCombat_42.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "BuildablesNavyResearchLab01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "MiniSeries016_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "BuildUnits01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "Crest_9999_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "ElementZRegenerator_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_Mist_01.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_Mist_02.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_Mist_03.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_TheBomb_01.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_TheBomb_02.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_TheBomb_03.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_TheBomber_01.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_TheBomber_02.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "MGS07_TheBomber_03.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "Quest_Alliance_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_Icons_1.swf",
+  "symbol": "Quest_Map_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Quests_MS_0.swf",
+  "symbol": "MS55QuestIcon_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Quests_MS_0.swf",
+  "symbol": "MS56QuestIcon_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Quests_MS_0.swf",
+  "symbol": "MS57QuestIcon_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Quests_MS_0.swf",
+  "symbol": "MS58QuestIcon_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Quests_MS_0.swf",
+  "symbol": "MS59QuestIcon_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Quests_MS_0.swf",
+  "symbol": "MS60QuestIcon_01_96.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_Armen_Copt_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_Armen_Copt_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_OspreyX200_Copt_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_OspreyX200_Copt_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_Rooivalk_Ahx3_Copt_01_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_Rooivalk_Ahx3_Copt_01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_SeaKing2_Copt_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Air_T8_SeaKing2_Copt_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Artvin_Art_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Artvin_Art_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_BadgerX02_Tnk_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_BadgerX02_Tnk_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_BarosaurusII_Art_01_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_BarosaurusII_Art_01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Crompton_Inf_01_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Crompton_Inf_01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_CryoInfantry_Inf_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_CryoInfantry_Inf_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_EulerArtillery_Art_01_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_EulerArtillery_Art_01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Kremlin_Art_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Kremlin_Art_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_LavaX23_Inf_01_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_LavaX23_Inf_01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_PandurB45APC_Tnk_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_PandurB45APC_Tnk_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Roman_Tnk_01_Ylw_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_Roman_Tnk_01_Ylw_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_TanketteB900_Tnk_01_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Seasons_September_2012.swf",
+  "symbol": "Unit_Land_T8_TanketteB900_Tnk_01_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_01.swf",
+  "symbol": "Unit_Air_T8_Armen_Copt_01_Black_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_01.swf",
+  "symbol": "Unit_Air_T8_Armen_Copt_01_Black_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_01.swf",
+  "symbol": "Unit_Air_T8_Racoon_Copt_01_Black_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_01.swf",
+  "symbol": "Unit_Air_T8_Racoon_Copt_01_Black_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_Icons.swf",
+  "symbol": "Unit_Air_LD_Venom_Fgt_Ground_SW_icon_150.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": true,
+  "library_in_107829": true,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "EXTERNAL_LIBRARY_REFERENCED"
+ },
+ {
+  "swf": "Units_Air_LD_01.swf",
+  "symbol": "Unit_Air_LD_Crimson_Copt_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_LD_01.swf",
+  "symbol": "Unit_Air_LD_Crimson_Copt_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_LD_01.swf",
+  "symbol": "Unit_Air_LD_Crimson_Copt_Tarmac_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_LD_01.swf",
+  "symbol": "Unit_Air_LD_Criplin_Copt_Tarmac_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_LD_01.swf",
+  "symbol": "Unit_Air_LD_Galaxy_Tarmac_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Air_LD_01.swf",
+  "symbol": "Unit_Air_LD_VectorSol_Bmb_Ground_Tarmac_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Land_01.swf",
+  "symbol": "Unit_Land_10_Black_IDLA_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Land_Campaign.swf",
+  "symbol": "Unit_Land_AntiTank_Infantry_Lvl05_Red_Anim_NE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Sea.swf",
+  "symbol": "Unit_Sea_AntiShip_Gold_Map_Sparkles_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Sea.swf",
+  "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Sea.swf",
+  "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Sea_LD_01.swf",
+  "symbol": "Unit_Sea_LD_Alligator_AC_Drydock_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Sea_LD_01.swf",
+  "symbol": "Unit_Sea_LD_Kal_GunBoat_Anim_NW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Sea_LD_01.swf",
+  "symbol": "Unit_Sea_LD_Kal_GunBoat_Anim_SE_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ },
+ {
+  "swf": "Units_Sea_LD_01.swf",
+  "symbol": "Unit_Sea_LD_Kal_GunBoat_Drydock_Anim_SW_Anim.png",
+  "sources": [
+   "phase1:missing_symbol"
+  ],
+  "items": [],
+  "in_109338": false,
+  "in_107829": false,
+  "tag_kind_109338": null,
+  "tag_kind_107829": null,
+  "inside_define_sprite": false,
+  "library_in_109338": false,
+  "library_in_107829": false,
+  "as3_string_in_109338": false,
+  "as3_string_in_107829": false,
+  "other_identifier_109338": null,
+  "other_identifier_107829": null,
+  "primary": "NOT_FOUND"
+ }
+]

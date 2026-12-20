@@ -1,0 +1,1828 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=empire.static.zgncdn.com&matchType=prefix&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Clength&collapse=urlkey&limit=20000",
+ "host": "empire.static.zgncdn.com",
+ "filter": null,
+ "entries": [
+  {
+   "timestamp": "20110703034333",
+   "original": "http://empire.static.zgncdn.com:80/",
+   "statuscode": "200",
+   "mimetype": "application/xml",
+   "length": 32509
+  },
+  {
+   "timestamp": "20111023215237",
+   "original": "http://empire.static.zgncdn.com:80/assets/13248/gameSettings.xml",
+   "statuscode": "200",
+   "mimetype": "unk",
+   "length": 99055
+  },
+  {
+   "timestamp": "20110618021437",
+   "original": "http://empire.static.zgncdn.com:80/assets/20771/gamesSettings.xml",
+   "statuscode": "404",
+   "mimetype": "application/xml",
+   "length": 444
+  },
+  {
+   "timestamp": "20110618010647",
+   "original": "http://empire.static.zgncdn.com:80/assets/20771/questSettings.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 16470
+  },
+  {
+   "timestamp": "20110703035237",
+   "original": "http://empire.static.zgncdn.com:80/assets/21905",
+   "statuscode": "404",
+   "mimetype": "application/xml",
+   "length": 432
+  },
+  {
+   "timestamp": "20141124080303",
+   "original": "http://empire.static.zgncdn.com/assets/22207/images/help/image052/image052_ES.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 97469
+  },
+  {
+   "timestamp": "20140604003756",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image001.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 8897
+  },
+  {
+   "timestamp": "20140604061852",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image004.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 30370
+  },
+  {
+   "timestamp": "20140604003304",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image006.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 33293
+  },
+  {
+   "timestamp": "20140604002430",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image008/image008_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 33397
+  },
+  {
+   "timestamp": "20140604005206",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image010.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 26676
+  },
+  {
+   "timestamp": "20140604005929",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image011.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 54750
+  },
+  {
+   "timestamp": "20140604004051",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image014.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6853
+  },
+  {
+   "timestamp": "20140604005532",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image016.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6701
+  },
+  {
+   "timestamp": "20140604005142",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image018.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6384
+  },
+  {
+   "timestamp": "20140604004930",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image020.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6539
+  },
+  {
+   "timestamp": "20140604001836",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image022.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 15431
+  },
+  {
+   "timestamp": "20140604003937",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image024.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6882
+  },
+  {
+   "timestamp": "20140604005554",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image026.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 23975
+  },
+  {
+   "timestamp": "20140604004914",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image028.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 89370
+  },
+  {
+   "timestamp": "20140604005819",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image030/image030_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 42447
+  },
+  {
+   "timestamp": "20140604004246",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image032.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 119418
+  },
+  {
+   "timestamp": "20140604003214",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image036.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 41388
+  },
+  {
+   "timestamp": "20140604005741",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image038/image038_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 53323
+  },
+  {
+   "timestamp": "20140604003825",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image040/image040_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 26711
+  },
+  {
+   "timestamp": "20140604004956",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image042/image042_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 124631
+  },
+  {
+   "timestamp": "20140604003931",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image044/image044_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 20748
+  },
+  {
+   "timestamp": "20140604005717",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image046.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 152389
+  },
+  {
+   "timestamp": "20140604005408",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image048.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 49045
+  },
+  {
+   "timestamp": "20140604002055",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image050.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 31010
+  },
+  {
+   "timestamp": "20140604003411",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image052/image052_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 103023
+  },
+  {
+   "timestamp": "20140604005218",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image054/image054_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 127134
+  },
+  {
+   "timestamp": "20140604005415",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image058/image058_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 128768
+  },
+  {
+   "timestamp": "20140604002149",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image060.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 9093
+  },
+  {
+   "timestamp": "20140604004306",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image062/image062_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 128779
+  },
+  {
+   "timestamp": "20140604004601",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image101.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4947
+  },
+  {
+   "timestamp": "20140604003731",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image102.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4686
+  },
+  {
+   "timestamp": "20140604002409",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image103.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4586
+  },
+  {
+   "timestamp": "20140604001120",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image104.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4234
+  },
+  {
+   "timestamp": "20140604003243",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image105.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4193
+  },
+  {
+   "timestamp": "20140604005402",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image106.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4239
+  },
+  {
+   "timestamp": "20140604005843",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image107.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 3971
+  },
+  {
+   "timestamp": "20140604005716",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image108.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4082
+  },
+  {
+   "timestamp": "20140604004526",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image109.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4486
+  },
+  {
+   "timestamp": "20140604003028",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image110.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4840
+  },
+  {
+   "timestamp": "20140604001424",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image111.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4660
+  },
+  {
+   "timestamp": "20140604005935",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image112.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4588
+  },
+  {
+   "timestamp": "20140604005146",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image113.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 2811
+  },
+  {
+   "timestamp": "20140604004746",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image114.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4656
+  },
+  {
+   "timestamp": "20140604005548",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image115.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4836
+  },
+  {
+   "timestamp": "20140604002022",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image116.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4671
+  },
+  {
+   "timestamp": "20140604004115",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image117.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4650
+  },
+  {
+   "timestamp": "20140604003012",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image118.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4858
+  },
+  {
+   "timestamp": "20140604001516",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image119.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 5103
+  },
+  {
+   "timestamp": "20140604002747",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image120.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 56742
+  },
+  {
+   "timestamp": "20150807192152",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image121/image121_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 24889
+  },
+  {
+   "timestamp": "20140604005713",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image122/image122_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 103764
+  },
+  {
+   "timestamp": "20140604003752",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image123/image123_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 107304
+  },
+  {
+   "timestamp": "20140604000924",
+   "original": "http://empire.static.zgncdn.com/assets/24622/images/help/image124/image124_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 133940
+  },
+  {
+   "timestamp": "20111019192953",
+   "original": "http://empire.static.zgncdn.com:80/assets/25443/gameSettings.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 155659
+  },
+  {
+   "timestamp": "20151103213249",
+   "original": "http://empire.static.zgncdn.com/assets/28396/gameSettings.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 169883
+  },
+  {
+   "timestamp": "20151103221103",
+   "original": "http://empire.static.zgncdn.com/assets/28396/gameSettings.xml.phpgz",
+   "statuscode": "200",
+   "mimetype": "binary/octet-stream",
+   "length": 169389
+  },
+  {
+   "timestamp": "20151104121219",
+   "original": "http://empire.static.zgncdn.com/assets/28513/gameSettings.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 169894
+  },
+  {
+   "timestamp": "20151104122244",
+   "original": "http://empire.static.zgncdn.com/assets/29362/en_US.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 188544
+  },
+  {
+   "timestamp": "20160126040327",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image001.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 8899
+  },
+  {
+   "timestamp": "20140601072810",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image004.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 30374
+  },
+  {
+   "timestamp": "20140601074712",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image006.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 33297
+  },
+  {
+   "timestamp": "20140601072617",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image008/image008_ES.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 34813
+  },
+  {
+   "timestamp": "20160125221522",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image008/image008_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 33401
+  },
+  {
+   "timestamp": "20140601065320",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image010.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 26678
+  },
+  {
+   "timestamp": "20140601072252",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image011.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 54752
+  },
+  {
+   "timestamp": "20160125222927",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image014.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6866
+  },
+  {
+   "timestamp": "20160125222104",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image016.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6701
+  },
+  {
+   "timestamp": "20160125220324",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image018.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6400
+  },
+  {
+   "timestamp": "20160125220428",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image020.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6555
+  },
+  {
+   "timestamp": "20160125223037",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image024.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 6899
+  },
+  {
+   "timestamp": "20160125220406",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image028.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 89385
+  },
+  {
+   "timestamp": "20160125222854",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image030/image030_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 42462
+  },
+  {
+   "timestamp": "20160125221105",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image032.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 119435
+  },
+  {
+   "timestamp": "20160128201430",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image036.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 41403
+  },
+  {
+   "timestamp": "20160125222735",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image038/image038_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 53340
+  },
+  {
+   "timestamp": "20160125220243",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image040/image040_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 26728
+  },
+  {
+   "timestamp": "20160125222931",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image042/image042_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 124650
+  },
+  {
+   "timestamp": "20160125220310",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image044/image044_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 20762
+  },
+  {
+   "timestamp": "20160125221843",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image046.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 152402
+  },
+  {
+   "timestamp": "20160125215900",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image048.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 49057
+  },
+  {
+   "timestamp": "20160125222518",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image050.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 31029
+  },
+  {
+   "timestamp": "20160125215945",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image052/image052_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 103036
+  },
+  {
+   "timestamp": "20160126040242",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image058/image058_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 128781
+  },
+  {
+   "timestamp": "20160125222333",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image060.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 9109
+  },
+  {
+   "timestamp": "20160125223340",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image062/image062_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 128788
+  },
+  {
+   "timestamp": "20140601071545",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image101.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4952
+  },
+  {
+   "timestamp": "20140601074548",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image102.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4691
+  },
+  {
+   "timestamp": "20140601073523",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image103.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4588
+  },
+  {
+   "timestamp": "20140601074303",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image104.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4239
+  },
+  {
+   "timestamp": "20140601074706",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image105.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4196
+  },
+  {
+   "timestamp": "20140601063426",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image106.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4246
+  },
+  {
+   "timestamp": "20140601072754",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image107.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 3979
+  },
+  {
+   "timestamp": "20140601073001",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image108.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4088
+  },
+  {
+   "timestamp": "20160125220950",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image109.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4501
+  },
+  {
+   "timestamp": "20160125222642",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image111.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4674
+  },
+  {
+   "timestamp": "20160125221427",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image112.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4606
+  },
+  {
+   "timestamp": "20160125220321",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image113.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 2822
+  },
+  {
+   "timestamp": "20160125220540",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image114.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4672
+  },
+  {
+   "timestamp": "20160125222453",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image116.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4690
+  },
+  {
+   "timestamp": "20160125222939",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image117.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 4672
+  },
+  {
+   "timestamp": "20160126040314",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image119.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 5105
+  },
+  {
+   "timestamp": "20160126040321",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image120.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 56743
+  },
+  {
+   "timestamp": "20160126040317",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image122/image122_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 103772
+  },
+  {
+   "timestamp": "20160125220114",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image123/image123_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 107309
+  },
+  {
+   "timestamp": "20160125223225",
+   "original": "http://empire.static.zgncdn.com/assets/29362/images/help/image125/image125_ID.jpg",
+   "statuscode": "200",
+   "mimetype": "image/jpeg",
+   "length": 176593
+  },
+  {
+   "timestamp": "20151104130403",
+   "original": "http://empire.static.zgncdn.com/assets/30993/en_US.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 199144
+  },
+  {
+   "timestamp": "20151104130400",
+   "original": "http://empire.static.zgncdn.com/assets/30993/gameSettings.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 186014
+  },
+  {
+   "timestamp": "20151104130402",
+   "original": "http://empire.static.zgncdn.com/assets/30993/questSettings.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 27640
+  },
+  {
+   "timestamp": "20151104115631",
+   "original": "http://empire.static.zgncdn.com/assets/31482/gameSettings.xml",
+   "statuscode": "200",
+   "mimetype": "text/xml",
+   "length": 189189
+  },
+  {
+   "timestamp": "20151104114938",
+   "original": "http://empire.static.zgncdn.com/assets/game/units/Units_Air_Icons.swf/Unit_Air_Tornado_Ground_SW_icon.png",
+   "statuscode": "404",
+   "mimetype": "application/xml",
+   "length": 749
+  },
+  {
+   "timestamp": "20111019202303",
+   "original": "http://empire.static.zgncdn.com:80/assets/hashed",
+   "statuscode": "404",
+   "mimetype": "application/xml",
+   "length": 433
+  },
+  {
+   "timestamp": "20111215185132",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/000fb8894ec4fcda9f6646ddaee63cc8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14602
+  },
+  {
+   "timestamp": "20131225021210",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/02585d7ece63383d1aee02e09608a1d7.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30405
+  },
+  {
+   "timestamp": "20110709094803",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/036e69577c65ed818adb10d51ba82129.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17546
+  },
+  {
+   "timestamp": "20111215182225",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/03f184f21a6ba1ce8dc55c88d8034fa4.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 28208
+  },
+  {
+   "timestamp": "20111215180902",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/05ea5a2ed34f98c4b0a280b76f85b586.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16182
+  },
+  {
+   "timestamp": "20111215183649",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/066b591923a30ee4e0d96110c9bf944b.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30068
+  },
+  {
+   "timestamp": "20111215175124",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/09754e9cd73f07c37282d42f4a02fb21.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 47504
+  },
+  {
+   "timestamp": "20111215182649",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/0aca8c573d424fa75c9dde6d94c0c2e3.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 39930
+  },
+  {
+   "timestamp": "20140226211629",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/0adda0bc01d7651bedeed4e390fdcc5b.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 7873
+  },
+  {
+   "timestamp": "20110709094803",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/0d0f0c5cbb2efe254853251217f692db.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14083
+  },
+  {
+   "timestamp": "20131225020400",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/117cabbcdb92a6fdaaf73d5f09e404da.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18059
+  },
+  {
+   "timestamp": "20111215181343",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/12aaee49aa498dba19e0f4e55ec4475f.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 26123
+  },
+  {
+   "timestamp": "20140226211915",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/141ace9324ed6ee4d0f51f9e16cb726a.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13922
+  },
+  {
+   "timestamp": "20131217103253",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/14f27b68fa73675c99387b5cb241736e.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13668
+  },
+  {
+   "timestamp": "20111215185733",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/18c582a7140c0ae3dea09d7272af4ff4.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 33214
+  },
+  {
+   "timestamp": "20110709094800",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/19f627d81b61504941a7c361fdd3d977.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15651
+  },
+  {
+   "timestamp": "20111215182222",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/1a750ed955818f7d1ded3d145c06c490.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 28416
+  },
+  {
+   "timestamp": "20111002113321",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/1b8cb3937883e0cb54b04336fb036f87.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14744
+  },
+  {
+   "timestamp": "20111215184242",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/1df1fb92ac3e1305da1d35a12ef62180.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15109
+  },
+  {
+   "timestamp": "20140226211937",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/20b24bbe633480c30bd67aa6990446ec.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 34744
+  },
+  {
+   "timestamp": "20111215185129",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/2383300e85f3cc96b01eac1a4c354ecf.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16100
+  },
+  {
+   "timestamp": "20131225020054",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/23dd304ea59bbc079604058a498fc62b.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 20195
+  },
+  {
+   "timestamp": "20131217103244",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/2534b5d906e1c708294a82074867dcbf.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18564
+  },
+  {
+   "timestamp": "20111215184245",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/26e5c41d1a43934b91a59d6359dc3a0d.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 23171
+  },
+  {
+   "timestamp": "20111215183100",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/27df6d5ee8e505d34393888183733ebb.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30409
+  },
+  {
+   "timestamp": "20111215180911",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/2a9e19719e1e8b01724b4534598632ad.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 38516
+  },
+  {
+   "timestamp": "20110709094800",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/2b2bb147350182881f9562ed30d49cce.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14583
+  },
+  {
+   "timestamp": "20111215185727",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/2fda94716385231417dcb9956e876fb8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14621
+  },
+  {
+   "timestamp": "20111215190456",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/31575d052d82a33303fe0f5fd408293a.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14371
+  },
+  {
+   "timestamp": "20140226211901",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/342119557396122659d7902ec14f451b.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 26437
+  },
+  {
+   "timestamp": "20111215184239",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/34bfd70dd7fe9c89836e7dd39f687b37.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18698
+  },
+  {
+   "timestamp": "20131217103248",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/351d4c96245c82839d2f8e61994b1029.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12591
+  },
+  {
+   "timestamp": "20110709094800",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/37df15c19d6d1d05c1c6abd04f601acf.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15355
+  },
+  {
+   "timestamp": "20131225020750",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/3b229e80a4529477dd9e8d2df03f4675.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16466
+  },
+  {
+   "timestamp": "20140226211714",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/3b9660d806716d071ac7e26d2b1baa01.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14964
+  },
+  {
+   "timestamp": "20131225021138",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/3c465f45adcc9cdbc6566418a07c2c8b.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 31228
+  },
+  {
+   "timestamp": "20131217103253",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/3c59e768eefb1d5d4a0bfdf0ae23cf5a.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17590
+  },
+  {
+   "timestamp": "20111215181340",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/3d3c553526bc86c47b7a4382cf7617ef.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15490
+  },
+  {
+   "timestamp": "20111215181804",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/3dc2773acf13a580bf87b33d8031ebe1.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18294
+  },
+  {
+   "timestamp": "20111215185730",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/4094564fbea3e4ffa508138612a784d0.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15950
+  },
+  {
+   "timestamp": "20131225020843",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/427df074bad9741647850a66e9512ff3.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17434
+  },
+  {
+   "timestamp": "20111215182216",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/44fae6049dfaf254716adf481bc10d86.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30907
+  },
+  {
+   "timestamp": "20110709094748",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/4595698d460869c39bcadc00306e4d4d.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 11907
+  },
+  {
+   "timestamp": "20111215184258",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/45d1c1e78aed3356fbee418a8e888e71.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16878
+  },
+  {
+   "timestamp": "20111215183054",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/46b160d63fb238b30647011f032c12d3.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12549
+  },
+  {
+   "timestamp": "20111215185135",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/49ddacdb4aefa30e29aae8ef450bd499.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 31116
+  },
+  {
+   "timestamp": "20111215180914",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/4aad452714fb9db2da20ab17b3c2a290.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12327
+  },
+  {
+   "timestamp": "20111215175549",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/4f3e2e5f5650f586215687025cdac312.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 41300
+  },
+  {
+   "timestamp": "20131225020738",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/51fe71abd4aa3bfbe87b3f3b061125d8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18593
+  },
+  {
+   "timestamp": "20151104122605",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "statuscode": "200",
+   "mimetype": "application/x-shockwave-flash",
+   "length": 1031646
+  },
+  {
+   "timestamp": "20140226211641",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/5b816f67131dc102d1f081aa246ba732.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 11914
+  },
+  {
+   "timestamp": "20110709094818",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/5b848d26c008632b4826ed8e2318c40b.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 28172
+  },
+  {
+   "timestamp": "20131217103243",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/5d0acbd09a25c39bf5ceda06091d4ce8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 10464
+  },
+  {
+   "timestamp": "20141227105448",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/5d250246dfbb7dd7f5e1f301971fcc4a.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15040
+  },
+  {
+   "timestamp": "20131217103249",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/5eed26882b956411a013019ac0df16e8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 26222
+  },
+  {
+   "timestamp": "20131217103247",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/60a6c513df345ac45d3de9ed1413e7f2.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18754
+  },
+  {
+   "timestamp": "20131217103246",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/66dbfd3ca479e8b50197370a7b0fe7b0.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14230
+  },
+  {
+   "timestamp": "20140603031843",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/69049a85894435ce96ef3b792aebec94.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16321
+  },
+  {
+   "timestamp": "20111215190459",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/695722f3c7c7d86ca7bf1167169b75b8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12680
+  },
+  {
+   "timestamp": "20131217103246",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/6a8faa896d4fe841b4b3a26ce0373bae.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17837
+  },
+  {
+   "timestamp": "20111215180908",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/6db6d486056449fdc4745ddedcc51a57.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16831
+  },
+  {
+   "timestamp": "20110709094803",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/6f91976b8288ad584dea47c32ea865c3.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15710
+  },
+  {
+   "timestamp": "20111215175546",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/7078c62ee7748bfef813bfaeff6b8751.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15092
+  },
+  {
+   "timestamp": "20131225020022",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/739a4ca086a196226a5a0b20ef23ee9a.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30268
+  },
+  {
+   "timestamp": "20131217103250",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/76d4ffdd5f8bc81312cf6d3a70db13d9.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 19035
+  },
+  {
+   "timestamp": "20111215175558",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/79aa47230e3adf29230532df95c5138c.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 21909
+  },
+  {
+   "timestamp": "20151104115257",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/7a3cc975cfc87a502cb0624dd87e7426.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13664
+  },
+  {
+   "timestamp": "20111215181346",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/7d528aab160000b77552cd958a01f35e.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14185
+  },
+  {
+   "timestamp": "20131217103244",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/7e7a6e4fa953884e3fcf7a7140027d6f.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12469
+  },
+  {
+   "timestamp": "20131225021013",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/823068711776e4cfc65da04b078911ea.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 26640
+  },
+  {
+   "timestamp": "20111215185123",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/82a9d0a09779af0f5eee218a704744db.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 31779
+  },
+  {
+   "timestamp": "20111215175552",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/87f9740463c136fbe44bf3e5879a7b2c.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 40274
+  },
+  {
+   "timestamp": "20110709094759",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/88dd52b67e5bcaf2afaa1a44d878f187.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14039
+  },
+  {
+   "timestamp": "20110709094749",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/8b65b527bd2166dd193f54ba11e79ae1.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 9573
+  },
+  {
+   "timestamp": "20111215183652",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/8d19bf28158a67e135c1bbd139bbb22f.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 28252
+  },
+  {
+   "timestamp": "20110709094818",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/90976142786b24e9b7088ac4f7bb8e41.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 38090
+  },
+  {
+   "timestamp": "20160131144719",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/93a0eeb02f2a379f776c94e022315854.png",
+   "statuscode": "400",
+   "mimetype": "text/html",
+   "length": 562
+  },
+  {
+   "timestamp": "20131217103249",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/94a6c9a58f036aa2bae96d2a69eae651.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 19643
+  },
+  {
+   "timestamp": "20131225020900",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/96dda23b40b983fb28cb964d785fb9f4.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 37793
+  },
+  {
+   "timestamp": "20110709094817",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/97a7cb16b34fd2f14ab060021e37f9b7.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30728
+  },
+  {
+   "timestamp": "20151104115257",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/9859610e106dc22e47d04990491edac1.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14345
+  },
+  {
+   "timestamp": "20111215185141",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/987fd0ae7aa0076374c264b46613baf7.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 20525
+  },
+  {
+   "timestamp": "20110709094749",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/995c2d2ef5aa88d7dff69297cd28b015.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18663
+  },
+  {
+   "timestamp": "20111215181801",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/9b45e652f184d2d4a979ef0b1447ddf3.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 36300
+  },
+  {
+   "timestamp": "20110709094801",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/9e52c4350c995bff77038d0a3a519025.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17300
+  },
+  {
+   "timestamp": "20140226211610",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/9e7fb1b871c8ba1d64a2abc47fae20f8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 24298
+  },
+  {
+   "timestamp": "20111215184233",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/9ea3b8e8baa490939761cd2758811ac5.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 11310
+  },
+  {
+   "timestamp": "20131225020031",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a2514e7c51566e437224e3e996f70464.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30037
+  },
+  {
+   "timestamp": "20111215184236",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a3dee38079d8d61412e77b068f8e0257.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13428
+  },
+  {
+   "timestamp": "20111215181755",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a40f9eac2a4b79066cd7db3c93996b87.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 40283
+  },
+  {
+   "timestamp": "20111215185138",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a4e36316f6023c75ad5e51556f14cf1e.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12913
+  },
+  {
+   "timestamp": "20131217103252",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a6fca9dbb7069dfd73b05b472b2e7bdd.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13706
+  },
+  {
+   "timestamp": "20151104115256",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a78c3af4f5a286dadedd388ae6a57717.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13293
+  },
+  {
+   "timestamp": "20110709094818",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a9aa046f7cd5723d6a8ed68539c61b33.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 35385
+  },
+  {
+   "timestamp": "20141227111450",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/a9cc73a2e9ece91e9e77996278a3192e.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17915
+  },
+  {
+   "timestamp": "20131217103243",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/ab94568bd89b9422cb280fa677235ee3.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15754
+  },
+  {
+   "timestamp": "20131217103253",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/abe96be2de5e79b54a5a29d81a163d46.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 20802
+  },
+  {
+   "timestamp": "20111215184255",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/b30241ccf5da3eb896f75126310b5008.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17227
+  },
+  {
+   "timestamp": "20131225020002",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/b3537899cd4f34289ec47d0b84379156.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 35577
+  },
+  {
+   "timestamp": "20111215180024",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/b5e0c07f82670955528423cc822edd02.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 10289
+  },
+  {
+   "timestamp": "20111215184248",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/ba512d7a5d432eef78a9a6515eedf2d7.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 38508
+  },
+  {
+   "timestamp": "20111215181334",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/ba6c44f7140d231f07ce192feb6a3c34.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 46155
+  },
+  {
+   "timestamp": "20110709094802",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/baf6f396be627084b0dd45194b410eb0.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14619
+  },
+  {
+   "timestamp": "20110709094806",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/bc92008947caac385269487e40d508c5.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12294
+  },
+  {
+   "timestamp": "20131225021110",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/bcbbac72a4edd05a17bf1012e9e927e9.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15503
+  },
+  {
+   "timestamp": "20151104115257",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/bd89c39d5a1926db518247bf66609bc6.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 18158
+  },
+  {
+   "timestamp": "20110709094817",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/bf2ca3b86f88407c0f1a6ec3516b1571.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 34452
+  },
+  {
+   "timestamp": "20140226212422",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/c17f7674452354fe9cb0e8a711a6af1f.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13930
+  },
+  {
+   "timestamp": "20111215185724",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/c2d7a4eba4a57a6e90af5a4706d2b13e.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 28653
+  },
+  {
+   "timestamp": "20151104115256",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/c4d79461bc562ac5cbdbfc3de38dfcb1.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13631
+  },
+  {
+   "timestamp": "20140226212734",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/c5bb3ac6c8ccfc067785e387c3f342b9.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13526
+  },
+  {
+   "timestamp": "20111215180440",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/c653c28fcedb6dc1759ae47cdef8ccd9.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16501
+  },
+  {
+   "timestamp": "20131225015925",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/cb22cc4a0a245a107eb9376bfe408487.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15380
+  },
+  {
+   "timestamp": "20111215181349",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/ce5de8210b05ee1388b86bc774ee5ac1.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 21129
+  },
+  {
+   "timestamp": "20111215181758",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/ce9c253b2601581f5e8fb9b1a9b1fdee.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 40141
+  },
+  {
+   "timestamp": "20111215184636",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/d389659d7a83274570e0bcc9868431e7.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 11583
+  },
+  {
+   "timestamp": "20140226211710",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/d5e3431be4cc27c1bbcaf345c80db6c6.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17501
+  },
+  {
+   "timestamp": "20131217103243",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/da62df5f43a273cdd79655cadda35d21.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17494
+  },
+  {
+   "timestamp": "20131225020249",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/db9704feff8df5cdfb1e5ff852359170.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 11262
+  },
+  {
+   "timestamp": "20131217103251",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/dbd24a579760d6d40cf6527d9006ff8e.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 38489
+  },
+  {
+   "timestamp": "20110709094801",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/dd446dbf4098a48db0364b58452c64e1.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16225
+  },
+  {
+   "timestamp": "20111215183655",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/deedf63924c739dbf2794401ebc7efe0.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 8974
+  },
+  {
+   "timestamp": "20131225021133",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e274e5b827498d1c01dec18594979ba8.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 17398
+  },
+  {
+   "timestamp": "20111215183057",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e53663d33a712abe44bb8236ff460816.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12336
+  },
+  {
+   "timestamp": "20131217103252",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e5bfac93c6d2b1db185247ded3577ce2.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 15428
+  },
+  {
+   "timestamp": "20111215182219",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e64fc3f4a1431e38d15a6e0ae127e1f9.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16383
+  },
+  {
+   "timestamp": "20110709094749",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e696a483febebf88f5491b7703aee224.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12600
+  },
+  {
+   "timestamp": "20131225020257",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e6a315687283c770c88d8b1b676d3fff.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 27820
+  },
+  {
+   "timestamp": "20131217103258",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e8a6ea7c6f4cf968e37d9b71182b4586.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 12066
+  },
+  {
+   "timestamp": "20131225020947",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/e90cfd5fa5bd9f1a2fc7c5d5de8f8c62.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16744
+  },
+  {
+   "timestamp": "20111215182652",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/ed0e1ae7d7770a00736419bfca0053fe.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16364
+  },
+  {
+   "timestamp": "20131225020046",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/f2a38a4bd9c127e8dfa7226d3ba909a6.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 14556
+  },
+  {
+   "timestamp": "20111215181337",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/f50f53537d6b9eab2405a6e45d5d0a5b.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 31024
+  },
+  {
+   "timestamp": "20111215180921",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/f63845f9db4733d4f179fbef6c04aa72.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 25252
+  },
+  {
+   "timestamp": "20131217103243",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/f6be313e0ba8bca61636785bef9849d7.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 16608
+  },
+  {
+   "timestamp": "20111215184633",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/fb2a796cab212fa7287b115e6cf15a22.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 30657
+  },
+  {
+   "timestamp": "20151104115257",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/fbed714751453ad3361ecfc66786c6cb.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13508
+  },
+  {
+   "timestamp": "20131217103253",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/fd385b3069f2e6846a175cb00f4cb268.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 13604
+  },
+  {
+   "timestamp": "20111215180434",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/fd94d9b94f4baed6d4080b5333826ae6.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 7717
+  },
+  {
+   "timestamp": "20131217103251",
+   "original": "http://empire.static.zgncdn.com/assets/hashed/ffc2c5caed0d23511a4eca2b690b40ce.png",
+   "statuscode": "200",
+   "mimetype": "image/png",
+   "length": 32679
+  },
+  {
+   "timestamp": "20111007174943",
+   "original": "http://empire.static.zgncdn.com:80/crossdomain.xml",
+   "statuscode": "200",
+   "mimetype": "application/xml",
+   "length": 489
+  },
+  {
+   "timestamp": "20121115201528",
+   "original": "http://empire.static.zgncdn.com/favicon.ico",
+   "statuscode": "404",
+   "mimetype": "application/xml",
+   "length": 575
+  },
+  {
+   "timestamp": "20110709094748",
+   "original": "http://empire.static.zgncdn.com/robots.txt",
+   "statuscode": "404",
+   "mimetype": "application/xml",
+   "length": 412
+  }
+ ],
+ "captured_at": "2026-12-20T07:38:26+00:00"
+}

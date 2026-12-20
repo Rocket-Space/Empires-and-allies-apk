@@ -1,0 +1,15 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=alterserv.com&matchType=prefix&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Clength&collapse=urlkey&limit=5000&filter=original%3A.%2Atopic%3D112.%2A",
+ "host": "alterserv.com",
+ "filter": "original:.*topic=112.*",
+ "entries": [
+  {
+   "timestamp": "20170913180823",
+   "original": "http://www.alterserv.com/foros/index.php?PHPSESSID=1mio7fc6a06als20voo1b1k604&topic=1121.msg8125",
+   "statuscode": "200",
+   "mimetype": "text/html",
+   "length": 14881
+  }
+ ],
+ "captured_at": "2026-12-20T08:27:58+00:00"
+}

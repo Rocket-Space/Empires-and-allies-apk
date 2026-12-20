@@ -1,0 +1,7 @@
+{
+ "query": "https://web.archive.org/cdx/search/cdx?url=zgncdn.com&matchType=domain&output=json&fl=timestamp%2Coriginal%2Cstatuscode%2Cmimetype%2Clength&collapse=urlkey&limit=1000&filter=original%3A.%2ASeasons_.%2A",
+ "host": "zgncdn.com",
+ "filter": "original:.*Seasons_.*",
+ "entries": [],
+ "captured_at": "2026-12-20T09:24:41+00:00"
+}
