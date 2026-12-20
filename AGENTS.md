@@ -15,6 +15,7 @@ Estas reglas se aplican a cualquier agente que trabaje en este repositorio.
 
 - El objetivo es un **APK ARM64-v8a** (`arm64-v8a`, `minSdk 24`, `targetSdk 34`, `compileSdk 34`).
 - La compilación se hace en **GitHub Actions**, workflow `.github/workflows/android-arm64-r8.yml`.
+- El único workflow del repositorio es ese. No añadir workflows de release de Python, Windows o escritorio.
 - No intentar compilar el APK en local. El entorno local es ARM64/Termux y el SDK Android x86_64 incluido no ejecuta `aapt2`.
 - Para validar cambios: `git push origin master` y revisar el run con `gh run list` / `gh run view`.
 - Las pruebas de Rust se ejecutan con `cargo test --workspace --locked` (directorio `native/`).
