@@ -209,6 +209,47 @@ def animation_group() -> dict[str, list[dict]]:
     return static_group("animations", entries)
 
 
+def fx_groups() -> dict[str, list[dict]]:
+    fx_dir = ROOT / "build" / "visual-catalog" / "fx"
+    manifest_path = fx_dir / "manifest.json"
+    if not manifest_path.exists():
+        return {}
+    manifest = json.loads(manifest_path.read_text())
+    fx_entries = []
+    weapon_entries = []
+    for name, entry in sorted(manifest["animations"].items()):
+        rendered = entry.get("rendered")
+        if entry.get("render_status") != "rendered" or not rendered:
+            continue
+        frame_files = sorted((ROOT / rendered["dir"]).glob("frame-*.png"))
+        if not frame_files:
+            continue
+        first = frame_files[0]
+        image = Image.open(first).convert("RGBA")
+        fx_entries.append({"label": name, "meta": "", "sub": f"{rendered['frames']} frames", "sprite": image, "reason": ""})
+    for weapon_id, weapon in sorted(manifest["weapons"].items()):
+        chosen = None
+        for fx_id in weapon.get("fxs", {}):
+            fx = manifest["fxs"].get(fx_id, {})
+            animation = fx.get("anim")
+            rendered = manifest["animations"].get(animation, {}).get("rendered")
+            if rendered:
+                frame_files = sorted((ROOT / rendered["dir"]).glob("frame-*.png"))
+                if frame_files:
+                    chosen = (fx_id, animation, frame_files[0])
+                    break
+        if chosen:
+            fx_id, animation, first = chosen
+            weapon_entries.append({
+                "label": weapon_id,
+                "meta": fx_id,
+                "sub": animation or "",
+                "sprite": Image.open(first).convert("RGBA"),
+                "reason": "",
+            })
+    return {"fx": fx_entries, "weapons": weapon_entries}
+
+
 def write_index(groups: dict[str, list[Path]]) -> None:
     rows = []
     for name, pages in sorted(groups.items()):
@@ -244,12 +285,17 @@ document.getElementById('filter').addEventListener('input', function () {{
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--preview", action="store_true")
+    parser.add_argument("--groups", default=None)
     args = parser.parse_args()
     catalog = json.loads((ROOT / "build" / "visual-catalog" / "catalog.json").read_text())
     groups = groups_from_catalog(catalog)
     groups.update(terrain_group())
     groups.update(road_group())
     groups.update(animation_group())
+    groups.update(fx_groups())
+    if args.groups:
+        wanted = {name.strip() for name in args.groups.split(",")}
+        groups = {name: entries for name, entries in groups.items() if name in wanted}
     OUT.mkdir(parents=True, exist_ok=True)
     pages_by_group: dict[str, list[Path]] = {}
     for name, entries in sorted(groups.items()):

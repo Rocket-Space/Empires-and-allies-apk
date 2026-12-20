@@ -27,8 +27,17 @@ El motivo no es un fallo del renderer: el catálogo de Fase 4A ya demostró que 
 | Animación | IoU 0,9463 en fotogramas estables |
 | Máscara `clipDepth` | Implementada, IoU 0,2372, parcial no validada |
 | Rotación y alfa | Renderizadas sin error |
+| Efectos FX compuestos | 169 de 193 animaciones renderizadas (8.426 fotogramas) |
 
 Detalle en `04-validacion-extractores.md`.
+
+### 2.1 Efectos y armas
+
+- 193 animaciones FX declaradas en settings; 253 FX y 103 armas las referencian.
+- 169 son `DefineSprite` compuestos: el extractor de bitmaps directos no las recuperaba.
+- Se renderizaron en GitHub Actions (run `50584077421`, rama `phase4/fx-catalog`) con el parser de esta fase: 169 animaciones, 8.426 fotogramas PNG, hojas de sprites y `meta.json` con origen, fps y root.
+- 24 animaciones FX apuntan a SWF ausente y siguen marcadas como tales.
+- 94 de 103 armas tienen al menos un FX renderizado; las 9 restantes dependen de FX no recuperados.
 
 ## 3. Candidatos con evidencia técnica
 
@@ -85,7 +94,7 @@ Generador: `tools/visual/build_contact_sheets.py`.
 - Índice HTML con filtro por grupo: `build/visual-catalog/contact-sheets/index.html`.
 - Vista previa versionada: `docs/phase4/contact-sheets/` con la primera página de cada grupo.
 - Grupos: unidades por rama, Mega, enemigos, villanos, mercenarios, NPC, edificios, props, decoración, consumibles, terreno, carreteras y animaciones.
-- Generados: 16 grupos y 99 páginas. Unit-land 18, unit-air 16, unit-navy 14, unit-mega 3, unit-none 1, enemy 20, building 4, consumable 5, decoration 8, mercenary 1, npc 2, prop 2, roads 1, terrain 1, animations 1, villain 2.
+- Generados: 18 grupos y 109 páginas. Unit-land 18, unit-air 16, unit-navy 14, unit-mega 3, unit-none 1, enemy 20, building 4, consumable 5, decoration 8, mercenary 1, npc 2, prop 2, roads 1, terrain 1, animations 1, villain 2, fx 6, weapons 4.
 - Cada celda muestra el sprite o el motivo de ausencia, nombre, código y subclase.
 - Escala uniforme por celda de 176x176; no se deforma el sprite.
 
@@ -95,6 +104,8 @@ Generador: `tools/visual/build_contact_sheets.py`.
 - `build/visual-catalog/unresolved.json`: 2.519 referencias no resueltas con estado y candidatos.
 - `build/visual-catalog/coverage.json`: cobertura por categoría.
 - `build/swf-render/validation/report.json`: los cuatro casos, máscara, rotación y alfa con métricas.
+- `build/visual-catalog/fx/manifest.json`: 193 animaciones FX, 253 FX y 103 armas con estado de extracción.
+- `build/visual-catalog/fx-rendered/`: 8.426 fotogramas y hojas de los 169 FX compuestos recuperados.
 - `android-native/app/src/main/assets/terrain/manifest.json`, `roads/manifest.json`, `animations/manifest.json`: recursos de la isla con tag, hash y dimensiones.
 
 No se oculta ningún error: los fallos de parseo se reportan con excepción y las limitaciones del renderer están listadas en `03-segunda-pasada-swf.md`.

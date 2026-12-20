@@ -5,6 +5,9 @@ on:
   push:
     branches:
       - phase4/fx-catalog
+    paths:
+      - "tools/visual/extract_fx_catalog.py"
+      - "tools/visual/render_fx_catalog.py"
 
 jobs:
   fx:

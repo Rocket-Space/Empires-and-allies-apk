@@ -17,7 +17,8 @@ Estado: Fase 4A (auditoría) y Fase 4B (segunda pasada SWF y validación) comple
 - `build/visual-catalog/coverage.json`
 - `build/visual-catalog/unit-reconciliation.json`
 - `build/visual-catalog/tag-kinds.json` (caché de clasificación de tags)
-- `build/visual-catalog/contact-sheets/` (99 páginas e índice HTML)
+- `build/visual-catalog/contact-sheets/` (109 páginas e índice HTML)
+- `build/visual-catalog/fx/manifest.json` y `fx-rendered/` (169 FX compuestos, 8.426 fotogramas)
 - `build/swf-render/validation/report.json`
 
 ## Contact sheets
