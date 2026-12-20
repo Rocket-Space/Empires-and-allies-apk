@@ -9,6 +9,7 @@ Estado: Fase 4A (auditoría) y Fase 4B (segunda pasada SWF y validación) comple
 | [03-segunda-pasada-swf.md](03-segunda-pasada-swf.md) | Parser de sprites, timelines, matrices, máscaras y formas; límites y huecos |
 | [04-validacion-extractores.md](04-validacion-extractores.md) | Los cuatro casos de validación y comparación con FFDec |
 | [05-cobertura-visual-final.md](05-cobertura-visual-final.md) | Cifras antes/después, recursos recuperados, ausentes y contact sheets |
+| [08-auditoria-revisiones-107829-109338.md](08-auditoria-revisiones-107829-109338.md) | Auditoría de las dos revisiones originales del cliente y reconciliación de ausentes |
 
 ## Datos generados
 
@@ -20,6 +21,8 @@ Estado: Fase 4A (auditoría) y Fase 4B (segunda pasada SWF y validación) comple
 - `build/visual-catalog/contact-sheets/` (109 páginas e índice HTML)
 - `docs/phase4/manifests/fx-manifest.json` (catálogo FX reproducible)
 - `docs/phase4/manifests/fx-render-summary.json` (run 50584077421: 169 FX, 8.426 fotogramas)
+- `docs/phase4/manifests/revision-107829.json`, `revision-109338.json`, `revision-diff-107829-109338.json`
+- `docs/phase4/manifests/missing-resource-reconciliation.json`
 - `build/visual-catalog/fx-rendered/` (artefacto de Actions, no versionado)
 - `build/swf-render/validation/report.json`
 
