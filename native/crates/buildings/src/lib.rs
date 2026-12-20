@@ -9,20 +9,35 @@ pub struct Production {
     pub resource: Resource,
     pub amount: i64,
     pub interval_ms: u64,
+    #[serde(default)]
+    pub capacity: i64,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Trainable {
+    pub unit_id: String,
+    #[serde(default)]
+    pub cost: Cost,
+    #[serde(default)]
+    pub train_ms: u64,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Default)]
 pub struct BuildingDef {
     pub id: String,
     pub name: String,
     pub width: u32,
     pub height: u32,
     #[serde(default)]
+    pub code: String,
+    #[serde(default)]
     pub cost: Cost,
     #[serde(default)]
     pub build_ms: u64,
     #[serde(default)]
     pub production: Option<Production>,
+    #[serde(default)]
+    pub trains: Vec<Trainable>,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -60,6 +75,15 @@ pub enum BuildingState {
     Constructing,
     Idle,
     Producing,
+    ReadyToCollect,
+    Training,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct TrainingJob {
+    pub unit_id: String,
+    pub started_at_ms: u64,
+    pub finish_at_ms: u64,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -70,6 +94,23 @@ pub struct Building {
     pub state: BuildingState,
     pub ready_at_ms: u64,
     pub last_yield_ms: u64,
+    #[serde(default)]
+    pub pending: i64,
+    #[serde(default = "default_level")]
+    pub level: u32,
+    #[serde(default)]
+    pub training: Option<TrainingJob>,
+}
+
+fn default_level() -> u32 {
+    1
+}
+
+#[derive(Debug, Clone, Default, Serialize, Deserialize)]
+pub struct AdvanceReport {
+    pub construction_complete: Vec<u64>,
+    pub production_ready: Vec<u64>,
+    pub training_complete: Vec<u64>,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -90,6 +131,12 @@ pub enum BuildError {
     UnknownUid(u64),
     #[error("building {0} is not producing")]
     NotProducing(u64),
+    #[error("building {0} has no finished training")]
+    NoTraining(u64),
+    #[error("building {0} is already training")]
+    AlreadyTraining(u64),
+    #[error("unit {0} is not trainable here")]
+    UnknownUnit(String),
 }
 
 impl Buildings {
@@ -117,6 +164,9 @@ impl Buildings {
                 state,
                 ready_at_ms: now_ms + def.build_ms,
                 last_yield_ms: now_ms + def.build_ms,
+                pending: 0,
+                level: 1,
+                training: None,
             },
         );
         Ok(uid)
@@ -137,41 +187,107 @@ impl Buildings {
                 state: if def.production.is_some() { BuildingState::Producing } else { BuildingState::Idle },
                 ready_at_ms: 0,
                 last_yield_ms: 0,
+                pending: 0,
+                level: 1,
+                training: None,
             },
         );
         Some(uid)
     }
 
-    pub fn advance(&mut self, now_ms: u64, catalog: &Catalog) -> Vec<u64> {
-        let mut ready = Vec::new();
+    pub fn advance(&mut self, now_ms: u64, catalog: &Catalog) -> AdvanceReport {
+        let mut report = AdvanceReport::default();
         for building in self.items.values_mut() {
-            if building.state == BuildingState::Constructing && now_ms >= building.ready_at_ms {
-                let producing = catalog
-                    .get(&building.def_id)
-                    .map(|def| def.production.is_some())
-                    .unwrap_or(false);
-                building.state = if producing { BuildingState::Producing } else { BuildingState::Idle };
-                building.last_yield_ms = now_ms;
-                ready.push(building.uid);
+            match building.state {
+                BuildingState::Constructing if now_ms >= building.ready_at_ms => {
+                    let producing = catalog.get(&building.def_id).map(|def| def.production.is_some()).unwrap_or(false);
+                    building.state = if producing { BuildingState::Producing } else { BuildingState::Idle };
+                    building.last_yield_ms = building.ready_at_ms;
+                    report.construction_complete.push(building.uid);
+                }
+                BuildingState::Producing => {
+                    let Some(production) = catalog.get(&building.def_id).and_then(|def| def.production.as_ref()) else {
+                        building.state = BuildingState::Idle;
+                        continue;
+                    };
+                    if production.interval_ms == 0 || now_ms < building.last_yield_ms + production.interval_ms {
+                        continue;
+                    }
+                    let cycles = (now_ms - building.last_yield_ms) / production.interval_ms;
+                    let before = building.pending;
+                    building.pending = building.pending.saturating_add(production.amount.saturating_mul(cycles as i64));
+                    if production.capacity > 0 {
+                        building.pending = building.pending.min(production.capacity);
+                    }
+                    building.last_yield_ms += cycles * production.interval_ms;
+                    if before == 0 && building.pending > 0 {
+                        report.production_ready.push(building.uid);
+                    }
+                }
+                BuildingState::Training if now_ms >= building.ready_at_ms => {
+                    building.state = BuildingState::ReadyToCollect;
+                    report.training_complete.push(building.uid);
+                }
+                _ => {}
             }
         }
-        ready
+        report
     }
 
-    pub fn collect(&mut self, uid: u64, now_ms: u64, catalog: &Catalog, wallet: &mut Wallet) -> Result<(Resource, i64), BuildError> {
+    pub fn collect(&mut self, uid: u64, catalog: &Catalog, wallet: &mut Wallet) -> Result<(Resource, i64), BuildError> {
         let building = self.items.get_mut(&uid).ok_or(BuildError::UnknownUid(uid))?;
         let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
         let production = def.production.as_ref().ok_or(BuildError::NotProducing(uid))?;
-        if building.state != BuildingState::Producing || now_ms < building.last_yield_ms + production.interval_ms {
+        if building.pending <= 0 {
             return Err(BuildError::NotProducing(uid));
         }
-        let cycles = (now_ms - building.last_yield_ms) / production.interval_ms;
-        let amount = production.amount * cycles as i64;
-        building.last_yield_ms += cycles * production.interval_ms;
+        let amount = building.pending;
+        building.pending = 0;
         wallet
             .add(production.resource, amount)
             .map_err(|_| BuildError::Economy(EconomyError::Negative(production.resource)))?;
         Ok((production.resource, amount))
+    }
+
+    pub fn train(&mut self, uid: u64, unit_id: &str, now_ms: u64, catalog: &Catalog, wallet: &mut Wallet) -> Result<TrainingJob, BuildError> {
+        let building = self.items.get_mut(&uid).ok_or(BuildError::UnknownUid(uid))?;
+        if building.training.is_some() || building.state == BuildingState::Training {
+            return Err(BuildError::AlreadyTraining(uid));
+        }
+        if building.state == BuildingState::Constructing {
+            return Err(BuildError::NotProducing(uid));
+        }
+        let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
+        let trainable = def
+            .trains
+            .iter()
+            .find(|entry| entry.unit_id == unit_id)
+            .ok_or_else(|| BuildError::UnknownUnit(unit_id.to_string()))?;
+        wallet.spend(&trainable.cost)?;
+        let job = TrainingJob {
+            unit_id: unit_id.to_string(),
+            started_at_ms: now_ms,
+            finish_at_ms: now_ms + trainable.train_ms,
+        };
+        building.training = Some(job.clone());
+        building.state = BuildingState::Training;
+        building.ready_at_ms = job.finish_at_ms;
+        Ok(job)
+    }
+
+    pub fn collect_training(&mut self, uid: u64, now_ms: u64, catalog: &Catalog) -> Result<String, BuildError> {
+        let building = self.items.get_mut(&uid).ok_or(BuildError::UnknownUid(uid))?;
+        let Some(job) = building.training.clone() else {
+            return Err(BuildError::NoTraining(uid));
+        };
+        if now_ms < job.finish_at_ms {
+            return Err(BuildError::NoTraining(uid));
+        }
+        building.training = None;
+        let producing = catalog.get(&building.def_id).map(|def| def.production.is_some()).unwrap_or(false);
+        building.state = if producing { BuildingState::Producing } else { BuildingState::Idle };
+        building.last_yield_ms = now_ms;
+        Ok(job.unit_id)
     }
 
     pub fn get(&self, uid: u64) -> Option<&Building> {
@@ -205,7 +321,7 @@ mod tests {
             height: 2,
             cost: Cost::new([(Resource::Wood, 10)]),
             build_ms: 0,
-            production: None,
+            ..Default::default()
         });
         catalog.insert(BuildingDef {
             id: "farm".into(),
@@ -214,17 +330,34 @@ mod tests {
             height: 2,
             cost: Cost::new([(Resource::Wood, 5)]),
             build_ms: 0,
-            production: Some(Production { resource: Resource::Coins, amount: 5, interval_ms: 1000 }),
+            production: Some(Production { resource: Resource::Coins, amount: 5, interval_ms: 1000, capacity: 20 }),
+            ..Default::default()
+        });
+        catalog.insert(BuildingDef {
+            id: "barracks".into(),
+            name: "Barracks".into(),
+            width: 2,
+            height: 2,
+            cost: Cost::new([(Resource::Wood, 5)]),
+            build_ms: 1000,
+            trains: vec![Trainable { unit_id: "infantry".into(), cost: Cost::new([(Resource::Coins, 10)]), train_ms: 500 }],
+            ..Default::default()
         });
         catalog
+    }
+
+    fn wallet(wood: i64, coins: i64) -> Wallet {
+        let mut wallet = Wallet::default();
+        wallet.add(Resource::Wood, wood).unwrap();
+        wallet.add(Resource::Coins, coins).unwrap();
+        wallet
     }
 
     #[test]
     fn place_pays_and_occupies() {
         let catalog = catalog();
         let mut grid = Grid::new(Bounds::new(8, 8));
-        let mut wallet = Wallet::default();
-        wallet.add(Resource::Wood, 20).unwrap();
+        let mut wallet = wallet(20, 0);
         let mut buildings = Buildings::default();
         let uid = buildings.place(catalog.get("hut").unwrap(), Pos::new(1, 1), &mut grid, &mut wallet, 0).unwrap();
         assert_eq!(wallet.get(Resource::Wood), 10);
@@ -244,16 +377,49 @@ mod tests {
     }
 
     #[test]
-    fn production_accumulates_by_cycles() {
+    fn production_accumulates_and_collects_once() {
         let catalog = catalog();
         let mut grid = Grid::new(Bounds::new(8, 8));
-        let mut wallet = Wallet::default();
-        wallet.add(Resource::Wood, 5).unwrap();
+        let mut wallet = wallet(5, 0);
         let mut buildings = Buildings::default();
         let uid = buildings.place(catalog.get("farm").unwrap(), Pos::new(0, 0), &mut grid, &mut wallet, 0).unwrap();
-        let (resource, amount) = buildings.collect(uid, 2500, &catalog, &mut wallet).unwrap();
+        let report = buildings.advance(2500, &catalog);
+        assert_eq!(report.production_ready, vec![uid]);
+        let (resource, amount) = buildings.collect(uid, &catalog, &mut wallet).unwrap();
         assert_eq!(resource, Resource::Coins);
         assert_eq!(amount, 10);
         assert_eq!(wallet.get(Resource::Coins), 10);
+        assert!(buildings.collect(uid, &catalog, &mut wallet).is_err());
+    }
+
+    #[test]
+    fn production_respects_capacity() {
+        let catalog = catalog();
+        let mut grid = Grid::new(Bounds::new(8, 8));
+        let mut wallet = wallet(5, 0);
+        let mut buildings = Buildings::default();
+        let uid = buildings.place(catalog.get("farm").unwrap(), Pos::new(0, 0), &mut grid, &mut wallet, 0).unwrap();
+        buildings.advance(10_000, &catalog);
+        let (_, amount) = buildings.collect(uid, &catalog, &mut wallet).unwrap();
+        assert_eq!(amount, 20);
+    }
+
+    #[test]
+    fn construction_must_finish_before_training() {
+        let catalog = catalog();
+        let mut grid = Grid::new(Bounds::new(8, 8));
+        let mut wallet = wallet(5, 100);
+        let mut buildings = Buildings::default();
+        let uid = buildings.place(catalog.get("barracks").unwrap(), Pos::new(0, 0), &mut grid, &mut wallet, 0).unwrap();
+        assert!(buildings.train(uid, "infantry", 0, &catalog, &mut wallet).is_err());
+        let report = buildings.advance(1000, &catalog);
+        assert_eq!(report.construction_complete, vec![uid]);
+        let job = buildings.train(uid, "infantry", 1000, &catalog, &mut wallet).unwrap();
+        assert_eq!(job.finish_at_ms, 1500);
+        assert_eq!(wallet.get(Resource::Coins), 90);
+        assert!(buildings.collect_training(uid, 1200, &catalog).is_err());
+        let report = buildings.advance(1600, &catalog);
+        assert_eq!(report.training_complete, vec![uid]);
+        assert_eq!(buildings.collect_training(uid, 1600, &catalog).unwrap(), "infantry");
     }
 }

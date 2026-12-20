@@ -90,11 +90,22 @@ version = "0.1.0"
 dependencies = [
  "empires-buildings",
  "empires-economy",
+ "empires-progression",
  "empires-save",
  "empires-sim",
  "empires-world",
  "jni",
  "serde_json",
+]
+
+[[package]]
+name = "empires-progression"
+version = "0.1.0"
+dependencies = [
+ "empires-economy",
+ "serde",
+ "serde_json",
+ "thiserror 2.0.21",
 ]
 
 [[package]]
@@ -113,6 +124,7 @@ version = "0.1.0"
 dependencies = [
  "empires-buildings",
  "empires-economy",
+ "empires-progression",
  "empires-save",
  "empires-world",
  "serde",

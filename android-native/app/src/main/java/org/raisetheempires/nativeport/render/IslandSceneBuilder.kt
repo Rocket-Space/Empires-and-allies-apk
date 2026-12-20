@@ -72,7 +72,7 @@ class IslandSceneBuilder(
             val item = items[obj.itemId]
             val footprintW = (item?.width ?: 1).toFloat()
             val footprintH = (item?.height ?: 1).toFloat()
-            val sprite = item?.let { spriteFor(it) }
+            val sprite = if (item != null) spriteFor(item) else placeholderSprite(categoryFor(item))
             val depth = IsoGeometry.depthKey(obj.x, obj.y, obj.z, footprintW, footprintH)
             entries.add(
                 DepthEntry(
@@ -115,13 +115,28 @@ class IslandSceneBuilder(
             ?: item.images.firstOrNull { it.name == "b3_n" && it.url != null }
             ?: item.images.firstOrNull { it.url != null }
         val symbol = symbolOf(imageDef?.url) ?: item.symbol
-        val baseImage = sprites.image(symbol) ?: return null
+        val category = categoryFor(item)
+        val baseImage = sprites.image(symbol, category) ?: sprites.placeholder(category) ?: return null
         val base = composite(baseImage, item)
         val (offsetX, offsetY) = IsoGeometry.parsePair(imageDef?.offset ?: item.offset)
         val imageOffsetX = -base.width / 2f + offsetX
         val imageOffsetY = -base.height + item.height * IsoGeometry.CELL + offsetY
         val overlay = buildOverlay(imageDef, imageOffsetX, imageOffsetY)
         return ObjectSprite(base, imageOffsetX, imageOffsetY, overlay)
+    }
+
+    private fun placeholderSprite(category: String): ObjectSprite? {
+        val image = sprites.placeholder(category) ?: return null
+        return ObjectSprite(image, -image.width / 2f, -image.height + IsoGeometry.CELL)
+    }
+
+    private fun categoryFor(item: IslandItem?): String = when {
+        item == null -> "unknown"
+        item.type == "building" -> "building"
+        item.type == "unit" -> "unit"
+        item.type == "decoration" -> "decoration"
+        item.subtype == "weapon" -> "weapon"
+        else -> "unknown"
     }
 
     private fun composite(base: ImageBitmap, item: IslandItem): ImageBitmap {

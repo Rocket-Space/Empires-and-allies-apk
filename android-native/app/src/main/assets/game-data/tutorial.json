@@ -1,0 +1,2266 @@
+[
+ {
+  "id": "tut_step_start",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "disableStrategicMap",
+    "param": ""
+   },
+   {
+    "name": "setUnsellable",
+    "param": "V61,U01,Z11"
+   },
+   {
+    "name": "lockItemPurchase",
+    "param": "U01"
+   },
+   {
+    "name": "enableNeighborBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForEpisodeContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_startSpeech",
+  "text": "tut_stepA03_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "setPVPTutorialMode",
+    "param": "true"
+   },
+   {
+    "name": "showSpeechBubble",
+    "param": "Speech_Scarlett_0516_01"
+   },
+   {
+    "name": "waitForSpeechPopupContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_openStore",
+  "text": "tut_stepA03_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_STORE"
+   },
+   {
+    "name": "setStoreTab",
+    "param": "Military"
+   },
+   {
+    "name": "arrowTarget",
+    "param": "Z11"
+   },
+   {
+    "name": "waitForStoreClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_buyBarracks",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForMarketBuyClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeBarracksClient",
+  "text": "tut_stepA03_04",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "waitForObjectPlacedClient",
+    "param": "Z11"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_buildBarracks",
+  "text": "tut_step03_06",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "arrowAttach",
+    "param": "Z11"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForObjectSelected",
+    "param": "Z11"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_buildBarracks2",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForObjectSelected",
+    "param": "Z11"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_buildBarracks3",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForObjectSelected",
+    "param": "Z11"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeBarracksServer",
+  "text": "",
+  "validate_placement": "Z11",
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForObjectPlaced",
+    "param": "Z11"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_barracksQuestComplete",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "waitForQuestCompletion",
+    "param": "Q0516"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_setupTrainCadets",
+  "text": "tut_stepA07_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_RIGHT"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "clearLockedPurchaseItems",
+    "param": ""
+   },
+   {
+    "name": "waitForObjectSelected",
+    "param": "Z11"
+   },
+   {
+    "name": "waitForTaskClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_cadetsSelectBarracks",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "arrowAttach",
+    "param": "Z11"
+   },
+   {
+    "name": "waitForObjectSelected",
+    "param": "Z11"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_waitForContractScreenCadet",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForContractScreenLoaded",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_addArrowToCadet",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "arrowTarget",
+    "param": "U01"
+   },
+   {
+    "name": "waitForContractMarketBuyClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_cadetsComplete",
+  "text": "tut_stepA03_12",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "pauseTutorial",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_startFirstInvasion",
+  "text": "tut_stepA01_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "hideCombatUI",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForPVPMarkerLoaded",
+    "param": ""
+   },
+   {
+    "name": "waitForBattleStart",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_firstInvasionRepelOrPopup",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForPopupContinue",
+    "param": ""
+   },
+   {
+    "name": "waitForRepelClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_firstInvasionClickOnRepel",
+  "text": "tut_stepA01_01",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_RIGHT"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_PVP_PORTRAIT"
+   },
+   {
+    "name": "waitForRepelClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_firstInvasionStart",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "waitForBattleStart",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_firstInvasionCombatSequence",
+  "text": "tut_stepA01_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "arrowAttach",
+    "param": "PU1"
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "waitForBattlePause",
+    "param": ""
+   },
+   {
+    "name": "waitForCombatSequence",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_firstInvasionClientBattleEnd",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "pauseQuestStarts",
+    "param": ""
+   },
+   {
+    "name": "waitForBattleHostBattleEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_firstInvasionEnd",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForCombatEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_episode2",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showCombatUI",
+    "param": ""
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "waitForEpisodeContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_postFirstInvasionResumeQuests",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "resumeQuestStarts",
+    "param": ""
+   },
+   {
+    "name": "showCombatUI",
+    "param": ""
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "progressStep",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeFlagStart",
+  "text": "tut_stepA04_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForTaskClick",
+    "param": ""
+   },
+   {
+    "name": "waitForInventoryClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeFlagQuestDialog",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForPopupContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeFlagWaitForInventory",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_INVENTORY"
+   },
+   {
+    "name": "waitForInventoryClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeFlagWaitForInventoryOpen",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "arrowTarget",
+    "param": "S6"
+   },
+   {
+    "name": "waitForInventoryClosed",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeFlagEnd",
+  "text": "tut_stepA04_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForQuestCompletion",
+    "param": "Q6011"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_newNationViral",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "waitForNewNationContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_newNationViralEndPauseTutorial",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "resumeQuestStarts",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForPopupContinue",
+    "param": ""
+   },
+   {
+    "name": "waitForStoreClick",
+    "param": ""
+   },
+   {
+    "name": "waitForQuestCompletion",
+    "param": "Q0591"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_openStoreHouses",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "arrowTarget",
+    "param": "H16"
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_STORE"
+   },
+   {
+    "name": "setStoreTab",
+    "param": "Houses"
+   },
+   {
+    "name": "waitForStoreClick",
+    "param": ""
+   },
+   {
+    "name": "waitForQuestCompletion",
+    "param": "Q0591"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_buyHouse",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "setStoreTab",
+    "param": "Houses"
+   },
+   {
+    "name": "arrowTarget",
+    "param": "H16"
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForMarketBuyClick",
+    "param": ""
+   },
+   {
+    "name": "waitForQuestCompletion",
+    "param": "Q0591"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeHouseClient",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "waitForObjectPlacedClient",
+    "param": "H16"
+   },
+   {
+    "name": "waitForQuestCompletion",
+    "param": "Q0591"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeHouseEnd",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForQuestCompletion",
+    "param": "Q0591"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_buildFarm",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForPopupContinue",
+    "param": ""
+   },
+   {
+    "name": "waitForStoreClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_openStoreFarms",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_STORE"
+   },
+   {
+    "name": "setStoreTab",
+    "param": "Industry"
+   },
+   {
+    "name": "arrowTarget",
+    "param": "F01"
+   },
+   {
+    "name": "waitForStoreClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_buyFarm",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForMarketBuyClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeFarmClient",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForObjectPlacedClient",
+    "param": "F01"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_farmBuilt",
+  "text": "",
+  "validate_placement": "F01",
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForObjectBuilt",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_arrowFarmAgain",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "arrowAttach",
+    "param": "F01"
+   },
+   {
+    "name": "waitForObjectSelected",
+    "param": "F01"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_waitForFarmOpened",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "waitForContractScreenLoaded",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_arrowCorn",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "arrowTarget",
+    "param": "SG"
+   },
+   {
+    "name": "waitForContractMarketBuyClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_placeFarmEnd",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "pickLock",
+    "param": "none"
+   },
+   {
+    "name": "pickUnlock",
+    "param": "none"
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "pauseTutorial",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_zoomStart",
+  "text": "tut_stepA12_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForZoomOutClick",
+    "param": ""
+   },
+   {
+    "name": "waitForFullScreenClick",
+    "param": ""
+   },
+   {
+    "name": "waitForPopupContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_zoomFullSreen",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_FULL_SCREEN"
+   },
+   {
+    "name": "waitForZoomOutClick",
+    "param": ""
+   },
+   {
+    "name": "waitForFullScreenClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_zoomEndPauseTutorial",
+  "text": "tut_stepA12_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "pauseTutorial",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2RepelClick",
+  "text": "tut_stepA02_11",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "movecamera",
+    "param": "54,48"
+   },
+   {
+    "name": "waitForRepelClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2SelectUnit",
+  "text": "tut_stepA02_12",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "enablePreBattleUIControls",
+    "param": ""
+   },
+   {
+    "name": "pickLock",
+    "param": "none"
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "combatLockSelection",
+    "param": "V61"
+   },
+   {
+    "name": "hideCombatUI",
+    "param": ""
+   },
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "alwaysShowCombatClassIcon",
+    "param": "true"
+   },
+   {
+    "name": "arrowAttach",
+    "param": "V61"
+   },
+   {
+    "name": "waitForCombatUnitClick",
+    "param": "V61"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2SelectEnemy",
+  "text": "tut_stepA02_14",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "combatUnlockSelection",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "arrowAttach",
+    "param": "PU3"
+   },
+   {
+    "name": "waitForCombatUnitClick",
+    "param": "PU3"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2Wait1",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForCombatSequence",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2FlashClassIcons",
+  "text": "tut_stepA02_16",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "highlightCombatUnitClassIcon",
+    "param": "PU3"
+   },
+   {
+    "name": "highlightPlayerClassCombatIcon",
+    "param": "1"
+   },
+   {
+    "name": "waitForCombatSequence",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2Wait2",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "waitForCombatSequence",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2ClientBattleEnd",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "pauseQuestStarts",
+    "param": ""
+   },
+   {
+    "name": "waitForBattleHostBattleEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_invasion2BattleExit",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "removePlayerClassCombatIcon",
+    "param": ""
+   },
+   {
+    "name": "removeHighlightCombatUnitClassIcon",
+    "param": ""
+   },
+   {
+    "name": "combatUnlockSelection",
+    "param": ""
+   },
+   {
+    "name": "alwaysShowCombatClassIcon",
+    "param": "false"
+   },
+   {
+    "name": "waitForCombatEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_darkAllianceStart",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showCombatUI",
+    "param": ""
+   },
+   {
+    "name": "pickUnlock",
+    "param": "none"
+   },
+   {
+    "name": "pickLock",
+    "param": "none"
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "showSpeechBubble",
+    "param": "Speech_Scarlett_E1_03"
+   },
+   {
+    "name": "waitForSpeechPopupContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_darkAllianceDossier",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "showLetter",
+    "param": "Quest_Q1045_End"
+   },
+   {
+    "name": "attachArrowToDossier",
+    "param": ""
+   },
+   {
+    "name": "waitForLetterClose",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_steeleVisitStart",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "setPVPTutorialMode",
+    "param": "false"
+   },
+   {
+    "name": "resumeQuestStarts",
+    "param": ""
+   },
+   {
+    "name": "enableNeighborBar",
+    "param": "true"
+   },
+   {
+    "name": "waitForPopupContinue",
+    "param": ""
+   },
+   {
+    "name": "waitForNeighborVisitClick",
+    "param": "-1"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_steeleVisitClick",
+  "text": "tut_step06_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "highlightNeighbor",
+    "param": "-1"
+   },
+   {
+    "name": "waitForNeighborVisitClick",
+    "param": "-1"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_steeleVisitWorldLoaded",
+  "text": "tut_stepA02_13",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForWorldLoaded",
+    "param": "-1"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_steeleVisitTendComplete",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "pauseQuestStarts",
+    "param": ""
+   },
+   {
+    "name": "enableNeighborBar",
+    "param": "false"
+   },
+   {
+    "name": "disableIslandReturnHomeButton",
+    "param": ""
+   },
+   {
+    "name": "waitForQuestCompletePopupContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_steeleVisitReturHome",
+  "text": "tut_stepA09_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_RIGHT"
+   },
+   {
+    "name": "enableIslandReturnHomeButton",
+    "param": ""
+   },
+   {
+    "name": "enableNeighborBar",
+    "param": "true"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_HOME"
+   },
+   {
+    "name": "waitForReturnHome",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_inviteFriendsViral",
+  "text": "tut_stepA08_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "resumeQuestStarts",
+    "param": ""
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "showViral",
+    "param": "invite_friends"
+   },
+   {
+    "name": "waitForInviteFriendsContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_inviteFriendsEndPauseTutorial",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "pauseTutorial",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1Start",
+  "text": "tut_stepA02_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "enableStrategicMap",
+    "param": ""
+   },
+   {
+    "name": "waitForStratMapClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1StratMap",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForStratMapLoaded",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1IslandClick",
+  "text": "tut_stepA06_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_RIGHT"
+   },
+   {
+    "name": "highlightStratMapVillain",
+    "param": "v04"
+   },
+   {
+    "name": "arrowIsland",
+    "param": "island01"
+   },
+   {
+    "name": "waitForStratMapHomeClick",
+    "param": ""
+   },
+   {
+    "name": "waitForIslandClick",
+    "param": "0"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1ClearAndProgress",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "progressStep",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1SetupBattle",
+  "text": "tut_stepA02_07",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "disableUnitCardRemove",
+    "param": ""
+   },
+   {
+    "name": "waitForPreBattleUI",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1SelectCannon",
+  "text": "tut_stepA02_06",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "disablePreBattleUIControls",
+    "param": ""
+   },
+   {
+    "name": "hideCombatUI",
+    "param": ""
+   },
+   {
+    "name": "pickLock",
+    "param": "all"
+   },
+   {
+    "name": "configureGridForItem",
+    "param": "V61"
+   },
+   {
+    "name": "arrowTarget",
+    "param": "V61"
+   },
+   {
+    "name": "pickUnlock",
+    "param": "V61"
+   },
+   {
+    "name": "stencilCombatUIItem",
+    "param": "V61"
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "waitForCombatUnitAdd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1SelectCadet",
+  "text": "tut_stepA02_08",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "enableIslandReturnHomeButton",
+    "param": ""
+   },
+   {
+    "name": "configureGridForItem",
+    "param": "U01"
+   },
+   {
+    "name": "arrowTarget",
+    "param": "U01"
+   },
+   {
+    "name": "pickUnlock",
+    "param": "U01"
+   },
+   {
+    "name": "stencilCombatUIItem",
+    "param": "U01"
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "waitForCombatUnitAdd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1FightButtonClick",
+  "text": "tut_stepA02_10",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "pickUnlock",
+    "param": "none"
+   },
+   {
+    "name": "pickLock",
+    "param": "none"
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_COMBAT_FIGHT"
+   },
+   {
+    "name": "waitForCombatFightClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1BattleEndClient",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "enableCombatPauseRetreatButtons",
+    "param": "false"
+   },
+   {
+    "name": "waitForBattleHostBattleEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunshc1ExitBattle1",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForCombatEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1Battle2Speeech",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "enableUnitCardRemove",
+    "param": ""
+   },
+   {
+    "name": "enableCombatPauseRetreatButtons",
+    "param": "true"
+   },
+   {
+    "name": "showCombatUI",
+    "param": ""
+   },
+   {
+    "name": "showSpeechBubble",
+    "param": "Speech_Scarlett_E3_03"
+   },
+   {
+    "name": "waitForSpeechPopupContinue",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1Battle2IslandClick",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "waitForIslandClick",
+    "param": "1"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1AlliesStart",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "pickLock",
+    "param": "all"
+   },
+   {
+    "name": "limitAllySelection",
+    "param": "-1"
+   },
+   {
+    "name": "waitForCombatAllySelectScreen",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1AlliesAllyAdd",
+  "text": "tut_step07_02",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "pickUnlock",
+    "param": "-1"
+   },
+   {
+    "name": "disablePreBattleUIControls",
+    "param": ""
+   },
+   {
+    "name": "hideCombatUI",
+    "param": ""
+   },
+   {
+    "name": "limitAllySelection",
+    "param": "-1"
+   },
+   {
+    "name": "arrowTarget",
+    "param": "-1"
+   },
+   {
+    "name": "stencilCombatAllyItem",
+    "param": "-1"
+   },
+   {
+    "name": "waitForCombatAllyAdd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1AlliesAllyNext",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_COMBAT_SETUP_NEXT"
+   },
+   {
+    "name": "pickLock",
+    "param": "none"
+   },
+   {
+    "name": "pickUnlock",
+    "param": "none"
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "waitForCombatAllyNext",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1AlliesBattleStart",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "waitForSpecificBattleStart",
+    "param": "C000,1"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1AllyUsed",
+  "text": "tut_step07_04",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "enablePreBattleUIControls",
+    "param": ""
+   },
+   {
+    "name": "hideCombatUI",
+    "param": ""
+   },
+   {
+    "name": "arrowTarget",
+    "param": "-1"
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_RIGHT"
+   },
+   {
+    "name": "stencilCombatAlly",
+    "param": "-1"
+   },
+   {
+    "name": "waitForCombatAllyUsed",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1AllyClientBattleEnd",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForBattleHostBattleEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1AllyCombatExit",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForCombatEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_krunsch1EndPauseTutorial",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showCombatUI",
+    "param": ""
+   },
+   {
+    "name": "clearUnsellable",
+    "param": ""
+   },
+   {
+    "name": "pauseTutorial",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpStart",
+  "text": "tut_stepA10_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "enableStrategicMap",
+    "param": ""
+   },
+   {
+    "name": "progressStep",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_remindCombatUI",
+  "text": "tut_step05_00",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForStratMapClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_remindCombatUIWaitForIslandClick",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForStratMapHomeClick",
+    "param": ""
+   },
+   {
+    "name": "waitForIslandClick",
+    "param": "0"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_remindCombatUIWaitForPreBattleUI",
+  "text": "tut_step_A06_03",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "alwaysShowCombatClassIcon",
+    "param": "true"
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForStratMapHomeClick",
+    "param": ""
+   },
+   {
+    "name": "waitForPreBattleUI",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_remindCombatUIShowCircles",
+  "text": "tut_stepA06_04",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "highlightCombatUnitClassIcon",
+    "param": "V61"
+   },
+   {
+    "name": "highlightCombatTooltipClassIcon",
+    "param": "artillery"
+   },
+   {
+    "name": "waitForBattleCancel",
+    "param": ""
+   },
+   {
+    "name": "waitForCombatFightClick",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_remindCombatUIClearCircles",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "alwaysShowCombatClassIcon",
+    "param": "false"
+   },
+   {
+    "name": "clearHighlightCombatTooltipClassIcon",
+    "param": ""
+   },
+   {
+    "name": "removeHighlightCombatUnitClassIcon",
+    "param": ""
+   },
+   {
+    "name": "progressStep",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpBattleStart",
+  "text": "tut_step05_03",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "waitForSpecificBattleStart",
+    "param": "C004,5"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpBattleSequence1",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "disableSpecialPowers",
+    "param": ""
+   },
+   {
+    "name": "enableCombatPauseRetreatButtons",
+    "param": "false"
+   },
+   {
+    "name": "waitForCombatSequence",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpBattleSequence2",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "disableSpecialPowers",
+    "param": ""
+   },
+   {
+    "name": "waitForCombatSequence",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpSelectButton",
+  "text": "tut_step05_02",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "enableSpecialPowers",
+    "param": ""
+   },
+   {
+    "name": "disableSpecialPowerSelectionUIControls",
+    "param": ""
+   },
+   {
+    "name": "combatLockSelection",
+    "param": "U73"
+   },
+   {
+    "name": "sendEvent",
+    "param": "UI_SPECIAL_POWER"
+   },
+   {
+    "name": "showBar",
+    "param": "true,UPPER_LEFT"
+   },
+   {
+    "name": "pickLock",
+    "param": "all"
+   },
+   {
+    "name": "pickUnlock",
+    "param": "N36"
+   },
+   {
+    "name": "waitforCombatSpecialPowerSelectScreenPreAnim",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpWaitForPowerScren",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "enableSpecialPowerSelectionTooltip",
+    "param": "false"
+   },
+   {
+    "name": "waitForCombatSpecialPowerSelectScreen",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpPowerSelected",
+  "text": "tut_step05_03",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "arrowTarget",
+    "param": "N36"
+   },
+   {
+    "name": "combatUnlockSelection",
+    "param": ""
+   },
+   {
+    "name": "waitForCombatConsumableSelected",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpPowerUsed",
+  "text": "tut_step05_04",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "pickLock",
+    "param": "none"
+   },
+   {
+    "name": "pickUnlock",
+    "param": "none"
+   },
+   {
+    "name": "arrowAttach",
+    "param": "PCK"
+   },
+   {
+    "name": "combatLockSelection",
+    "param": "PCK"
+   },
+   {
+    "name": "clearStencil",
+    "param": ""
+   },
+   {
+    "name": "waitForCombatUnitClick",
+    "param": "PCK"
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpEndClient",
+  "text": "tut_step05_10",
+  "validate_placement": null,
+  "combat_step": true,
+  "funcs": [
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "enableSpecialPowerSelectionTooltip",
+    "param": "true"
+   },
+   {
+    "name": "enableSpecialPowerSelectionUIControls",
+    "param": ""
+   },
+   {
+    "name": "combatUnlockSelection",
+    "param": ""
+   },
+   {
+    "name": "waitForBattleHostBattleEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerupTutorialCombatEnd",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "waitForCombatEnd",
+    "param": ""
+   }
+  ]
+ },
+ {
+  "id": "tut_step_powerUpTutorialEnableCombatButtons",
+  "text": "",
+  "validate_placement": null,
+  "combat_step": false,
+  "funcs": [
+   {
+    "name": "sendEvent",
+    "param": "UI_ENABLE"
+   },
+   {
+    "name": "showBar",
+    "param": "false"
+   },
+   {
+    "name": "clearArrows",
+    "param": ""
+   },
+   {
+    "name": "enableSpecialPowerSelectionTooltip",
+    "param": "true"
+   },
+   {
+    "name": "enableSpecialPowerSelectionUIControls",
+    "param": ""
+   },
+   {
+    "name": "combatUnlockSelection",
+    "param": ""
+   },
+   {
+    "name": "enableCombatPauseRetreatButtons",
+    "param": "true"
+   },
+   {
+    "name": "pauseTutorial",
+    "param": ""
+   }
+  ]
+ }
+]

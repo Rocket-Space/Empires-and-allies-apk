@@ -3078,5 +3078,819 @@
   "files": [
    "road_bricks_red.png.png"
   ]
+ },
+ {
+  "swf": "Units_Sea.swf",
+  "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png",
+  "source": "recovered:586c2e8bb0c04ffbe9ffa00c94396075",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_jpeg3",
+  "width": 0,
+  "height": 0,
+  "files": [
+   "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png.jpg",
+   "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png.alpha.png"
+  ],
+  "provenance": "assets/game/units/Units_Sea.swf"
+ },
+ {
+  "swf": "Units_Sea.swf",
+  "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png",
+  "source": "recovered:586c2e8bb0c04ffbe9ffa00c94396075",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_jpeg3",
+  "width": 0,
+  "height": 0,
+  "files": [
+   "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png.jpg",
+   "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png.alpha.png"
+  ],
+  "provenance": "assets/game/units/Units_Sea.swf"
+ },
+ {
+  "swf": "Buildables_Icons_0.swf",
+  "symbol": "Monkey01_96.png",
+  "source": "recovered:a0c835b2d68e23c05addf093aa484272",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Monkey01_96.png"
+  ],
+  "provenance": "assets/game/gifts/Monkey01_96.png"
+ },
+ {
+  "swf": "Buildings_Icons.swf",
+  "symbol": "AWC_AeronauticCradle_01_96.png",
+  "source": "recovered:5d65d11abed64ab5693508d6731732cb",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "AWC_AeronauticCradle_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/AWC_AeronauticCradle_01_96.png"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "BoxOfNails_96.png",
+  "source": "recovered:ab94568bd89b9422cb280fa677235ee3",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BoxOfNails_96.png"
+  ],
+  "provenance": "assets/game/gifts/BoxOfNails_96.png"
+ },
+ {
+  "swf": "MegaSeries_07.swf",
+  "symbol": "BombDisposalRobot_01_96.png",
+  "source": "recovered:cb22cc4a0a245a107eb9376bfe408487",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BombDisposalRobot_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/BombDisposalRobot_01_96.png"
+ },
+ {
+  "swf": "MegaSeries_07.swf",
+  "symbol": "MGS07_BombSquad_01_96.png",
+  "source": "recovered:e1af52c16c37fb99aac04197df186f62",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MGS07_BombSquad_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MGS07_BombSquad_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_52.swf",
+  "symbol": "MS52_BombDisposalSuit_01_96.png",
+  "source": "recovered:dbb4d9be8fa87efd194f984ea228c2b3",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS52_BombDisposalSuit_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS52_BombDisposalSuit_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_52.swf",
+  "symbol": "MS52_CarrierPigeon_01_96.png",
+  "source": "recovered:d1ee79de94a029dcac1b1a5efe97e214",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS52_CarrierPigeon_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS52_CarrierPigeon_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_52.swf",
+  "symbol": "MS52_RemoteDetonators_01_96.png",
+  "source": "recovered:0bb0ff3655d48e13391166511b420f00",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS52_RemoteDetonators_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS52_RemoteDetonators_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_54.swf",
+  "symbol": "MS54_BootCampCadenceSong_01_96.png",
+  "source": "recovered:89ec31bfc41b07b20766d5f44bb49ed6",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS54_BootCampCadenceSong_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS54_BootCampCadenceSong_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_54.swf",
+  "symbol": "MS54_DisciplinaryRuler_01_96.png",
+  "source": "recovered:a79e67a2cb27f272f5127f8c28035c88",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS54_DisciplinaryRuler_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS54_DisciplinaryRuler_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_57.swf",
+  "symbol": "MS57_Bug_01_96.png",
+  "source": "recovered:2f64bffcfe0eca4801ce9421435eb06f",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS57_Bug_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS57_Bug_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_57.swf",
+  "symbol": "MS57_CircuitTester_01_96.png",
+  "source": "recovered:e662dc3fec801431c6cd65cd29976452",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS57_CircuitTester_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS57_CircuitTester_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_58.swf",
+  "symbol": "MS58_Lifejackets_01_96.png",
+  "source": "recovered:be37253d4d771f0b17a3a6563bdeffa2",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS58_Lifejackets_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS58_Lifejackets_01_96.png"
+ },
+ {
+  "swf": "MiniSeries_58.swf",
+  "symbol": "MS58_SpecialOpsGroundTeam_01_96.png",
+  "source": "recovered:38c70120225dc8195740857d9f20e118",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MS58_SpecialOpsGroundTeam_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MS58_SpecialOpsGroundTeam_01_96.png"
+ },
+ {
+  "swf": "Quests_TimedQuest_0.swf",
+  "symbol": "LE52_EvacuationExperts_01_96.png",
+  "source": "recovered:c9ab06f530a08ec332613ab78248d5a5",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "LE52_EvacuationExperts_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/LE52_EvacuationExperts_01_96.png"
+ },
+ {
+  "swf": "Quests_TimedQuest_0.swf",
+  "symbol": "Parachutes_01_96.png",
+  "source": "recovered:3170c0fe3e8afc1057475d1ff2fda9bc",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Parachutes_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/Parachutes_01_96.png"
+ },
+ {
+  "swf": "Quests_TimedQuest_0.swf",
+  "symbol": "PocketKnives_01_96.png",
+  "source": "recovered:c7385591025ac584936ef168316d8295",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "PocketKnives_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/PocketKnives_01_96.png"
+ },
+ {
+  "swf": "Units_Air_Icons.swf",
+  "symbol": "Unit_Air_Swedish_Gripen_Fighter_SW_icon.png",
+  "source": "recovered:1333c810dbc29cd2b05ef336187d9310",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Unit_Air_Swedish_Gripen_Fighter_SW_icon.png"
+  ],
+  "provenance": "assets/game/gifts/Unit_Air_Swedish_Gripen_Fighter_SW_icon.png"
+ },
+ {
+  "swf": "Units_Land.swf",
+  "symbol": "Unit_Land_AntiTank_Infantry_Lvl02_SW_Icon.png",
+  "source": "recovered:b10e2c947c2726f3de7f2f8580363877",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Unit_Land_AntiTank_Infantry_Lvl02_SW_Icon.png"
+  ],
+  "provenance": "assets/game/gifts/Unit_Land_AntiTank_Infantry_Lvl02_SW_Icon.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "RedTitanRailgunArm_01_96.png",
+  "source": "recovered:b6142e81c3e49ec1b736481e8b1160c4",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "RedTitanRailgunArm_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/RedTitanRailgunArm_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "ImpactCrusher_01_96.png",
+  "source": "recovered:072f5968e1ad8dd0e517ced99da77893",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ImpactCrusher_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/ImpactCrusher_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "MalkaraMissile_01_96.png",
+  "source": "recovered:15bd9ea8e8703d612afb199c5bb9805b",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MalkaraMissile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MalkaraMissile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "HellfireMissile_01_96.png",
+  "source": "recovered:1df8b8906830b784780f628d5c5b174d",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "HellfireMissile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/HellfireMissile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "DeckTurret_96.png",
+  "source": "recovered:26e5c41d1a43934b91a59d6359dc3a0d",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "DeckTurret_96.png"
+  ],
+  "provenance": "assets/game/gifts/DeckTurret_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "Torpedo_96.png",
+  "source": "recovered:34bfd70dd7fe9c89836e7dd39f687b37",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Torpedo_96.png"
+  ],
+  "provenance": "assets/game/gifts/Torpedo_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "CannonCompass_01_96.png",
+  "source": "recovered:377363ff1ae9fb21d1f5bced8e60e009",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "CannonCompass_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/CannonCompass_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "BreachLoadingCannon_01_96.png",
+  "source": "recovered:3824e035caadd3952aa58e629c604fe1",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BreachLoadingCannon_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/BreachLoadingCannon_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "BearBomberMissile_01_96.png",
+  "source": "recovered:3ab9836b510ece288bd5886e1af43d09",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BearBomberMissile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/BearBomberMissile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "HunleySparTorpedo_01_96.png",
+  "source": "recovered:4a7f26cab71e98f25386ae34296454e4",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "HunleySparTorpedo_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/HunleySparTorpedo_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "DD04_Missile_01_96.png",
+  "source": "recovered:4d7a765092ab59277b5b5bbd9bd2b2fc",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "DD04_Missile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/DD04_Missile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "AAM4Missile_01_96.png",
+  "source": "recovered:52285de109ed4f8f97e3e5f060621ee3",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "AAM4Missile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/AAM4Missile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "MGS05_SunburnMissile_01_96.png",
+  "source": "recovered:53fca9fba1e7b01f073ad6d7a76e8769",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MGS05_SunburnMissile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MGS05_SunburnMissile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "DD01_BarosaurusTurretBluePrint_01_96.png",
+  "source": "recovered:5ed59c99d8a01b7e601413b97efb81ee",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "DD01_BarosaurusTurretBluePrint_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/DD01_BarosaurusTurretBluePrint_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "BD05_FrenchCannon_01_96.png",
+  "source": "recovered:6639b5617f69eecdbae0d1bd85553c82",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BD05_FrenchCannon_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/BD05_FrenchCannon_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "GFalconWinderMissiles_01_96.png",
+  "source": "recovered:69417e08c0d37cda80a8176ab30e2138",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "GFalconWinderMissiles_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/GFalconWinderMissiles_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "PhoenixRFweaponSystem_01_96.png",
+  "source": "recovered:6ff12c107970a4b539a1ac1c3dd96a7c",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "PhoenixRFweaponSystem_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/PhoenixRFweaponSystem_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "T7_CruiseTorpedo_01_96.png",
+  "source": "recovered:7205e7a25c94e8ad1d52fcdb8cc7d45f",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "T7_CruiseTorpedo_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/T7_CruiseTorpedo_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "NSSMMissileLauncher_01_96.png",
+  "source": "recovered:78898d74cd1bc0941b889edb28b48856",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "NSSMMissileLauncher_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/NSSMMissileLauncher_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "HellfireMissile_01_90.png",
+  "source": "recovered:83e263b66f2e67a9b95cb710ca0a4e73",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 90,
+  "height": 90,
+  "files": [
+   "HellfireMissile_01_90.png"
+  ],
+  "provenance": "assets/game/feeds/HellfireMissile_01_90.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "RedTitanHeadCannon_01_96.png",
+  "source": "recovered:8d9d5ed739268a0d6128706f808634b1",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "RedTitanHeadCannon_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/RedTitanHeadCannon_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "MtLionWeaponsCtrlSys_01_90.png",
+  "source": "recovered:90319aa71778d47ebe3dd03e2f9aa6e4",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 90,
+  "height": 90,
+  "files": [
+   "MtLionWeaponsCtrlSys_01_90.png"
+  ],
+  "provenance": "assets/game/feeds/MtLionWeaponsCtrlSys_01_90.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "MissileRadar_01_96.png",
+  "source": "recovered:940dd976c22f1a86295f71797b4d1641",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MissileRadar_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MissileRadar_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "MechReaperMissiles_96.png",
+  "source": "recovered:95d60cf76f607ac8347a2df4a92fc480",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MechReaperMissiles_96.png"
+  ],
+  "provenance": "assets/game/gifts/MechReaperMissiles_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "JavelinMissile_01_96.png",
+  "source": "recovered:9b43c29cf5befbbd172b79cf3e2ececa",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "JavelinMissile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/JavelinMissile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "MissileInterceptors_01_96.png",
+  "source": "recovered:aa12e7ba474ac97a5c115012dabfaa22",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MissileInterceptors_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MissileInterceptors_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "InfraredMissile_01_96.png",
+  "source": "recovered:c13e6f8c3c9f6b659a2d73cfd406ce56",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "InfraredMissile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/InfraredMissile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "WeaponsCrate_96.png",
+  "source": "recovered:c2f2a58fe4f8d94065e8c6cc31f8e4be",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "WeaponsCrate_96.png"
+  ],
+  "provenance": "assets/game/gifts/WeaponsCrate_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "T7_PendulumImpactTester_01_96.png",
+  "source": "recovered:c2f77bc23836cc297856b297ae9426a2",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "T7_PendulumImpactTester_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/T7_PendulumImpactTester_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "BearBomberMissile_01_90.png",
+  "source": "recovered:d3ecc18440d06472c909c9ca4039d037",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 90,
+  "height": 90,
+  "files": [
+   "BearBomberMissile_01_90.png"
+  ],
+  "provenance": "assets/game/feeds/BearBomberMissile_01_90.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "WombatGyroTurret_01_96.png",
+  "source": "recovered:d8d9cf650c75915901fae2a999ff6996",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "WombatGyroTurret_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/WombatGyroTurret_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "DardoCannon_01_96.png",
+  "source": "recovered:eca11d454560cd998c1f47cff12f958d",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "DardoCannon_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/DardoCannon_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "AWC_AircraftWeapons_01_96.png",
+  "source": "recovered:f0b90a2707cb82c5675051c1296299a5",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "AWC_AircraftWeapons_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/AWC_AircraftWeapons_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "DD04_WT4DualTurret_01_96.png",
+  "source": "recovered:f75233574d5e85735b46788f6ab731c2",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "DD04_WT4DualTurret_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/DD04_WT4DualTurret_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "EurocopterMistralMissile_01_96.png",
+  "source": "recovered:fc679dbf90b0098d07cd18358ce4c26f",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "EurocopterMistralMissile_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/EurocopterMistralMissile_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "CV2_ModelCannonRamrod_01_96.png",
+  "source": "recovered:fe75f44da0adbae9ba4269c052903450",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "CV2_ModelCannonRamrod_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/CV2_ModelCannonRamrod_01_96.png"
+ },
+ {
+  "swf": "recovered",
+  "symbol": "MtLionWeaponsCtrlSys_01_96.png",
+  "source": "recovered:ffbc3347d789f7f21aa4a17cfed0afbc",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "recovered_png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "MtLionWeaponsCtrlSys_01_96.png"
+  ],
+  "provenance": "assets/game/gifts/MtLionWeaponsCtrlSys_01_96.png"
  }
 ]

@@ -10,7 +10,51 @@ data class BuildingDef(
     val id: String,
     val name: String = "",
     val width: Int = 1,
-    val height: Int = 1
+    val height: Int = 1,
+    val code: String = "",
+    val subtype: String = "",
+    @SerialName("build_ms") val buildMs: Long = 0,
+    @SerialName("build_ms_status") val buildMsStatus: String = "UNRECOVERED",
+    val cost: List<ResourceAmount> = emptyList(),
+    val production: ProductionDef? = null,
+    @SerialName("production_status") val productionStatus: String = "UNRECOVERED"
+)
+
+@Serializable
+data class ResourceAmount(
+    val resource: String = "",
+    val value: Long = 0
+)
+
+@Serializable
+data class ProductionDef(
+    val resource: String = "",
+    val amount: Long = 0,
+    @SerialName("interval_ms") val intervalMs: Long = 0,
+    val capacity: Long = 0
+)
+
+@Serializable
+data class UnitDef(
+    val id: String = "",
+    val code: String = "",
+    val kind: String = "",
+    @SerialName("unit_type") val unitType: String = "",
+    val strength: Int = 0,
+    val energy: Int = 0,
+    val tier: Int = 0,
+    val cost: List<ResourceAmount> = emptyList(),
+    @SerialName("required_level") val requiredLevel: Int = 1,
+    @SerialName("train_ms") val trainMs: Long = 0,
+    @SerialName("train_ms_status") val trainMsStatus: String = "UNRECOVERED",
+    val trainer: String? = null,
+    val image: String? = null
+)
+
+@Serializable
+data class LocalizedText(
+    val text: String = "",
+    val resolved: Boolean = false
 )
 
 @Serializable
@@ -33,17 +77,71 @@ data class WorldObject(
     val uid: Long = 0,
     @SerialName("def_id") val defId: String = "",
     val name: String = "",
+    val code: String = "",
     val x: Int = 0,
     val y: Int = 0,
     val width: Int = 1,
     val height: Int = 1,
-    val state: String = "Idle"
+    val state: String = "Idle",
+    val level: Int = 1,
+    val pending: Long = 0,
+    @SerialName("ready_in_ms") val readyInMs: Long = 0,
+    @SerialName("production_resource") val productionResource: String? = null,
+    @SerialName("production_amount") val productionAmount: Long? = null,
+    @SerialName("training_unit") val trainingUnit: String? = null,
+    @SerialName("training_ready_in_ms") val trainingReadyInMs: Long? = null
+)
+
+@Serializable
+data class TaskSnapshot(
+    val id: String = "",
+    val action: String = "",
+    val description: String = "",
+    val progress: Long = 0,
+    val required: Long = 0,
+    val completed: Boolean = false,
+    val supported: Boolean = false
+)
+
+@Serializable
+data class RewardSnapshot(
+    val kind: String = "",
+    val count: Long = 0,
+    val item: String = ""
+)
+
+@Serializable
+data class MissionSnapshot(
+    val id: String = "",
+    val title: String = "",
+    val status: String = "Locked",
+    val tasks: List<TaskSnapshot> = emptyList(),
+    val rewards: List<RewardSnapshot> = emptyList()
+)
+
+@Serializable
+data class TutorialSnapshot(
+    val index: Int = 0,
+    @SerialName("step_id") val stepId: String = "",
+    val text: String = "",
+    val active: Boolean = false,
+    val completed: Boolean = false,
+    val skipped: Boolean = false,
+    @SerialName("paused_reason") val pausedReason: String? = null,
+    val waiting: List<String> = emptyList(),
+    val highlights: List<String> = emptyList()
 )
 
 @Serializable
 data class Snapshot(
     @SerialName("clock_ms") val clockMs: Long = 0,
+    val level: Long = 1,
+    val xp: Long = 0,
     val wallet: Map<String, Long> = emptyMap(),
+    val units: Map<String, Long> = emptyMap(),
+    val inventory: Map<String, Long> = emptyMap(),
+    val missions: List<MissionSnapshot> = emptyList(),
+    val tutorial: TutorialSnapshot = TutorialSnapshot(),
     val objects: List<WorldObject> = emptyList()
 )
 
@@ -52,7 +150,18 @@ data class GameEvent(
     val type: String = "",
     val reason: String? = null,
     val resource: String? = null,
-    val amount: Long? = null
+    val amount: Long? = null,
+    val uid: Long? = null,
+    @SerialName("unit_id") val unitId: String? = null,
+    val count: Long? = null,
+    @SerialName("mission_id") val missionId: String? = null,
+    val status: String? = null,
+    val index: Int? = null,
+    @SerialName("step_id") val stepId: String? = null,
+    val text: String? = null,
+    @SerialName("paused_reason") val pausedReason: String? = null,
+    val pending: Long? = null,
+    @SerialName("ready_in_ms") val readyInMs: Long? = null
 )
 
 @Serializable
@@ -86,4 +195,12 @@ class GameData(private val context: Context) {
     fun snapshot(raw: String): Snapshot = json.decodeFromString(raw)
 
     fun events(raw: String): List<GameEvent> = json.decodeFromString(raw)
+
+    fun units(): List<UnitDef> = json.decodeFromString(read("game-data/units.json"))
+
+    fun missionsJson(): String = read("game-data/missions.json")
+
+    fun tutorialJson(): String = read("game-data/tutorial.json")
+
+    fun localization(): Map<String, LocalizedText> = json.decodeFromString(read("game-data/localization.json"))
 }

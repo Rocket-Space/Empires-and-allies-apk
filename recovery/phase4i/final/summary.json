@@ -1,0 +1,43 @@
+{
+ "branch": "phase4/playable-original-gameplay",
+ "base_commit": "00d429621064454c1a73a9d5daa780b0266411c1",
+ "rust_tests": 34,
+ "libraries_recovered": 0,
+ "external_libraries_audited": 161,
+ "resources_extracted": {
+  "image_symbols": 147,
+  "image_files": 294,
+  "sprites": 40,
+  "sounds": 9,
+  "fonts": 0,
+  "integrated_recovered_symbols": 58
+ },
+ "resource_manifest": {
+  "original": 333,
+  "recovered": 129,
+  "placeholder": 163
+ },
+ "gameplay_data": {
+  "buildings": 115,
+  "catalog_entries": 1823,
+  "units": 1505,
+  "missions": 863,
+  "mission_tasks": 1795,
+  "mission_tasks_supported": 616,
+  "tutorial_steps": 100,
+  "levels": 85
+ },
+ "railgun": {
+  "exact": 0,
+  "functional": 0,
+  "visual": 0,
+  "structural_candidate": 24,
+  "unresolved": 0
+ },
+ "missing": {
+  "symbols_unresolved": 77,
+  "swf_references_unresolved": 2069
+ },
+ "main_theme": "NOT_FOUND",
+ "apk_generated": false
+}

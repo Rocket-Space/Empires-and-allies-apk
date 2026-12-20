@@ -35,6 +35,7 @@ def main():
     parser.add_argument("--source", default="recovery/phase4g/extracted/manifest.json")
     parser.add_argument("--catalog", default="recovery/phase4h/catalog/library_catalog.json")
     parser.add_argument("--output", default="recovery/phase4h/galleries")
+    parser.add_argument("--standalone-prefix", default="../recovered/images")
     args = parser.parse_args()
 
     extracted = json.loads((ROOT / args.extracted).read_text(encoding="utf-8"))
@@ -58,7 +59,7 @@ def main():
         text = " ".join(logical).lower()
         caption = f"{', '.join(logical) or item['file']} ({item['width']}x{item['height']}, alpha={item['alpha']})"
         target = groups["weapons"] if any(token in text for token in ("weapon", "railgun", "turret", "missile", "torpedo", "cannon", "impact")) else groups["other"]
-        target.append(figure("../recovered/images/" + item["file"], caption))
+        target.append(figure(args.standalone_prefix + "/" + item["file"], caption))
 
     output = ROOT / args.output
     output.mkdir(parents=True, exist_ok=True)

@@ -1,0 +1,119 @@
+{
+ "direct_integration": [
+  {
+   "name": "Sistema de placeholders por categoria",
+   "origin": "android-native/app/src/main/assets/placeholders/",
+   "revision": "Fase 4I",
+   "hash": "ver resource_manifest.json",
+   "symbol_id": "categoria de recurso",
+   "dependencies": "ResourceManifest, SpriteRepository, IslandSceneBuilder",
+   "compatibility": "Ya conectado al renderizador; un ORIGINAL o RECOVERED tiene prioridad",
+   "completes": "Evita cuadros vacios cuando falta un sprite"
+  },
+  {
+   "name": "Efectos de sonido originales",
+   "origin": "assets/sol_assets_octdict/assets/sound/",
+   "revision": "107829",
+   "hash": "ver audio/manifest.json",
+   "symbol_id": "button, button_click1, click_house, click_generic_structure1, railgun_fire, railgun_miss_ground, missile_launch",
+   "dependencies": "GameAudio + SoundPool",
+   "compatibility": "MP3 reproducido desde cache local",
+   "completes": "Feedback de UI, recoleccion, entrenamiento y RailGun"
+  },
+  {
+   "name": "Datos de misiones y tutorial",
+   "origin": "gameSettings.xml y questSettings.xml de 107829",
+   "revision": "107829",
+   "hash": "ver game-data/*.json",
+   "symbol_id": "863 misiones, 1795 tareas, 100 pasos de tutorial",
+   "dependencies": "MissionBook y TutorialState en Rust",
+   "compatibility": "Cargados por el motor nativo",
+   "completes": "Progresion de misiones y guia inicial"
+  },
+  {
+   "name": "58 simbolos recuperados en el manifiesto extraido",
+   "origin": "recovery/cdn/images y recovery/phase4g/extracted",
+   "revision": "varias",
+   "hash": "MD5 verificado contra la URL o el SWF de origen",
+   "symbol_id": "nombre de simbolo original",
+   "dependencies": "SpriteRepository y extracted/manifest.json",
+   "compatibility": "Integrados como recursos sueltos sin sobrescribir; falta el contenedor SWF",
+   "completes": "37 PNG de armas, 19 iconos exactos y 2 animaciones de Units_Sea"
+  }
+ ],
+ "adaptation_required": [
+  {
+   "name": "19 iconos PNG exactos",
+   "origin": "Wayback CDN",
+   "revision": "2012-2014",
+   "hash": "MD5 verificado contra la URL",
+   "symbol_id": "nombre logico igual al simbolo ausente",
+   "dependencies": "SWF contenedor de la biblioteca declarada",
+   "compatibility": "Contenido exacto; falta el id de simbolo y la reconstruccion del contenedor",
+   "completes": "19 de las 610 referencias de simbolo"
+  },
+  {
+   "name": "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png y _SE_Anim.png",
+   "origin": "recovery/cdn/swf/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "revision": "28396/28513: Units_Sea.swf",
+   "hash": "9c75904bbc3872e4c68540b0740c7fdccf7607e3d341ff95ea23045b86c2ee8c",
+   "symbol_id": "pendiente de SymbolClass",
+   "dependencies": "Units_Sea.swf; 105/105 imagenes compartidas identicas",
+   "compatibility": "Alta; extraer solo los 2 simbolos, no reemplazar el SWF",
+   "completes": "2 de las 610 referencias de simbolo"
+  }
+ ],
+ "reference_only": [
+  {
+   "name": "Miniseries011_Main",
+   "hash": "da150a693e5995a096fbb2943a876e8a7cf43057528545b5631ff38678e33f0f",
+   "reason": "Sin contraparte local ni referencia ausente"
+  },
+  {
+   "name": "Variante Seasons_April",
+   "hash": "95cc4cd56ece62f99624689226976d507b075147c0f3a40a0bc5ddbfecd479ad",
+   "reason": "40/40 simbolos ya existen; solo 24/40 imagenes decodificadas coinciden"
+  },
+  {
+   "name": "10 revisiones ZGame",
+   "hash": "ver recovery/phase4g/revisions/revision_inventory.json",
+   "reason": "Clientes historicos anteriores a 109338"
+  }
+ ],
+ "not_compatible": [
+  {
+   "name": "Reemplazar Units_Sea.swf por 586c2e8b completo",
+   "reason": "107 simbolos frente a 131 locales; faltarian 26"
+  },
+  {
+   "name": "Reemplazar Seasons_April.swf por d8353e16 completo",
+   "reason": "16 de 40 imagenes decodificadas son distintas"
+  },
+  {
+   "name": "Usar una revision ZGame como cliente ejecutable",
+   "reason": "Son versiones anteriores y no incluyen el cliente 109338"
+  }
+ ],
+ "pending_verification": [
+  {
+   "name": "24 FX RailGun",
+   "count": 24,
+   "reason": "Solo candidatos estructurales; faltan Plant_Weapon_FX.swf y Weapon_FX_01.swf"
+  },
+  {
+   "name": "Musica principal original",
+   "count": 1,
+   "reason": "Dos candidatos de musica de minijuego, ninguno confirmado; se necesita el archivo del usuario"
+  },
+  {
+   "name": "77 simbolos sin resolver",
+   "count": 77,
+   "reason": "Sin coincidencia en ZGame, SWF recuperados, bibliotecas locales, XML ni manifiestos"
+  },
+  {
+   "name": "2069 referencias SWF",
+   "count": 2069,
+   "reason": "Ninguna biblioteca recuperada"
+  }
+ ]
+}

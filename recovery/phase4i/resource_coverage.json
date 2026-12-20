@@ -1,0 +1,108 @@
+{
+ "resource_manifest": {
+  "total": 625,
+  "status": {
+   "PLACEHOLDER": 163,
+   "RECOVERED": 129,
+   "ORIGINAL": 333
+  },
+  "by_category": {
+   "building": 173,
+   "unit": 43,
+   "unknown": 240,
+   "ui": 115,
+   "weapon": 45,
+   "decoration": 9
+  }
+ },
+ "graphics": {
+  "extracted_image_files": 294,
+  "recovered_png": 37,
+  "integrated_recovered_symbols": 58
+ },
+ "audio": {
+  "total_sounds": 488,
+  "formats": {
+   "MP3": 486,
+   "ADPCM": 2
+  },
+  "categories": {
+   "music": 2,
+   "other": 297,
+   "unit": 10,
+   "ui": 110,
+   "combat": 51,
+   "production": 10,
+   "building": 6,
+   "ambient": 2
+  },
+  "music_candidates": 2,
+  "main_theme_confirmed": false
+ },
+ "tutorial": {
+  "steps": 100,
+  "implemented_wait_events": [
+   "object_placed",
+   "object_placed_client",
+   "object_selected",
+   "object_built",
+   "build_complete",
+   "market_buy_click",
+   "store_opened",
+   "task_click",
+   "quest_completion",
+   "inventory_click",
+   "speech_popup_continue",
+   "episode_continue",
+   "contract_screen_loaded",
+   "contract_market_buy_click"
+  ]
+ },
+ "missions": {
+  "total": 863,
+  "tasks": 1795,
+  "supported_tasks": 616,
+  "unsupported_tasks": 1179
+ },
+ "buildings": {
+  "total": 1823,
+  "historical_building_defs": 115,
+  "historical_build_time": 1,
+  "provisional_build_time": 114,
+  "historical_production": 54,
+  "unrecovered_production": 61
+ },
+ "units": {
+  "total": 1505,
+  "historical_train_time": 1420,
+  "provisional_train_time": 85
+ },
+ "level_curve": {
+  "levels": 85,
+  "max_level": 85
+ },
+ "missing": {
+  "railgun": {
+   "EXACT_MATCH": 0,
+   "FUNCTIONAL_EQUIVALENT": 0,
+   "VISUAL_EQUIVALENT": 0,
+   "STRUCTURAL_CANDIDATE": 24,
+   "UNRESOLVED": 0
+  },
+  "symbols_77": {
+   "FOUND_EXACT": 0,
+   "FOUND_CASE_INSENSITIVE": 0,
+   "FOUND_STEM": 0,
+   "CLASS_REFERENCE_ONLY": 0,
+   "UNRESOLVED": 77
+  },
+  "swf_references": {
+   "RECOVERED_LIBRARY": 0,
+   "RECOVERED_RESOURCE": 0,
+   "REFERENCED_ONLY": 0,
+   "DUPLICATE": 0,
+   "STRUCTURAL_CANDIDATE": 0,
+   "UNRESOLVED": 2069
+  }
+ }
+}

@@ -1,0 +1,101 @@
+[
+ {
+  "symbol": "EA.mp3",
+  "category": "music",
+  "file": "audio/music/EA.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/displays/dialogs/minigameDialog.swf",
+  "sound_id": 1,
+  "format": "MP3",
+  "duration_s": 99.814,
+  "sha256": "51b45ef5c41ddcabbcddf532cb260655a663f309ac1719a49a8b386358214641",
+  "md5": "e6a3eda6e1c6494a5b7acce1d53ee998"
+ },
+ {
+  "symbol": "button.mp3",
+  "category": "sfx",
+  "file": "audio/sfx/button.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/sound/ui/Sounds_UI.swf",
+  "sound_id": 16,
+  "format": "MP3",
+  "duration_s": 0.601,
+  "sha256": "d9329d22c4cae6d0b60faed7bc478edfb061d1944f78e8450b3546dbc2f97b23",
+  "md5": "a38fb11fda1aa2c85f673e71fd1324f5"
+ },
+ {
+  "symbol": "button_click1.mp3",
+  "category": "sfx",
+  "file": "audio/sfx/button_click1.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/sound/ui/Sounds_UI.swf",
+  "sound_id": 18,
+  "format": "MP3",
+  "duration_s": 0.34,
+  "sha256": "a0a08d7c7b79978c3f32a2a1563968e596d04c5501723acbfee9b93461afcf27",
+  "md5": "9facbd827c78ec3f9e600680eb3825ff"
+ },
+ {
+  "symbol": "click_generic_structure1.mp3",
+  "category": "sfx",
+  "file": "audio/sfx/click_generic_structure1.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/sound/game/GameSounds_0.swf",
+  "sound_id": 27,
+  "format": "MP3",
+  "duration_s": 0.888,
+  "sha256": "23ed7dc10cfdecdc6e76aaf51dd6fee4d203f5594e37080d353f319a3da87ce2",
+  "md5": "6414575916b7cae4a1c3d655a63fb32b"
+ },
+ {
+  "symbol": "click_house.mp3",
+  "category": "sfx",
+  "file": "audio/sfx/click_house.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/sound/game/GameSounds_0.swf",
+  "sound_id": 22,
+  "format": "MP3",
+  "duration_s": 0.235,
+  "sha256": "c7a8eb60f11946e3479ed56f8a8bb947f236a6dc888a6aeff15d2abaec5ebdd4",
+  "md5": "46126d47267e266a8223ea4f78d8a224"
+ },
+ {
+  "symbol": "minGameTrack",
+  "category": "music",
+  "file": "audio/music/minGameTrack.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/displays/dialogs/MiniGame_play.swf",
+  "sound_id": 1,
+  "format": "MP3",
+  "duration_s": 99.814,
+  "sha256": "cfebaa675953c067dfa3d5b524647cc8c8bad589c2b67f0b7209a79832cae3e6",
+  "md5": "c6f60bce8b9bc89659db161eecd6f3e8"
+ },
+ {
+  "symbol": "missile_launch.mp3",
+  "category": "sfx",
+  "file": "audio/sfx/missile_launch.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/sound/game/BattleSounds.swf",
+  "sound_id": 40,
+  "format": "MP3",
+  "duration_s": 5.669,
+  "sha256": "d8e71245fab29c31cf05ddd44d70e111a3fff3a37ae802123a23758ef2526220",
+  "md5": "0e4ad5e777088bcd22b0f2e1f2f682e6"
+ },
+ {
+  "symbol": "railgun_fire.mp3",
+  "category": "sfx",
+  "file": "audio/sfx/railgun_fire.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/sound/game/BattleSounds.swf",
+  "sound_id": 35,
+  "format": "MP3",
+  "duration_s": 1.228,
+  "sha256": "b3ccac8dc1fa68b3699c44228a0bf6726407e36a1a06ceb6c4e9817345c422bd",
+  "md5": "4e8d8169cdbca5f3a225fb02ce6d2e2a"
+ },
+ {
+  "symbol": "railgun_miss_ground.mp3",
+  "category": "sfx",
+  "file": "audio/sfx/railgun_miss_ground.mp3",
+  "source_swf": "assets/sol_assets_octdict/assets/sound/game/BattleSounds.swf",
+  "sound_id": 34,
+  "format": "MP3",
+  "duration_s": 1.104,
+  "sha256": "34b76bcb80ed642d5f56e50662e67e6a99c5b81bcd89de60d78d6eb9698332c7",
+  "md5": "aef3ed1e76025ac12599c57f564aef6d"
+ }
+]

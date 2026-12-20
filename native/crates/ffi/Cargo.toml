@@ -13,5 +13,6 @@ empires-save = { path = "../save" }
 empires-buildings = { path = "../buildings" }
 empires-economy = { path = "../economy" }
 empires-world = { path = "../world" }
+empires-progression = { path = "../progression" }
 serde_json = { workspace = true }
 jni = { workspace = true }

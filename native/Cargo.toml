@@ -5,6 +5,7 @@ members = [
     "crates/economy",
     "crates/buildings",
     "crates/save",
+    "crates/progression",
     "crates/sim",
     "crates/ffi",
 ]

@@ -1,9 +1,12 @@
-use empires_buildings::{BuildError, BuildingState, Buildings, Catalog};
+use empires_buildings::{AdvanceReport, BuildError, BuildingState, Buildings, Catalog};
 use empires_economy::{Resource, Wallet, ALL_RESOURCES};
+use empires_progression::{
+    MissionBook, MissionChange, MissionEvent, MissionSnapshot, MissionStatus, TutorialSnapshot, TutorialState, TutorialStepDef,
+};
 use empires_save::{SaveError, SaveStore, SCHEMA_VERSION};
 use empires_world::{Bounds, Grid, Pos};
 use serde::{Deserialize, Serialize};
-use std::collections::BTreeMap;
+use std::collections::{BTreeMap, BTreeSet};
 use thiserror::Error;
 
 #[derive(Debug, Error)]
@@ -21,16 +24,32 @@ pub enum SimError {
 pub enum Command {
     PlaceBuilding { def_id: String, x: i32, y: i32 },
     Advance { ms: u64 },
+    Sync { now_unix_ms: u64 },
     Collect { uid: u64 },
+    TrainUnit { uid: u64, unit_id: String },
+    CollectUnit { uid: u64 },
+    MissionEvent { action: String, targets: Vec<String>, amount: i64 },
+    ClaimMission { mission_id: String },
+    TutorialEvent { event: String, param: String },
+    SkipTutorial,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(tag = "type", rename_all = "snake_case")]
 pub enum Event {
     BuildingPlaced { uid: u64, def_id: String, x: i32, y: i32 },
+    ConstructionComplete { uid: u64 },
     ResourcesChanged { wallet: BTreeMap<String, i64> },
     Collected { uid: u64, resource: Resource, amount: i64 },
-    ProductionReady { uid: u64 },
+    ProductionReady { uid: u64, resource: Resource, pending: i64 },
+    UnitQueued { uid: u64, unit_id: String, ready_in_ms: u64 },
+    UnitReady { uid: u64, unit_id: String },
+    UnitCollected { uid: u64, unit_id: String, count: i64 },
+    MissionUpdated { mission_id: String, status: MissionStatus },
+    MissionClaimed { mission_id: String, rewards: Vec<empires_progression::RewardDef> },
+    TutorialAdvanced { index: usize, step_id: String, text: String, paused_reason: Option<String> },
+    TutorialCompleted,
+    TutorialSkipped,
     Rejected { reason: String },
 }
 
@@ -39,17 +58,31 @@ pub struct ObjectSnapshot {
     pub uid: u64,
     pub def_id: String,
     pub name: String,
+    pub code: String,
     pub x: i32,
     pub y: i32,
     pub width: u32,
     pub height: u32,
     pub state: BuildingState,
+    pub level: u32,
+    pub pending: i64,
+    pub ready_in_ms: u64,
+    pub production_resource: Option<String>,
+    pub production_amount: Option<i64>,
+    pub training_unit: Option<String>,
+    pub training_ready_in_ms: Option<u64>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Snapshot {
     pub clock_ms: u64,
+    pub level: i64,
+    pub xp: i64,
     pub wallet: BTreeMap<String, i64>,
+    pub units: BTreeMap<String, i64>,
+    pub inventory: BTreeMap<String, i64>,
+    pub missions: Vec<MissionSnapshot>,
+    pub tutorial: TutorialSnapshot,
     pub objects: Vec<ObjectSnapshot>,
 }
 
@@ -60,6 +93,24 @@ pub struct Engine {
     pub wallet: Wallet,
     pub buildings: Buildings,
     pub clock_ms: u64,
+    #[serde(default)]
+    pub last_seen_unix_ms: u64,
+    #[serde(default)]
+    pub level: i64,
+    #[serde(default)]
+    pub xp: i64,
+    #[serde(default)]
+    pub level_curve: Vec<i64>,
+    #[serde(default)]
+    pub units: BTreeMap<String, i64>,
+    #[serde(default)]
+    pub inventory: BTreeMap<String, i64>,
+    #[serde(default)]
+    pub missions: MissionBook,
+    #[serde(default)]
+    pub tutorial: TutorialState,
+    #[serde(default)]
+    pub completed_quest_trees: BTreeSet<String>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -79,39 +130,261 @@ fn wallet_map(wallet: &Wallet) -> BTreeMap<String, i64> {
     ALL_RESOURCES.iter().map(|r| (format!("{r:?}").to_lowercase(), wallet.get(*r))).collect()
 }
 
+fn resource_key(resource: Resource) -> String {
+    format!("{resource:?}").to_lowercase()
+}
+
 impl Engine {
-    pub fn new(catalog: Catalog, bounds: Bounds) -> Self {
-        Self { catalog, grid: Grid::new(bounds), wallet: Wallet::default(), buildings: Buildings::default(), clock_ms: 0 }
+    pub fn new(catalog: Catalog, bounds: Bounds, missions: MissionBook, tutorial: TutorialState) -> Self {
+        let mut engine = Self {
+            catalog,
+            grid: Grid::new(bounds),
+            wallet: Wallet::default(),
+            buildings: Buildings::default(),
+            clock_ms: 0,
+            last_seen_unix_ms: 0,
+            level: 1,
+            xp: 0,
+            level_curve: Vec::new(),
+            units: BTreeMap::new(),
+            inventory: BTreeMap::new(),
+            missions,
+            tutorial,
+            completed_quest_trees: BTreeSet::new(),
+        };
+        engine.missions.refresh(engine.level, &engine.completed_quest_trees);
+        engine.missions.activate_available(20);
+        engine.ensure_tutorial_quest();
+        engine
+    }
+
+    pub fn install_progression(&mut self, missions: MissionBook, tutorial: TutorialState) {
+        if self.missions.missions.is_empty() {
+            self.missions = missions;
+        }
+        if self.tutorial.steps.is_empty() {
+            self.tutorial = tutorial;
+        }
+        self.missions.refresh(self.level, &self.completed_quest_trees);
+        self.missions.activate_available(20);
+        self.ensure_tutorial_quest();
+    }
+
+    fn ensure_tutorial_quest(&mut self) {
+        if let Some(quest) = self.tutorial.pending_quest() {
+            self.missions.ensure_active(&quest);
+        }
+    }
+
+    pub fn set_level_curve(&mut self, curve: Vec<i64>) {
+        self.level_curve = curve;
+        self.recompute_level();
+    }
+
+    fn add_xp(&mut self, amount: i64) {
+        self.xp = self.xp.saturating_add(amount.max(0));
+        self.recompute_level();
+    }
+
+    fn recompute_level(&mut self) {
+        let mut level = 1;
+        for (index, threshold) in self.level_curve.iter().enumerate() {
+            if self.xp >= *threshold {
+                level = index as i64 + 1;
+            } else {
+                break;
+            }
+        }
+        if level > self.level {
+            self.level = level;
+            self.missions.refresh(self.level, &self.completed_quest_trees);
+            self.missions.activate_available(20);
+        }
+    }
+
+    pub fn sync(&mut self, now_unix_ms: u64) -> Vec<Event> {
+        if self.last_seen_unix_ms == 0 {
+            self.last_seen_unix_ms = now_unix_ms;
+            return Vec::new();
+        }
+        let elapsed = now_unix_ms.saturating_sub(self.last_seen_unix_ms);
+        self.last_seen_unix_ms = now_unix_ms;
+        if elapsed == 0 {
+            Vec::new()
+        } else {
+            self.advance(elapsed)
+        }
+    }
+
+    fn advance(&mut self, ms: u64) -> Vec<Event> {
+        self.clock_ms = self.clock_ms.saturating_add(ms);
+        let report = self.buildings.advance(self.clock_ms, &self.catalog);
+        let mut events = Vec::new();
+        self.emit_advance(&report, &mut events);
+        events
+    }
+
+    fn emit_advance(&mut self, report: &AdvanceReport, events: &mut Vec<Event>) {
+        for uid in &report.construction_complete {
+            events.push(Event::ConstructionComplete { uid: *uid });
+            let info = self.buildings.get(*uid).map(|building| {
+                (building.def_id.clone(), self.catalog.get(&building.def_id).map(|def| def.code.clone()).unwrap_or_default())
+            });
+            if let Some((def_id, code)) = info {
+                events.extend(self.tutorial_event("build_complete", &code));
+                events.extend(self.tutorial_event("object_built", &code));
+                events.extend(self.mission_event("finishBuilding", vec![def_id, code], 1));
+            }
+        }
+        for uid in &report.production_ready {
+            let info = self.buildings.get(*uid).and_then(|building| {
+                self.catalog
+                    .get(&building.def_id)
+                    .and_then(|def| def.production.as_ref())
+                    .map(|production| (production.resource, building.pending))
+            });
+            if let Some((resource, pending)) = info {
+                events.push(Event::ProductionReady { uid: *uid, resource, pending });
+            }
+        }
+        for uid in &report.training_complete {
+            let unit_id = self.buildings.get(*uid).and_then(|building| building.training.as_ref().map(|job| job.unit_id.clone()));
+            if let Some(unit_id) = unit_id {
+                events.push(Event::UnitReady { uid: *uid, unit_id });
+            }
+        }
+    }
+
+    fn mission_event(&mut self, action: &str, targets: Vec<String>, amount: i64) -> Vec<Event> {
+        let changes = self.missions.apply_event(&MissionEvent { action: action.to_string(), targets, amount });
+        self.mission_changes(changes)
+    }
+
+    fn mission_changes(&mut self, changes: Vec<MissionChange>) -> Vec<Event> {
+        let mut events = Vec::new();
+        for change in changes {
+            events.push(Event::MissionUpdated { mission_id: change.mission_id.clone(), status: change.status });
+            if change.status == MissionStatus::Completed {
+                events.extend(self.tutorial_event("quest_completion", &change.mission_id));
+            }
+        }
+        self.missions.activate_available(20);
+        events
+    }
+
+    fn tutorial_event(&mut self, event: &str, param: &str) -> Vec<Event> {
+        let transition = self.tutorial.on_event(event, param);
+        if !transition.advanced {
+            return Vec::new();
+        }
+        self.ensure_tutorial_quest();
+        let snapshot = self.tutorial.snapshot();
+        let mut events = vec![Event::TutorialAdvanced {
+            index: transition.index,
+            step_id: transition.step_id,
+            text: snapshot.text,
+            paused_reason: transition.paused,
+        }];
+        if transition.completed {
+            events.push(Event::TutorialCompleted);
+        }
+        events
     }
 
     pub fn apply(&mut self, command: Command) -> Vec<Event> {
         match command {
-            Command::PlaceBuilding { def_id, x, y } => {
-                let Some(def) = self.catalog.get(&def_id).cloned() else {
-                    return vec![Event::Rejected { reason: format!("unknown building {def_id}") }];
-                };
-                match self.buildings.place(&def, Pos::new(x, y), &mut self.grid, &mut self.wallet, self.clock_ms) {
-                    Ok(uid) => vec![
-                        Event::BuildingPlaced { uid, def_id, x, y },
-                        Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
-                    ],
-                    Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+            Command::PlaceBuilding { def_id, x, y } => self.place(&def_id, x, y),
+            Command::Advance { ms } => self.advance(ms),
+            Command::Sync { now_unix_ms } => self.sync(now_unix_ms),
+            Command::Collect { uid } => self.collect(uid),
+            Command::TrainUnit { uid, unit_id } => self.train(uid, &unit_id),
+            Command::CollectUnit { uid } => self.collect_unit(uid),
+            Command::MissionEvent { action, targets, amount } => self.mission_event(&action, targets, amount),
+            Command::ClaimMission { mission_id } => self.claim(&mission_id),
+            Command::TutorialEvent { event, param } => self.tutorial_event(&event, &param),
+            Command::SkipTutorial => {
+                self.tutorial.skip();
+                vec![Event::TutorialSkipped]
+            }
+        }
+    }
+
+    fn place(&mut self, def_id: &str, x: i32, y: i32) -> Vec<Event> {
+        let Some(def) = self.catalog.get(def_id).cloned() else {
+            return vec![Event::Rejected { reason: format!("unknown building {def_id}") }];
+        };
+        match self.buildings.place(&def, Pos::new(x, y), &mut self.grid, &mut self.wallet, self.clock_ms) {
+            Ok(uid) => {
+                let mut events = vec![
+                    Event::BuildingPlaced { uid, def_id: def.id.clone(), x, y },
+                    Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
+                ];
+                events.extend(self.tutorial_event("object_placed", &def.code));
+                events.extend(self.tutorial_event("object_placed_client", &def.code));
+                events.extend(self.tutorial_event("market_buy_click", &def.code));
+                events.extend(self.mission_event("place", vec![def.id.clone(), def.code.clone()], 1));
+                events
+            }
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
+    fn collect(&mut self, uid: u64) -> Vec<Event> {
+        match self.buildings.collect(uid, &self.catalog, &mut self.wallet) {
+            Ok((resource, amount)) => {
+                let mut events = vec![
+                    Event::Collected { uid, resource, amount },
+                    Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
+                ];
+                events.extend(self.mission_event("harvest", vec![resource_key(resource)], amount));
+                events.extend(self.mission_event("resourceAdded", vec![resource_key(resource)], amount));
+                events
+            }
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
+    fn train(&mut self, uid: u64, unit_id: &str) -> Vec<Event> {
+        match self.buildings.train(uid, unit_id, self.clock_ms, &self.catalog, &mut self.wallet) {
+            Ok(job) => {
+                let mut events = vec![
+                    Event::UnitQueued { uid, unit_id: job.unit_id.clone(), ready_in_ms: job.finish_at_ms.saturating_sub(self.clock_ms) },
+                    Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
+                ];
+                events.extend(self.mission_event("build", vec![unit_id.to_string()], 1));
+                events
+            }
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
+    fn collect_unit(&mut self, uid: u64) -> Vec<Event> {
+        match self.buildings.collect_training(uid, self.clock_ms, &self.catalog) {
+            Ok(unit_id) => {
+                *self.units.entry(unit_id.clone()).or_insert(0) += 1;
+                vec![Event::UnitCollected { uid, unit_id: unit_id.clone(), count: self.units[&unit_id] }]
+            }
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
+    fn claim(&mut self, mission_id: &str) -> Vec<Event> {
+        match self.missions.claim(mission_id, &mut self.wallet) {
+            Ok(rewards) => {
+                for reward in &rewards {
+                    if reward.kind == "item" && !reward.item.is_empty() {
+                        *self.inventory.entry(reward.item.clone()).or_insert(0) += reward.count;
+                    }
+                    if reward.kind == "xp" {
+                        self.add_xp(reward.count);
+                    }
                 }
+                vec![
+                    Event::MissionClaimed { mission_id: mission_id.to_string(), rewards },
+                    Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
+                ]
             }
-            Command::Advance { ms } => {
-                self.clock_ms += ms;
-                let ready = self.buildings.advance(self.clock_ms, &self.catalog);
-                ready.into_iter().map(|uid| Event::ProductionReady { uid }).collect()
-            }
-            Command::Collect { uid } => {
-                match self.buildings.collect(uid, self.clock_ms, &self.catalog, &mut self.wallet) {
-                    Ok((resource, amount)) => vec![
-                        Event::Collected { uid, resource, amount },
-                        Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
-                    ],
-                    Err(err) => vec![Event::Rejected { reason: err.to_string() }],
-                }
-            }
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
         }
     }
 
@@ -121,26 +394,45 @@ impl Engine {
             .iter()
             .map(|building| {
                 let def = self.catalog.get(&building.def_id);
+                let production = def.and_then(|entry| entry.production.as_ref());
                 ObjectSnapshot {
                     uid: building.uid,
                     def_id: building.def_id.clone(),
-                    name: def.map(|d| d.name.clone()).unwrap_or_else(|| building.def_id.clone()),
+                    name: def.map(|entry| entry.name.clone()).unwrap_or_else(|| building.def_id.clone()),
+                    code: def.map(|entry| entry.code.clone()).unwrap_or_default(),
                     x: building.origin.x,
                     y: building.origin.y,
-                    width: def.map(|d| d.width).unwrap_or(1),
-                    height: def.map(|d| d.height).unwrap_or(1),
+                    width: def.map(|entry| entry.width).unwrap_or(1),
+                    height: def.map(|entry| entry.height).unwrap_or(1),
                     state: building.state,
+                    level: building.level,
+                    pending: building.pending,
+                    ready_in_ms: building.ready_at_ms.saturating_sub(self.clock_ms),
+                    production_resource: production.map(|entry| resource_key(entry.resource)),
+                    production_amount: production.map(|entry| entry.amount),
+                    training_unit: building.training.as_ref().map(|job| job.unit_id.clone()),
+                    training_ready_in_ms: building.training.as_ref().map(|job| job.finish_at_ms.saturating_sub(self.clock_ms)),
                 }
             })
             .collect();
-        Snapshot { clock_ms: self.clock_ms, wallet: wallet_map(&self.wallet), objects }
+        Snapshot {
+            clock_ms: self.clock_ms,
+            level: self.level,
+            xp: self.xp,
+            wallet: wallet_map(&self.wallet),
+            units: self.units.clone(),
+            inventory: self.inventory.clone(),
+            missions: self.missions.active_snapshots(),
+            tutorial: self.tutorial.snapshot(),
+            objects,
+        }
     }
 
     pub fn seed_island(&mut self, raw: &str) -> Result<usize, SimError> {
         let island: Island = serde_json::from_str(raw)?;
         let mut placed = 0;
         for object in island.objects {
-            let parts: Vec<i32> = object.position.split(',').filter_map(|p| p.trim().parse().ok()).collect();
+            let parts: Vec<i32> = object.position.split(',').filter_map(|part| part.trim().parse().ok()).collect();
             if parts.len() < 2 {
                 continue;
             }
@@ -150,9 +442,7 @@ impl Engine {
                 name: object.item_name,
                 width: 1,
                 height: 1,
-                cost: empires_economy::Cost::default(),
-                build_ms: 0,
-                production: None,
+                ..Default::default()
             });
             if self.buildings.insert_existing(&def, origin, &mut self.grid).is_some() {
                 placed += 1;
@@ -174,35 +464,51 @@ impl Engine {
 #[cfg(test)]
 mod tests {
     use super::*;
-    use empires_buildings::{BuildingDef, Production};
+    use empires_buildings::{BuildingDef, Production, Trainable};
     use empires_economy::Cost;
+    use empires_progression::{MissionDef, TaskDef, TutorialFunc, TutorialStepDef};
+    use std::path::Path;
 
     fn catalog() -> Catalog {
         let mut catalog = Catalog::default();
         catalog.insert(BuildingDef {
             id: "hut".into(),
             name: "Small Island Hut".into(),
+            code: "H16".into(),
             width: 2,
             height: 2,
             cost: Cost::new([(Resource::Wood, 10)]),
             build_ms: 0,
-            production: None,
+            ..Default::default()
         });
         catalog.insert(BuildingDef {
             id: "farm".into(),
             name: "Farm".into(),
+            code: "F01".into(),
             width: 2,
             height: 2,
             cost: Cost::new([(Resource::Wood, 5)]),
-            build_ms: 0,
-            production: Some(Production { resource: Resource::Coins, amount: 5, interval_ms: 1000 }),
+            production: Some(Production { resource: Resource::Coins, amount: 5, interval_ms: 1000, capacity: 0 }),
+            ..Default::default()
+        });
+        catalog.insert(BuildingDef {
+            id: "barracks".into(),
+            name: "Barracks".into(),
+            code: "Z11".into(),
+            width: 2,
+            height: 2,
+            cost: Cost::new([(Resource::Wood, 5)]),
+            build_ms: 1000,
+            trains: vec![Trainable { unit_id: "infantry".into(), cost: Cost::new([(Resource::Coins, 10)]), train_ms: 500 }],
+            ..Default::default()
         });
         catalog
     }
 
     fn engine() -> Engine {
-        let mut engine = Engine::new(catalog(), Bounds::new(16, 16));
+        let mut engine = Engine::new(catalog(), Bounds::new(16, 16), MissionBook::default(), TutorialState::default());
         engine.wallet.add(Resource::Wood, 20).unwrap();
+        engine.wallet.add(Resource::Coins, 100).unwrap();
         engine
     }
 
@@ -233,7 +539,70 @@ mod tests {
         engine.apply(Command::Advance { ms: 2500 });
         let events = engine.apply(Command::Collect { uid: 0 });
         assert!(matches!(events[0], Event::Collected { amount: 10, .. }));
-        assert_eq!(engine.wallet.get(Resource::Coins), 10);
+        assert_eq!(engine.wallet.get(Resource::Coins), 110);
+        assert!(matches!(engine.apply(Command::Collect { uid: 0 })[0], Event::Rejected { .. }));
+    }
+
+    #[test]
+    fn wall_clock_resumes_production() {
+        let mut engine = engine();
+        engine.apply(Command::PlaceBuilding { def_id: "farm".into(), x: 0, y: 0 });
+        engine.apply(Command::Sync { now_unix_ms: 1_000_000 });
+        engine.apply(Command::Sync { now_unix_ms: 1_003_500 });
+        let events = engine.apply(Command::Collect { uid: 0 });
+        assert!(matches!(events[0], Event::Collected { amount: 15, .. }));
+    }
+
+    #[test]
+    fn training_is_not_duplicated() {
+        let mut engine = engine();
+        engine.apply(Command::PlaceBuilding { def_id: "barracks".into(), x: 0, y: 0 });
+        engine.apply(Command::Advance { ms: 1000 });
+        let queued = engine.apply(Command::TrainUnit { uid: 0, unit_id: "infantry".into() });
+        assert!(matches!(queued[0], Event::UnitQueued { .. }));
+        engine.apply(Command::Advance { ms: 600 });
+        let collected = engine.apply(Command::CollectUnit { uid: 0 });
+        assert!(matches!(collected[0], Event::UnitCollected { count: 1, .. }));
+        assert!(matches!(engine.apply(Command::CollectUnit { uid: 0 })[0], Event::Rejected { .. }));
+        assert_eq!(engine.units["infantry"], 1);
+    }
+
+    #[test]
+    fn mission_progress_and_claim_once() {
+        let missions = MissionBook::new(vec![MissionDef {
+            id: "Q1".into(),
+            title: "First".into(),
+            tasks: vec![TaskDef { id: "Q1:0".into(), action: "place".into(), required: 1, targets: BTreeMap::from([("item".into(), "H16".into())]), ..Default::default() }],
+            rewards: vec![empires_progression::RewardDef { kind: "coins".into(), count: 25, item: String::new() }],
+            ..Default::default()
+        }]);
+        let mut engine = Engine::new(catalog(), Bounds::new(16, 16), missions, TutorialState::default());
+        engine.wallet.add(Resource::Wood, 20).unwrap();
+        engine.wallet.add(Resource::Coins, 100).unwrap();
+        engine.missions.refresh(1, &BTreeSet::new());
+        engine.missions.activate("Q1");
+        let events = engine.apply(Command::PlaceBuilding { def_id: "hut".into(), x: 1, y: 1 });
+        assert!(events.iter().any(|event| matches!(event, Event::MissionUpdated { status: MissionStatus::Completed, .. })));
+        let claimed = engine.apply(Command::ClaimMission { mission_id: "Q1".into() });
+        assert!(matches!(claimed[0], Event::MissionClaimed { .. }));
+        assert_eq!(engine.wallet.get(Resource::Coins), 125);
+        assert!(matches!(engine.apply(Command::ClaimMission { mission_id: "Q1".into() })[0], Event::Rejected { .. }));
+    }
+
+    #[test]
+    fn tutorial_persists_and_advances() {
+        let tutorial = TutorialState::new(vec![
+            TutorialStepDef { id: "one".into(), funcs: vec![TutorialFunc { name: "waitForObjectPlaced".into(), param: "Z11".into() }], ..Default::default() },
+            TutorialStepDef { id: "two".into(), funcs: vec![TutorialFunc { name: "waitForObjectSelected".into(), param: "Z11".into() }], ..Default::default() },
+        ]);
+        let mut engine = Engine::new(catalog(), Bounds::new(16, 16), MissionBook::default(), tutorial);
+        engine.wallet.add(Resource::Wood, 20).unwrap();
+        engine.apply(Command::PlaceBuilding { def_id: "barracks".into(), x: 0, y: 0 });
+        assert_eq!(engine.tutorial.index, 1);
+        let store = SaveStore::open_memory().unwrap();
+        engine.save(&store, 1).unwrap();
+        let loaded = Engine::load(&store, 1).unwrap().unwrap();
+        assert_eq!(loaded.tutorial.index, 1);
     }
 
     #[test]
@@ -251,9 +620,35 @@ mod tests {
 
     #[test]
     fn seed_island_places_known_and_unknown_items() {
-        let mut engine = Engine::new(catalog(), Bounds::new(16, 16));
+        let mut engine = Engine::new(catalog(), Bounds::new(16, 16), MissionBook::default(), TutorialState::default());
         let raw = r#"{"objects":[{"id":1,"itemName":"hut","position":"1,1,0"},{"id":2,"itemName":"rock","position":"5,5,0"}]}"#;
         assert_eq!(engine.seed_island(raw).unwrap(), 2);
         assert_eq!(engine.snapshot().objects.len(), 2);
+    }
+
+    #[test]
+    fn xp_levels_up_with_historical_curve() {
+        let mut engine = engine();
+        engine.set_level_curve(vec![0, 7, 20]);
+        assert_eq!(engine.level, 1);
+        engine.add_xp(7);
+        assert_eq!(engine.level, 2);
+        engine.add_xp(13);
+        assert_eq!(engine.level, 3);
+        assert_eq!(engine.xp, 20);
+    }
+
+    #[test]
+    fn real_game_data_loads() {        let base = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../android-native/app/src/main/assets/game-data");
+        let buildings = std::fs::read_to_string(base.join("buildings.json")).unwrap();
+        let missions = std::fs::read_to_string(base.join("missions.json")).unwrap();
+        let tutorial = std::fs::read_to_string(base.join("tutorial.json")).unwrap();
+        let catalog = Catalog::from_json(&buildings).unwrap();
+        assert!(catalog.len() >= 115);
+        assert!(catalog.get("Barracks 01").is_some());
+        let book = MissionBook::from_json(&missions).unwrap();
+        assert_eq!(book.missions.len(), 863);
+        let steps: Vec<TutorialStepDef> = serde_json::from_str(&tutorial).unwrap();
+        assert_eq!(steps.len(), 100);
     }
 }

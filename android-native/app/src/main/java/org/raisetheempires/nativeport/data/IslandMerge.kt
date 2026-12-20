@@ -21,7 +21,16 @@ fun mergeIslandObjects(initial: List<GridObject>, engine: List<WorldObject>): Me
             selectable[match.uid] = match
         } else {
             val uid = -source.id
-            val visual = WorldObject(uid, source.itemName, source.itemName, source.x, source.y, 1, 1, "Idle")
+            val visual = WorldObject(
+                uid = uid,
+                defId = source.itemName,
+                name = source.itemName,
+                x = source.x,
+                y = source.y,
+                width = 1,
+                height = 1,
+                state = "Idle"
+            )
             objects.add(RenderObject(uid, source.itemName, source.x.toFloat(), source.y.toFloat(), source.z.toFloat(), "Idle"))
             selectable[uid] = visual
         }

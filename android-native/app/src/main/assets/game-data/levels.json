@@ -1,0 +1,342 @@
+[
+ {
+  "level": 1,
+  "required_xp": 0
+ },
+ {
+  "level": 2,
+  "required_xp": 7
+ },
+ {
+  "level": 3,
+  "required_xp": 20
+ },
+ {
+  "level": 4,
+  "required_xp": 43
+ },
+ {
+  "level": 5,
+  "required_xp": 66
+ },
+ {
+  "level": 6,
+  "required_xp": 93
+ },
+ {
+  "level": 7,
+  "required_xp": 175
+ },
+ {
+  "level": 8,
+  "required_xp": 257
+ },
+ {
+  "level": 9,
+  "required_xp": 341
+ },
+ {
+  "level": 10,
+  "required_xp": 427
+ },
+ {
+  "level": 11,
+  "required_xp": 516
+ },
+ {
+  "level": 12,
+  "required_xp": 610
+ },
+ {
+  "level": 13,
+  "required_xp": 711
+ },
+ {
+  "level": 14,
+  "required_xp": 818
+ },
+ {
+  "level": 15,
+  "required_xp": 934
+ },
+ {
+  "level": 16,
+  "required_xp": 1059
+ },
+ {
+  "level": 17,
+  "required_xp": 1196
+ },
+ {
+  "level": 18,
+  "required_xp": 1345
+ },
+ {
+  "level": 19,
+  "required_xp": 1508
+ },
+ {
+  "level": 20,
+  "required_xp": 1686
+ },
+ {
+  "level": 21,
+  "required_xp": 1881
+ },
+ {
+  "level": 22,
+  "required_xp": 2094
+ },
+ {
+  "level": 23,
+  "required_xp": 2326
+ },
+ {
+  "level": 24,
+  "required_xp": 2580
+ },
+ {
+  "level": 25,
+  "required_xp": 2856
+ },
+ {
+  "level": 26,
+  "required_xp": 3157
+ },
+ {
+  "level": 27,
+  "required_xp": 3483
+ },
+ {
+  "level": 28,
+  "required_xp": 3838
+ },
+ {
+  "level": 29,
+  "required_xp": 4221
+ },
+ {
+  "level": 30,
+  "required_xp": 4636
+ },
+ {
+  "level": 31,
+  "required_xp": 5083
+ },
+ {
+  "level": 32,
+  "required_xp": 5565
+ },
+ {
+  "level": 33,
+  "required_xp": 6083
+ },
+ {
+  "level": 34,
+  "required_xp": 6639
+ },
+ {
+  "level": 35,
+  "required_xp": 7201
+ },
+ {
+  "level": 36,
+  "required_xp": 7769
+ },
+ {
+  "level": 37,
+  "required_xp": 8341
+ },
+ {
+  "level": 38,
+  "required_xp": 8919
+ },
+ {
+  "level": 39,
+  "required_xp": 9502
+ },
+ {
+  "level": 40,
+  "required_xp": 10092
+ },
+ {
+  "level": 41,
+  "required_xp": 10687
+ },
+ {
+  "level": 42,
+  "required_xp": 11288
+ },
+ {
+  "level": 43,
+  "required_xp": 11895
+ },
+ {
+  "level": 44,
+  "required_xp": 12508
+ },
+ {
+  "level": 45,
+  "required_xp": 13128
+ },
+ {
+  "level": 46,
+  "required_xp": 13754
+ },
+ {
+  "level": 47,
+  "required_xp": 14386
+ },
+ {
+  "level": 48,
+  "required_xp": 15025
+ },
+ {
+  "level": 49,
+  "required_xp": 15671
+ },
+ {
+  "level": 50,
+  "required_xp": 16325
+ },
+ {
+  "level": 51,
+  "required_xp": 16986
+ },
+ {
+  "level": 52,
+  "required_xp": 17658
+ },
+ {
+  "level": 53,
+  "required_xp": 18337
+ },
+ {
+  "level": 54,
+  "required_xp": 19023
+ },
+ {
+  "level": 55,
+  "required_xp": 19717
+ },
+ {
+  "level": 56,
+  "required_xp": 20456
+ },
+ {
+  "level": 57,
+  "required_xp": 21278
+ },
+ {
+  "level": 58,
+  "required_xp": 22263
+ },
+ {
+  "level": 59,
+  "required_xp": 23569
+ },
+ {
+  "level": 60,
+  "required_xp": 25202
+ },
+ {
+  "level": 61,
+  "required_xp": 27166
+ },
+ {
+  "level": 62,
+  "required_xp": 29463
+ },
+ {
+  "level": 63,
+  "required_xp": 32106
+ },
+ {
+  "level": 64,
+  "required_xp": 35098
+ },
+ {
+  "level": 65,
+  "required_xp": 38446
+ },
+ {
+  "level": 66,
+  "required_xp": 42152
+ },
+ {
+  "level": 67,
+  "required_xp": 46223
+ },
+ {
+  "level": 68,
+  "required_xp": 50663
+ },
+ {
+  "level": 69,
+  "required_xp": 55477
+ },
+ {
+  "level": 70,
+  "required_xp": 60671
+ },
+ {
+  "level": 71,
+  "required_xp": 66248
+ },
+ {
+  "level": 72,
+  "required_xp": 72216
+ },
+ {
+  "level": 73,
+  "required_xp": 78578
+ },
+ {
+  "level": 74,
+  "required_xp": 85513
+ },
+ {
+  "level": 75,
+  "required_xp": 93204
+ },
+ {
+  "level": 76,
+  "required_xp": 101834
+ },
+ {
+  "level": 77,
+  "required_xp": 110536
+ },
+ {
+  "level": 78,
+  "required_xp": 119312
+ },
+ {
+  "level": 79,
+  "required_xp": 128163
+ },
+ {
+  "level": 80,
+  "required_xp": 137960
+ },
+ {
+  "level": 81,
+  "required_xp": 149611
+ },
+ {
+  "level": 82,
+  "required_xp": 163137
+ },
+ {
+  "level": 83,
+  "required_xp": 181288
+ },
+ {
+  "level": 84,
+  "required_xp": 205029
+ },
+ {
+  "level": 85,
+  "required_xp": 234419
+ }
+]

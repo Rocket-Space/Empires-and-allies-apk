@@ -11,7 +11,7 @@ import android.graphics.PorterDuffXfermode
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 
-class SpriteRepository(context: Context, entries: List<SpriteEntry>) {
+class SpriteRepository(context: Context, entries: List<SpriteEntry>, private val manifest: ResourceManifest? = null) {
     private val assets = context.assets
     private val files: Map<String, List<String>> = entries
         .filter { it.status == "extracted" && it.files.isNotEmpty() }
@@ -20,10 +20,25 @@ class SpriteRepository(context: Context, entries: List<SpriteEntry>) {
     private val cache = HashMap<String, ImageBitmap?>()
     private val frameCache = HashMap<String, List<ImageBitmap>>()
 
-    fun image(symbol: String?): ImageBitmap? {
+    fun image(symbol: String?, category: String = "unknown"): ImageBitmap? {
         if (symbol == null) return null
-        val names = files[symbol] ?: return null
-        return cached("extracted:$symbol") { decode("extracted", names)?.asImageBitmap() }
+        val names = files[symbol]
+        if (names != null) {
+            return cached("extracted:$symbol") { decode("extracted", names)?.asImageBitmap() }
+        }
+        val fallback = manifest?.resolve(symbol, category) ?: return null
+        return cached("fallback:$fallback") { decodeFile(fallback)?.asImageBitmap() }
+    }
+
+    fun placeholder(category: String): ImageBitmap? {
+        val path = manifest?.placeholder(category) ?: return null
+        return cached("placeholder:$path") { decodeFile(path)?.asImageBitmap() }
+    }
+
+    private fun decodeFile(path: String): Bitmap? {
+        val name = path.substringAfterLast('/')
+        val directory = path.substringBeforeLast('/', "")
+        return decode(directory, listOf(name))
     }
 
     fun asset(baseDir: String, names: List<String>): ImageBitmap? {

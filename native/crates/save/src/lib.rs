@@ -14,7 +14,7 @@ pub enum SaveError {
     Version { found: u32, expected: u32 },
 }
 
-pub const SCHEMA_VERSION: u32 = 1;
+pub const SCHEMA_VERSION: u32 = 2;
 
 pub struct SaveStore {
     conn: Connection,
@@ -83,7 +83,7 @@ impl SaveStore {
         let Some((version, payload, hash)) = row else {
             return Ok(None);
         };
-        if version != SCHEMA_VERSION {
+        if version > SCHEMA_VERSION {
             return Err(SaveError::Version { found: version, expected: SCHEMA_VERSION });
         }
         if checksum(payload.as_bytes()) as i64 != hash {
@@ -135,5 +135,32 @@ mod tests {
         store.write(1, SCHEMA_VERSION, &State { level: 1, coins: 1 }).unwrap();
         store.conn.execute("UPDATE save_slot SET payload = '{\"level\":9,\"coins\":9}' WHERE slot = 1", []).unwrap();
         assert!(matches!(store.read::<State>(1), Err(SaveError::Checksum(1))));
+    }
+
+    #[derive(Debug, PartialEq, Serialize, Deserialize)]
+    struct OldState {
+        level: u32,
+    }
+
+    #[derive(Debug, PartialEq, Serialize, Deserialize)]
+    struct NewState {
+        level: u32,
+        #[serde(default)]
+        coins: i64,
+    }
+
+    #[test]
+    fn migrates_older_version_with_defaults() {
+        let store = SaveStore::open_memory().unwrap();
+        store.write(1, 1, &OldState { level: 4 }).unwrap();
+        let loaded: NewState = store.read(1).unwrap().unwrap();
+        assert_eq!(loaded, NewState { level: 4, coins: 0 });
+    }
+
+    #[test]
+    fn rejects_future_version() {
+        let store = SaveStore::open_memory().unwrap();
+        store.write(1, SCHEMA_VERSION + 1, &State { level: 1, coins: 1 }).unwrap();
+        assert!(matches!(store.read::<State>(1), Err(SaveError::Version { .. })));
     }
 }

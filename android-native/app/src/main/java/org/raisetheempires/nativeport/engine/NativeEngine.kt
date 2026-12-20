@@ -1,7 +1,7 @@
 package org.raisetheempires.nativeport.engine
 
-class NativeEngine(catalogJson: String, resourcesJson: String, savePath: String) : AutoCloseable {
-    private var handle: Long = nativeCreate(catalogJson, resourcesJson, savePath)
+class NativeEngine(catalogJson: String, resourcesJson: String, missionsJson: String, tutorialJson: String, levelsJson: String, savePath: String) : AutoCloseable {
+    private var handle: Long = nativeCreate(catalogJson, resourcesJson, missionsJson, tutorialJson, levelsJson, savePath)
 
     val isOpen: Boolean
         get() = handle != 0L
@@ -12,7 +12,22 @@ class NativeEngine(catalogJson: String, resourcesJson: String, savePath: String)
 
     fun advance(ms: Long): String = nativeAdvance(handle, ms)
 
+    fun sync(nowUnixMs: Long): String = nativeSync(handle, nowUnixMs)
+
     fun collect(uid: Long): String = nativeCollect(handle, uid)
+
+    fun train(uid: Long, unitId: String): String = nativeTrain(handle, uid, unitId)
+
+    fun collectUnit(uid: Long): String = nativeCollectUnit(handle, uid)
+
+    fun missionEvent(action: String, targets: List<String>, amount: Long): String =
+        nativeMissionEvent(handle, action, targets.joinToString("|"), amount)
+
+    fun claimMission(missionId: String): String = nativeClaimMission(handle, missionId)
+
+    fun tutorialEvent(event: String, param: String): String = nativeTutorialEvent(handle, event, param)
+
+    fun skipTutorial(): String = nativeSkipTutorial(handle)
 
     fun snapshot(): String = nativeSnapshot(handle)
 
@@ -27,7 +42,7 @@ class NativeEngine(catalogJson: String, resourcesJson: String, savePath: String)
         }
     }
 
-    private external fun nativeCreate(catalogJson: String, resourcesJson: String, savePath: String): Long
+    private external fun nativeCreate(catalogJson: String, resourcesJson: String, missionsJson: String, tutorialJson: String, levelsJson: String, savePath: String): Long
 
     private external fun nativeDestroy(handle: Long)
 
@@ -37,7 +52,21 @@ class NativeEngine(catalogJson: String, resourcesJson: String, savePath: String)
 
     private external fun nativeAdvance(handle: Long, ms: Long): String
 
+    private external fun nativeSync(handle: Long, nowUnixMs: Long): String
+
     private external fun nativeCollect(handle: Long, uid: Long): String
+
+    private external fun nativeTrain(handle: Long, uid: Long, unitId: String): String
+
+    private external fun nativeCollectUnit(handle: Long, uid: Long): String
+
+    private external fun nativeMissionEvent(handle: Long, action: String, targets: String, amount: Long): String
+
+    private external fun nativeClaimMission(handle: Long, missionId: String): String
+
+    private external fun nativeTutorialEvent(handle: Long, event: String, param: String): String
+
+    private external fun nativeSkipTutorial(handle: Long): String
 
     private external fun nativeSnapshot(handle: Long): String
 

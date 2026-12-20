@@ -1,0 +1,239 @@
+{
+ "integrated": [],
+ "skipped": [
+  {
+   "symbol": "Monkey01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "AWC_AeronauticCradle_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "BoxOfNails_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "BombDisposalRobot_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MGS07_BombSquad_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS52_BombDisposalSuit_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS52_CarrierPigeon_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS52_RemoteDetonators_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS54_BootCampCadenceSong_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS54_DisciplinaryRuler_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS57_Bug_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS57_CircuitTester_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS58_Lifejackets_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MS58_SpecialOpsGroundTeam_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "LE52_EvacuationExperts_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Parachutes_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "PocketKnives_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Unit_Air_Swedish_Gripen_Fighter_SW_icon.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Unit_Land_AntiTank_Infantry_Lvl02_SW_Icon.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "RedTitanRailgunArm_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "ImpactCrusher_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MalkaraMissile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "HellfireMissile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "DeckTurret_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Torpedo_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "CannonCompass_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "BreachLoadingCannon_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "BearBomberMissile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "HunleySparTorpedo_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "DD04_Missile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "AAM4Missile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MGS05_SunburnMissile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "DD01_BarosaurusTurretBluePrint_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "BD05_FrenchCannon_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "GFalconWinderMissiles_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "PhoenixRFweaponSystem_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "T7_CruiseTorpedo_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "NSSMMissileLauncher_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "HellfireMissile_01_90.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "RedTitanHeadCannon_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MtLionWeaponsCtrlSys_01_90.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MissileRadar_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MechReaperMissiles_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "JavelinMissile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MissileInterceptors_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "InfraredMissile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "WeaponsCrate_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "T7_PendulumImpactTester_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "BearBomberMissile_01_90.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "WombatGyroTurret_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "DardoCannon_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "AWC_AircraftWeapons_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "DD04_WT4DualTurret_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "EurocopterMistralMissile_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "CV2_ModelCannonRamrod_01_96.png",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "MtLionWeaponsCtrlSys_01_96.png",
+   "reason": "ya existe"
+  }
+ ],
+ "total_entries": 286,
+ "cumulative_recovered_symbols": 58
+}
