@@ -13,7 +13,7 @@ from swf import read_swf
 
 TWIPS = 20.0
 MAX_DEPTH = 12
-MAX_FRAMES = 240
+MAX_FRAMES = 1000
 MAX_TAGS = 200000
 MAX_PIXELS = 4096 * 4096
 
@@ -435,6 +435,7 @@ class Document:
     morphs: set[int] = field(default_factory=set)
     texts: set[int] = field(default_factory=set)
     names: dict[int, str] = field(default_factory=dict)
+    errors: list[str] = field(default_factory=list)
 
 
 def decode_bitmap(tag, jpeg_tables_data: bytes = b"") -> Image.Image | None:
@@ -533,7 +534,11 @@ def parse_document(path: Path) -> Document:
             doc.texts.add(int.from_bytes(tag.payload[:2], "little"))
         elif code == 39:
             sprite_id = int.from_bytes(tag.payload[:2], "little")
-            frames = parse_sprite(tag.payload[4:])
+            try:
+                frames = parse_sprite(tag.payload[4:])
+            except Exception as exc:
+                doc.errors.append(f"sprite {sprite_id}: {exc}")
+                continue
             doc.sprites[sprite_id] = Sprite(frames)
     return doc
 
