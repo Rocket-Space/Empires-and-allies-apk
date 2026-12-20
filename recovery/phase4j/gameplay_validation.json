@@ -15,16 +15,16 @@
  },
  "kotlin_tests": {
   "result": "pass",
-  "environment": "GitHub Actions run 50673511198"
+  "environment": "GitHub Actions run 50688556163"
  },
  "ci": {
-  "run_id": 50673511198,
+  "run_id": 50688556163,
   "workflow": "android-arm64-r8.yml",
   "conclusion": "success",
-  "duration": "4m10s",
+  "duration": "3m59s",
   "apk": "app-release.apk",
-  "apk_bytes": 7535640,
-  "apk_sha256": "b8b2daa47fa9aec4b0dd00201c14b013b4be6a114b0254cb983eed1f822e22a3",
+  "apk_bytes": 20799234,
+  "apk_sha256": "262a8f30d894a305e556184803e91d4284dc578e0d84dd2568cf503d7efbd132",
   "jni_library_present": true,
   "page_size_16kb": true
  },
