@@ -217,7 +217,7 @@ fun GameScreen(context: Context) {
                     onClick = {
                         buildDef = def
                         status = "Colocar ${def.name}"
-                        applyResult(engine.tutorialEvent("store_opened", def.code))
+                        applyResult(engine.tutorialEvent("store_click", def.code))
                     },
                     colors = ButtonDefaults.buttonColors(
                         containerColor = if (buildDef?.id == def.id) Color(0xFFC9A227) else Color(0xFF2F5D43)
@@ -319,7 +319,9 @@ private fun MissionPanel(missions: List<MissionSnapshot>, localize: (String?) ->
 
 @Composable
 private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit, onUpgrade: () -> Unit) {
-    val trainable = units.filter { it.trainer == obj.name }.take(6)
+    val trainable = units.filter { it.trainer == obj.name }
+        .sortedWith(compareBy({ it.requiredLevel }, { it.tier }, { it.trainMs }))
+        .take(6)
     Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF2A2A2A))) {
         Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text("${obj.name} (${obj.code}) - ${obj.state}", color = Color.White)

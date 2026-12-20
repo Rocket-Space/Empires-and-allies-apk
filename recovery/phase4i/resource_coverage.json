@@ -61,8 +61,8 @@
  "missions": {
   "total": 863,
   "tasks": 1795,
-  "supported_tasks": 616,
-  "unsupported_tasks": 1179
+  "supported_tasks": 983,
+  "unsupported_tasks": 812
  },
  "buildings": {
   "total": 1823,

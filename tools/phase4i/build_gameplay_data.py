@@ -228,6 +228,16 @@ def main():
         previous_ids = {entry["id"] for entry in previous}
         buildings = [current.get(entry["id"], entry) for entry in previous] + [entry for entry in buildings if entry["id"] not in previous_ids]
     units, unit_duplicates = build_units(items)
+    trainers = collections.defaultdict(list)
+    for unit in units:
+        if unit["trainer"]:
+            trainers[unit["trainer"]].append({
+                "unit_id": unit["id"],
+                "cost": unit["cost"],
+                "train_ms": unit["train_ms"],
+            })
+    for building in buildings:
+        building["trains"] = trainers.get(building["name"], [])
     missions = build_missions(ROOT / args.quests)
     tutorial = build_tutorial(ROOT / args.settings)
     levels = [

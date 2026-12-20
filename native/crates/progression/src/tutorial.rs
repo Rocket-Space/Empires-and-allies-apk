@@ -7,7 +7,7 @@ pub const SUPPORTED_WAITS: [&str; 14] = [
     "object_built",
     "build_complete",
     "market_buy_click",
-    "store_opened",
+    "store_click",
     "task_click",
     "quest_completion",
     "inventory_click",

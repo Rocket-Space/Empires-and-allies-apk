@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
-SUPPORTED = {"place", "build", "harvest", "resourceAdded", "inventoryAdded", "spend", "finishBuilding", "autoComplete"}
+SUPPORTED = {"place", "build", "harvest", "resourceAdded", "inventoryAdded", "spend", "finishBuilding", "autoComplete", "inventoryCount", "countPlaced", "countState", "countPlacements"}
 
 
 def load(path):

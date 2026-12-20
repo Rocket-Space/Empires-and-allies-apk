@@ -360,9 +360,9 @@ impl Engine {
                     Event::BuildingPlaced { uid, def_id: def.id.clone(), x, y },
                     Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
                 ];
-                events.extend(self.tutorial_event("object_placed", &def.code));
-                events.extend(self.tutorial_event("object_placed_client", &def.code));
                 events.extend(self.tutorial_event("market_buy_click", &def.code));
+                events.extend(self.tutorial_event("object_placed_client", &def.code));
+                events.extend(self.tutorial_event("object_placed", &def.code));
                 events.extend(self.mission_event("place", vec![def.id.clone(), def.code.clone()], 1));
                 for entry in def.cost.entries() {
                     events.extend(self.mission_event("spend", vec![resource_key(entry.resource)], entry.value));
@@ -660,6 +660,53 @@ mod tests {
         engine.save(&store, 1).unwrap();
         let loaded = Engine::load(&store, 1).unwrap().unwrap();
         assert_eq!(loaded.tutorial.index, 1);
+    }
+
+    #[test]
+    fn real_tutorial_flow_reaches_first_pause() {
+        let base = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../android-native/app/src/main/assets/game-data");
+        let catalog = Catalog::from_json(&std::fs::read_to_string(base.join("buildings.json")).unwrap()).unwrap();
+        let missions = MissionBook::from_json(&std::fs::read_to_string(base.join("missions.json")).unwrap()).unwrap();
+        let steps: Vec<TutorialStepDef> = serde_json::from_str(&std::fs::read_to_string(base.join("tutorial.json")).unwrap()).unwrap();
+        let mut engine = Engine::new(catalog, Bounds::new(200, 200), missions, TutorialState::new(steps));
+        engine.wallet.add(Resource::Coins, 1_000_000_000).unwrap();
+        engine.wallet.add(Resource::Wood, 1_000_000).unwrap();
+        engine.wallet.add(Resource::Oil, 1_000_000).unwrap();
+        let mut placed = false;
+        for _ in 0..40 {
+            if !engine.tutorial.active {
+                break;
+            }
+            let waiting = engine.tutorial.snapshot().waiting;
+            if waiting.iter().any(|wait| wait == "quest_completion") {
+                if !placed {
+                    engine.apply(Command::PlaceBuilding { def_id: "Barracks 01".into(), x: 0, y: 0 });
+                    placed = true;
+                }
+                engine.apply(Command::Advance { ms: 120_000 });
+            } else if waiting.iter().any(|wait| matches!(wait.as_str(), "market_buy_click" | "object_placed_client" | "object_placed")) {
+                if !placed {
+                    engine.apply(Command::PlaceBuilding { def_id: "Barracks 01".into(), x: 0, y: 0 });
+                    placed = true;
+                } else {
+                    engine.apply(Command::TutorialEvent { event: "object_placed".into(), param: "Z11".into() });
+                }
+            } else if waiting.iter().any(|wait| wait == "object_selected") {
+                engine.apply(Command::TutorialEvent { event: "object_selected".into(), param: "Z11".into() });
+            } else if waiting.iter().any(|wait| matches!(wait.as_str(), "store_click" | "episode_continue" | "speech_popup_continue" | "task_click" | "contract_screen_loaded")) {
+                let event = waiting.iter().find(|wait| matches!(wait.as_str(), "store_click" | "episode_continue" | "speech_popup_continue" | "task_click" | "contract_screen_loaded")).unwrap().clone();
+                engine.apply(Command::TutorialEvent { event, param: String::new() });
+            } else if waiting.iter().any(|wait| wait == "contract_market_buy_click") {
+                let uid = engine.snapshot().objects.iter().find(|object| object.def_id == "Barracks 01").map(|object| object.uid).unwrap();
+                let unit = engine.catalog.get("Barracks 01").unwrap().trains.iter().min_by_key(|entry| entry.train_ms).unwrap().unit_id.clone();
+                engine.apply(Command::TrainUnit { uid, unit_id: unit });
+                engine.apply(Command::TutorialEvent { event: "contract_market_buy_click".into(), param: String::new() });
+            } else {
+                break;
+            }
+        }
+        assert!(engine.tutorial.index >= 13, "tutorial se detuvo en {}", engine.tutorial.index);
+        assert!(!engine.tutorial.active);
     }
 
     #[test]
