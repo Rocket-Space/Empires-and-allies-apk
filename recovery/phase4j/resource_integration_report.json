@@ -1,8 +1,8 @@
 {
  "resource_manifest": {
   "path": "android-native/app/src/main/assets/resource_manifest.json",
-  "total_entries": 644,
-  "original": 352,
+  "total_entries": 652,
+  "original": 360,
   "recovered": 129,
   "placeholder": 163,
   "generated": 0
@@ -48,5 +48,5 @@
   "swf_references": 2069,
   "main_theme": 1
  },
- "ui_icons_integrated": 19
+ "ui_icons_integrated": 27
 }

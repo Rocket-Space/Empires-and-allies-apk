@@ -6,8 +6,8 @@ No se modifica `master`. La rama se subio solo para ejecutar CI, a peticion del 
 
 ## 1. Resumen ejecutivo
 
-- El APK Android arm64-v8a se compilo realmente en GitHub Actions: run `50670949858`, exito en 3m46s.
-- APK: `app-release.apk`, 7.491.670 bytes, SHA-256 `d67bd4f95042557c3f0dd162782a03be8ad61685716e2cca8da6cb6d931c0878`.
+- El APK Android arm64-v8a se compilo realmente en GitHub Actions: run `50673511198`, exito en 4m10s.
+- APK: `app-release.apk`, 7.535.640 bytes, SHA-256 `b8b2daa47fa9aec4b0dd00201c14b013b4be6a114b0254cb983eed1f822e22a3`.
 - El APK contiene `lib/arm64-v8a/libempires_ffi.so` y cumple la alineacion de 16 KB (ELF y ZIP).
 - Las pruebas Rust (38) y las pruebas unitarias Kotlin pasan.
 - El tutorial original avanza con datos reales hasta la primera pausa; los pasos de combate siguen sin implementarse.
@@ -121,8 +121,8 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 ## 8. Recursos originales integrados
 
 - 58 simbolos en el manifiesto extraido: 37 iconos de armas/vehiculos, 19 iconos exactos y 2 animaciones de `Units_Sea`.
-- 19 iconos de UI y retratos de Scarlett extraidos de SWF originales.
-- Manifiesto central: 644 entradas (352 ORIGINAL, 129 RECOVERED, 163 PLACEHOLDER).
+- 27 iconos de UI, recursos y retratos de Scarlett extraidos de SWF originales.
+- Manifiesto central: 652 entradas (360 ORIGINAL, 129 RECOVERED, 163 PLACEHOLDER).
 - 9 audios originales: `EA.mp3`, `minGameTrack.mp3`, `railgun_fire.mp3`, `railgun_miss_ground.mp3`, `missile_launch.mp3`, `button.mp3`, `button_click1.mp3`, `click_house.mp3`, `click_generic_structure1.mp3`.
 - 10 revisiones ZGame independientes como corpus historico.
 - 3 SWF y 12 XML del CDN historico.
@@ -159,11 +159,11 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 | --- | --- |
 | Compilado por Gradle | Si, en CI |
 | Workflow | `android-arm64-r8.yml` |
-| Run | `50670949858` |
+| Run | `50673511198` |
 | Resultado | success |
 | APK | `app-release.apk` |
-| Tamano | 7.491.670 bytes |
-| SHA-256 | `d67bd4f95042557c3f0dd162782a03be8ad61685716e2cca8da6cb6d931c0878` |
+| Tamano | 7.535.640 bytes |
+| SHA-256 | `b8b2daa47fa9aec4b0dd00201c14b013b4be6a114b0254cb983eed1f822e22a3` |
 | ABI | arm64-v8a |
 | JNI | presente |
 | 16 KB | verificado |
@@ -171,7 +171,7 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 
 Ruta local del artifact:
 
-`/data/data/com.termux/files/home/downloads/phase4j-final/app-release.apk`
+`/data/data/com.termux/files/home/downloads/phase4j-ui/app-release.apk`
 
 ## 13. Recomendaciones para Fase 4K
 

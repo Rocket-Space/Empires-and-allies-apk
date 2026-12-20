@@ -1,16 +1,16 @@
 {
  "resource_manifest": {
-  "total": 625,
+  "total": 652,
   "status": {
    "PLACEHOLDER": 163,
    "RECOVERED": 129,
-   "ORIGINAL": 333
+   "ORIGINAL": 360
   },
   "by_category": {
    "building": 173,
    "unit": 43,
-   "unknown": 240,
-   "ui": 115,
+   "unknown": 265,
+   "ui": 117,
    "weapon": 45,
    "decoration": 9
   }

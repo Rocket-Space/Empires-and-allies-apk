@@ -4,7 +4,7 @@ Separacion entre contenido original, recuperado y placeholder.
 
 | Bloque | Original/recuperado | Placeholder/provisional | Ausente |
 | --- | ---: | ---: | ---: |
-| Manifiesto de recursos | 462 | 163 | - |
+| Manifiesto de recursos | 489 | 163 | - |
 | Edificios | 54 con produccion historica | 114 tiempos de construccion provisionales | 61 sin produccion recuperada |
 | Unidades | 1420 con tiempo historico | 85 provisionales | - |
 | Misiones | 863 misiones cargadas | - | 812 tareas sin soporte de motor |
