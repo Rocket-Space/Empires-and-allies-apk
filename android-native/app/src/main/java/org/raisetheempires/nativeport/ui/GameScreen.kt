@@ -194,13 +194,13 @@ fun GameScreen(context: Context) {
             SelectedPanel(
                 obj = obj,
                 units = units,
-                localize = ::localize,
                 onCollect = { applyResult(engine.collect(obj.uid)) },
                 onTrain = { unit ->
                     applyResult(engine.train(obj.uid, unit.id))
                     applyResult(engine.tutorialEvent("contract_market_buy_click", unit.id))
                 },
-                onCollectUnit = { applyResult(engine.collectUnit(obj.uid)) }
+                onCollectUnit = { applyResult(engine.collectUnit(obj.uid)) },
+                onUpgrade = { applyResult(engine.upgrade(obj.uid)) }
             )
         }
 
@@ -318,7 +318,7 @@ private fun MissionPanel(missions: List<MissionSnapshot>, localize: (String?) ->
 }
 
 @Composable
-private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, localize: (String?) -> String, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit) {
+private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit, onUpgrade: () -> Unit) {
     val trainable = units.filter { it.trainer == obj.name }.take(6)
     Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF2A2A2A))) {
         Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -340,6 +340,7 @@ private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, localize: (Str
                     }
                 }
             }
+            Button(onClick = onUpgrade) { Text("Mejorar") }
         }
     }
 }

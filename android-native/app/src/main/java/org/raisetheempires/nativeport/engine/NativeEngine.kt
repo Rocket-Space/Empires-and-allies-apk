@@ -20,6 +20,8 @@ class NativeEngine(catalogJson: String, resourcesJson: String, missionsJson: Str
 
     fun collectUnit(uid: Long): String = nativeCollectUnit(handle, uid)
 
+    fun upgrade(uid: Long): String = nativeUpgrade(handle, uid)
+
     fun missionEvent(action: String, targets: List<String>, amount: Long): String =
         nativeMissionEvent(handle, action, targets.joinToString("|"), amount)
 
@@ -59,6 +61,8 @@ class NativeEngine(catalogJson: String, resourcesJson: String, missionsJson: Str
     private external fun nativeTrain(handle: Long, uid: Long, unitId: String): String
 
     private external fun nativeCollectUnit(handle: Long, uid: Long): String
+
+    private external fun nativeUpgrade(handle: Long, uid: Long): String
 
     private external fun nativeMissionEvent(handle: Long, action: String, targets: String, amount: Long): String
 

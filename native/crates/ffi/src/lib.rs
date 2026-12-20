@@ -211,6 +211,17 @@ pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_n
 }
 
 #[no_mangle]
+pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeUpgrade(
+    mut env: JNIEnv,
+    _this: JObject,
+    ptr: jlong,
+    uid: jlong,
+) -> jstring {
+    let result = with_inner(ptr, "[]".into(), |inner| apply(inner, Command::UpgradeBuilding { uid: uid.max(0) as u64 }));
+    text(&mut env, result)
+}
+
+#[no_mangle]
 pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeMissionEvent(
     mut env: JNIEnv,
     _this: JObject,
@@ -307,6 +318,7 @@ pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_n
         return JNI_FALSE;
     };
     loaded.install_progression(inner.missions.clone(), inner.tutorial.clone());
+    loaded.set_level_curve(inner.levels.clone());
     loaded.sync(now_unix_ms());
     inner.engine = loaded;
     JNI_TRUE

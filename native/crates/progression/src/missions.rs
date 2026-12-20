@@ -14,6 +14,8 @@ pub const SUPPORTED_ACTIONS: [&str; 8] = [
     "autoComplete",
 ];
 
+pub const STATE_ACTIONS: [&str; 4] = ["inventoryCount", "countPlaced", "countState", "countPlacements"];
+
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]
 pub struct RequirementDef {
     #[serde(default)]
@@ -55,7 +57,11 @@ impl TaskDef {
     }
 
     pub fn supported(&self) -> bool {
-        SUPPORTED_ACTIONS.contains(&self.action.as_str())
+        SUPPORTED_ACTIONS.contains(&self.action.as_str()) || STATE_ACTIONS.contains(&self.action.as_str())
+    }
+
+    pub fn state_supported(&self) -> bool {
+        STATE_ACTIONS.contains(&self.action.as_str())
     }
 }
 
@@ -126,6 +132,19 @@ pub struct MissionEvent {
     pub amount: i64,
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize, Default)]
+pub struct PlacedObject {
+    pub id: String,
+    pub code: String,
+    pub state: String,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Default)]
+pub struct MissionContext {
+    pub inventory: BTreeMap<String, i64>,
+    pub placed: Vec<PlacedObject>,
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct MissionChange {
     pub mission_id: String,
@@ -161,6 +180,42 @@ pub enum MissionError {
     NotCompleted(String),
     #[error("mission {0} was already claimed")]
     AlreadyClaimed(String),
+}
+
+fn target_matches(values: &[String], targets: &[String]) -> bool {
+    targets.is_empty() || values.iter().any(|value| targets.iter().any(|target| value.eq_ignore_ascii_case(target)))
+}
+
+fn count_for_task(task: &TaskDef, context: &MissionContext) -> Option<i64> {
+    let targets = task.target_values();
+    match task.action.as_str() {
+        "inventoryCount" => {
+            if targets.is_empty() {
+                Some(context.inventory.values().copied().sum())
+            } else {
+                Some(targets.iter().map(|target| *context.inventory.get(target).unwrap_or(&0)).max().unwrap_or(0))
+            }
+        }
+        "countPlaced" | "countPlacements" => Some(
+            context
+                .placed
+                .iter()
+                .filter(|object| target_matches(&[object.id.clone(), object.code.clone()], &targets))
+                .count() as i64,
+        ),
+        "countState" => {
+            let state_filter = task.targets.get("state").map(|state| state.to_lowercase());
+            Some(
+                context
+                    .placed
+                    .iter()
+                    .filter(|object| target_matches(&[object.id.clone(), object.code.clone()], &targets))
+                    .filter(|object| state_filter.as_ref().map(|state| object.state.to_lowercase() == *state).unwrap_or(true))
+                    .count() as i64,
+            )
+        }
+        _ => None,
+    }
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]
@@ -320,8 +375,61 @@ impl MissionBook {
         changes
     }
 
-    pub fn claim(&mut self, id: &str, wallet: &mut Wallet) -> Result<Vec<RewardDef>, MissionError> {
-        let mission = self.missions.get(id).cloned().ok_or_else(|| MissionError::Unknown(id.to_string()))?;
+    pub fn reconcile(&mut self, context: &MissionContext) -> Vec<MissionChange> {
+        let mut changes = Vec::new();
+        let ids: Vec<String> = self.states.keys().cloned().collect();
+        let mut completed = Vec::new();
+        for id in ids {
+            let Some(mission) = self.missions.get(&id).cloned() else {
+                continue;
+            };
+            let Some(state) = self.states.get_mut(&id) else {
+                continue;
+            };
+            if state.status != MissionStatus::Active {
+                continue;
+            }
+            let mut changed = false;
+            let mut completed_task = None;
+            for (position, task) in mission.tasks.iter().enumerate() {
+                if state.objectives[position].completed || !task.state_supported() {
+                    continue;
+                }
+                let Some(count) = count_for_task(task, context) else {
+                    continue;
+                };
+                let capped = count.min(task.required);
+                if capped != state.objectives[position].progress {
+                    state.objectives[position].progress = capped;
+                    changed = true;
+                }
+                if count >= task.required {
+                    state.objectives[position].completed = true;
+                    completed_task = Some(task.id.clone());
+                }
+            }
+            if changed {
+                if state.objectives.iter().all(|objective| objective.completed) {
+                    state.status = MissionStatus::Completed;
+                    completed.push(id.clone());
+                }
+                changes.push(MissionChange { mission_id: id, status: state.status, completed_task });
+            }
+        }
+        for id in completed {
+            let sequels = self.missions.get(&id).map(|mission| mission.sequels.clone()).unwrap_or_default();
+            for sequel in sequels {
+                if let Some(next) = self.states.get_mut(&sequel) {
+                    if next.status == MissionStatus::Locked {
+                        next.status = MissionStatus::Available;
+                    }
+                }
+            }
+        }
+        changes
+    }
+
+    pub fn claim(&mut self, id: &str, wallet: &mut Wallet) -> Result<Vec<RewardDef>, MissionError> {        let mission = self.missions.get(id).cloned().ok_or_else(|| MissionError::Unknown(id.to_string()))?;
         let state = self.states.get_mut(id).ok_or_else(|| MissionError::Unknown(id.to_string()))?;
         if state.claimed {
             return Err(MissionError::AlreadyClaimed(id.to_string()));
@@ -423,5 +531,30 @@ mod tests {
         assert_eq!(book.states["Q3"].status, MissionStatus::Locked);
         book.refresh(5, &BTreeSet::new());
         assert_eq!(book.states["Q3"].status, MissionStatus::Available);
+    }
+
+    #[test]
+    fn reconciles_inventory_and_placed_state() {
+        let mut book = MissionBook::new(vec![MissionDef {
+            id: "Q4".into(),
+            tasks: vec![
+                TaskDef { id: "Q4:0".into(), action: "inventoryCount".into(), required: 2, targets: BTreeMap::from([("item".into(), "N43,N44".into())]), ..Default::default() },
+                TaskDef { id: "Q4:1".into(), action: "countPlaced".into(), required: 2, targets: BTreeMap::from([("item".into(), "H16".into())]), ..Default::default() },
+            ],
+            ..Default::default()
+        }]);
+        book.refresh(1, &BTreeSet::new());
+        book.activate("Q4");
+        let mut context = MissionContext {
+            inventory: BTreeMap::from([("N43".into(), 1), ("N44".into(), 1)]),
+            placed: vec![PlacedObject { id: "H16".into(), code: "H16".into(), state: "Idle".into() }],
+        };
+        book.reconcile(&context);
+        assert_eq!(book.states["Q4"].objectives[0].progress, 1);
+        assert_eq!(book.states["Q4"].objectives[1].progress, 1);
+        context.inventory.insert("N43".into(), 2);
+        context.placed.push(PlacedObject { id: "H16".into(), code: "H16".into(), state: "Idle".into() });
+        book.reconcile(&context);
+        assert_eq!(book.states["Q4"].status, MissionStatus::Completed);
     }
 }

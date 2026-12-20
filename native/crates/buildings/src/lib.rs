@@ -22,6 +22,15 @@ pub struct Trainable {
     pub train_ms: u64,
 }
 
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct UpgradeLevel {
+    pub level: u32,
+    #[serde(default)]
+    pub cost: Cost,
+    #[serde(default)]
+    pub upgrade_ms: u64,
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize, Default)]
 pub struct BuildingDef {
     pub id: String,
@@ -38,6 +47,8 @@ pub struct BuildingDef {
     pub production: Option<Production>,
     #[serde(default)]
     pub trains: Vec<Trainable>,
+    #[serde(default)]
+    pub upgrades: Vec<UpgradeLevel>,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -137,6 +148,8 @@ pub enum BuildError {
     AlreadyTraining(u64),
     #[error("unit {0} is not trainable here")]
     UnknownUnit(String),
+    #[error("building {0} has no upgrade data for level {1}")]
+    NoUpgradeData(u64, u32),
 }
 
 impl Buildings {
@@ -290,6 +303,26 @@ impl Buildings {
         Ok(job.unit_id)
     }
 
+    pub fn upgrade(&mut self, uid: u64, now_ms: u64, catalog: &Catalog, wallet: &mut Wallet) -> Result<u32, BuildError> {
+        let building = self.items.get_mut(&uid).ok_or(BuildError::UnknownUid(uid))?;
+        if matches!(building.state, BuildingState::Constructing | BuildingState::Training) {
+            return Err(BuildError::NotProducing(uid));
+        }
+        let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
+        let next_level = building.level + 1;
+        let upgrade = def
+            .upgrades
+            .iter()
+            .find(|entry| entry.level == next_level)
+            .ok_or(BuildError::NoUpgradeData(uid, next_level))?;
+        wallet.spend(&upgrade.cost)?;
+        building.level = next_level;
+        building.state = BuildingState::Constructing;
+        building.ready_at_ms = now_ms + upgrade.upgrade_ms;
+        building.pending = 0;
+        Ok(next_level)
+    }
+
     pub fn get(&self, uid: u64) -> Option<&Building> {
         self.items.get(&uid)
     }
@@ -421,5 +454,22 @@ mod tests {
         let report = buildings.advance(1600, &catalog);
         assert_eq!(report.training_complete, vec![uid]);
         assert_eq!(buildings.collect_training(uid, 1600, &catalog).unwrap(), "infantry");
+    }
+
+    #[test]
+    fn upgrade_requires_data_and_time() {
+        let mut catalog = catalog();
+        let mut hut = catalog.get("hut").unwrap().clone();
+        hut.upgrades = vec![UpgradeLevel { level: 2, cost: Cost::new([(Resource::Wood, 5)]), upgrade_ms: 1000 }];
+        catalog.insert(hut);
+        let mut grid = Grid::new(Bounds::new(8, 8));
+        let mut wallet = wallet(20, 0);
+        let mut buildings = Buildings::default();
+        let uid = buildings.place(catalog.get("hut").unwrap(), Pos::new(0, 0), &mut grid, &mut wallet, 0).unwrap();
+        assert_eq!(buildings.upgrade(uid, 0, &catalog, &mut wallet).unwrap(), 2);
+        assert_eq!(wallet.get(Resource::Wood), 5);
+        let report = buildings.advance(1000, &catalog);
+        assert_eq!(report.construction_complete, vec![uid]);
+        assert!(buildings.upgrade(uid, 1000, &catalog, &mut wallet).is_err());
     }
 }

@@ -1,7 +1,7 @@
 use empires_buildings::{AdvanceReport, BuildError, BuildingState, Buildings, Catalog};
 use empires_economy::{Resource, Wallet, ALL_RESOURCES};
 use empires_progression::{
-    MissionBook, MissionChange, MissionEvent, MissionSnapshot, MissionStatus, TutorialSnapshot, TutorialState, TutorialStepDef,
+    MissionBook, MissionChange, MissionEvent, MissionSnapshot, MissionStatus, TutorialSnapshot, TutorialState,
 };
 use empires_save::{SaveError, SaveStore, SCHEMA_VERSION};
 use empires_world::{Bounds, Grid, Pos};
@@ -28,6 +28,7 @@ pub enum Command {
     Collect { uid: u64 },
     TrainUnit { uid: u64, unit_id: String },
     CollectUnit { uid: u64 },
+    UpgradeBuilding { uid: u64 },
     MissionEvent { action: String, targets: Vec<String>, amount: i64 },
     ClaimMission { mission_id: String },
     TutorialEvent { event: String, param: String },
@@ -45,6 +46,7 @@ pub enum Event {
     UnitQueued { uid: u64, unit_id: String, ready_in_ms: u64 },
     UnitReady { uid: u64, unit_id: String },
     UnitCollected { uid: u64, unit_id: String, count: i64 },
+    UpgradeStarted { uid: u64, level: u32, ready_in_ms: u64 },
     MissionUpdated { mission_id: String, status: MissionStatus },
     MissionClaimed { mission_id: String, rewards: Vec<empires_progression::RewardDef> },
     TutorialAdvanced { index: usize, step_id: String, text: String, paused_reason: Option<String> },
@@ -262,14 +264,50 @@ impl Engine {
 
     fn mission_changes(&mut self, changes: Vec<MissionChange>) -> Vec<Event> {
         let mut events = Vec::new();
+        let mut completed = Vec::new();
         for change in changes {
             events.push(Event::MissionUpdated { mission_id: change.mission_id.clone(), status: change.status });
             if change.status == MissionStatus::Completed {
+                completed.push(change.mission_id.clone());
                 events.extend(self.tutorial_event("quest_completion", &change.mission_id));
             }
         }
+        for id in completed {
+            self.completed_quest_trees.insert(id.clone());
+            if let Some((prefix, _)) = id.rsplit_once('_') {
+                self.completed_quest_trees.insert(prefix.to_string());
+            }
+        }
+        if !self.completed_quest_trees.is_empty() {
+            self.missions.refresh(self.level, &self.completed_quest_trees);
+        }
         self.missions.activate_available(20);
         events
+    }
+
+    fn mission_context(&self) -> empires_progression::MissionContext {
+        let mut inventory = self.inventory.clone();
+        for (unit, count) in &self.units {
+            *inventory.entry(unit.clone()).or_insert(0) += count;
+        }
+        empires_progression::MissionContext {
+            inventory,
+            placed: self
+                .buildings
+                .iter()
+                .map(|building| empires_progression::PlacedObject {
+                    id: building.def_id.clone(),
+                    code: self.catalog.get(&building.def_id).map(|def| def.code.clone()).unwrap_or_default(),
+                    state: format!("{:?}", building.state),
+                })
+                .collect(),
+        }
+    }
+
+    fn reconcile_missions(&mut self) -> Vec<Event> {
+        let context = self.mission_context();
+        let changes = self.missions.reconcile(&context);
+        self.mission_changes(changes)
     }
 
     fn tutorial_event(&mut self, event: &str, param: &str) -> Vec<Event> {
@@ -292,13 +330,14 @@ impl Engine {
     }
 
     pub fn apply(&mut self, command: Command) -> Vec<Event> {
-        match command {
+        let mut events = match command {
             Command::PlaceBuilding { def_id, x, y } => self.place(&def_id, x, y),
             Command::Advance { ms } => self.advance(ms),
             Command::Sync { now_unix_ms } => self.sync(now_unix_ms),
             Command::Collect { uid } => self.collect(uid),
             Command::TrainUnit { uid, unit_id } => self.train(uid, &unit_id),
             Command::CollectUnit { uid } => self.collect_unit(uid),
+            Command::UpgradeBuilding { uid } => self.upgrade(uid),
             Command::MissionEvent { action, targets, amount } => self.mission_event(&action, targets, amount),
             Command::ClaimMission { mission_id } => self.claim(&mission_id),
             Command::TutorialEvent { event, param } => self.tutorial_event(&event, &param),
@@ -306,7 +345,9 @@ impl Engine {
                 self.tutorial.skip();
                 vec![Event::TutorialSkipped]
             }
-        }
+        };
+        events.extend(self.reconcile_missions());
+        events
     }
 
     fn place(&mut self, def_id: &str, x: i32, y: i32) -> Vec<Event> {
@@ -323,6 +364,9 @@ impl Engine {
                 events.extend(self.tutorial_event("object_placed_client", &def.code));
                 events.extend(self.tutorial_event("market_buy_click", &def.code));
                 events.extend(self.mission_event("place", vec![def.id.clone(), def.code.clone()], 1));
+                for entry in def.cost.entries() {
+                    events.extend(self.mission_event("spend", vec![resource_key(entry.resource)], entry.value));
+                }
                 events
             }
             Err(err) => vec![Event::Rejected { reason: err.to_string() }],
@@ -363,6 +407,19 @@ impl Engine {
             Ok(unit_id) => {
                 *self.units.entry(unit_id.clone()).or_insert(0) += 1;
                 vec![Event::UnitCollected { uid, unit_id: unit_id.clone(), count: self.units[&unit_id] }]
+            }
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
+    fn upgrade(&mut self, uid: u64) -> Vec<Event> {
+        match self.buildings.upgrade(uid, self.clock_ms, &self.catalog, &mut self.wallet) {
+            Ok(level) => {
+                let ready = self.buildings.get(uid).map(|building| building.ready_at_ms.saturating_sub(self.clock_ms)).unwrap_or(0);
+                vec![
+                    Event::UpgradeStarted { uid, level, ready_in_ms: ready },
+                    Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
+                ]
             }
             Err(err) => vec![Event::Rejected { reason: err.to_string() }],
         }
