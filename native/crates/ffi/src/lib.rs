@@ -222,6 +222,42 @@ pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_n
 }
 
 #[no_mangle]
+pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativePreview(
+    mut env: JNIEnv,
+    _this: JObject,
+    ptr: jlong,
+    def_id: JString,
+    x: jint,
+    y: jint,
+) -> jstring {
+    let id: String = env.get_string(&def_id).map(Into::into).unwrap_or_default();
+    let result = with_inner(ptr, "[]".into(), |inner| apply(inner, Command::PreviewPlacement { def_id: id, x, y }));
+    text(&mut env, result)
+}
+
+#[no_mangle]
+pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeRemove(
+    mut env: JNIEnv,
+    _this: JObject,
+    ptr: jlong,
+    uid: jlong,
+) -> jstring {
+    let result = with_inner(ptr, "[]".into(), |inner| apply(inner, Command::RemoveBuilding { uid: uid.max(0) as u64 }));
+    text(&mut env, result)
+}
+
+#[no_mangle]
+pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeRepair(
+    mut env: JNIEnv,
+    _this: JObject,
+    ptr: jlong,
+    uid: jlong,
+) -> jstring {
+    let result = with_inner(ptr, "[]".into(), |inner| apply(inner, Command::RepairBuilding { uid: uid.max(0) as u64 }));
+    text(&mut env, result)
+}
+
+#[no_mangle]
 pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeMissionEvent(
     mut env: JNIEnv,
     _this: JObject,

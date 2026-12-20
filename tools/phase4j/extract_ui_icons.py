@@ -28,6 +28,8 @@ UI_SYMBOLS = {
         ("DefenseForceUpgrade_96.png", "upgrade", "mejorar edificio"),
         ("CrateQuestionM_96.png", "info", "informacion"),
         ("Store_60.png", "store", "abrir tienda"),
+        ("ClearTree_60.png", "remove", "remover arbol"),
+        ("ClearRock_60.png", "remove", "remover roca"),
     ],
     "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf": [
         ("Arrow_01.png", "tutorial", "flecha del tutorial"),

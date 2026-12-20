@@ -58,6 +58,15 @@ data class LocalizedText(
 )
 
 @Serializable
+data class BuildCategory(
+    val id: String = "",
+    val label: String = "",
+    @SerialName("display_key") val displayKey: String = "",
+    val subtypes: List<String> = emptyList(),
+    val buildings: List<String> = emptyList()
+)
+
+@Serializable
 data class IslandItem(
     val id: String,
     val name: String = "",
@@ -89,7 +98,17 @@ data class WorldObject(
     @SerialName("production_resource") val productionResource: String? = null,
     @SerialName("production_amount") val productionAmount: Long? = null,
     @SerialName("training_unit") val trainingUnit: String? = null,
-    @SerialName("training_ready_in_ms") val trainingReadyInMs: Long? = null
+    @SerialName("training_ready_in_ms") val trainingReadyInMs: Long? = null,
+    val removable: Boolean = true,
+    val repairable: Boolean = false,
+    val damaged: Boolean = false
+)
+
+@Serializable
+data class PlacementCell(
+    val x: Int = 0,
+    val y: Int = 0,
+    val valid: Boolean = false
 )
 
 @Serializable
@@ -161,7 +180,11 @@ data class GameEvent(
     val text: String? = null,
     @SerialName("paused_reason") val pausedReason: String? = null,
     val pending: Long? = null,
-    @SerialName("ready_in_ms") val readyInMs: Long? = null
+    @SerialName("ready_in_ms") val readyInMs: Long? = null,
+    @SerialName("def_id") val defId: String? = null,
+    val width: Int? = null,
+    val height: Int? = null,
+    val cells: List<PlacementCell> = emptyList()
 )
 
 @Serializable
@@ -201,6 +224,8 @@ class GameData(private val context: Context) {
     fun missionsJson(): String = read("game-data/missions.json")
 
     fun tutorialJson(): String = read("game-data/tutorial.json")
+
+    fun buildCategories(): List<BuildCategory> = json.decodeFromString(read("game-data/build_categories.json"))
 
     fun localization(): Map<String, LocalizedText> = json.decodeFromString(read("game-data/localization.json"))
 }

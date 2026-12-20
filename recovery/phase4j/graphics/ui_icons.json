@@ -81,6 +81,26 @@
    "reason": "ya existe"
   },
   {
+   "symbol": "ClearTree_60.png",
+   "status": "extracted",
+   "category": "remove",
+   "purpose": "remover arbol",
+   "files": [
+    "ClearTree_60.png.jpg",
+    "ClearTree_60.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "ClearRock_60.png",
+   "status": "extracted",
+   "category": "remove",
+   "purpose": "remover roca",
+   "files": [
+    "ClearRock_60.png.jpg",
+    "ClearRock_60.png.alpha.png"
+   ]
+  },
+  {
    "symbol": "Arrow_01.png",
    "status": "skipped",
    "reason": "ya existe"
@@ -107,33 +127,18 @@
   },
   {
    "symbol": "Coins_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "monedas",
-   "files": [
-    "Coins_96.png.jpg",
-    "Coins_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Oil_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "petroleo",
-   "files": [
-    "Oil_96.png.jpg",
-    "Oil_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "WoodStack_04_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "madera",
-   "files": [
-    "WoodStack_04_96.png.jpg",
-    "WoodStack_04_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Energy_96.png",
@@ -142,53 +147,28 @@
   },
   {
    "symbol": "Aluminum_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "aluminio",
-   "files": [
-    "Aluminum_96.png.jpg",
-    "Aluminum_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Copper_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "cobre",
-   "files": [
-    "Copper_96.png.jpg",
-    "Copper_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Gold_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "oro",
-   "files": [
-    "Gold_96.png.jpg",
-    "Gold_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Iron_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "hierro",
-   "files": [
-    "Iron_96.png.jpg",
-    "Iron_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Uranium_96.png",
-   "status": "extracted",
-   "category": "resource",
-   "purpose": "uranio",
-   "files": [
-    "Uranium_96.png.jpg",
-    "Uranium_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Star_96.png",
@@ -196,5 +176,5 @@
    "reason": "ya existe"
   }
  ],
- "manifest_entries": 313
+ "manifest_entries": 315
 }

@@ -14,16 +14,30 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import kotlinx.coroutines.delay
 import org.raisetheempires.nativeport.data.CameraStart
+import org.raisetheempires.nativeport.data.PlacementCell
 import org.raisetheempires.nativeport.render.CameraTransform
+import org.raisetheempires.nativeport.render.IsoGeometry
 import org.raisetheempires.nativeport.render.SceneObject
 import org.raisetheempires.nativeport.render.WorldScene
 import org.raisetheempires.nativeport.render.drawWorldScene
 import kotlin.math.floor
+import kotlin.math.roundToInt
+
+data class PlacementOverlay(
+    val cells: List<PlacementCell>,
+    val originX: Int,
+    val originY: Int,
+    val marker: ImageBitmap? = null
+)
 
 @Composable
 fun IsometricMap(
@@ -31,6 +45,7 @@ fun IsometricMap(
     camera: CameraStart,
     selectedUid: Long?,
     modifier: Modifier = Modifier,
+    placement: PlacementOverlay? = null,
     onCellTap: (Int, Int) -> Unit,
     onObjectTap: (SceneObject) -> Unit
 ) {
@@ -87,5 +102,29 @@ fun IsometricMap(
             scale
         )
         drawWorldScene(scene, transform, timeMs, selectedUid)
+        placement?.let { overlay ->
+            overlay.cells.forEach { cell ->
+                val center = transform.toScreen(IsoGeometry.project(cell.x.toFloat(), cell.y.toFloat()))
+                val halfWidth = IsoGeometry.CELL / 2f * transform.zoom
+                val halfHeight = IsoGeometry.CELL / 4f * transform.zoom
+                val path = Path().apply {
+                    moveTo(center.x, center.y - halfHeight)
+                    lineTo(center.x + halfWidth, center.y)
+                    lineTo(center.x, center.y + halfHeight)
+                    lineTo(center.x - halfWidth, center.y)
+                    close()
+                }
+                drawPath(path, color = if (cell.valid) Color(0x5500FF00) else Color(0x55FF0000))
+                drawPath(path, color = if (cell.valid) Color(0xFF00FF00) else Color(0xFFFF0000), style = Stroke(width = 2f))
+            }
+            overlay.marker?.let { marker ->
+                val anchor = transform.toScreen(IsoGeometry.project(overlay.originX.toFloat(), overlay.originY.toFloat()))
+                drawImage(
+                    image = marker,
+                    dstOffset = IntOffset((anchor.x - marker.width / 2f).roundToInt(), (anchor.y - marker.height).roundToInt()),
+                    dstSize = IntSize(marker.width, marker.height)
+                )
+            }
+        }
     }
 }

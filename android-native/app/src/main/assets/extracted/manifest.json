@@ -4296,5 +4296,35 @@
    "Uranium_96.png.alpha.png"
   ],
   "provenance": "4J UI: resource: uranio"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ClearTree_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 530,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ClearTree_60.png.jpg",
+   "ClearTree_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: remove: remover arbol"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ClearRock_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 531,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ClearRock_60.png.jpg",
+   "ClearRock_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: remove: remover roca"
  }
 ]

@@ -29,6 +29,13 @@ impl Bounds {
     }
 }
 
+#[derive(Debug, Clone, Copy, PartialEq, Eq, Serialize, Deserialize)]
+pub struct PlacementCell {
+    pub x: i32,
+    pub y: i32,
+    pub valid: bool,
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Grid {
     bounds: Bounds,
@@ -38,6 +45,22 @@ pub struct Grid {
 impl Grid {
     pub fn new(bounds: Bounds) -> Self {
         Self { bounds, occupied: HashSet::new() }
+    }
+
+    pub fn placement_cells(&self, origin: Pos, footprint: (u32, u32)) -> Vec<PlacementCell> {
+        let (width, height) = footprint;
+        let mut cells = Vec::with_capacity((width * height) as usize);
+        for dy in 0..height as i32 {
+            for dx in 0..width as i32 {
+                let position = Pos::new(origin.x + dx, origin.y + dy);
+                cells.push(PlacementCell {
+                    x: position.x,
+                    y: position.y,
+                    valid: self.bounds.contains(position) && !self.occupied.contains(&position),
+                });
+            }
+        }
+        cells
     }
 
     pub fn bounds(&self) -> Bounds {
@@ -139,5 +162,16 @@ mod tests {
         let (x, y) = iso.unproject(sx, sy);
         assert!((x - 12.0).abs() < 0.001);
         assert!((y - 7.0).abs() < 0.001);
+    }
+
+    #[test]
+    fn placement_cells_mark_bounds_and_occupancy() {
+        let mut grid = Grid::new(Bounds::new(4, 4));
+        grid.occupy(Pos::new(1, 1), (2, 2));
+        let cells = grid.placement_cells(Pos::new(0, 0), (3, 3));
+        assert_eq!(cells.len(), 9);
+        assert!(cells.iter().find(|cell| cell.x == 0 && cell.y == 0).unwrap().valid);
+        assert!(!cells.iter().find(|cell| cell.x == 1 && cell.y == 1).unwrap().valid);
+        assert!(!grid.placement_cells(Pos::new(3, 3), (2, 2)).iter().find(|cell| cell.x == 4 && cell.y == 3).unwrap().valid);
     }
 }

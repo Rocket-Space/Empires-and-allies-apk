@@ -43,6 +43,7 @@ import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 import org.raisetheempires.nativeport.audio.GameAudio
 import org.raisetheempires.nativeport.data.BuildingDef
+import org.raisetheempires.nativeport.data.BuildCategory
 import org.raisetheempires.nativeport.data.GameData
 import org.raisetheempires.nativeport.data.GameEvent
 import org.raisetheempires.nativeport.data.IslandRepository
@@ -58,7 +59,6 @@ import org.raisetheempires.nativeport.engine.NativeEngine
 import org.raisetheempires.nativeport.render.IslandSceneBuilder
 import java.io.File
 
-private val PALETTE = listOf("Small Island Hut", "Farm", "Executive Mansion", "Barracks 01", "Town Hall", "Oil Derrick")
 
 private fun formatMs(ms: Long): String {
     val seconds = (ms / 1000).coerceAtLeast(0)
@@ -80,6 +80,7 @@ fun GameScreen(context: Context) {
     val animationAssets = remember { data.animationAssets() }
     val sceneBuilder = remember { IslandSceneBuilder(sprites, terrain, roads, animations, animationAssets, islandItems) }
     val buildings = remember { data.buildings() }
+    val categories = remember { data.buildCategories() }
     val units = remember { data.units() }
     val localization = remember { data.localization() }
     val audio = remember { GameAudio(context) }
@@ -100,6 +101,7 @@ fun GameScreen(context: Context) {
     var showSkipConfirm by remember { mutableStateOf(false) }
     var showMissions by remember { mutableStateOf(false) }
     var showBuild by remember { mutableStateOf(false) }
+    var placement by remember { mutableStateOf<PlacementOverlay?>(null) }
     var musicVolume by remember { mutableFloatStateOf(audio.musicVolume) }
     var sfxVolume by remember { mutableFloatStateOf(audio.sfxVolume) }
     val merged = remember(snapshot.objects) { mergeIslandObjects(initial, snapshot.objects) }
@@ -168,13 +170,26 @@ fun GameScreen(context: Context) {
             camera = terrain.camera,
             selectedUid = selectedUid,
             modifier = Modifier.fillMaxSize(),
+            placement = placement,
             onCellTap = { x, y ->
                 val def = buildDef
-                if (def != null) applyResult(engine.place(def.id, x, y)) else selectedUid = null
+                if (def != null) {
+                    val events = data.events(engine.preview(def.id, x, y))
+                    val preview = events.firstOrNull { it.type == "placement_preview" }
+                    placement = PlacementOverlay(
+                        cells = preview?.cells ?: emptyList(),
+                        originX = x,
+                        originY = y,
+                        marker = sprites.image("McMannBulldozer_96.png")
+                    )
+                } else {
+                    selectedUid = null
+                }
             },
             onObjectTap = { obj ->
                 selectedUid = obj.uid
                 buildDef = null
+                placement = null
                 val code = merged.selectable[obj.uid]?.code ?: ""
                 applyResult(engine.tutorialEvent("object_selected", code))
                 applyResult(engine.tutorialEvent("contract_screen_loaded", code))
@@ -211,7 +226,12 @@ fun GameScreen(context: Context) {
                         applyResult(engine.tutorialEvent("contract_market_buy_click", unit.id))
                     },
                     onCollectUnit = { applyResult(engine.collectUnit(obj.uid)) },
-                    onUpgrade = { applyResult(engine.upgrade(obj.uid)) }
+                    onUpgrade = { applyResult(engine.upgrade(obj.uid)) },
+                    onRemove = {
+                        applyResult(engine.remove(obj.uid))
+                        selectedUid = null
+                    },
+                    onRepair = { applyResult(engine.repair(obj.uid)) }
                 )
             }
         }
@@ -242,14 +262,37 @@ fun GameScreen(context: Context) {
         if (showBuild) {
             BuildOverlay(
                 buildings = buildings,
+                categories = categories,
+                level = snapshot.level.toInt(),
+                sprites = sprites,
                 selected = buildDef,
                 onSelect = { def ->
                     buildDef = def
+                    showBuild = false
                     status = "Colocar ${def.name}"
                     applyResult(engine.tutorialEvent("store_click", def.code))
                 },
                 onClose = { showBuild = false }
             )
+        }
+
+        if (placement != null && buildDef != null) {
+            Row(
+                modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 160.dp),
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Button(onClick = {
+                    val def = buildDef
+                    val current = placement
+                    if (def != null && current != null) {
+                        applyResult(engine.place(def.id, current.originX, current.originY))
+                    }
+                    placement = null
+                    buildDef = null
+                    showBuild = false
+                }) { Text("Construir aqui") }
+                TextButton(onClick = { placement = null; buildDef = null }) { Text("Cancelar") }
+            }
         }
 
         AudioBar(
@@ -391,7 +434,18 @@ private fun MissionOverlay(missions: List<MissionSnapshot>, localize: (String?) 
 }
 
 @Composable
-private fun BuildOverlay(buildings: List<BuildingDef>, selected: BuildingDef?, onSelect: (BuildingDef) -> Unit, onClose: () -> Unit) {
+private fun BuildOverlay(
+    buildings: List<BuildingDef>,
+    categories: List<BuildCategory>,
+    level: Int,
+    sprites: SpriteRepository,
+    selected: BuildingDef?,
+    onSelect: (BuildingDef) -> Unit,
+    onClose: () -> Unit
+) {
+    val active = remember(categories) { mutableStateOf(categories.firstOrNull()?.id ?: "") }
+    val byId = remember(buildings) { buildings.associateBy { it.id } }
+    val visible = categories.firstOrNull { it.id == active.value }?.buildings?.mapNotNull { byId[it] } ?: emptyList()
     Box(modifier = Modifier.fillMaxSize().background(Color(0x77000000)), contentAlignment = Alignment.BottomCenter) {
         Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1B2631)), modifier = Modifier.fillMaxWidth().padding(8.dp)) {
             Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -399,13 +453,29 @@ private fun BuildOverlay(buildings: List<BuildingDef>, selected: BuildingDef?, o
                     Text("Construir", color = Color.White, style = MaterialTheme.typography.titleMedium)
                     TextButton(onClick = onClose) { Text("Cerrar") }
                 }
-                Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    buildings.filter { it.id in PALETTE }.forEach { def ->
+                Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                    categories.forEach { category ->
+                        Button(
+                            onClick = { active.value = category.id },
+                            colors = ButtonDefaults.buttonColors(containerColor = if (category.id == active.value) Color(0xFFC9A227) else Color(0xFF2F5D43))
+                        ) { Text(category.label, style = MaterialTheme.typography.labelSmall) }
+                    }
+                }
+                Column(modifier = Modifier.heightIn(max = 280.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    visible.take(40).forEach { def ->
+                        val locked = level < def.requiredLevel
+                        val icon = remember(def.image) { def.image?.substringAfter(".swf/", "")?.let { sprites.image(it, "building") } }
                         Button(
                             onClick = { onSelect(def) },
+                            enabled = !locked,
+                            modifier = Modifier.fillMaxWidth(),
                             colors = ButtonDefaults.buttonColors(containerColor = if (selected?.id == def.id) Color(0xFFC9A227) else Color(0xFF2F5D43))
                         ) {
-                            Text("${def.name}\n${def.cost.joinToString { "${it.resource}:${it.value}" }}", style = MaterialTheme.typography.labelSmall)
+                            if (icon != null) Image(bitmap = icon, contentDescription = def.name, modifier = Modifier.size(24.dp))
+                            Text(
+                                " ${def.name}  ${def.cost.joinToString { "${it.resource}:${it.value}" }}  ${if (locked) "Nv ${def.requiredLevel}" else "${def.buildMsStatus} ${formatMs(def.buildMs)}"}",
+                                style = MaterialTheme.typography.labelSmall
+                            )
                         }
                     }
                 }
@@ -415,7 +485,7 @@ private fun BuildOverlay(buildings: List<BuildingDef>, selected: BuildingDef?, o
 }
 
 @Composable
-private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit, onUpgrade: () -> Unit) {
+private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit, onUpgrade: () -> Unit, onRemove: () -> Unit, onRepair: () -> Unit) {
     val trainable = units.filter { it.trainer == obj.name }
         .sortedWith(compareBy({ it.requiredLevel }, { it.tier }, { it.trainMs }))
         .take(6)
@@ -440,6 +510,10 @@ private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () 
                 }
             }
             Button(onClick = onUpgrade) { Text("Mejorar") }
+            Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+                if (obj.damaged || obj.repairable) Button(onClick = onRepair) { Text("Reparar") }
+                if (obj.removable) Button(onClick = onRemove, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7A2E2E))) { Text("Remover") }
+            }
         }
     }
 }

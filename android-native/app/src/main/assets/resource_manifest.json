@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T20:02:58+00:00",
+ "generated_at": "2026-12-20T20:39:52+00:00",
  "rule": "Un recurso ORIGINAL o RECOVERED siempre tiene prioridad sobre PLACEHOLDER. GENERATED nunca se presenta como original.",
  "entries": [
   {
@@ -7171,6 +7171,28 @@
    "file": "android-native/app/src/main/assets/extracted/Uranium_96.png.jpg",
    "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
    "sha256": "a5dfe9d71e190693c476d70457a7a1402733fe25a7e6858342fad9d49334343d",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ClearTree_60.png",
+   "logical_name": "ClearTree_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ClearTree_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "d129b576acf6f84631731b98ebf6777d2a793f5aa1534b3283685a9d06d0bbef",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ClearRock_60.png",
+   "logical_name": "ClearRock_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ClearRock_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "38452603efb1a796d264bc2793da9d543be8773af17053f254d7d670eff9dc37",
    "status": "ORIGINAL",
    "replaces": null,
    "engine_compatibility": "simbolo extraido disponible"

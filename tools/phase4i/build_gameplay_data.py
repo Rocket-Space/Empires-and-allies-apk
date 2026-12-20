@@ -256,6 +256,24 @@ def main():
             building["upgrade_status"] = "HISTORICAL"
     missions = build_missions(ROOT / args.quests)
     tutorial = build_tutorial(ROOT / args.settings)
+    categories = []
+    build_categories = settings.find("buildCategories")
+    if build_categories is not None:
+        for category in build_categories:
+            subtypes = set()
+            for entry in category.findall("./types/type"):
+                if entry.get("name") == "building":
+                    subtypes.update((entry.get("subtypes") or "").split(";"))
+            ids = [building["id"] for building in buildings if building.get("subtype") in subtypes]
+            if ids:
+                label = category.get("label") or "Otros"
+                categories.append({
+                    "id": label.lower().replace(" ", "_").replace("!", ""),
+                    "label": label,
+                    "display_key": category.get("displayKey") or "",
+                    "subtypes": sorted(subtypes),
+                    "buildings": ids,
+                })
     levels = [
         {"level": int(element.get("num") or 1), "required_xp": int(element.get("requiredXP") or 0)}
         for element in settings.findall("./levels/level")
@@ -269,6 +287,7 @@ def main():
         "missions.json": missions,
         "tutorial.json": tutorial,
         "levels.json": levels,
+        "build_categories.json": categories,
     }
     for name, value in documents.items():
         (output / name).write_text(json.dumps(value, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")

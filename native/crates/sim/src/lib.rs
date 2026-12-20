@@ -4,7 +4,7 @@ use empires_progression::{
     MissionBook, MissionChange, MissionEvent, MissionSnapshot, MissionStatus, TutorialSnapshot, TutorialState,
 };
 use empires_save::{SaveError, SaveStore, SCHEMA_VERSION};
-use empires_world::{Bounds, Grid, Pos};
+use empires_world::{Bounds, Grid, PlacementCell, Pos};
 use serde::{Deserialize, Serialize};
 use std::collections::{BTreeMap, BTreeSet};
 use thiserror::Error;
@@ -29,6 +29,9 @@ pub enum Command {
     TrainUnit { uid: u64, unit_id: String },
     CollectUnit { uid: u64 },
     UpgradeBuilding { uid: u64 },
+    PreviewPlacement { def_id: String, x: i32, y: i32 },
+    RemoveBuilding { uid: u64 },
+    RepairBuilding { uid: u64 },
     MissionEvent { action: String, targets: Vec<String>, amount: i64 },
     ClaimMission { mission_id: String },
     TutorialEvent { event: String, param: String },
@@ -47,6 +50,9 @@ pub enum Event {
     UnitReady { uid: u64, unit_id: String },
     UnitCollected { uid: u64, unit_id: String, count: i64 },
     UpgradeStarted { uid: u64, level: u32, ready_in_ms: u64 },
+    PlacementPreview { def_id: String, width: u32, height: u32, cells: Vec<PlacementCell> },
+    BuildingRemoved { uid: u64, def_id: String },
+    RepairStarted { uid: u64, ready_in_ms: u64 },
     MissionUpdated { mission_id: String, status: MissionStatus },
     MissionClaimed { mission_id: String, rewards: Vec<empires_progression::RewardDef> },
     TutorialAdvanced { index: usize, step_id: String, text: String, paused_reason: Option<String> },
@@ -73,6 +79,9 @@ pub struct ObjectSnapshot {
     pub production_amount: Option<i64>,
     pub training_unit: Option<String>,
     pub training_ready_in_ms: Option<u64>,
+    pub removable: bool,
+    pub repairable: bool,
+    pub damaged: bool,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -338,6 +347,9 @@ impl Engine {
             Command::TrainUnit { uid, unit_id } => self.train(uid, &unit_id),
             Command::CollectUnit { uid } => self.collect_unit(uid),
             Command::UpgradeBuilding { uid } => self.upgrade(uid),
+            Command::PreviewPlacement { def_id, x, y } => self.preview(&def_id, x, y),
+            Command::RemoveBuilding { uid } => self.remove(uid),
+            Command::RepairBuilding { uid } => self.repair(uid),
             Command::MissionEvent { action, targets, amount } => self.mission_event(&action, targets, amount),
             Command::ClaimMission { mission_id } => self.claim(&mission_id),
             Command::TutorialEvent { event, param } => self.tutorial_event(&event, &param),
@@ -425,6 +437,31 @@ impl Engine {
         }
     }
 
+    fn preview(&self, def_id: &str, x: i32, y: i32) -> Vec<Event> {
+        let Some(def) = self.catalog.get(def_id) else {
+            return vec![Event::Rejected { reason: format!("unknown building {def_id}") }];
+        };
+        let cells = self.grid.placement_cells(Pos::new(x, y), (def.width, def.height));
+        vec![Event::PlacementPreview { def_id: def.id.clone(), width: def.width, height: def.height, cells }]
+    }
+
+    fn remove(&mut self, uid: u64) -> Vec<Event> {
+        match self.buildings.remove(uid, &mut self.grid, &self.catalog) {
+            Ok(building) => vec![Event::BuildingRemoved { uid, def_id: building.def_id }],
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
+    fn repair(&mut self, uid: u64) -> Vec<Event> {
+        match self.buildings.repair(uid, self.clock_ms, &self.catalog, &mut self.wallet) {
+            Ok(ready_at) => vec![
+                Event::RepairStarted { uid, ready_in_ms: ready_at.saturating_sub(self.clock_ms) },
+                Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
+            ],
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
     fn claim(&mut self, mission_id: &str) -> Vec<Event> {
         match self.missions.claim(mission_id, &mut self.wallet) {
             Ok(rewards) => {
@@ -469,6 +506,9 @@ impl Engine {
                     production_amount: production.map(|entry| entry.amount),
                     training_unit: building.training.as_ref().map(|job| job.unit_id.clone()),
                     training_ready_in_ms: building.training.as_ref().map(|job| job.finish_at_ms.saturating_sub(self.clock_ms)),
+                    removable: def.map(|entry| !entry.non_removable).unwrap_or(true),
+                    repairable: building.state == BuildingState::Damaged,
+                    damaged: building.state == BuildingState::Damaged,
                 }
             })
             .collect();
@@ -494,6 +534,7 @@ impl Engine {
                 continue;
             }
             let origin = Pos::new(parts[0], parts[1]);
+            let item_name = object.item_name.clone();
             let def = self.catalog.get(&object.item_name).cloned().unwrap_or_else(|| empires_buildings::BuildingDef {
                 id: object.item_name.clone(),
                 name: object.item_name,
@@ -501,7 +542,10 @@ impl Engine {
                 height: 1,
                 ..Default::default()
             });
-            if self.buildings.insert_existing(&def, origin, &mut self.grid).is_some() {
+            if let Some(uid) = self.buildings.insert_existing(&def, origin, &mut self.grid) {
+                if item_name.to_lowercase().contains("damaged") {
+                    self.buildings.mark_damaged(uid);
+                }
                 placed += 1;
             }
         }
@@ -710,8 +754,30 @@ mod tests {
     }
 
     #[test]
-    fn real_building_can_upgrade_levels() {
-        let base = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../android-native/app/src/main/assets/game-data");
+    fn preview_remove_and_repair() {
+        let mut engine = engine();
+        engine.apply(Command::PlaceBuilding { def_id: "hut".into(), x: 1, y: 1 });
+        let preview = engine.apply(Command::PreviewPlacement { def_id: "hut".into(), x: 0, y: 0 });
+        let Event::PlacementPreview { cells, .. } = &preview[0] else {
+            panic!("expected preview");
+        };
+        assert!(!cells.iter().find(|cell| cell.x == 1 && cell.y == 1).unwrap().valid);
+        assert!(cells.iter().find(|cell| cell.x == 0 && cell.y == 0).unwrap().valid);
+        engine.apply(Command::RemoveBuilding { uid: 0 });
+        assert!(engine.snapshot().objects.is_empty());
+        let placed = engine.apply(Command::PlaceBuilding { def_id: "hut".into(), x: 1, y: 1 });
+        let Event::BuildingPlaced { uid, .. } = placed[0] else {
+            panic!("expected placed");
+        };
+        assert!(engine.buildings.mark_damaged(uid));
+        let repaired = engine.apply(Command::RepairBuilding { uid });
+        assert!(matches!(repaired[0], Event::RepairStarted { .. }));
+        engine.apply(Command::Advance { ms: 1 });
+        assert!(!engine.snapshot().objects.iter().find(|object| object.uid == uid).unwrap().damaged);
+    }
+
+    #[test]
+    fn real_building_can_upgrade_levels() {        let base = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../android-native/app/src/main/assets/game-data");
         let catalog = Catalog::from_json(&std::fs::read_to_string(base.join("buildings.json")).unwrap()).unwrap();
         let mut engine = Engine::new(catalog, Bounds::new(200, 200), MissionBook::default(), TutorialState::default());
         engine.wallet.add(Resource::Coins, 1_000_000).unwrap();

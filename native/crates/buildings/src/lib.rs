@@ -49,6 +49,12 @@ pub struct BuildingDef {
     pub trains: Vec<Trainable>,
     #[serde(default)]
     pub upgrades: Vec<UpgradeLevel>,
+    #[serde(default)]
+    pub repair_cost: Cost,
+    #[serde(default)]
+    pub repair_ms: u64,
+    #[serde(default)]
+    pub non_removable: bool,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -88,6 +94,7 @@ pub enum BuildingState {
     Producing,
     ReadyToCollect,
     Training,
+    Damaged,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -150,6 +157,10 @@ pub enum BuildError {
     UnknownUnit(String),
     #[error("building {0} has no upgrade data for level {1}")]
     NoUpgradeData(u64, u32),
+    #[error("building {0} is not damaged")]
+    NotDamaged(u64),
+    #[error("building {0} is not removable")]
+    NotRemovable(u64),
 }
 
 impl Buildings {
@@ -323,6 +334,42 @@ impl Buildings {
         Ok(next_level)
     }
 
+    pub fn mark_damaged(&mut self, uid: u64) -> bool {
+        if let Some(building) = self.items.get_mut(&uid) {
+            building.state = BuildingState::Damaged;
+            building.pending = 0;
+            building.training = None;
+            true
+        } else {
+            false
+        }
+    }
+
+    pub fn repair(&mut self, uid: u64, now_ms: u64, catalog: &Catalog, wallet: &mut Wallet) -> Result<u64, BuildError> {
+        let building = self.items.get_mut(&uid).ok_or(BuildError::UnknownUid(uid))?;
+        if building.state != BuildingState::Damaged {
+            return Err(BuildError::NotDamaged(uid));
+        }
+        let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
+        wallet.spend(&def.repair_cost)?;
+        building.state = BuildingState::Constructing;
+        building.ready_at_ms = now_ms + def.repair_ms.max(1);
+        building.last_yield_ms = building.ready_at_ms;
+        building.pending = 0;
+        Ok(building.ready_at_ms)
+    }
+
+    pub fn remove(&mut self, uid: u64, grid: &mut Grid, catalog: &Catalog) -> Result<Building, BuildError> {
+        let building = self.items.get(&uid).cloned().ok_or(BuildError::UnknownUid(uid))?;
+        let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
+        if def.non_removable {
+            return Err(BuildError::NotRemovable(uid));
+        }
+        grid.release(building.origin, (def.width, def.height));
+        self.items.remove(&uid);
+        Ok(building)
+    }
+
     pub fn get(&self, uid: u64) -> Option<&Building> {
         self.items.get(&uid)
     }
@@ -471,5 +518,33 @@ mod tests {
         let report = buildings.advance(1000, &catalog);
         assert_eq!(report.construction_complete, vec![uid]);
         assert!(buildings.upgrade(uid, 1000, &catalog, &mut wallet).is_err());
+    }
+
+    #[test]
+    fn remove_releases_grid_space() {
+        let catalog = catalog();
+        let mut grid = Grid::new(Bounds::new(8, 8));
+        let mut wallet = wallet(20, 0);
+        let mut buildings = Buildings::default();
+        let uid = buildings.place(catalog.get("hut").unwrap(), Pos::new(1, 1), &mut grid, &mut wallet, 0).unwrap();
+        assert_eq!(grid.occupied_len(), 4);
+        buildings.remove(uid, &mut grid, &catalog).unwrap();
+        assert_eq!(grid.occupied_len(), 0);
+        assert!(buildings.get(uid).is_none());
+    }
+
+    #[test]
+    fn damaged_building_repairs() {
+        let catalog = catalog();
+        let mut grid = Grid::new(Bounds::new(8, 8));
+        let mut wallet = wallet(20, 0);
+        let mut buildings = Buildings::default();
+        let uid = buildings.place(catalog.get("hut").unwrap(), Pos::new(1, 1), &mut grid, &mut wallet, 0).unwrap();
+        assert!(buildings.mark_damaged(uid));
+        assert_eq!(buildings.get(uid).unwrap().state, BuildingState::Damaged);
+        buildings.repair(uid, 10, &catalog, &mut wallet).unwrap();
+        assert_eq!(buildings.get(uid).unwrap().state, BuildingState::Constructing);
+        let report = buildings.advance(11, &catalog);
+        assert_eq!(report.construction_complete, vec![uid]);
     }
 }
