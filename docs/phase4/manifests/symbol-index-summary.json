@@ -1,0 +1,46 @@
+{
+ "swf_count": 873,
+ "unique_hashes": 729,
+ "symbols": 61557,
+ "imports": 0,
+ "symbol_kinds": {
+  "bitmap": 55494,
+  "sprite": 5497,
+  "text": 34,
+  "unknown": 532
+ },
+ "errors": [],
+ "swf_by_top_folder": {
+  "assets": 864,
+  "mods": 9
+ },
+ "railgun_symbol_names": [
+  "RailGun_Fire_Air_NE",
+  "RailGun_Fire_Air_SW",
+  "RailGun_Fire_NE",
+  "RailGun_Fire_SW",
+  "RailGun_Hit_NE",
+  "RailGun_Hit_SW",
+  "RailGun_Miss_Air_NE",
+  "RailGun_Miss_Air_SW",
+  "RailGun_Miss_Land_NE",
+  "RailGun_Miss_Land_SW",
+  "RailGun_Miss_Water_NE",
+  "RailGun_Miss_Water_SW",
+  "RailGun_Yellow_Fire_Air_NE",
+  "RailGun_Yellow_Fire_Air_SW",
+  "RailGun_Yellow_Fire_NE",
+  "RailGun_Yellow_Fire_SW",
+  "RailGun_Yellow_Hit_NE",
+  "RailGun_Yellow_Hit_SW",
+  "RailGun_Yellow_Miss_Air_NE",
+  "RailGun_Yellow_Miss_Air_SW",
+  "RailGun_Yellow_Miss_Land_NE",
+  "RailGun_Yellow_Miss_Land_SW",
+  "RailGun_Yellow_Miss_Water_NE",
+  "RailGun_Yellow_Miss_Water_SW",
+  "RedTitanRailgunArm_01_96.png",
+  "railgun_fire.mp3",
+  "railgun_miss_ground.mp3"
+ ]
+}

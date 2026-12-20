@@ -1,0 +1,4584 @@
+{
+ "targets": 24,
+ "summary": {
+  "CANDIDATES_ONLY": 24
+ },
+ "swf_indexed": 873,
+ "unique_swf_hashes": 729,
+ "exported_symbols": 61557,
+ "import_tables": 0,
+ "railgun_named_symbols": 27,
+ "weapon_fx": {
+  "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf": {
+   "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5",
+   "bytes": 3231611,
+   "railgun_symbols": [
+    {
+     "id": 698,
+     "name": "RailGun_Fire_Air_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 743,
+     "name": "RailGun_Fire_Air_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 699,
+     "name": "RailGun_Fire_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 744,
+     "name": "RailGun_Fire_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 654,
+     "name": "RailGun_Hit_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 650,
+     "name": "RailGun_Hit_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 651,
+     "name": "RailGun_Miss_Air_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 648,
+     "name": "RailGun_Miss_Air_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 652,
+     "name": "RailGun_Miss_Land_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 647,
+     "name": "RailGun_Miss_Land_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 653,
+     "name": "RailGun_Miss_Water_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 649,
+     "name": "RailGun_Miss_Water_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 1176,
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 1221,
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 1177,
+     "name": "RailGun_Yellow_Fire_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 1222,
+     "name": "RailGun_Yellow_Fire_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 1132,
+     "name": "RailGun_Yellow_Hit_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 1128,
+     "name": "RailGun_Yellow_Hit_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 1129,
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 1126,
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 1130,
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 1125,
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "kind": "sprite"
+    },
+    {
+     "id": 1131,
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "kind": "sprite"
+    },
+    {
+     "id": 1127,
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "kind": "sprite"
+    }
+   ]
+  }
+ },
+ "targets_detail": {
+  "Plant_RailGun_Fire_Air_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_Air_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1176,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Fire_Air_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_Air_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1221,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Fire_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Fire_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Hit_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Hit_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Hit_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Hit_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Miss_Air_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Air_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Miss_Air_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Air_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1126,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Miss_Land_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Land_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1130,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Miss_Land_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Land_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1125,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Miss_Water_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Water_NE",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1131,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "Plant_RailGun_Miss_Water_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Water_SW",
+   "declared_swf": "Plant_Weapon_FX.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1127,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Fire_Air_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_Air_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1176,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1221,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1177,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Fire_Air_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_Air_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1221,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1176,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7273,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1174,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1222,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1174,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1174,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Fire_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1177,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_NE",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1176,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Fire_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.8333,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1174,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1222,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1174,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_SW",
+     "similarity": 0.7907,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1174,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.75,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1221,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Fire_Air_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1173,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7222,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Hit_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Hit_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Hit_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 654,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_NE",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1084,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_NE",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1132,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_NE",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1084,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_NE",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1084,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_NE",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 699,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Hit_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Hit_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Hit_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 650,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_SW",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1080,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_SW",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1128,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_SW",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1080,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Hit_SW",
+     "similarity": 0.7805,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1080,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7692,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_SW",
+     "similarity": 0.7429,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 744,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Miss_Air_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Air_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 698,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1126,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Miss_Air_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Air_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.8636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1126,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_SW",
+     "similarity": 0.8235,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1078,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Fire_Air_SW",
+     "similarity": 0.7727,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 743,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1129,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Air_NE",
+     "similarity": 0.7451,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1081,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Miss_Land_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Land_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1130,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1125,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Miss_Land_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Land_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.8696,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1125,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_SW",
+     "similarity": 0.8302,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1077,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7826,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1130,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Land_NE",
+     "similarity": 0.7547,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1082,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Miss_Water_NE": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Water_NE",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1131,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1127,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_NE",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 651,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_NE",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 652,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  },
+  "RailGun_White_Miss_Water_SW": {
+   "exact_status": "NOT_FOUND_IN_REPOSITORY",
+   "declared_url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Water_SW",
+   "declared_swf": "Weapon_FX_01.swf",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "import_references": [],
+   "family_candidates": [
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_SW",
+     "similarity": 0.875,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 649,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1127,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_SW",
+     "similarity": 0.8364,
+     "same_structure_different_color": true,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1079,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Water_NE",
+     "similarity": 0.7917,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 653,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 1131,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Yellow_Miss_Water_NE",
+     "similarity": 0.7636,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 1083,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Air_SW",
+     "similarity": 0.7391,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 648,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_001922db376cf2f7fa4cd17a507a4021.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "8e0593bf6e74bb6bb1e2951dd7f3c51db8c5022a1ff308b508d790823d4116b8"
+    },
+    {
+     "name": "RailGun_Miss_Land_SW",
+     "similarity": 0.7234,
+     "same_structure_different_color": false,
+     "file": "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+     "id": 647,
+     "kind": "sprite",
+     "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4"
+    }
+   ],
+   "status": "CANDIDATES_ONLY"
+  }
+ },
+ "unnamed_sprite_dependencies": [],
+ "frame_labels": [],
+ "instance_names": []
+}

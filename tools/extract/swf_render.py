@@ -184,6 +184,7 @@ class FillStyle:
     gradient: list[tuple[int, tuple[int, int, int, int]]] | None = None
     bitmap_id: int | None = None
     focal: float = 0.0
+    repeat: bool = False
 
 
 @dataclass
@@ -238,7 +239,7 @@ def read_fill_style(bits: Bits, alpha: bool) -> FillStyle:
     if kind in (0x40, 0x41, 0x42, 0x43):
         bitmap_id = bits.u16()
         matrix = read_matrix(bits)
-        return FillStyle("bitmap", matrix=matrix, bitmap_id=bitmap_id)
+        return FillStyle("bitmap", matrix=matrix, bitmap_id=bitmap_id, repeat=kind in (0x40, 0x42))
     raise ValueError(f"fill style {kind}")
 
 
@@ -725,6 +726,10 @@ class Renderer:
                 layer = self.render_gradient(style, width, height, left, top)
                 layer.putalpha(ImageChops.multiply(layer.getchannel("A"), mask))
                 canvas.alpha_composite(layer)
+            elif style.kind == "bitmap" and style.bitmap_id in self.document.bitmaps and style.matrix:
+                layer = self.render_bitmap_fill(style, width, height, left, top)
+                layer.putalpha(ImageChops.multiply(layer.getchannel("A"), mask))
+                canvas.alpha_composite(layer)
         for line in shape.line_paths:
             style = shape.lines.get(line.style)
             if style is None:
@@ -732,6 +737,28 @@ class Renderer:
             local = [(x - left, y - top) for x, y in line.points]
             ImageDraw.Draw(canvas).line(local, fill=style.color, width=max(1, int(round(style.width))), joint="curve")
         return Rendered(canvas, left, top)
+
+    def render_bitmap_fill(self, style: FillStyle, width: int, height: int, left: float, top: float) -> Image.Image:
+        source = self.document.bitmaps[style.bitmap_id].convert("RGBA")
+        inverse = style.matrix.inverse()
+        if style.repeat and width * height <= 262144:
+            out = Image.new("RGBA", (width, height))
+            target = out.load()
+            origin = source.load()
+            for oy in range(height):
+                for ox in range(width):
+                    bx = int(inverse.a * (ox + left) + inverse.b * (oy + top) + inverse.tx) % source.width
+                    by = int(inverse.c * (ox + left) + inverse.d * (oy + top) + inverse.ty) % source.height
+                    target[ox, oy] = origin[bx, by]
+            return out
+        tx = inverse.a * left + inverse.b * top + inverse.tx
+        ty = inverse.c * left + inverse.d * top + inverse.ty
+        return source.transform(
+            (width, height),
+            Image.AFFINE,
+            (inverse.a, inverse.b, tx, inverse.c, inverse.d, ty),
+            resample=Image.NEAREST,
+        )
 
     def render_gradient(self, style: FillStyle, width: int, height: int, left: float, top: float) -> Image.Image:
         image = Image.new("RGBA", (width, height), (0, 0, 0, 0))
