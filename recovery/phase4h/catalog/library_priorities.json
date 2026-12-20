@@ -1,0 +1,4285 @@
+{
+ "total_libraries": 161,
+ "categories": {
+  "Edificios": 50,
+  "Unidades": 34,
+  "Desconocido": 17,
+  "Miniseries": 49,
+  "Armas": 2,
+  "Eventos": 7,
+  "Decoraciones": 1,
+  "UI": 1
+ },
+ "priorities": {
+  "P0": 86,
+  "P2": 18,
+  "P1": 57
+ },
+ "libraries": {
+  "Buildables_AlliancesPhase2_0.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "AllianceSignatures_01_96.png",
+    "ShieldApproved_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'buildables'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildables_CombatCompanions2_0.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "CC02_AlvinE36Weaponbox_96.png",
+    "CC02_ArienDex3Bomb_96.png",
+    "CC02_DuneJoystick_96.png",
+    "CC02_OdinRebreather_96.png",
+    "CC02_TrojanCPU_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'buildables'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildables_CombatCompanions3_0.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "CC03_AlphaTigerCoolers_01_96.png",
+    "CC03_ArnoldK90Anchor_01_96.png",
+    "CC03_BentzenShells_01_96.png",
+    "CC03_CometLogo_01_96.png",
+    "CC03_OtonRadar_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'buildables'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildables_Tire8_0.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "T8_Beamer350GPS_01_96.png",
+    "T8_DieselVT4BatteryCharger_01_96.png",
+    "T8_FrogFireSuppressionSystem_01_96.png",
+    "T8_JackdawBoonieHat_01_96.png",
+    "T8_RAM3AssailantTarget_01_96.png",
+    "T8_SovereignFireSuit_01_96.png",
+    "T8_TriangleX4GasCan_01_96.png",
+    "T8_WALLX9Bandsaw7205_01_96.png",
+    "T8_XCraftHighVelocityteargas_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'buildables'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_Buildables_03.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "Bldg_Blds_NuclearPowerplant_SW.png",
+    "Bldg_Blds_Valcano7_Power_Provoker_Anim_SW_Anim.png",
+    "Bldg_Blds_Valcano7_Power_Provoker_SW.png",
+    "Bldg_Blds_ZRegenerator_Bob_Anim_SW_Anim.png",
+    "Bldg_Blds_ZRegenerator_SW.png",
+    "Bldg_Blds_ZRegenerator_SW_Anim.png",
+    "Bldg_Blds_ZRegenerator_Stage01_SW.png",
+    "Bldgs_Blds_Maps_Entry_Point_SW.png"
+   ],
+   "index_hashes": 3,
+   "index_statuses": {
+    "REFERENCED_ONLY": 3
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "3 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:3"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_Buildables_04.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "Bldg_Blds_Volcano_9_Anim_SW_Anim.png",
+    "Bldg_Blds_Volcano_9_Base_SW.png",
+    "Bldg_Blds_Volcano_Reskin8_Anim_SW_Anim.png",
+    "Bldg_Blds_Volcano_Reskin8_Base_SW.png",
+    "Bldgs_Blds_Live_Combat_01_Anim_SW_Anim.png",
+    "Bldgs_Blds_Live_Combat_01_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_Buildables_05.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 7,
+   "unique_symbols": 7,
+   "symbol_samples": [
+    "Bldg_Blds_Maps2_Entry_Point_Anim_SW_Anim.png",
+    "Bldg_Blds_Maps2_Entry_Point_Base_SW.png",
+    "Bldg_Blds_Maps3_Entry_Point_Base_SW.png",
+    "Bldg_Blds_Volcano_Reskin10_Anim_SW_Anim.png",
+    "Bldg_Blds_Volcano_Reskin10_Base_SW.png",
+    "Bldg_Blds_Volcano_Reskin11_Anim_SW_Anim.png",
+    "Bldg_Blds_Volcano_Reskin11_Base_SW.png"
+   ],
+   "index_hashes": 3,
+   "index_statuses": {
+    "REFERENCED_ONLY": 3
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "7 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "3 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:3"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_Buildables_06.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "Bldg_Blds_Volcano_Reskin13_Anim_SW_Anim.png",
+    "Bldg_Blds_Volcano_Reskin13_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_Buildables_07.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "Bldg_Blds_Maps3_Entry_Point_Anim_SW_Anim.png",
+    "Bldg_Blds_Maps3_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_Buildables_08.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Bldg_Blds_Volcano_Reskin14_Anim_SW_Anim.png",
+    "Bldg_Blds_Volcano_Reskin14_Base_SW.png",
+    "Bldg_Blds_Volcano_Reskin14_Smoke_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_Energiser_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Bldg_Blds_Energiser_EntryPoint_Anim_SW_Anim.png",
+    "Bldg_Blds_Energiser_EntryPoint_Lighting_Anim_SW_Anim.png",
+    "Bldg_Blds_Energiser_EntryPoint_SW.png",
+    "Bldg_Blds_Energiser_EntryPoint_Thunder_Anim_SW_Anim.png",
+    "Bldg_Blds_Energiser_EntryPoint_WaterSplash_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MegaSeries007_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Bldg_Blds_MGS7_Ring_Anim_SW_Anim.png",
+    "Bldg_Blds_MegaSeries7_Base_SW.png",
+    "Bldg_Blds_MegaSeries7_Base_Stage_One_SW.png",
+    "Bldg_Blds_MegaSeries7_Stage_Three_SW.png",
+    "Bldg_Blds_MegaSeries7_Stage_Two_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MegaSeries008_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 7,
+   "unique_symbols": 7,
+   "symbol_samples": [
+    "Bldg_Blds_MGS8_Stage01_Beam_SW_Anim.png",
+    "Bldg_Blds_MGS8_Stage01_Portal_SW_Anim.png",
+    "Bldg_Blds_MGS8_Stage01_Ring_SW_Anim.png",
+    "Bldg_Blds_MGS8_Stage01_SW.png",
+    "Bldg_Blds_MGS8_Stage01_Ship_SW_Anim.png",
+    "Bldg_Blds_MGS8_Stage02_Beam_SW_Anim.png",
+    "Bldg_Blds_MGS8_Stage03_Beam_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "7 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MegaSeries009_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Bldg_Blds_MGS9_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS9_SW.png",
+    "Bldg_Blds_MGS9_Stage01_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS9_Stage02_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS9_Stage03_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MegaSeries010_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 7,
+   "unique_symbols": 7,
+   "symbol_samples": [
+    "Bldg_Blds_MGS10_Base_SW.png",
+    "Bldg_Blds_MGS10_Stage01_Flare_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS10_Stage01_Squid_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS10_Stage02_Squid_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS10_Stage03_Squid_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS10_icon.png",
+    "Bldg_Blds_MGS10_icon_150.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "7 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MegaSeries011_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 7,
+   "unique_symbols": 7,
+   "symbol_samples": [
+    "Bldg_Blds_MGS11_Base_SW.png",
+    "Bldg_Blds_MGS11_SW_icon.png",
+    "Bldg_Blds_MGS11_SW_icon_150.png",
+    "Bldg_Blds_MGS11_Stage01_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS11_Stage02_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS11_Stage03_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS11_Trees_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "7 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MegaSeries012_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "Bldg_Blds_MGS11_Ring_SW_Anim.png",
+    "Bldg_Blds_MGS12_SW_icon.png",
+    "Bldg_Blds_MGS12_SW_icon_150.png",
+    "Bldg_Blds_MGS12_Stage01_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS12_Stage01_Base_SW.png",
+    "Bldg_Blds_MGS12_Stage02_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS12_Stage03_Anim_SW_Anim.png",
+    "Bldg_Blds_MGS12_Stage03_Base_SW.png",
+    "Bldg_Blds_MGS12_Stage03_Smoke_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MegaSeries_Entry_Point_Ring.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "Bldg_Blds_MGS_Ring_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries033_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS33_Entry_Point_Light_Anim_SW_Anim.png",
+    "MS33_Entry_Point_Radar_Anim_SW_Anim.png",
+    "MS33_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries054_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS54_Entry_Point_Anim_SW_Anim.png",
+    "MS54_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries055_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS55_Entry_Point_Anim_SW_Anim.png",
+    "MS55_Entry_Point_Flag_Anim_SW_Anim.png",
+    "MS55_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries056_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS56_Entry_Point_Anim_SW_Anim.png",
+    "MS56_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries057_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS57_Entry_Point_Anim_SW_Anim.png",
+    "MS57_Entry_Point_SW.png",
+    "MS57_Entry_Point_Smoke_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries058_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS58_Entry_Point_Anim_SW_Anim.png",
+    "MS58_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries059_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "MS59_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries060_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS60_Entry_Point_Anim_SW_Anim.png",
+    "MS60_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries061_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS61_Entry_Point_Anim_SW_Anim.png",
+    "MS61_Entry_Point_Copter_Anim_SW_Anim.png",
+    "MS61_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries062_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS62_Entry_Point_Anim_SW_Anim.png",
+    "MS62_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries063_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "MS63_Entry_Point_Copter_Anim_SW_Anim.png",
+    "MS63_Entry_Point_SW.png",
+    "MS63_Entry_Point_Smoke_Anim_SW_Anim.png",
+    "MS63_Entry_Point_Soldiers_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries064_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "MS64_Entry_point_Prison_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries065_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS65_Entry_Point_Base_Anim_SW_Anim.png",
+    "MS65_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries066_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "MS66_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries067_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS67_Entry_Point_Anim_SW_Anim.png",
+    "MS67_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries068_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS68_Entry_Point_Anim_SW_Anim.png",
+    "MS68_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries069_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS69_Entry_Point_Base_SW.png",
+    "MS69_Entry_Point_Lights_Anim_SW_Anim.png",
+    "MS69_Entry_Point_Water_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries070_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS70_Entry_Point_Anim_SW_Anim.png",
+    "MS70_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries071_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "MS71_Entry_Point_Base_SW.png",
+    "MS71_Entry_Point_Drill_Anim_SW_Anim.png",
+    "MS71_Entry_Point_Smoke_Anim_SW_Anim.png",
+    "MS71_Entry_Point_Trees_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries072_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS72_Entry_Point_Anim_SW_Anim.png",
+    "MS72_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries073_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS73_Entry_Point_Anim_SW_Anim.png",
+    "MS73_Entry_Point_Base_SW.png",
+    "MS73_Entry_Point_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries074_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS74_Entry_Point_Anim_SW_Anim.png",
+    "MS74_Entry_Point_Base_SW.png",
+    "MS74_Entry_Point_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries075_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS75_Entry_Point_Anim_SW_Anim.png",
+    "MS75_Entry_Point_Base_SW.png",
+    "MS75_Entry_Point_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries076_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS76_Entry_Point_Anim_SW_Anim.png",
+    "MS76_Entry_Point_Base_SW.png",
+    "MS76_Entry_Point_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries077_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS77_Entry_Point_Anim_SW_Anim.png",
+    "MS77_Entry_Point_Base_SW.png",
+    "MS77_Entry_Point_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries078_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS78_Entry_Point_Anim_SW_Anim.png",
+    "MS78_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries079_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS79_Entry_Point_Anim_SW_Anim.png",
+    "MS79_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries080_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "MS80_Entry_Point_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries081_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS81_Entry_Point_Anim_SW_Anim.png",
+    "MS81_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries082_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "MS82_Entry_Point_Anim_SW_Anim.png",
+    "MS82_Entry_Point_Base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MiniSeries083_Entry_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "MS83_Entry_Point_Anim_SW_Anim.png",
+    "MS83_Entry_Point_Smoke_Anim_SW_Anim.png",
+    "MS83_Entry_Point_base_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Buildings_MoonCamp_Point.swf": {
+   "category": "Edificios",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "MoonCamp_Entry_Point_Anim_SW_Anim.png",
+    "MoonCamp_Entry_Point_Base_SW.png",
+    "MoonCamp_Entry_Point_Loop_Anim_SW_Anim.png",
+    "MoonCamp_Entry_Point_SW_icon.png",
+    "MoonCamp_Entry_Point_SW_icon_150.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'building'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Campaign03_Villains.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 24,
+   "unique_symbols": 24,
+   "symbol_samples": [
+    "Card_CoUliz_100.png",
+    "Card_LtHazol_100.png",
+    "Card_LtSavo_100.png",
+    "Card_LtVaarn_100.png",
+    "CoUlizPolaroid_124.png",
+    "CoUliz_200x310.png",
+    "CoUliz_225.png",
+    "CoUliz_Pick_90.png",
+    "CoUliz_Pick_Dark_90.png",
+    "LtHazolPolaroid_124.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "24 referencias en el conjunto de 2.069",
+    "nombre contiene 'villain'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Capsule_housing.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "Deco_Capsule_Housing_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_53.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "NN02_AzimuthBomberClearanceCodes_01_96.png",
+    "NN02_DiamondTankSprocket_01_96.png",
+    "NN02_MarvellInfantryVentGrill_01_96.png",
+    "NN02_VetralCopterCrimpingTool_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_54.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "BlaserTankGunMount_01_96.png",
+    "KripleInftHardenedHeadlamps_01_96.png",
+    "Primsolp4FighterThrustVectorNozzle_01_96.png",
+    "VectorC4carrierRelayAntennae_01_96.png",
+    "WS11_XADASTArtillery_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_55.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "BirdTracker_01_96.png",
+    "BrixelTankOilCan_01_96.png",
+    "CodeExperts_01_96.png",
+    "CosFighterLadder_01_96.png",
+    "FlynnCopterCaptain_01_96.png",
+    "LoudSpeakers_01_96.png",
+    "PalverCarrierCap_01_96.png",
+    "RadiationSuit_01_96.png",
+    "SignBomberDoc_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_56.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "FlareGun_01_96.png",
+    "FoldableStretcher_01_96.png",
+    "SatelliteScanImage_01_96.png",
+    "SonarTracker_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_57.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "AntiAirRocketLauncher_01_96.png",
+    "AntiencroachmentTreaty_01_96.png",
+    "Hydrologist_01_96.png",
+    "PP02_EchoFighter_96.png",
+    "PP02_FlynnCopter_96.png",
+    "PP02_USTN40Carrier_96.png",
+    "PP02_XADASTArtillery_96.png",
+    "SurveillanceScope_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_58.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "DeRusterCan_01_96.png",
+    "IrisScanner_01_96.png",
+    "PP03_B40Tank_96.png",
+    "PP03_DoverBattleship_96.png",
+    "PP03_VariusBomber_96.png",
+    "PP03_VermadeSub_96.png",
+    "SurvivalKit_01_96.png",
+    "ThermalVisionGoggles_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_59.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "AntiShipMissile_01_96.png",
+    "FoodSupplies_01_96.png",
+    "RFIDChip_01_96.png",
+    "Sealant_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_60.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "BombDisposalKit_01_96.png",
+    "Jackhammer_01_96.png",
+    "SmokeTrail_01_96.png",
+    "ZipLine_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_62.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "DuneBuggy_01_96.png",
+    "Informant_01_96.png",
+    "LifeRaft_01_96.png",
+    "SearchParty_01_96.png",
+    "TitanPlate_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_63.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "GunTurrets_01_96.png",
+    "Sandbags_01_96.png",
+    "StrongCoffee_01_96.png",
+    "Treadmill_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_64.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "BarbedWire_01_96.png",
+    "Blankets_01_96.png",
+    "NinjaOutfit_01_96.png",
+    "UnderwaterMine_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_65.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "AntiAirTurret_01_96.png",
+    "DemolitionCrew_01_96.png",
+    "UnionAgreement_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_70.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "Hud_AlienUnitSale_64.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "LE_71.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "Hud_AlienUnitSale02_64.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "Maps2.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "Maps2_QuestBarIcon_01_96.png",
+    "RadioOperator_01_96.png",
+    "SafetyHarness_01_96.png",
+    "TearGasGrenade_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "Maps3.swf": {
+   "category": "Desconocido",
+   "priority": "P2",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "Maps3_AerialDrones_01_96.png",
+    "Maps3_NapalmRockets_01_96.png",
+    "Maps3_ParachuteBombs_01_96.png",
+    "Maps3_QuestBarIcon_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "sin evidencia en nombre ni simbolos",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "baja",
+   "recovered": false
+  },
+  "MegaSeries_08.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 19,
+   "unique_symbols": 19,
+   "symbol_samples": [
+    "MGS08_AutoPilotChip_01_96.png",
+    "MGS08_FaceMasks_01_96.png",
+    "MGS08_FlightController_01_96.png",
+    "MGS08_FlightController_01_96_1.png",
+    "MGS08_FlightController_01_96_2.png",
+    "MGS08_FlightController_01_96_3.png",
+    "MGS08_HighIntensityBlowTorch_01_96.png",
+    "MGS08_MilitaryMedicalAidKits_01_96.png",
+    "MGS08_MilitaryMedicalAidKits_01_96_1.png",
+    "MGS08_MilitaryMedicalAidKits_01_96_2.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "19 referencias en el conjunto de 2.069",
+    "nombre contiene 'megaseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MegaSeries_09.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 16,
+   "unique_symbols": 16,
+   "symbol_samples": [
+    "BombDisposalRobot_01_96.png",
+    "MGS9_AirUnit01_96.png",
+    "MGS9_AirUnit01_96_01.png",
+    "MGS9_AirUnit01_96_02.png",
+    "MGS9_AirUnit01_96_03.png",
+    "MGS9_LandUnit01_96.png",
+    "MGS9_LandUnit01_96_01.png",
+    "MGS9_LandUnit01_96_02.png",
+    "MGS9_LandUnit01_96_03.png",
+    "MGS9_SeaUnit01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "16 referencias en el conjunto de 2.069",
+    "nombre contiene 'megaseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MegaSeries_10.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "MGS10_AntiAircraftGun_96.png",
+    "MGS10_EMPDart_96.png",
+    "MGS10_EvacChopper_96.png",
+    "MGS10_MarineBiologist_96.png",
+    "MGS10_MechSquidArt01_96.png",
+    "MGS10_MechSquidArt01_96_01.png",
+    "MGS10_MechSquidArt01_96_02.png",
+    "MGS10_MechSquidArt01_96_03.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'megaseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MegaSeries_11.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "MGS11_Botanist_01_96.png",
+    "MGS11_Chainsaw_01_96.png",
+    "MGS11_EMPGun_01_96.png",
+    "MGS11_FerociousFlora01_96.png",
+    "MGS11_FerociousFlora01_96_01.png",
+    "MGS11_FerociousFlora01_96_02.png",
+    "MGS11_FerociousFlora01_96_03.png",
+    "MGS11_MoleMachine_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'megaseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MegaSeries_12.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "Astrobiologists_01_96.png",
+    "C4Explosive_01_96.png",
+    "GuidedMissiles_01_96.png",
+    "KnockoutGrenade_01_96.png",
+    "MGS12_LunarPegasus_01_96.png",
+    "MGS12_LunarPegasus_01_96_01.png",
+    "MGS12_LunarPegasus_01_96_02.png",
+    "MGS12_LunarPegasus_01_96_03.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'megaseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_39.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "MS39_BorderSecurityForces_01_96.png",
+    "MS39_CCTVCameras_01_96.png",
+    "MS39_CupsOfCoffee_01_96.png",
+    "MS39_EmergencyDeploymentKits_01_96.png",
+    "MS39_Paramedics_01_96.png",
+    "MS39_ScentedCandles_01_96.png",
+    "MS39_TankSpeakers_01_96.png",
+    "MS39_Volunteers_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_48.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "MS48_AdvancedSonarSystem_01_96.png",
+    "MS48_Detonator_01_96.png",
+    "MS48_Handcuffs_01_96.png",
+    "MS48_LieDetectorMachine_01_96.png",
+    "MS48_NauticalTelescope_01_96.png",
+    "MS48_Nocookienet_01_96.png",
+    "MS48_VictoryFlag_01_96.png",
+    "MS48_Wetsuit_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_51.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "MS51_BioHazard_01_96.png",
+    "MS51_BrassKnuckles_01_96.png",
+    "MS51_CandyBar_01_96.png",
+    "MS51_RopeLadder_01_96.png",
+    "MS51_ShippingTube_01_96.png",
+    "MS51_SmokeBomb_01_96.png",
+    "MS51_Spy_01_96.png",
+    "MS51_TrainedMole_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_53.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 11,
+   "unique_symbols": 11,
+   "symbol_samples": [
+    "MS53_AirCompressor_01_96.png",
+    "MS53_Cabinboy_01_96.png",
+    "MS53_DivingHelmet_01_96.png",
+    "MS53_DivingPermit_01_96.png",
+    "MS53_DriftAnchor_01_96.png",
+    "MS53_GiantSquidRepellent_01_96.png",
+    "MS53_GrapplingHook_01_96.png",
+    "MS53_LineGraph_01_96.png",
+    "MS53_ModelCannonRamrod_01_96.png",
+    "MS53_OilSkimmer_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "11 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_55.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 11,
+   "unique_symbols": 11,
+   "symbol_samples": [
+    "MS55_AreaImage_01_96.png",
+    "MS55_Bloodhound_01_96.png",
+    "MS55_CriminalRecords_01_96.png",
+    "MS55_DisposableCellPhones_01_96.png",
+    "MS55_FakePassports_01_96.png",
+    "MS55_Flashbang_01_96.png",
+    "MS55_Mediator_01_96.png",
+    "MS55_RewardPoster_01_96.png",
+    "MS55_Snapshots_01_96.png",
+    "MS55_SniperScoutScope_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "11 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_56.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 11,
+   "unique_symbols": 11,
+   "symbol_samples": [
+    "MS56_AmmoBelt_01_96.png",
+    "MS56_BottleOfWine_01_96.png",
+    "MS56_CIPhonebook_01_96.png",
+    "MS56_Cryptographer_01_96.png",
+    "MS56_CupsOfCoffee_01_96.png",
+    "MS56_NBCSuit_01_96.png",
+    "MS56_NightVisionBinoculars_01_96.png",
+    "MS56_PocketKnives_01_96.png",
+    "MS56_RiotGear_01_96.png",
+    "MS56_StorageServer_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "11 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_59.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 11,
+   "unique_symbols": 11,
+   "symbol_samples": [
+    "MS59_BallisticsExpert_01_96.png",
+    "MS59_CombatKnife_01_96.png",
+    "MS59_CriminalLog_01_96.png",
+    "MS59_Donuts_01_96.png",
+    "MS59_FireHose_01_96.png",
+    "MS59_Personaldevice_01_96.png",
+    "MS59_PrivateInvestigator_01_96.png",
+    "MS59_Sedatives_01_96.png",
+    "MS59_SneakSuit_01_96.png",
+    "MS59_StakeOutVans_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "11 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_60.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 7,
+   "unique_symbols": 7,
+   "symbol_samples": [
+    "MS60_InterrogationExperts_01_96.png",
+    "MS60_LanguageCDs_01_96.png",
+    "MS60_PlutoniumFissile_01_96.png",
+    "MS60_SmellingSalts_01_96.png",
+    "MS60_SnifferDog_01_96.png",
+    "MS60_ThermalImages_01_96.png",
+    "MS60_WantedPosters_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "7 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_61.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 7,
+   "unique_symbols": 7,
+   "symbol_samples": [
+    "MS61QuestIcon_01_96.png",
+    "MS61_AirdropSupplies_01_96.png",
+    "MS61_Bayonet_01_96.png",
+    "MS61_CammoPaint_01_96.png",
+    "MS61_ExoticCandy_01_96.png",
+    "MS61_GuerillaFighters_01_96.png",
+    "MS61_NitrousTank_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "7 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_62.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS62QuestIcon_01_96.png",
+    "MS62_Handcuffs_01_96.png",
+    "MS62_HighTechApparatus_01_96.png",
+    "MS62_NeutronReflector_01_96.png",
+    "MS62_PrisonUniforms_01_96.png",
+    "MS62_WireSpool_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_63.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS63QuestIcon_01_96.png",
+    "MS63_ArmedReinforcements_01_96.png",
+    "MS63_BankStatements_01_96.png",
+    "MS63_NightVisionScope_01_96.png",
+    "MS63_StoneQuarrymanGrinder_01_96.png",
+    "MS63_SubwayDispatcher_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_64.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS64QuestIcon_01_96.png",
+    "MS64_DiplomatStatusDocument_01_96.png",
+    "MS64_ExoticCat_01_96.png",
+    "MS64_Flashbang_01_96.png",
+    "MS64_GlowSticks_01_96.png",
+    "MS64_Shurikens_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_65.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "MS065_Bandages_01_96.png",
+    "MS065_C4Explosive_01_96.png",
+    "MS065_DisguiseKits_01_96.png",
+    "MS065_EvacuationOfficer_01_96.png",
+    "MS065_EvidenceSlide_01_96.png",
+    "MS065_GoldTrinket_01_96.png",
+    "MS065_InsectRepellent_01_96.png",
+    "MS065_QuestBarIcon_01_96.png",
+    "MS065_TargetMissiles_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_66.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 7,
+   "unique_symbols": 7,
+   "symbol_samples": [
+    "MS066_QuestBarIcon_01_96.png",
+    "MS66_CarpetBomb_01_96.png",
+    "MS66_FloatationDevice_01_96.png",
+    "MS66_HeatingCoil_01_96.png",
+    "MS66_HighIntensityBlowTorch_01_96.png",
+    "MS66_OceanicCurrentsChart_01_96.png",
+    "MS66_Rope_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "7 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_67.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS067_QuestBarIcon_01_96.png",
+    "MS67_BulletProofVest_01_96.png",
+    "MS67_Flashlight_01_96.png",
+    "MS67_GFalconMiniNapalmX30_01_96.png",
+    "MS67_Lancer670BRockets_01_96.png",
+    "MS67_SpecialReactionTeam_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_68.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS068_QuestBarIcon_01_96.png",
+    "MS68_CCTVFootage_01_96.png",
+    "MS68_CameraCrew_01_96.png",
+    "MS68_ElectricNet_01_96.png",
+    "MS68_NitrousTank_01_96.png",
+    "MS68_TruthSerum_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_69.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS069_EarPlugs_01_96.png",
+    "MS069_LifeRaft_01_96.png",
+    "MS069_Lozenges_01_96.png",
+    "MS069_MotionSicknessPill_01_96.png",
+    "MS069_SketchArtist_01_96.png",
+    "MS69_QuestIcon_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_70.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS70_AntiRadiationMask_01_96.png",
+    "MS70_BunkerBuster_01_96.png",
+    "MS70_DynamiteStick_01_96.png",
+    "MS70_QuestBarIcon_01_96.png",
+    "MS70_TikiOutfit_01_96.png",
+    "MS70_Translator_01_96.png"
+   ],
+   "index_hashes": 2,
+   "index_statuses": {
+    "REFERENCED_ONLY": 2
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "2 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:2"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_71.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS071_QuestBarIcon_01_96.png",
+    "MS71_DustMask_01_96.png",
+    "MS71_SafetyGear_01_96.png",
+    "MS71_Seismometer_01_96.png",
+    "MS71_ThermalGrenade_01_96.png",
+    "MS71_Wrench_01_96.png"
+   ],
+   "index_hashes": 2,
+   "index_statuses": {
+    "REFERENCED_ONLY": 2
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "2 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:2"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_72.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS072_QuestBarIcon_01_96.png",
+    "MS72_AerialReconnaissancePhotos_01_96.png",
+    "MS72_AmmoCrate_01_96.png",
+    "MS72_MineDetectors_01_96.png",
+    "MS72_StinkGrenade_01_96.png",
+    "MS72_TinFoilHats_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_73.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS073_QuestBarIcon_01_96.png",
+    "MS73_FlameThrower_01_96.png",
+    "MS73_HeadScarf_01_96.png",
+    "MS73_MolotovCocktail_01_96.png",
+    "MS73_SnowShoes_01_96.png",
+    "MS73_WeatherReport_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_74.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS074_QuestBarIcon_01_96.png",
+    "MS74_BridgeBuildingCrew_01_96.png",
+    "MS74_HangGliders_01_96.png",
+    "MS74_MagneticBoots_01_96.png",
+    "MS74_MiniGun_01_96.png",
+    "MS74_RailwayEngineer_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_75.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS075_QuestBarIcon_01_96.png",
+    "MS75_AcidResistantUmbrellas_01_96.png",
+    "MS75_CropDusters_01_96.png",
+    "MS75_Meteorologist_01_96.png",
+    "MS75_PHSensor_01_96.png",
+    "MS75_WindMachine_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_76.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS076_QuestBarIcon_01_96.png",
+    "MS76_ExplosiveLadenTrucks_01_96.png",
+    "MS76_FighterAircraft_01_96.png",
+    "MS76_RPG_01_96.png",
+    "MS76_UndergroundRadars_01_96.png",
+    "MS76_Zoologist_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_77.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS077_QuestBarIcon_01_96.png",
+    "MS77_BarrelsofGrease_01_96.png",
+    "MS77_Jumpsuit_01_96.png",
+    "MS77_RocketBoots_01_96.png",
+    "MS77_SleepingPills_01_96.png",
+    "MS77_Telescope_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_78.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS078_QuestBarIcon_01_96.PNG",
+    "MS78_AntiAirMissile_01_96.png",
+    "MS78_FlashBang_01_96.png",
+    "MS78_LieDetector_01_96.png",
+    "MS78_SmokeGrenade_01_96.png",
+    "MS78_Snipers_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_79.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS079_QuestBarIcon_01_96.png",
+    "MS79_BodyGuard_01_96.png",
+    "MS79_IntelligenceReport_01_96.png",
+    "MS79_ReassuringPat_01_96.png",
+    "MS79_SWATTeam_01_96.png",
+    "MS79_Sniper_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_80.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS080_QuestBarIcon_01_96.png",
+    "MS80_ElectricNet_01_96.png",
+    "MS80_Flashlight_01_96.png",
+    "MS80_Informant_01_96.png",
+    "MS80_SWATTeam_01_96.png",
+    "MS80_TruthSerum_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_81.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS081_QuestBarIcon_01_96.png",
+    "MS81_AmmunitionBelt_01_96.png",
+    "MS81_Binoculars_01_96.png",
+    "MS81_BulletproofShield_01_96.png",
+    "MS81_FlashbangGrenade_01_96.png",
+    "MS81_PrisonUniform_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_82.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS82QuestIcon_01_96.png",
+    "MS82_AntiRadiationSuits_01_96.png",
+    "MS82_EMPGrenades_01_96.png",
+    "MS82_EmergencyFrequencyRadios_01_96.png",
+    "MS82_FragGrenades_01_96.png",
+    "MS82_Reinforcements_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "MiniSeries_83.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 6,
+   "unique_symbols": 6,
+   "symbol_samples": [
+    "MS083_QuestBarIcon_01_96.png",
+    "MS83_BunkerBuster_01_96.png",
+    "MS83_ElectricNet_01_96.png",
+    "MS83_RescueBoat_01_96.png",
+    "MS83_SharpShooter_01_96.png",
+    "MS83_TargetMissiles_01_96.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "6 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries051_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries054_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries057_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries060_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries063_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries066_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries068_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries072_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "nodeIconBase00_MS.png",
+    "nodeIconBase01_MS.png",
+    "nodeIconBase02_MS.png",
+    "nodeIconBase03_MS.png",
+    "nodeIconBase04_MS.png",
+    "nodeIconBase05_MS.png",
+    "nodeIconBase06_MS.png",
+    "nodeIconBase07_MS.png",
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries076_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "nodeIconBase00_MS.png",
+    "nodeIconBase01_MS.png",
+    "nodeIconBase02_MS.png",
+    "nodeIconBase03_MS.png",
+    "nodeIconBase04_MS.png",
+    "nodeIconBase05_MS.png",
+    "nodeIconBase06_MS.png",
+    "nodeIconBase07_MS.png",
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries080_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "nodeIconBase00_MS.png",
+    "nodeIconBase01_MS.png",
+    "nodeIconBase02_MS.png",
+    "nodeIconBase03_MS.png",
+    "nodeIconBase04_MS.png",
+    "nodeIconBase05_MS.png",
+    "nodeIconBase06_MS.png",
+    "nodeIconBase07_MS.png",
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries081_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "nodeIconBase00_MS.png",
+    "nodeIconBase01_MS.png",
+    "nodeIconBase02_MS.png",
+    "nodeIconBase03_MS.png",
+    "nodeIconBase04_MS.png",
+    "nodeIconBase05_MS.png",
+    "nodeIconBase06_MS.png",
+    "nodeIconBase07_MS.png",
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries082_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "nodeIconBase00_MS.png",
+    "nodeIconBase01_MS.png",
+    "nodeIconBase02_MS.png",
+    "nodeIconBase03_MS.png",
+    "nodeIconBase04_MS.png",
+    "nodeIconBase05_MS.png",
+    "nodeIconBase06_MS.png",
+    "nodeIconBase07_MS.png",
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Miniseries083_Main.swf": {
+   "category": "Miniseries",
+   "priority": "P1",
+   "references": 1,
+   "unique_symbols": 1,
+   "symbol_samples": [
+    "nodeIconLock_MS.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "1 referencias en el conjunto de 2.069",
+    "nombre contiene 'miniseries'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Plant_Weapon_FX.swf": {
+   "category": "Armas",
+   "priority": "P0",
+   "references": 12,
+   "unique_symbols": 12,
+   "symbol_samples": [
+    "Plant_RailGun_Fire_Air_NE",
+    "Plant_RailGun_Fire_Air_SW",
+    "Plant_RailGun_Fire_NE",
+    "Plant_RailGun_Fire_SW",
+    "Plant_RailGun_Hit_NE",
+    "Plant_RailGun_Hit_SW",
+    "Plant_RailGun_Miss_Air_NE",
+    "Plant_RailGun_Miss_Air_SW",
+    "Plant_RailGun_Miss_Land_NE",
+    "Plant_RailGun_Miss_Land_SW"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "12 referencias en el conjunto de 2.069",
+    "nombre contiene 'weapon'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Seasons_April_2013.swf": {
+   "category": "Eventos",
+   "priority": "P1",
+   "references": 32,
+   "unique_symbols": 32,
+   "symbol_samples": [
+    "Unit_Air_T8_Colt_Copter_01_CC_Anim_NE_Anim.png",
+    "Unit_Air_T8_Colt_Copter_01_CC_Anim_SW_Anim.png",
+    "Unit_Air_T8_Colt_Copter_01_CC_Ground_SW.png",
+    "Unit_Air_T8_Colt_Copter_01_CC_Ground_SW_icon.png",
+    "Unit_Air_T8_Morpheus_Bmb_01_DD_Ground_SW.png",
+    "Unit_Air_T8_Morpheus_Bmb_01_DD_Ground_SW_icon.png",
+    "Unit_Air_T8_Morpheus_Bmb_01_DD_NE.png",
+    "Unit_Air_T8_Morpheus_Bmb_01_DD_SW.png",
+    "Unit_Air_T8_Thermin_Fgt_01_CC_Ground_SW.png",
+    "Unit_Air_T8_Thermin_Fgt_01_CC_Ground_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "32 referencias en el conjunto de 2.069",
+    "nombre contiene 'season'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Seasons_December_2012.swf": {
+   "category": "Eventos",
+   "priority": "P1",
+   "references": 160,
+   "unique_symbols": 160,
+   "symbol_samples": [
+    "Unit_Air_T8_Azimuth_Bmb_01_Anim_NE_Anim.png",
+    "Unit_Air_T8_Azimuth_Bmb_01_Anim_SW_Anim.png",
+    "Unit_Air_T8_Azimuth_Bmb_01_Ground_SW.png",
+    "Unit_Air_T8_Azimuth_Bmb_01_Ground_SW_icon.png",
+    "Unit_Air_T8_COS_Fgt_01_Ground_SW.png",
+    "Unit_Air_T8_COS_Fgt_01_Ground_SW_icon.png",
+    "Unit_Air_T8_COS_Fgt_01_NE.png",
+    "Unit_Air_T8_COS_Fgt_01_SW.png",
+    "Unit_Air_T8_Cape_Bmb_01_WS_Ground_SW.png",
+    "Unit_Air_T8_Cape_Bmb_01_WS_Ground_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "160 referencias en el conjunto de 2.069",
+    "nombre contiene 'season'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Seasons_February_2013.swf": {
+   "category": "Eventos",
+   "priority": "P1",
+   "references": 128,
+   "unique_symbols": 128,
+   "symbol_samples": [
+    "Unit_Air_T8_BlueLancer_Fgt_01_Ground_SW.png",
+    "Unit_Air_T8_BlueLancer_Fgt_01_Ground_SW_icon.png",
+    "Unit_Air_T8_BlueLancer_Fgt_01_NE.png",
+    "Unit_Air_T8_BlueLancer_Fgt_01_SW.png",
+    "Unit_Air_T8_C60_Fgt_01_CC_Ground_SW.png",
+    "Unit_Air_T8_C60_Fgt_01_CC_Ground_SW_icon.png",
+    "Unit_Air_T8_C60_Fgt_01_CC_NE.png",
+    "Unit_Air_T8_C60_Fgt_01_CC_SW.png",
+    "Unit_Air_T8_CarverA3_Copt_01_Anim_NE_Anim.png",
+    "Unit_Air_T8_CarverA3_Copt_01_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "128 referencias en el conjunto de 2.069",
+    "nombre contiene 'season'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Seasons_January_2013.swf": {
+   "category": "Eventos",
+   "priority": "P1",
+   "references": 128,
+   "unique_symbols": 128,
+   "symbol_samples": [
+    "Unit_Air_T8_Azimuth_Bmb_01_WS_Anim_NE_Anim.png",
+    "Unit_Air_T8_Azimuth_Bmb_01_WS_Anim_SW_Anim.png",
+    "Unit_Air_T8_Azimuth_Bmb_01_WS_Ground_SW.png",
+    "Unit_Air_T8_Azimuth_Bmb_01_WS_SW_icon.png",
+    "Unit_Air_T8_Beamer350_Bmb_01_CC_Ground_SW.png",
+    "Unit_Air_T8_Beamer350_Bmb_01_CC_Ground_SW_icon.png",
+    "Unit_Air_T8_Beamer350_Bmb_01_CC_NE.png",
+    "Unit_Air_T8_Beamer350_Bmb_01_CC_SW.png",
+    "Unit_Air_T8_C60_Fgt_01_WS_Ground_SW.png",
+    "Unit_Air_T8_C60_Fgt_01_WS_Ground_SW_icon.png"
+   ],
+   "index_hashes": 3,
+   "index_statuses": {
+    "REFERENCED_ONLY": 3
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "128 referencias en el conjunto de 2.069",
+    "nombre contiene 'season'",
+    "3 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:3"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Seasons_March_2013.swf": {
+   "category": "Eventos",
+   "priority": "P1",
+   "references": 128,
+   "unique_symbols": 128,
+   "symbol_samples": [
+    "Unit_Air_T8_Bar03_Bmb_01_Ground_SW.png",
+    "Unit_Air_T8_Bar03_Bmb_01_Ground_SW_icon.png",
+    "Unit_Air_T8_Bar03_Bmb_01_NE.png",
+    "Unit_Air_T8_Bar03_Bmb_01_SW.png",
+    "Unit_Air_T8_BlueLancer_Fgt_01_CC_Ground_SW.png",
+    "Unit_Air_T8_BlueLancer_Fgt_01_CC_Ground_SW_icon.png",
+    "Unit_Air_T8_BlueLancer_Fgt_01_CC_NE.png",
+    "Unit_Air_T8_BlueLancer_Fgt_01_CC_SW.png",
+    "Unit_Air_T8_Flynn_Copt_01_DD_Anim_NE_Anim.png",
+    "Unit_Air_T8_Flynn_Copt_01_DD_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "128 referencias en el conjunto de 2.069",
+    "nombre contiene 'season'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Seasons_November_2012.swf": {
+   "category": "Eventos",
+   "priority": "P1",
+   "references": 144,
+   "unique_symbols": 144,
+   "symbol_samples": [
+    "Unit_Air_T8_B39F_Bmb_01_WS_Ground_SW.png",
+    "Unit_Air_T8_B39F_Bmb_01_WS_Ground_SW_icon.png",
+    "Unit_Air_T8_B39F_Bmb_01_WS_NE.png",
+    "Unit_Air_T8_B39F_Bmb_01_WS_SW.png",
+    "Unit_Air_T8_Beemer_Fgt_01_WS_Ground_SW.png",
+    "Unit_Air_T8_Beemer_Fgt_01_WS_Ground_SW_icon.png",
+    "Unit_Air_T8_Beemer_Fgt_01_WS_NE.png",
+    "Unit_Air_T8_Beemer_Fgt_01_WS_SW.png",
+    "Unit_Air_T8_Cape_Bmb_01_Ground_SW.png",
+    "Unit_Air_T8_Cape_Bmb_01_Ground_SW_icon.png"
+   ],
+   "index_hashes": 2,
+   "index_statuses": {
+    "REFERENCED_ONLY": 2
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "144 referencias en el conjunto de 2.069",
+    "nombre contiene 'season'",
+    "2 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:2"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Seasons_October_2012.swf": {
+   "category": "Eventos",
+   "priority": "P1",
+   "references": 200,
+   "unique_symbols": 200,
+   "symbol_samples": [
+    "Unit_Air_T8_B39F_Bmb_01_Ground_SW.png",
+    "Unit_Air_T8_B39F_Bmb_01_Ground_SW_icon.png",
+    "Unit_Air_T8_B39F_Bmb_01_NE.png",
+    "Unit_Air_T8_B39F_Bmb_01_SW.png",
+    "Unit_Air_T8_Beemer_Fgt_01_Ground_SW.png",
+    "Unit_Air_T8_Beemer_Fgt_01_Ground_SW_icon.png",
+    "Unit_Air_T8_Beemer_Fgt_01_NE.png",
+    "Unit_Air_T8_Beemer_Fgt_01_SW.png",
+    "Unit_Air_T8_C60_Fgt_01_Ground_SW.png",
+    "Unit_Air_T8_C60_Fgt_01_Ground_SW_icon.png"
+   ],
+   "index_hashes": 2,
+   "index_statuses": {
+    "REFERENCED_ONLY": 2
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "200 referencias en el conjunto de 2.069",
+    "nombre contiene 'season'",
+    "2 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:2"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Air_02.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 62,
+   "unique_symbols": 62,
+   "symbol_samples": [
+    "Unit_Air_LD_Draco_Fgt_NE.png",
+    "Unit_Air_LD_Draco_Fgt_SW.png",
+    "Unit_Air_LD_Draco_Fgt_Tarmac_Anim_SW_Anim.png",
+    "Unit_Air_LD_Draco_Fgt_Tarmac_SW.png",
+    "Unit_Air_LD_Ezulik_Bmb_NE.png",
+    "Unit_Air_LD_Ezulik_Bmb_SW.png",
+    "Unit_Air_LD_Ezulik_Bmb_Tarmac_Anim_SW_Anim.png",
+    "Unit_Air_LD_Ezulik_Bmb_Tarmac_SW.png",
+    "Unit_Air_SF_Owl_Black_Ground_SW.png",
+    "Unit_Air_SF_Owl_Black_NE.png"
+   ],
+   "index_hashes": 2,
+   "index_statuses": {
+    "REFERENCED_ONLY": 2
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "62 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "2 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:2"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Air_03.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 25,
+   "unique_symbols": 25,
+   "symbol_samples": [
+    "Unit_Air_SF_Buzzard_01_BluD_Anim_NE_Anim.png",
+    "Unit_Air_SF_Buzzard_01_BluD_Anim_SW_Anim.png",
+    "Unit_Air_SF_Buzzard_01_BluD_Ground_SW.png",
+    "Unit_Air_SF_LunarPegasus_01_Anim_NE_Anim.png",
+    "Unit_Air_SF_LunarPegasus_01_Anim_SW_Anim.png",
+    "Unit_Air_SF_LunarPegasus_01_Ground_SW.png",
+    "Unit_Air_SF_LunarPegasus_01_ground_ANIM_SW_Anim.png",
+    "Unit_Air_SF_Phoenix_Yellow_Ground_SW.png",
+    "Unit_Air_SF_Phoenix_Yellow_NE.png",
+    "Unit_Air_SF_Phoenix_Yellow_SW.png"
+   ],
+   "index_hashes": 2,
+   "index_statuses": {
+    "REFERENCED_ONLY": 2
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "25 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "2 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:2"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Air_LD_02.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Unit_Air_LD_Helikon_Copt_Anim_NE_Anim.png",
+    "Unit_Air_LD_Helikon_Copt_Anim_SW_Anim.png",
+    "Unit_Air_LD_Helikon_Copt_icon.png",
+    "Unit_Air_LD_Helion_Copt_Tarmac_Anim_SW_Anim.png",
+    "Unit_Air_LD_Helion_Copt_Tarmac_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_03.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 53,
+   "unique_symbols": 53,
+   "symbol_samples": [
+    "Unit_Land_LuckyshotSnake_Inf_Idle_Anim_SW_Anim.png",
+    "Unit_Land_LuckyshotSnake_Inf_RUN_NE_Anim.png",
+    "Unit_Land_LuckyshotSnake_Inf_RUN_SW_Anim.png",
+    "Unit_Land_MGS_SuperSoldier_Anim_WS_NE_Anim.png",
+    "Unit_Land_MGS_SuperSoldier_Anim_WS_SW_Anim.png",
+    "Unit_Land_MGS_SuperSoldier_IDLE_Anim_WS_SW_Anim.png",
+    "Unit_Land_SF_Behemoth_01_Black_Anim_NE_Anim.png",
+    "Unit_Land_SF_Behemoth_01_Black_Anim_SW_Anim.png",
+    "Unit_Land_SF_Behemoth_01_Black_SW.png",
+    "Unit_Land_SF_Franklloyds_Tnk_01_Yellow_Anim_NE_Anim.png"
+   ],
+   "index_hashes": 5,
+   "index_statuses": {
+    "REFERENCED_ONLY": 5
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "53 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "5 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:5"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_04.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 33,
+   "unique_symbols": 33,
+   "symbol_samples": [
+    "Unit_Land_SF_BadgerTank_01_BluD_Anim_NE_Anim.png",
+    "Unit_Land_SF_BadgerTank_01_BluD_Anim_SW_Anim.png",
+    "Unit_Land_SF_BadgerTank_01_BluD_SW.png",
+    "Unit_Land_SF_Bison_01_Yellow_Anim_NE_Anim.png",
+    "Unit_Land_SF_Bison_01_Yellow_Anim_SW_Anim.png",
+    "Unit_Land_SF_Bison_01_Yellow_SW.png",
+    "Unit_Land_SF_GriffinII_Tank_Black_Anim_NE_Anim.png",
+    "Unit_Land_SF_GriffinII_Tank_Black_Anim_SW_Anim.png",
+    "Unit_Land_SF_GriffinII_Tank_Black_SW.png",
+    "Unit_Land_SF_Mantis_Black_Anim_NE_Anim.png"
+   ],
+   "index_hashes": 3,
+   "index_statuses": {
+    "REFERENCED_ONLY": 3
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "33 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "3 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:3"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_05.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 24,
+   "unique_symbols": 24,
+   "symbol_samples": [
+    "Unit_Land_SF_Anubis_Inf_01_BluD_Anim_NE_Anim.png",
+    "Unit_Land_SF_Anubis_Inf_01_BluD_Anim_SW_Anim.png",
+    "Unit_Land_SF_Anubis_Inf_01_BluD_SW.png",
+    "Unit_Land_SF_Behemoth_01_BluD_Anim_NE_Anim.png",
+    "Unit_Land_SF_Behemoth_01_BluD_Anim_SW_Anim.png",
+    "Unit_Land_SF_Behemoth_01_BluD_SW.png",
+    "Unit_Land_T8_BravoMarine_Inf_01_Black_Anim_NE_Anim.png",
+    "Unit_Land_T8_BravoMarine_Inf_01_Black_Anim_SW_Anim.png",
+    "Unit_Land_T8_BravoMarine_Inf_01_Black_IDLE_SW_Anim.png",
+    "Unit_Land_T8_Jackdaw_Art_01_Yellow_Anim_NE_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "24 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_06.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "Unit_Land_SF_DobermanTank_Yellow_Anim_NE_Anim.png",
+    "Unit_Land_SF_DobermanTank_Yellow_Anim_SW_Anim.png",
+    "Unit_Land_SF_DobermanTank_Yellow_SW.png",
+    "Unit_Land_SF_Hyena_Black_Anim_NE_Anim.png",
+    "Unit_Land_SF_Hyena_Black_Anim_SW_Anim.png",
+    "Unit_Land_SF_Hyena_Black_SW.png",
+    "Unit_Land_T8_Meerkat_Inf_BluD_Anim_NE_Anim.png",
+    "Unit_Land_T8_Meerkat_Inf_BluD_Anim_SW_Anim.png",
+    "Unit_Land_T8_Meerkat_Inf_BluD_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_Alien.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Land_Alien_Spate_Anim_NE_Anim.png",
+    "Unit_Land_Alien_Spate_Anim_SW_Anim.png",
+    "Unit_Land_Alien_Spate_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_Alien_02.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Land_Alien_Cracker_Anim_NE_Anim.png",
+    "Unit_Land_Alien_Cracker_Anim_SW_Anim.png",
+    "Unit_Land_Alien_Cracker_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_Campaign_01.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 24,
+   "unique_symbols": 24,
+   "symbol_samples": [
+    "Unit_Land_AntiAirAbandonSoldier_Gold2_Anim2_NE_Anim.png",
+    "Unit_Land_AntiAirAbandonSoldier_Gold2_Anim2_SW_Anim.png",
+    "Unit_Land_AntiAirAbandonSoldier_Gold_SW.png",
+    "Unit_Land_AntiAirAbandonSoldier_Gold_Sparkle_SW_Anim.png",
+    "Unit_Land_ArmsDealerTank_Gold_Anim_NE_Anim.png",
+    "Unit_Land_ArmsDealerTank_Gold_Anim_SW_Anim.png",
+    "Unit_Land_ArmsDealerTank_Gold_SW.png",
+    "Unit_Land_ArmsDealerTank_Gold_Sparkle_SW_Anim.png",
+    "Unit_Land_InfernoTank_Gold_Anim_NE_Anim.png",
+    "Unit_Land_InfernoTank_Gold_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "24 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_LD_01.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 18,
+   "unique_symbols": 18,
+   "symbol_samples": [
+    "Unit_Land_LD_AURAX_Anim_NE_Anim.png",
+    "Unit_Land_LD_AURAX_Anim_SW_Anim.png",
+    "Unit_Land_LD_AURAX_Tarmac_Anim_SW_Anim.png",
+    "Unit_Land_LD_AURAX_Tarmac_SW.png",
+    "Unit_Land_LD_Bombus_Tnk_Anim_NE_Anim.png",
+    "Unit_Land_LD_Bombus_Tnk_Anim_SW_Anim.png",
+    "Unit_Land_LD_Bombus_Tnk_SW_icon.png",
+    "Unit_Land_LD_Bombus_Tnk_Tarmac_Anim_SW_Anim.png",
+    "Unit_Land_LD_Bombus_Tnk_Tarmac_SW.png",
+    "Unit_Land_LD_Infantry_Imorath_Anim_NE_Anim.png"
+   ],
+   "index_hashes": 3,
+   "index_statuses": {
+    "REFERENCED_ONLY": 3
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "18 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "3 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:3"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_LD_02.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Unit_Land_LD_Helios_Art_Anim_NE_Anim.png",
+    "Unit_Land_LD_Helios_Art_Anim_SW_Anim.png",
+    "Unit_Land_LD_Helios_Art_SW_icon.png",
+    "Unit_Land_LD_Helios_Art_Tarmac_Anim_SW_Anim.png",
+    "Unit_Land_LD_Helios_Art_Tarmac_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Land_LD_03.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "Unit_Land_LD_Taurus_Tank_Anim_NE_Anim.png",
+    "Unit_Land_LD_Taurus_Tank_Anim_SW_Anim.png",
+    "Unit_Land_LD_Taurus_Tank_SW_icon.png",
+    "Unit_Land_LD_Taurus_Tank_Tarmac_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_MGS_05.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 9,
+   "unique_symbols": 9,
+   "symbol_samples": [
+    "Unit_Air_UU_CRAVE_Stage01_NE.png",
+    "Unit_Air_UU_CRAVE_Stage01_SW.png",
+    "Unit_Air_UU_CRAVE_Stage01_Tarmac_SW.png",
+    "Unit_Air_UU_CRAVE_Stage02_NE.png",
+    "Unit_Air_UU_CRAVE_Stage02_SW.png",
+    "Unit_Air_UU_CRAVE_Stage02_Tarmac_SW.png",
+    "Unit_Air_UU_CRAVE_Stage03_NE.png",
+    "Unit_Air_UU_CRAVE_Stage03_SW.png",
+    "Unit_Air_UU_CRAVE_Stage03_Tarmac_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "9 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_MGS_06.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Land_T8_Potter_Inf_01_Black_Anim_NE_Anim.png",
+    "Unit_Land_T8_Potter_Inf_01_Black_Anim_SW_Anim.png",
+    "Unit_Land_T8_Potter_Inf_01_Black_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_MGS_07.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Air_T8_Sign_Bmb_01_Ground_SW.png",
+    "Unit_Air_T8_Sign_Bmb_01_NE.png",
+    "Unit_Air_T8_Sign_Bmb_01_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_MGS_08.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Air_T8_Atler_Fgt_01_Ground_SW_Anim.png",
+    "Unit_Air_T8_Atler_Fgt_01_NE.png",
+    "Unit_Air_T8_Atler_Fgt_01_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_MGS_09.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "Unit_Air_Mk_IIIA_Ground_SW.png",
+    "Unit_Air_Mk_IIIA_NE.png",
+    "Unit_Air_Mk_IIIA_SW.png",
+    "Unit_Land_Mk_IIIL_Anim_NE_Anim.png",
+    "Unit_Land_Mk_IIIL_Anim_SW_Anim.png",
+    "Unit_Sea_Mk_IIIS_Anim_NW_Anim.png",
+    "Unit_Sea_Mk_IIIS_Anim_SE_Anim.png",
+    "Unit_Sea_Mk_IIIS_Map_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_MGS_10.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "Unit_Land_MechSquid_Idle_SW_Anim.png",
+    "Unit_Land_MechSquid_SW_icon.png",
+    "Unit_Land_MechSquid_Walk_NE_Anim.png",
+    "Unit_Land_MechSquid_Walk_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_MGS_11.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "Unit_Land_MGS_FerociousFlora_Idle_SW_Anim.png",
+    "Unit_Land_MGS_FerociousFlora_SW_icon.png",
+    "Unit_Land_MGS_FerociousFlora_Walk_NE_Anim.png",
+    "Unit_Land_MGS_FerociousFlora_Walk_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Moon_Air.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 32,
+   "unique_symbols": 32,
+   "symbol_samples": [
+    "Unit_Air_SF_Inana_Copt_01_SP_Ground_SW.png",
+    "Unit_Air_SF_Inana_Copt_01_SP_Ground_SW_icon.png",
+    "Unit_Air_SF_Inana_Copt_01_SP_NE.png",
+    "Unit_Air_SF_Inana_Copt_01_SP_SW.png",
+    "Unit_Air_SF_Kian_GS_01_SP_Ground_SW.png",
+    "Unit_Air_SF_Kian_GS_01_SP_Ground_SW_icon.png",
+    "Unit_Air_SF_Kian_GS_01_SP_NE.png",
+    "Unit_Air_SF_Kian_GS_01_SP_SW.png",
+    "Unit_Air_SF_Owl_01_SP_Ground_SW.png",
+    "Unit_Air_SF_Owl_01_SP_Ground_SW_icon.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "32 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Moon_Boss_01.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Unit_Land_Alien_Kuomo_Infantry_Anim_NE_Anim.png",
+    "Unit_Land_Alien_Kuomo_Infantry_Anim_SW_Anim.png",
+    "Unit_Land_Alien_Kuomo_Infantry_SW.png",
+    "Unit_Land_Alien_Kuomo_Infantry_SW_icon.png",
+    "Unit_Land_Alien_Kuomo_Infantry_SW_icon_225.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Moon_Boss_02.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Unit_Land_Alien_Scythe_Infantry_Anim_NE_Anim.png",
+    "Unit_Land_Alien_Scythe_Infantry_Anim_SW_Anim.png",
+    "Unit_Land_Alien_Scythe_Infantry_SW.png",
+    "Unit_Land_Alien_Scythe_Infantry_SW_icon.png",
+    "Unit_Land_Alien_Scythe_Infantry_SW_icon_225.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Moon_Boss_03.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Unit_Land_Alien_Trypsus_Tnk_Anim_NE_Anim.png",
+    "Unit_Land_Alien_Trypsus_Tnk_Anim_SW_Anim.png",
+    "Unit_Land_Alien_Trypsus_Tnk_SW.png",
+    "Unit_Land_Alien_Trypsus_Tnk_SW_icon.png",
+    "Unit_Land_Alien_Trypsus_Tnk_SW_icon_225.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Moon_Boss_04.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 5,
+   "unique_symbols": 5,
+   "symbol_samples": [
+    "Unit_Land_Alien_Paliz_Art_Inf_Anim_NE_Anim.png",
+    "Unit_Land_Alien_Paliz_Art_Inf_Anim_SW_Anim.png",
+    "Unit_Land_Alien_Paliz_Art_Inf_SW.png",
+    "Unit_Land_Alien_Paliz_Art_Inf_SW_icon.png",
+    "Unit_Land_Alien_Paliz_Art_Inf_SW_icon_225.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "5 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Moon_Land.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 24,
+   "unique_symbols": 24,
+   "symbol_samples": [
+    "Unit_Land_SF_Chetnova_Inf_01_SP_Anim_NE_Anim.png",
+    "Unit_Land_SF_Chetnova_Inf_01_SP_Anim_SW_Anim.png",
+    "Unit_Land_SF_Chetnova_Inf_01_SP_IDLE_SW_Anim.png",
+    "Unit_Land_SF_Chetnova_Inf_01_SP_SW_icon.png",
+    "Unit_Land_SF_Razor_Art_01_SP_Anim_NE_Anim.png",
+    "Unit_Land_SF_Razor_Art_01_SP_Anim_SW_Anim.png",
+    "Unit_Land_SF_Razor_Art_01_SP_SW.png",
+    "Unit_Land_SF_Razor_Art_01_SP_SW_icon.png",
+    "Unit_Land_T8_Anubis_Inf_01_SP_Anim_NE_Anim.png",
+    "Unit_Land_T8_Anubis_Inf_01_SP_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "24 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Sea_03.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 60,
+   "unique_symbols": 60,
+   "symbol_samples": [
+    "Unit_Sea_SF_AlphaTiger_AC_01_Black_Map_SW.png",
+    "Unit_Sea_SF_AlphaTiger_AC_01_Black_NW.png",
+    "Unit_Sea_SF_AlphaTiger_AC_01_Black_SE.png",
+    "Unit_Sea_SF_Leviathan_Yellow_Map_SW.png",
+    "Unit_Sea_SF_Leviathan_Yellow_NW.png",
+    "Unit_Sea_SF_Leviathan_Yellow_SE.png",
+    "Unit_Sea_SF_SandShark_WS_Map_SW.png",
+    "Unit_Sea_SF_SandShark_WS_NW.png",
+    "Unit_Sea_SF_SandShark_WS_SE.png",
+    "Unit_Sea_SF_Yamato_03_Black_Map_SW.png"
+   ],
+   "index_hashes": 4,
+   "index_statuses": {
+    "REFERENCED_ONLY": 4
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "60 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "4 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:4"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Sea_Campaign_01.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 17,
+   "unique_symbols": 17,
+   "symbol_samples": [
+    "Unit_Sea_BetsyAirBoat_Gold_NW.png",
+    "Unit_Sea_BetsyAirBoat_Gold_SE.png",
+    "Unit_Sea_BetsyAirBoat_Gold_Sparkle_SW_Anim.png",
+    "Unit_Sea_BetsyAirBoat_Map_Gold_SW.png",
+    "Unit_Sea_T8_Frog_Sub_01_Red_Map_SW.png",
+    "Unit_Sea_T8_Frog_Sub_01_Red_NW.png",
+    "Unit_Sea_T8_Frog_Sub_01_Red_SE.png",
+    "Unit_Sea_T8_Sovereign_AC_01_Red_Map_SW.png",
+    "Unit_Sea_T8_Sovereign_AC_01_Red_NW.png",
+    "Unit_Sea_T8_Sovereign_AC_01_Red_SE.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "17 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Sea_LD_02.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Sea_LD_V32_BS_Anim_NW_Anim.png",
+    "Unit_Sea_LD_V32_BS_Anim_SE_Anim.png",
+    "Unit_Sea_LD_V32_BS_Drydock_Anim_SW_Anim.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Sea_LD_03.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 4,
+   "unique_symbols": 4,
+   "symbol_samples": [
+    "Unit_Sea_LD_Beserk_BS_Anim_NW_Anim.png",
+    "Unit_Sea_LD_Beserk_BS_Anim_SE_Anim.png",
+    "Unit_Sea_LD_Beserk_BS_Drydock_Anim_SW_Anim.png",
+    "Unit_Sea_LD_Beserk_BS_Drydock_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "4 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Sea_LD_04.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Sea_LD_Crixus_AC_Anim_NW_Anim.png",
+    "Unit_Sea_LD_Crixus_AC_Anim_SE_Anim.png",
+    "Unit_Sea_LD_Crixus_AC_DryDock_SW.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Sea_LD_05.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 8,
+   "unique_symbols": 8,
+   "symbol_samples": [
+    "Unit_Sea_LD_Raeth_Pat_NW_Anim.png",
+    "Unit_Sea_LD_Raeth_Pat_SE_Anim.png",
+    "Unit_Sea_LD_Raeth_Pat_Tarmac_Anim_SW_Anim.png",
+    "Unit_Sea_LD_Raeth_Pat_Tarmac_SW.png",
+    "Unit_Sea_LD_VaporX5_BS_Drydock_Anim_SW_Anim.png",
+    "Unit_Sea_LD_VaporX5_BS_Drydock_SW.png",
+    "Unit_Sea_LD_VaporX5_BS_NW.png",
+    "Unit_Sea_LD_VaporX5_BS_SE.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "8 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Units_Sea_LD_06.swf": {
+   "category": "Unidades",
+   "priority": "P0",
+   "references": 3,
+   "unique_symbols": 3,
+   "symbol_samples": [
+    "Unit_Sea_LD_Daarken_AC_Drydock_Base_SW.png",
+    "Unit_Sea_LD_Daarken_AC_NW.png",
+    "Unit_Sea_LD_Daarken_AC_SE.png"
+   ],
+   "index_hashes": 1,
+   "index_statuses": {
+    "REFERENCED_ONLY": 1
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "3 referencias en el conjunto de 2.069",
+    "nombre contiene 'units'",
+    "1 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:1"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "VolcanoPower_Icons_0.swf": {
+   "category": "Decoraciones",
+   "priority": "P2",
+   "references": 47,
+   "unique_symbols": 47,
+   "symbol_samples": [
+    "ActiniumFusionReactor_White_01_96.png",
+    "AmbercrystalsHarvester_01_96.png",
+    "AmethystsPurple_01_96.png",
+    "CarbonCrystalsHarvester_01_96.png",
+    "Convection_Generator_01_96.png",
+    "CyanCrystalsHarvester_01_96.png",
+    "DiamondsCrystal_01_96.png",
+    "ElectroEonDynamo_01_96.png",
+    "EmeraldCrystalsHarvester_01_96.png",
+    "EmeraldsGreen_01_96.png"
+   ],
+   "index_hashes": 4,
+   "index_statuses": {
+    "REFERENCED_ONLY": 4
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "47 referencias en el conjunto de 2.069",
+    "nombre contiene 'power'",
+    "4 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:4"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "Weapon_FX_01.swf": {
+   "category": "Armas",
+   "priority": "P0",
+   "references": 12,
+   "unique_symbols": 12,
+   "symbol_samples": [
+    "RailGun_White_Fire_Air_NE",
+    "RailGun_White_Fire_Air_SW",
+    "RailGun_White_Fire_NE",
+    "RailGun_White_Fire_SW",
+    "RailGun_White_Hit_NE",
+    "RailGun_White_Hit_SW",
+    "RailGun_White_Miss_Air_NE",
+    "RailGun_White_Miss_Air_SW",
+    "RailGun_White_Miss_Land_NE",
+    "RailGun_White_Miss_Land_SW"
+   ],
+   "index_hashes": 2,
+   "index_statuses": {
+    "REFERENCED_ONLY": 2
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "12 referencias en el conjunto de 2.069",
+    "nombre contiene 'weapon'",
+    "2 hashes en el indice hash:ruta",
+    "estado: REFERENCED_ONLY:2"
+   ],
+   "confidence": "media",
+   "recovered": false
+  },
+  "hud_icons_0.swf": {
+   "category": "UI",
+   "priority": "P1",
+   "references": 2,
+   "unique_symbols": 2,
+   "symbol_samples": [
+    "Bldg_BlackMarket_01_64.png",
+    "Hud_Volcano7.png"
+   ],
+   "index_hashes": 6,
+   "index_statuses": {
+    "PRESENT_LOCAL": 1,
+    "REFERENCED_ONLY": 5
+   },
+   "zgame_revisions_mentioning": [],
+   "evidence": [
+    "2 referencias en el conjunto de 2.069",
+    "nombre contiene 'hud'",
+    "6 hashes en el indice hash:ruta",
+    "estado: PRESENT_LOCAL:1, REFERENCED_ONLY:5"
+   ],
+   "confidence": "media",
+   "recovered": false
+  }
+ }
+}

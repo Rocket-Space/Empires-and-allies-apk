@@ -1,0 +1,302 @@
+{
+ "direct_integration": [],
+ "adaptation_required": [
+  {
+   "name": "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png y Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png",
+   "origin": "recovery/cdn/swf/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "revision": "hash index 28396/28513: Units_Sea.swf",
+   "hash": "9c75904bbc3872e4c68540b0740c7fdccf7607e3d341ff95ea23045b86c2ee8c",
+   "symbol_id": "pendiente de mapear con SymbolClass",
+   "dependencies": "Units_Sea.swf; 105/105 imagenes compartidas identicas",
+   "compatibility": "Alta a nivel de simbolo; no reemplazar el SWF completo",
+   "completes": "2 de las 610 referencias de simbolo"
+  },
+  {
+   "name": "37 iconos de armas/vehiculos recuperados y verificados por MD5",
+   "origin": "Wayback Machine, capturas de empire-zc/empire.static",
+   "revision": "2011-2014",
+   "hash": "MD5 igual al nombre hasheado de la URL",
+   "symbol_id": "conocido por el indice hash:ruta; el id interno del SWF contenedor no",
+   "dependencies": "bibliotecas de iconos declaradas en gameSettings",
+   "compatibility": "El contenido es exacto; requiere reconstruir el contenedor SWF",
+   "completes": "Ninguno de los 610 simbolos ausentes por nombre; son recursos historicos adicionales"
+  }
+ ],
+ "reference_only": [
+  {
+   "name": "Miniseries011_Main",
+   "hash": "da150a693e5995a096fbb2943a876e8a7cf43057528545b5631ff38678e33f0f",
+   "reason": "No hay Miniseries011 en el repositorio ni referencia ausente que lo pida"
+  },
+  {
+   "name": "Variante Seasons_April",
+   "hash": "95cc4cd56ece62f99624689226976d507b075147c0f3a40a0bc5ddbfecd479ad",
+   "reason": "40/40 simbolos ya existen en Seasons_April; solo 24/40 imagenes identicas"
+  },
+  {
+   "name": "10 revisiones ZGame",
+   "hash": "ver revision_inventory.json",
+   "reason": "Son clientes historicos anteriores a 109338; no sustituyen al cliente actual"
+  }
+ ],
+ "not_compatible": [
+  {
+   "name": "Reemplazar Units_Sea.swf por 586c2e8b completo",
+   "reason": "La copia recuperada tiene 107 simbolos frente a 131 locales; faltarian 26 simbolos"
+  },
+  {
+   "name": "Reemplazar Seasons_April.swf por d8353e16 completo",
+   "reason": "Solo 24 de 40 imagenes decodificadas coinciden"
+  },
+  {
+   "name": "Usar una revision ZGame como cliente ejecutable",
+   "reason": "Son versiones anteriores y el cliente actual es 109338"
+  }
+ ],
+ "pending_verification": [
+  {
+   "name": "24 FX RailGun",
+   "count": 24,
+   "reason": "Solo hay candidatos estructurales; faltan Plant_Weapon_FX.swf y Weapon_FX_01.swf"
+  },
+  {
+   "name": "77 simbolos sin resolver",
+   "count": 77,
+   "reason": "Sin coincidencia en ZGame, SWF recuperados, bibliotecas locales, XML ni manifiestos"
+  },
+  {
+   "name": "2.069 referencias SWF",
+   "count": 2069,
+   "reason": "Ninguna biblioteca recuperada"
+  },
+  {
+   "name": "RedTitanRailgunArm_01_90.png",
+   "count": 1,
+   "reason": "Hash documentado pero sin captura Wayback ni copia local"
+  }
+ ],
+ "recovered_items": [
+  {
+   "file": "images/RedTitanRailgunArm_01_96.png",
+   "sha256": "69fb9e70bc1e456b3810fb2a0c718c3b5e960940524156bea405ba940ee48344",
+   "md5": "b6142e81c3e49ec1b736481e8b1160c4",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/b6142e81c3e49ec1b736481e8b1160c4.png"
+  },
+  {
+   "file": "images/072f5968e1ad8dd0e517ced99da77893.png",
+   "sha256": "acf26f7afe8b120f1b92818296a90b7dcd2464530f3b24c3c4dbe676175ed5f2",
+   "md5": "072f5968e1ad8dd0e517ced99da77893",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/072f5968e1ad8dd0e517ced99da77893.png"
+  },
+  {
+   "file": "images/15bd9ea8e8703d612afb199c5bb9805b.png",
+   "sha256": "9fbedb8a493fb09a7d3483033716639621912c2d07f4022089f44fecb475ffba",
+   "md5": "15bd9ea8e8703d612afb199c5bb9805b",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/15bd9ea8e8703d612afb199c5bb9805b.png"
+  },
+  {
+   "file": "images/1df8b8906830b784780f628d5c5b174d.png",
+   "sha256": "f85187ad9875b6f42a1f32038ad6aa16fa37af5403e6f216077924a94024f98a",
+   "md5": "1df8b8906830b784780f628d5c5b174d",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/1df8b8906830b784780f628d5c5b174d.png"
+  },
+  {
+   "file": "images/26e5c41d1a43934b91a59d6359dc3a0d.png",
+   "sha256": "3929e70a20ce1fe477b2597a7828e3847417112b710d9a1ee84881e5f3796aaa",
+   "md5": "26e5c41d1a43934b91a59d6359dc3a0d",
+   "source_url": "http://empire.static.zgncdn.com/assets/hashed/26e5c41d1a43934b91a59d6359dc3a0d.png"
+  },
+  {
+   "file": "images/34bfd70dd7fe9c89836e7dd39f687b37.png",
+   "sha256": "f766d200d3acac7505a51f4b2a81b5a8bd80df4f989224ebfcba20f7f6d12241",
+   "md5": "34bfd70dd7fe9c89836e7dd39f687b37",
+   "source_url": "http://empire.static.zgncdn.com/assets/hashed/34bfd70dd7fe9c89836e7dd39f687b37.png"
+  },
+  {
+   "file": "images/377363ff1ae9fb21d1f5bced8e60e009.png",
+   "sha256": "b8f013830b7e1a4d113409069bd71f8fa2d8d90d022c5335227f786046d9e410",
+   "md5": "377363ff1ae9fb21d1f5bced8e60e009",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/377363ff1ae9fb21d1f5bced8e60e009.png"
+  },
+  {
+   "file": "images/3824e035caadd3952aa58e629c604fe1.png",
+   "sha256": "b387fc98e99ac3422568959ab78b2c7a4b6960700d03bf0679328a4350b74b56",
+   "md5": "3824e035caadd3952aa58e629c604fe1",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/3824e035caadd3952aa58e629c604fe1.png"
+  },
+  {
+   "file": "images/3ab9836b510ece288bd5886e1af43d09.png",
+   "sha256": "0f5fcbd29ed77ecc0434f769d844c9b235bef758667289f5ce8c8960ccf87a37",
+   "md5": "3ab9836b510ece288bd5886e1af43d09",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/3ab9836b510ece288bd5886e1af43d09.png"
+  },
+  {
+   "file": "images/4a7f26cab71e98f25386ae34296454e4.png",
+   "sha256": "ceb689971e23629f26545f9c97c914cbd267982bf9683c1f5792ca2187d99977",
+   "md5": "4a7f26cab71e98f25386ae34296454e4",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/4a7f26cab71e98f25386ae34296454e4.png"
+  },
+  {
+   "file": "images/4d7a765092ab59277b5b5bbd9bd2b2fc.png",
+   "sha256": "1dbe9d765c56f736c2228e3dd546ee87f0bf13074847d637eecfe58d645e3302",
+   "md5": "4d7a765092ab59277b5b5bbd9bd2b2fc",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/4d7a765092ab59277b5b5bbd9bd2b2fc.png"
+  },
+  {
+   "file": "images/52285de109ed4f8f97e3e5f060621ee3.png",
+   "sha256": "a4b47e46207ae4dc74d92474d0de43474b895d073039599f96ad01c18ffd7e0a",
+   "md5": "52285de109ed4f8f97e3e5f060621ee3",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/52285de109ed4f8f97e3e5f060621ee3.png"
+  },
+  {
+   "file": "images/53fca9fba1e7b01f073ad6d7a76e8769.png",
+   "sha256": "8e41fd64a8c3fa7e87bc6d82f405722ba12b9c086bc93a864e7488c64e975cd8",
+   "md5": "53fca9fba1e7b01f073ad6d7a76e8769",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/53fca9fba1e7b01f073ad6d7a76e8769.png"
+  },
+  {
+   "file": "images/5ed59c99d8a01b7e601413b97efb81ee.png",
+   "sha256": "88fab3fca060f12d3a4370d5ad41a098143db50a79712cb3ea31be41f86af540",
+   "md5": "5ed59c99d8a01b7e601413b97efb81ee",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/5ed59c99d8a01b7e601413b97efb81ee.png"
+  },
+  {
+   "file": "images/6639b5617f69eecdbae0d1bd85553c82.png",
+   "sha256": "3904d7a99ebb9d48b2f7cdbdb116b11bab0dbf8a263acb897f083ec0156bb067",
+   "md5": "6639b5617f69eecdbae0d1bd85553c82",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/6639b5617f69eecdbae0d1bd85553c82.png"
+  },
+  {
+   "file": "images/69417e08c0d37cda80a8176ab30e2138.png",
+   "sha256": "52af0b7183d15a7fe9a1cc8e5eb03faa4d48eba3ed7484f14c319102287e2e2c",
+   "md5": "69417e08c0d37cda80a8176ab30e2138",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/69417e08c0d37cda80a8176ab30e2138.png"
+  },
+  {
+   "file": "images/6ff12c107970a4b539a1ac1c3dd96a7c.png",
+   "sha256": "fcf79543b98981ecb145c6a3d11887044814fbbe13fa6b24c3c78d2bedb6b759",
+   "md5": "6ff12c107970a4b539a1ac1c3dd96a7c",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/6ff12c107970a4b539a1ac1c3dd96a7c.png"
+  },
+  {
+   "file": "images/7205e7a25c94e8ad1d52fcdb8cc7d45f.png",
+   "sha256": "7b2ad1429bfe32b02d5985015d1135cb76d05f35887dc5ab446f0848333e787e",
+   "md5": "7205e7a25c94e8ad1d52fcdb8cc7d45f",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/7205e7a25c94e8ad1d52fcdb8cc7d45f.png"
+  },
+  {
+   "file": "images/78898d74cd1bc0941b889edb28b48856.png",
+   "sha256": "aa32fb5465e5b6a6d90f770f07bf0eec80b9eb8e66e9264028bd9a33052347b2",
+   "md5": "78898d74cd1bc0941b889edb28b48856",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/78898d74cd1bc0941b889edb28b48856.png"
+  },
+  {
+   "file": "images/83e263b66f2e67a9b95cb710ca0a4e73.png",
+   "sha256": "85a8dcd715ea5ecb4e395ddc8f0465610a6b2d69cb9a04da625f60cef64ecd1b",
+   "md5": "83e263b66f2e67a9b95cb710ca0a4e73",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/83e263b66f2e67a9b95cb710ca0a4e73.png"
+  },
+  {
+   "file": "images/8d9d5ed739268a0d6128706f808634b1.png",
+   "sha256": "6d1328563610791f7a1ac2f0341676a404ef0fb3a36abafd01616a8c0aee4cab",
+   "md5": "8d9d5ed739268a0d6128706f808634b1",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/8d9d5ed739268a0d6128706f808634b1.png"
+  },
+  {
+   "file": "images/90319aa71778d47ebe3dd03e2f9aa6e4.png",
+   "sha256": "02363b0ddb526739325b7e23e40a7e24a9231b701316fe7ee342ad285678abd8",
+   "md5": "90319aa71778d47ebe3dd03e2f9aa6e4",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/90319aa71778d47ebe3dd03e2f9aa6e4.png"
+  },
+  {
+   "file": "images/940dd976c22f1a86295f71797b4d1641.png",
+   "sha256": "8e696b171357c51e622a9a4dbb1f80ea14985b735606ae40e633b4bbdbff2e5b",
+   "md5": "940dd976c22f1a86295f71797b4d1641",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/940dd976c22f1a86295f71797b4d1641.png"
+  },
+  {
+   "file": "images/95d60cf76f607ac8347a2df4a92fc480.png",
+   "sha256": "09353bc47d6c87c5a7d63bdee910f5a26f7aa9eb3d772655ed20550a069bd64e",
+   "md5": "95d60cf76f607ac8347a2df4a92fc480",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/95d60cf76f607ac8347a2df4a92fc480.png"
+  },
+  {
+   "file": "images/9b43c29cf5befbbd172b79cf3e2ececa.png",
+   "sha256": "22413de97ed63e977f0bd10c32223532688a202684d6dd50a178d83e444c8ef2",
+   "md5": "9b43c29cf5befbbd172b79cf3e2ececa",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/9b43c29cf5befbbd172b79cf3e2ececa.png"
+  },
+  {
+   "file": "images/aa12e7ba474ac97a5c115012dabfaa22.png",
+   "sha256": "b13b865b4013ffb064fed51208d48b5dfe299401df578b72d9f822601124e517",
+   "md5": "aa12e7ba474ac97a5c115012dabfaa22",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/aa12e7ba474ac97a5c115012dabfaa22.png"
+  },
+  {
+   "file": "images/c13e6f8c3c9f6b659a2d73cfd406ce56.png",
+   "sha256": "e411b7724646949a77a48b912bce2cdef24748dde6054f010183b8c2ff681e51",
+   "md5": "c13e6f8c3c9f6b659a2d73cfd406ce56",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/c13e6f8c3c9f6b659a2d73cfd406ce56.png"
+  },
+  {
+   "file": "images/c2f2a58fe4f8d94065e8c6cc31f8e4be.png",
+   "sha256": "d545efdbf738aabc6d1ee4312e1e6100fcdb2012f199993692af3105d31c326e",
+   "md5": "c2f2a58fe4f8d94065e8c6cc31f8e4be",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/c2f2a58fe4f8d94065e8c6cc31f8e4be.png"
+  },
+  {
+   "file": "images/c2f77bc23836cc297856b297ae9426a2.png",
+   "sha256": "4b1986a7ef65e33a5adecc999792032f931a4987b356805fd5507a4f386d50b2",
+   "md5": "c2f77bc23836cc297856b297ae9426a2",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/c2f77bc23836cc297856b297ae9426a2.png"
+  },
+  {
+   "file": "images/d3ecc18440d06472c909c9ca4039d037.png",
+   "sha256": "56621296e60181ca5b1044ebc9eecc94225acac52297e596e55b15425c92c3af",
+   "md5": "d3ecc18440d06472c909c9ca4039d037",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/d3ecc18440d06472c909c9ca4039d037.png"
+  },
+  {
+   "file": "images/d8d9cf650c75915901fae2a999ff6996.png",
+   "sha256": "fa51cf0c1da688356f61435e6b1519247c166bf8d0397067ac5d2f341632fc0c",
+   "md5": "d8d9cf650c75915901fae2a999ff6996",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/d8d9cf650c75915901fae2a999ff6996.png"
+  },
+  {
+   "file": "images/eca11d454560cd998c1f47cff12f958d.png",
+   "sha256": "13f950610eaec9ab0d3b7498476bd9a1018465353ecb39f0cc175800212324c8",
+   "md5": "eca11d454560cd998c1f47cff12f958d",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/eca11d454560cd998c1f47cff12f958d.png"
+  },
+  {
+   "file": "images/f0b90a2707cb82c5675051c1296299a5.png",
+   "sha256": "3abf20cf8627d3a536765b1f477036424c17de47aea503cf0530f297e92e0af2",
+   "md5": "f0b90a2707cb82c5675051c1296299a5",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/f0b90a2707cb82c5675051c1296299a5.png"
+  },
+  {
+   "file": "images/f75233574d5e85735b46788f6ab731c2.png",
+   "sha256": "678977abc2825459609c408a0d7138e8dc269e5ace6d80b4c3e962c6a33716d0",
+   "md5": "f75233574d5e85735b46788f6ab731c2",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/f75233574d5e85735b46788f6ab731c2.png"
+  },
+  {
+   "file": "images/fc679dbf90b0098d07cd18358ce4c26f.png",
+   "sha256": "6096a0937456d5bbcb40f654f2db5dd469207185e24535ddea37e211a54db1f3",
+   "md5": "fc679dbf90b0098d07cd18358ce4c26f",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/fc679dbf90b0098d07cd18358ce4c26f.png"
+  },
+  {
+   "file": "images/fe75f44da0adbae9ba4269c052903450.png",
+   "sha256": "4528f594d477528fdf6217594043bbe3625a04d8642c67c66c3a07726a2b4cbe",
+   "md5": "fe75f44da0adbae9ba4269c052903450",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/fe75f44da0adbae9ba4269c052903450.png"
+  },
+  {
+   "file": "images/ffbc3347d789f7f21aa4a17cfed0afbc.png",
+   "sha256": "c7851ea8f0b45675b67fa51ba0b7a94ae4fac478386a73022b9e735def626211",
+   "md5": "ffbc3347d789f7f21aa4a17cfed0afbc",
+   "source_url": "http://empire-zc.static.zgncdn.com/assets/hashed/ffbc3347d789f7f21aa4a17cfed0afbc.png"
+  }
+ ]
+}

@@ -1,0 +1,1883 @@
+{
+ "total": 69,
+ "status": {
+  "DUPLICATE": 69,
+  "IDENTIFIED_NEW": 0,
+  "NEW": 0,
+  "INVALID": 0
+ },
+ "entries": [
+  {
+   "file": "swf/GeneralAssetGroup_UI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/GeneralAssetGroup_UI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/GeneralAssetGroup_UI.swf",
+   "sha256": "97fa596a1a4da4abb3aabf82e2d9b203cbd1d6c1b6190cecd66f69ab9abeb711",
+   "md5": "69d17bc127387496bff6a4a5abcc3b36",
+   "size": 630842,
+   "symbols": 321,
+   "symbol_samples": [
+    "AirFighterLvl01_48.png",
+    "AlbatrossCarrier_01_42.png",
+    "Aluminum_24.png",
+    "Aluminum_32.png",
+    "Aluminum_42.png",
+    "Aluminum_60.png",
+    "AluminumStack_01_60.png",
+    "AluminumStack_02_60.png",
+    "AluminumStack_03_60.png",
+    "AluminumStack_04_60.png"
+   ],
+   "tag_kinds": 12,
+   "hash_index_logical_paths": [
+    "assets/game/GeneralAssetGroup_UI.swf"
+   ],
+   "identified_as": "assets/game/GeneralAssetGroup_UI.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+    "assets/sol_assets_unknown/NEWER_GeneralAssetGroup_UI_69d17bc127387496bff6a4a5abcc3b36.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OBSOLETE_GeneralAssetGroup_UI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OBSOLETE_GeneralAssetGroup_UI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OBSOLETE_GeneralAssetGroup_UI.swf",
+   "sha256": "5e9dbef5469959db6a31dd2f03bcfd46be5a124180db2fa0b9866a9fa23d4361",
+   "md5": "e28c0cf5ecf2dd25b5742800a6869afd",
+   "size": 25029,
+   "symbols": 12,
+   "symbol_samples": [
+    "ArmyFactoryLvl01_48.png",
+    "ConsumablesExocet01_48.png",
+    "Decoration_48.png",
+    "EnergyBattery02_48.png",
+    "Expansion_48.png",
+    "Farm01_48.png",
+    "icon_energy.png",
+    "OrangeIsleHouse_48.png",
+    "ParliamentBldg_48.png",
+    "StarStack_01_60.png"
+   ],
+   "tag_kinds": 8,
+   "hash_index_logical_paths": [],
+   "identified_as": null,
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/OBSOLETE_GeneralAssetGroup_UI.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OLDER_GeneralAssetGroup_UI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OLDER_GeneralAssetGroup_UI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OLDER_GeneralAssetGroup_UI.swf",
+   "sha256": "f8305b5d89b2ec74b55d08b23a42dcfb620a4d42ff2f1a69e0fc0143d771a2a1",
+   "md5": "8ac0b00e1d6bba405c3eadfa43e21c40",
+   "size": 625481,
+   "symbols": 318,
+   "symbol_samples": [
+    "AirFighterLvl01_48.png",
+    "AlbatrossCarrier_01_42.png",
+    "Aluminum_24.png",
+    "Aluminum_32.png",
+    "Aluminum_42.png",
+    "Aluminum_60.png",
+    "AluminumStack_01_60.png",
+    "AluminumStack_02_60.png",
+    "AluminumStack_03_60.png",
+    "AluminumStack_04_60.png"
+   ],
+   "tag_kinds": 12,
+   "hash_index_logical_paths": [
+    "assets/game/GeneralAssetGroup_UI.swf"
+   ],
+   "identified_as": "assets/game/GeneralAssetGroup_UI.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/OLDER_GeneralAssetGroup_UI.swf",
+    "assets/sol_assets_unknown/GeneralAssetGroup_UI_8ac0b00e1d6bba405c3eadfa43e21c40.swf",
+    "assets/sol_assets_unknown/OLDER_GeneralAssetGroup_UI_8ac0b00e1d6bba405c3eadfa43e21c40.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/PvpGeneralAssetGroup_UI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/PvpGeneralAssetGroup_UI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/PvpGeneralAssetGroup_UI.swf",
+   "sha256": "7fc1046d3d7a688757f6648c591c870833c767b21b770135c4ef8623d9257aee",
+   "md5": "83519ee3733a20334255ec1fc4849c81",
+   "size": 38799,
+   "symbols": 17,
+   "symbol_samples": [
+    "BlackHeart_01_36.png",
+    "BlackHeart_01_96.png",
+    "CoolDownTime_32.png",
+    "CoolDownTime_96.png",
+    "DefenseForceSheild_36.png",
+    "DefenseForceSheild_48.png",
+    "DefenseForceSheild_60.png",
+    "DefenseForceSheild_96.png",
+    "DominanceStar_32.png",
+    "DominanceStar_36.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/game/PvpGeneralAssetGroup_UI.swf"
+   ],
+   "identified_as": "assets/game/PvpGeneralAssetGroup_UI.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/PvpGeneralAssetGroup_UI.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/CombatBackgroundDefault.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundDefault.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundDefault.swf",
+   "sha256": "124433b91226468e039dd9955da464cfd183f60af0334f9aa70f46ea5809c951",
+   "md5": "5b5491bee0f737f863235f5f37db6f2a",
+   "size": 118127,
+   "symbols": 12,
+   "symbol_samples": [
+    "SeaTopForeground",
+    "SeaBottomForeground",
+    "SeaTopBackground",
+    "SeaBottomBackground",
+    "AirTopForeground",
+    "AirBottomForeground",
+    "AirBottomBackground",
+    "AirTopBackground",
+    "LandTopForeground",
+    "LandBottomForeground"
+   ],
+   "tag_kinds": 17,
+   "hash_index_logical_paths": [
+    "assets/game/combat/CombatBackgroundDefault.swf"
+   ],
+   "identified_as": "assets/game/combat/CombatBackgroundDefault.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundDefault.swf",
+    "assets/sol_assets_old/game/combat/CombatBackgroundDefault.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/CombatBackgroundJungleWar.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundJungleWar.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundJungleWar.swf",
+   "sha256": "863b4ebe13bb823a6c842dddae81cad1435065a98af3a8dc0f5a6c6469fe4c8e",
+   "md5": "389a4c8fcbf19c5f33931983f59408a1",
+   "size": 214276,
+   "symbols": 12,
+   "symbol_samples": [
+    "SeaBottomForeground",
+    "SeaTopForeground",
+    "SeaBottomBackground",
+    "SeaTopBackground",
+    "AirBottomForeground",
+    "AirTopForeground",
+    "AirBottomBackground",
+    "AirTopBackground",
+    "LandBottomForeground",
+    "LandTopForeground"
+   ],
+   "tag_kinds": 18,
+   "hash_index_logical_paths": [
+    "assets/game/combat/CombatBackgroundJungleWar.swf"
+   ],
+   "identified_as": "assets/game/combat/CombatBackgroundJungleWar.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundJungleWar.swf",
+    "assets/sol_assets_old/game/combat/CombatBackgroundJungleWar.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/CombatBackgroundLava.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundLava.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundLava.swf",
+   "sha256": "829eb538f9e9a0ba1efce4ae82e5e71425f899073220382f6aee6e5d4dded5e5",
+   "md5": "9bbdd3ff84f8a0fad577da2dc24a8dc6",
+   "size": 296598,
+   "symbols": 12,
+   "symbol_samples": [
+    "SeaBottomBackground",
+    "SeaTopForeground",
+    "SeaBottomForeground",
+    "SeaTopBackground",
+    "AirTopForeground",
+    "AirBottomForeground",
+    "AirTopBackground",
+    "AirBottomBackground",
+    "LandTopForeground",
+    "LandBottomForeground"
+   ],
+   "tag_kinds": 17,
+   "hash_index_logical_paths": [
+    "assets/game/combat/CombatBackgroundLava.swf"
+   ],
+   "identified_as": "assets/game/combat/CombatBackgroundLava.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundLava.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/CombatBackgroundSnow.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundSnow.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundSnow.swf",
+   "sha256": "94ffb28442afc92913180bda43b29d572d26a99d2ea52ac9042f330ed49fbc76",
+   "md5": "aca21032c4a29ec474b1a59331da3829",
+   "size": 168440,
+   "symbols": 14,
+   "symbol_samples": [
+    "AirBottomBackground",
+    "AirBottomForeground",
+    "CombatMaskB",
+    "AirTopBackground",
+    "AirTopForeground",
+    "SplitScreenLine",
+    "SeaTopForeground",
+    "SeaBottomForeground",
+    "SeaTopBackground",
+    "SeaBottomBackground"
+   ],
+   "tag_kinds": 19,
+   "hash_index_logical_paths": [
+    "assets/game/combat/CombatBackgroundSnow.swf"
+   ],
+   "identified_as": "assets/game/combat/CombatBackgroundSnow.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/combat/CombatBackgroundSnow.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/CombatUI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatUI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatUI.swf",
+   "sha256": "e65ee450a3c36289ddcbddfd28910af746bf942ad73d4bc411701809921523a1",
+   "md5": "82e1b7a4c4d6a4fc83a546c5cb4c4a00",
+   "size": 17727,
+   "symbols": 13,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "commandoDamage",
+    "CombatMaskA",
+    "CombatMaskB",
+    "SplitScreenLine",
+    "DamageIndicator",
+    "EnemyTurnAni",
+    "PlayerTurnAni",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim"
+   ],
+   "tag_kinds": 18,
+   "hash_index_logical_paths": [
+    "assets/game/combat/CombatUI.swf"
+   ],
+   "identified_as": "assets/game/combat/CombatUI.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/combat/CombatUI.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Consumables.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/Consumables.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/Consumables.swf",
+   "sha256": "5c67035cbd76e11c7c375462a62fe3c35128095f59a9e8dfd3d2e3098152a6db",
+   "md5": "e43247dabbd0966445f66a4536952852",
+   "size": 590216,
+   "symbols": 25,
+   "symbol_samples": [
+    "DebuffIncendiaryRocket",
+    "TutorialHighlight_MC",
+    "BuffEvasiveManueversCast",
+    "EMPCast",
+    "AirStrikeHit3",
+    "AirStrikeHit1",
+    "AirStrikeHit2",
+    "DebuffPowerDrainCast",
+    "BuffPowerBurstCast",
+    "BuffExplosiveBulletCast"
+   ],
+   "tag_kinds": 20,
+   "hash_index_logical_paths": [
+    "assets/game/consumables/Consumables.swf"
+   ],
+   "identified_as": "assets/game/consumables/Consumables.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/ConsumablesUI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/ConsumablesUI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/ConsumablesUI.swf",
+   "sha256": "4bc73e2e7dfb7b5b22577be155b10f62e97147373d712a7fc522befaf2eb0b68",
+   "md5": "48fda643184c1a452e75a0754ecf618d",
+   "size": 406203,
+   "symbols": 127,
+   "symbol_samples": [
+    "BuffAccuracy_24.png",
+    "ConsumablesAirStrike01_96.png",
+    "ConsumablesAirStrike02_96.png",
+    "ConsumablesAirStrike03_96.png",
+    "ConsumablesBuffAccuracy_96.png",
+    "ConsumablesBuffAccuracy02_96.png",
+    "ConsumablesBuffAccuracy03_96.png",
+    "ConsumablesDebuffAccuracy_96.png",
+    "ConsumablesDebuffAccuracy02_96.png",
+    "ConsumablesDebuffAccuracy03_96.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/game/consumables/ConsumablesUI.swf"
+   ],
+   "identified_as": "assets/game/consumables/ConsumablesUI.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/consumables/ConsumablesUI.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OBSOLETE_ConsumablesUI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OBSOLETE_ConsumablesUI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OBSOLETE_ConsumablesUI.swf",
+   "sha256": "0473d18952e93b34631fbb6896024ebdcca86463cd02fcf0038b19d44299b2dd",
+   "md5": "366ade47df9bde726e1a274f7307d6d2",
+   "size": 6820,
+   "symbols": 2,
+   "symbol_samples": [
+    "Nuke_96.png",
+    "ConsumablesUI_fla.MainTimeline"
+   ],
+   "tag_kinds": 8,
+   "hash_index_logical_paths": [],
+   "identified_as": null,
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/consumables/OBSOLETE_ConsumablesUI.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OLDER_Consumables.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_Consumables.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_Consumables.swf",
+   "sha256": "c5bf6b1b7f7c6bdfe24f5274fb05ef0170de349edf9dde64c25a1df6ecc11f4d",
+   "md5": "26c274cce009b8fbded4215cc4256a7f",
+   "size": 560250,
+   "symbols": 22,
+   "symbol_samples": [
+    "Shield_Animation_Stop",
+    "Shield_Animation_Start",
+    "DebuffIncendiaryRocket",
+    "TutorialHighlight_MC",
+    "BuffEvasiveManueversCast",
+    "EMPCast",
+    "AirStrikeHit3",
+    "AirStrikeHit1",
+    "AirStrikeHit2",
+    "DebuffPowerDrainCast"
+   ],
+   "tag_kinds": 19,
+   "hash_index_logical_paths": [
+    "assets/game/consumables/Consumables.swf"
+   ],
+   "identified_as": "assets/game/consumables/Consumables.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/consumables/OLDER_Consumables.swf",
+    "assets/sol_assets_unknown/Consumables_26c274cce009b8fbded4215cc4256a7f.swf",
+    "assets/sol_assets_unknown/OLDER_Consumables_26c274cce009b8fbded4215cc4256a7f.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OLDER_ConsumablesUI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_ConsumablesUI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_ConsumablesUI.swf",
+   "sha256": "7832ad4ac545ec336191cb38ebdc055240f77a0e516bf187f21ede9cfb056f45",
+   "md5": "c6965ccf9247920691ff3a23aadab92c",
+   "size": 343749,
+   "symbols": 108,
+   "symbol_samples": [
+    "BuffAccuracy_24.png",
+    "ConsumablesAirStrike01_96.png",
+    "ConsumablesAirStrike02_96.png",
+    "ConsumablesAirStrike03_96.png",
+    "ConsumablesBuffAccuracy_96.png",
+    "ConsumablesBuffAccuracy02_96.png",
+    "ConsumablesBuffAccuracy03_96.png",
+    "ConsumablesDebuffAccuracy_96.png",
+    "ConsumablesDebuffAccuracy02_96.png",
+    "ConsumablesDebuffAccuracy03_96.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/game/consumables/ConsumablesUI.swf"
+   ],
+   "identified_as": "assets/game/consumables/ConsumablesUI.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/consumables/OLDER_ConsumablesUI.swf",
+    "assets/sol_assets_unknown/ConsumablesUI_c6965ccf9247920691ff3a23aadab92c.swf",
+    "assets/sol_assets_unknown/OLDER_ConsumablesUI_c6965ccf9247920691ff3a23aadab92c.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Crops.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops.swf",
+   "sha256": "b9d68d3a71cec9019ad868d6f4462f709624c02e15b749e1bee3ec911cfc9d2c",
+   "md5": "b23ed784150a171382fcae0eb1a8479c",
+   "size": 1275096,
+   "symbols": 72,
+   "symbol_samples": [
+    "Bldg_Res_Farm_CTEH_01_Fence_SW.png",
+    "Bldg_Res_Farm_CTEH_01_SW.png",
+    "Crop_Artichokes_Growing1_SW.png",
+    "Crop_Artichokes_Growing2_SW.png",
+    "Crop_Artichokes_Grown_SW.png",
+    "Crop_Artichokes_Seeds_SW.png",
+    "Crop_Artichokes_Withered_SW.png",
+    "Crop_Cabbage_Grown_SW.png",
+    "Crop_Cabbage_Grown01_SW.png",
+    "Crop_Cabbage_Grown02_SW.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/game/crops/Crops.swf"
+   ],
+   "identified_as": "assets/game/crops/Crops.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/crops/Crops.swf",
+    "assets/sol_assets_old/game/crops/Crops.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Crops_Icons.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Icons.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Icons.swf",
+   "sha256": "0da4497147132c56234d933898c6572b920246de755d974701ae38062d865afe",
+   "md5": "170a43bdf7b0862fba56ae978585510d",
+   "size": 122472,
+   "symbols": 20,
+   "symbol_samples": [
+    "Crop_Artichokes_Grown_SW_Icon.png",
+    "Crop_Cabbage_Grown_SW_Icon.png",
+    "Crop_Chili_Peppers_Grown_SW_Icon.png",
+    "Crop_Corn_Grown_SW_Icon.png",
+    "Crop_Eggplant_Grown_SW_Icon.png",
+    "Crop_Maui_Onion_Grown_SW_icon.png",
+    "Crop_Mushroom_Grown_SW_icon.png",
+    "Crop_Peppers_SW_Icon.png",
+    "Crop_Peppers_Yellow_SW_Icon.png",
+    "Crop_Pineapple_Grown_SW_icon.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/game/crops/Crops_Icons.swf"
+   ],
+   "identified_as": "assets/game/crops/Crops_Icons.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/crops/Crops_Icons.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Crops_Start.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Start.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Start.swf",
+   "sha256": "f955da4e597be08d95371f0c43a15b478070671d645f3d1b313a0b91da786847",
+   "md5": "c9cd25a584cb17b30d1b8825d854d172",
+   "size": 676093,
+   "symbols": 32,
+   "symbol_samples": [
+    "Bldg_Res_Farm_01_Fence_SW.png",
+    "Bldg_Res_Farm_01_SW.png",
+    "Bldg_Res_Farm_01_Withered_SW.png",
+    "Crop_Corn_Growing1_SW.png",
+    "Crop_Corn_Growing2_SW.png",
+    "Crop_Corn_Grown_SW.png",
+    "Crop_Corn_Grown_Test_SW.png",
+    "Crop_Corn_Seeds_SW.png",
+    "Crop_Corn_Withered_SW.png",
+    "Crop_Pineapple_Growing1_SW.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/game/crops/Crops_Start.swf"
+   ],
+   "identified_as": "assets/game/crops/Crops_Start.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/crops/Crops_Start.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations.swf",
+   "sha256": "5854b7ba5d4641ea4a64fdbf35888f6a2630c13a2098531ec32c2bd394012d2f",
+   "md5": "6b1ff688c343a3a1d275cfd32f2d4a4a",
+   "size": 2703113,
+   "symbols": 149,
+   "symbol_samples": [
+    "Bldg_Quest_Bomb_Prize_SE.png",
+    "Bldg_Quest_Bomb_SW.png",
+    "Bldg_Quest_CrisisInMercadia_Anim_SW_Anim.png",
+    "Bldg_Quest_CrisisInMercadia_SW.png",
+    "Deco_3Dinosaur_SW.png",
+    "Deco_3DinosaurSkeleton_SW.png",
+    "Deco_Airport_01_SW.png",
+    "Deco_Airport_02_SW.png",
+    "Deco_Alcatraz_Anim_SW_Anim.png",
+    "Deco_Alcatraz_SW.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_01.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_01.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_01.swf",
+   "sha256": "e9158a3dafbeec0a72a6a08a958b11f0f557657bc69ff3802f41189efaf963b3",
+   "md5": "f4a6ccba85d535d805cdbefede85ca05",
+   "size": 1642630,
+   "symbols": 12,
+   "symbol_samples": [
+    "Deco_CommandoAcademy_Explosion_Anim_SW_Anim.png",
+    "Deco_CommandoAcademy_Grenade_Anim_SW_Anim.png",
+    "Deco_CommandoAcademy_Intro_Anim_SW_Anim.png",
+    "Deco_CommandoAcademy_Intro_SW.png",
+    "Deco_CommandoAcademy_Knife_Anim_SW_Anim.png",
+    "Deco_CommandoAcademy_Minigun_Anim_SW_Anim.png",
+    "Deco_CommandoAcademy_Soldiers_Anim_SW_Anim.png",
+    "Deco_CommandoAcademy_SW.png",
+    "Deco_MI6_SW.png",
+    "Deco_MI6_SW_icon_150.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_01.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_01.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_01.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_02.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_02.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_02.swf",
+   "sha256": "bd62f06e31548357a8ae5419582337fdd58e5c0f3a3450095573c43121c171c0",
+   "md5": "4a4bb73313d5e8df54dea0b2fd514b70",
+   "size": 1111994,
+   "symbols": 7,
+   "symbol_samples": [
+    "Deco_UAV_CompCenter_Dish_SW_Anim.png",
+    "Deco_UAV_CompCenter_Helicopter_SW_Anim.png",
+    "Deco_UAV_CompCenter_Light_SW_Anim.png",
+    "Deco_UAV_CompCenter_SW.png",
+    "Deco_VR_Training_Simulator_Ghost_SW_Anim.png",
+    "Deco_VR_Training_Simulator_Shooter_SW_Anim.png",
+    "Deco_VR_Training_Simulator_SW.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_02.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_02.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_02.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_03.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_03.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_03.swf",
+   "sha256": "d68fe04953b52c225479719fc3cb8c0579fad61f54700364181c014b5a18f661",
+   "md5": "dce57a348aed8bb12a5af30966272ed8",
+   "size": 1206734,
+   "symbols": 16,
+   "symbol_samples": [
+    "Bldg_Blds_Ax_XUL_LVL01_Anim_SW_Anim.png",
+    "Bldg_Blds_Ax_XUL_LVL01_SW.png",
+    "Bldg_Blds_Ax_XUL_LVL02_SW.png",
+    "Bldg_Blds_Ax_XUL_LVL03_SW.png",
+    "Bldg_Blds_Ax_XUL_LVL04_SW.png",
+    "Bldg_Blds_Ax_XUL_LVL06_Anim_SW_Anim.png",
+    "Bldg_Blds_Ax_XUL_LVL06_SW.png",
+    "Bldg_Blds_Ax_XUL_LVL07_Statue_SW.png",
+    "Bldg_Blds_Ax_XUL_SW.png",
+    "Deco_Espionage_SW.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_03.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_03.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_03.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_04.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_04.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_04.swf",
+   "sha256": "a9e8efd448ba8e2be03071ec89b593d473b0c9de58a4da9e94170d39f2c9cffa",
+   "md5": "135489a4632cc655269b3140f19b6ebd",
+   "size": 1544003,
+   "symbols": 8,
+   "symbol_samples": [
+    "Deco_Futuristic_Lighthouse_Anim_SW_Anim.png",
+    "Deco_Futuristic_Lighthouse_Lvl01_SW.png",
+    "Deco_Futuristic_Lighthouse_ShadowGround_SW_Anim.png",
+    "Deco_Futuristic_Lighthouse_ShadowGround_TowerStaticShadow_Anim_SW_Anim.png",
+    "Deco_Futuristic_Lighthouse_stone_SW.png",
+    "Deco_Futuristic_Lighthouse_TowerStatic_Anim_SW_Anim.png",
+    "Deco_Futuristic_Lighthouse_withoutShadow_onlyTower_Anim_SW_Anim.png",
+    "Deco_Futuristic_Lighthouse_withoutShadow_Tower_Lvl02_SW.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_04.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_04.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_04.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_05.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_05.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_05.swf",
+   "sha256": "9a8ccb2cd51b5617e2ff67b99264d4a011afd5ab922f77093df6de5f4da1fed1",
+   "md5": "d2cd33e3cc89ad3966b844d163e9433b",
+   "size": 1002805,
+   "symbols": 1,
+   "symbol_samples": [
+    "Bldg_Blds_CyclonePower_Anim_SW_Anim.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_05.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_05.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_05.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_06.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_06.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_06.swf",
+   "sha256": "7a47797801c8cc63e833b51da7dbb1a370a899a9676886b90b9aaa1887c60fb0",
+   "md5": "5223e7c253a73d87803b21a9c95f3209",
+   "size": 794167,
+   "symbols": 2,
+   "symbol_samples": [
+    "Deco_LuckyShotRaffle_Anim_SW_Anim.png",
+    "Deco_LuckyShotRaffle_SW.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_06.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_06.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_06.swf",
+    "assets/sol_assets_unknown/NEWER_Decorations_06_5223e7c253a73d87803b21a9c95f3209.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_Bonus.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus.swf",
+   "sha256": "e70231f0e4a3f8438c0d2fdb6c77c3c782dc4f8b425c9a9b4f7e53cdc392b842",
+   "md5": "0275398a41a3790ee5d2eac2b24acdb7",
+   "size": 2614391,
+   "symbols": 18,
+   "symbol_samples": [
+    "Deco_Bonus_Army_Boxing_01_Anim_SW_Anim.png",
+    "Deco_Bonus_Army_Boxing_01_SW.png",
+    "Deco_Bonus_ArmyParadeGrounds_01_Anim_SW_Anim.png",
+    "Deco_Bonus_ArmyParadeGrounds_01_SW.png",
+    "Deco_Bonus_DogPark_01_Anim1_SW_Anim.png",
+    "Deco_Bonus_DogPark_01_Anim2_SW_Anim.png",
+    "Deco_Bonus_DogPark_01_SW.png",
+    "Deco_Bonus_KitePark_01_Anim_SW_Anim.png",
+    "Deco_Bonus_KitePark_01_SW.png",
+    "Deco_Bonus_KoiPond_01_Anim_SW_Anim.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_Bonus.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_Bonus.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_Bonus.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_Bonus_01.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_01.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_01.swf",
+   "sha256": "6a85685d52be5e999fd28e21d200ece3fefef52fadf59446d002f205c5191948",
+   "md5": "e41b63cc6e7f52f6ac0781418b3709af",
+   "size": 532492,
+   "symbols": 6,
+   "symbol_samples": [
+    "Deco_CyberWarfare_OperatorLeft_Anim_SW_Anim.png",
+    "Deco_CyberWarfare_OperatorRight_Anim_SW_Anim.png",
+    "Deco_CyberWarfare_Screen_Anim_SW_Anim.png",
+    "Deco_CyberWarfare_SW.png",
+    "Deco_FrenchXMilitaryCenter_Anim_SW_Anim.png",
+    "Deco_FrenchXMilitaryCenter_Base_SW.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_Bonus_01.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_Bonus_01.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_Bonus_01.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_Bonus_Icons.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_Icons.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_Icons.swf",
+   "sha256": "03598c5fe30c9b8b59c7f84941e6c38191e520b34655c846f8955fc847dca438",
+   "md5": "7def8518e612ee2dda176cd971a223f6",
+   "size": 51932,
+   "symbols": 11,
+   "symbol_samples": [
+    "Deco_Bonus_Army_Boxing_01_SW_icon.png",
+    "Deco_Bonus_ArmyParadeGrounds_01_SW_icon.png",
+    "Deco_Bonus_DogPark_01_SW_icon.png",
+    "Deco_Bonus_KitePark_01_SW_icon.png",
+    "Deco_Bonus_KoiPond_01_SW_icon.png",
+    "Deco_Bonus_NavalOfficersClub_01_icon.png",
+    "Deco_CyberWarfare_SW_icon.png",
+    "Deco_CyberWarfare_SW_icon_150.png",
+    "Deco_FrenchXMilitaryCenter_Base_SW_icon.png",
+    "Deco_FrenchXMilitaryCenter_Base_SW_icon_150.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_Bonus_Icons.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_Bonus_Icons.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_Bonus_Icons.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_Icons.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Icons.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Icons.swf",
+   "sha256": "3dcff274b0367e1e5da3dcc9f5259c797a8b71cf734223cc94bb816184e08cfb",
+   "md5": "f53847f4438b94eebdb86ac11c06e4a0",
+   "size": 515366,
+   "symbols": 144,
+   "symbol_samples": [
+    "Bldg_Blds_Ax_XUL_SW_icon.png",
+    "Bldg_Blds_Ax_XUL_SW_icon_150.png",
+    "Bldg_Blds_CyclonePower_SW_icon.png",
+    "Bldg_Blds_CyclonePower_SW_icon_150.png",
+    "Bldg_Blds_MGS_AlienTech_icon.png",
+    "Bldg_Blds_MGS_AlienTech_icon_150.png",
+    "Bldg_Quest_Bomb_Prize_SE_icon.png",
+    "Deco_3Dinosaur_SW_icon.png",
+    "Deco_3DinosaurSkeleton_SW_icon.png",
+    "Deco_Airport_01_SW_icon.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_Icons.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_Icons.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_Icons.swf",
+    "assets/sol_assets_unknown/NEWER_Decorations_Icons_f53847f4438b94eebdb86ac11c06e4a0.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_Park.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park.swf",
+   "sha256": "74a954be51679e63c3e31e3e354dac1571ee642e18edc4849aad18a8e0d3d43d",
+   "md5": "c5a8c6709e6f8ea759e8f52f5161de9b",
+   "size": 722310,
+   "symbols": 33,
+   "symbol_samples": [
+    "Deco_Park_Amphitheater_SW.png",
+    "Deco_Park_AnimalGarden_SW.png",
+    "Deco_Park_Bridge_SW.png",
+    "Deco_Park_Fountain_Anim_SW_Anim.png",
+    "Deco_Park_Fountain_SW.png",
+    "Deco_Park_Gazebo_SW.png",
+    "Deco_Park_MazeGarden_SW.png",
+    "Deco_Park_PlayFountain_Anim_SW_Anim.png",
+    "Deco_Park_PlayFountain_SW.png",
+    "Deco_Park_Pond_Anim_SW_Anim.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_Park.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_Park.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_Park.swf",
+    "assets/sol_assets_old/game/decorations/Decorations_Park.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Decorations_Park_Icons.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park_Icons.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park_Icons.swf",
+   "sha256": "5a25416b890ee3550e1b6e42d0ff1d1450ce833dfadd0bc498a83f76e40acd11",
+   "md5": "6df3a1b20ec742ff77e454ff5eecabcf",
+   "size": 62681,
+   "symbols": 25,
+   "symbol_samples": [
+    "Deco_Park_Amphitheater_SW_Icon.png",
+    "Deco_Park_AnimalGarden_SW_Icon.png",
+    "Deco_Park_Bridge_SW_Icon.png",
+    "Deco_Park_Fountain_SW_Icon.png",
+    "Deco_Park_Gazebo_SW_Icon.png",
+    "Deco_Park_MazeGarden_SW_Icon.png",
+    "Deco_Park_PlayFountain_SW_Icon.png",
+    "Deco_Park_Pond_SW_icon.png",
+    "Deco_Park_Roads_Corner_NE_Icon.png",
+    "Deco_Park_Roads_Corner_NW_Icon.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/decorations/Decorations_Park_Icons.swf"
+   ],
+   "identified_as": "assets/game/decorations/Decorations_Park_Icons.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/Decorations_Park_Icons.swf",
+    "assets/sol_assets_old/game/decorations/Decorations_Park_Icons.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OBSOLETE_Decorations_Icons.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OBSOLETE_Decorations_Icons.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OBSOLETE_Decorations_Icons.swf",
+   "sha256": "26be04266699c178ae13a0b4b95262103e5f32d21be673b37f93a2f785421f7e",
+   "md5": "046881dd88a0d73f1a01ffb1b2e84c68",
+   "size": 247987,
+   "symbols": 77,
+   "symbol_samples": [
+    "Deco_3Dinosaur_SW_icon.png",
+    "Deco_3DinosaurSkeleton_SW_icon.png",
+    "Deco_Airport_01_SW_icon.png",
+    "Deco_Airport_02_SW_icon.png",
+    "Deco_Arch_01_SW_icon.png",
+    "Deco_ArmyBase_01_SW_icon.png",
+    "Deco_BirdBath_SW_icon.png",
+    "Deco_Bush01_SW_icon.png",
+    "Deco_Bush02_SW_icon.png",
+    "Deco_Column_01_SW_icon.png"
+   ],
+   "tag_kinds": 8,
+   "hash_index_logical_paths": [],
+   "identified_as": null,
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/OBSOLETE_Decorations_Icons.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OLDER_Decorations_Icons.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OLDER_Decorations_Icons.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OLDER_Decorations_Icons.swf",
+   "sha256": "0cccc2e8fc0eeb037bc5ff3693c7c3b5c38001788791adf6f0d4ead461004dd7",
+   "md5": "1563b0aa4706b4a19ee06393b374a5a5",
+   "size": 487269,
+   "symbols": 140,
+   "symbol_samples": [
+    "Bldg_Blds_Ax_XUL_SW_icon.png",
+    "Bldg_Blds_Ax_XUL_SW_icon_150.png",
+    "Bldg_Blds_CyclonePower_SW_icon.png",
+    "Bldg_Blds_CyclonePower_SW_icon_150.png",
+    "Bldg_Blds_MGS_AlienTech_icon.png",
+    "Bldg_Blds_MGS_AlienTech_icon_150.png",
+    "Bldg_Quest_Bomb_Prize_SE_icon.png",
+    "Deco_3Dinosaur_SW_icon.png",
+    "Deco_3DinosaurSkeleton_SW_icon.png",
+    "Deco_Airport_01_SW_icon.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [],
+   "identified_as": null,
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/decorations/OLDER_Decorations_Icons.swf",
+    "assets/sol_assets_unknown/Decorations_Icons_1563b0aa4706b4a19ee06393b374a5a5.swf",
+    "assets/sol_assets_unknown/OLDER_Decorations_Icons_1563b0aa4706b4a19ee06393b374a5a5.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/FX.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/FX.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/FX.swf",
+   "sha256": "88cf75085163432b7cbd7a4ddb67208aab8a843942cf7c4122b6353276927667",
+   "md5": "b699b026985c5efdde76d3e11398e11f",
+   "size": 194465,
+   "symbols": 2,
+   "symbol_samples": [
+    "Wake_NW_Anim.png",
+    "Wake_SE_Anim.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/fx/FX.swf"
+   ],
+   "identified_as": "assets/game/fx/FX.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/fx/FX.swf",
+    "assets/sol_assets_old/game/fx/FX.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/IslandMayhemFX.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/IslandMayhemFX.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/IslandMayhemFX.swf",
+   "sha256": "8dcadeef01b77725385b30257e2c927b47bef7ce9b6eba11bee6b2602322a93e",
+   "md5": "dcc2aab4c10767b78ec9e491be12085e",
+   "size": 84032,
+   "symbols": 3,
+   "symbol_samples": [
+    "VillianBallisticMissileHit",
+    "AntiBallisticMissileHit",
+    "AntiBallisticMissileFire"
+   ],
+   "tag_kinds": 16,
+   "hash_index_logical_paths": [
+    "assets/game/fx/IslandMayhemFX.swf"
+   ],
+   "identified_as": "assets/game/fx/IslandMayhemFX.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/fx/IslandMayhemFX.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OLDER_Weapon_FX.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/OLDER_Weapon_FX.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/OLDER_Weapon_FX.swf",
+   "sha256": "b9f3e1bcf56a71199f4fc99b14e06d92f6f95470f283838ab22770c1e090a3d4",
+   "md5": "25d608173ce8fa55a71aacb06e761152",
+   "size": 2947807,
+   "symbols": 148,
+   "symbol_samples": [
+    "ElementZ_Missile_Barrage_Hit_SW",
+    "RailGun_Yellow_Fire_SW",
+    "RailGun_Yellow_Fire_Air_SW",
+    "RailGun_Yellow_Fire_NE",
+    "RailGun_Yellow_Fire_Air_NE",
+    "RailGun_Yellow_Hit_NE",
+    "RailGun_Yellow_Miss_Water_NE",
+    "RailGun_Yellow_Miss_Land_NE",
+    "RailGun_Yellow_Miss_Air_NE",
+    "RailGun_Yellow_Hit_SW"
+   ],
+   "tag_kinds": 20,
+   "hash_index_logical_paths": [
+    "assets/game/fx/Weapon_FX.swf"
+   ],
+   "identified_as": "assets/game/fx/Weapon_FX.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/fx/OLDER_Weapon_FX.swf",
+    "assets/sol_assets_unknown/OLDER_Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf",
+    "assets/sol_assets_unknown/Weapon_FX_25d608173ce8fa55a71aacb06e761152.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Weapon_FX.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/Weapon_FX.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/Weapon_FX.swf",
+   "sha256": "dcdb394107ff9bee45338c877574a0e3e8f0955b264e1438d47bf879357a45b5",
+   "md5": "51735fecee91ebb3b35dab166cc0ef40",
+   "size": 3231611,
+   "symbols": 150,
+   "symbol_samples": [
+    "ElementZ_Missile_Barrage_Hit_SW",
+    "RailGun_Yellow_Fire_SW",
+    "RailGun_Yellow_Fire_Air_SW",
+    "RailGun_Yellow_Fire_NE",
+    "RailGun_Yellow_Fire_Air_NE",
+    "RailGun_Yellow_Hit_NE",
+    "RailGun_Yellow_Miss_Water_NE",
+    "RailGun_Yellow_Miss_Land_NE",
+    "RailGun_Yellow_Miss_Air_NE",
+    "RailGun_Yellow_Hit_SW"
+   ],
+   "tag_kinds": 20,
+   "hash_index_logical_paths": [
+    "assets/game/fx/Weapon_FX.swf"
+   ],
+   "identified_as": "assets/game/fx/Weapon_FX.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Clock_HUD_Icon.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/icons/Clock_HUD_Icon.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/icons/Clock_HUD_Icon.swf",
+   "sha256": "22316bfe9d09629e03dafdec0d6701fcf206caa1a305f3444b6430c4243dc496",
+   "md5": "8aff73565c0cce6ca60e0072b1833ee6",
+   "size": 6617,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 14,
+   "hash_index_logical_paths": [
+    "assets/game/icons/Clock_HUD_Icon.swf"
+   ],
+   "identified_as": "assets/game/icons/Clock_HUD_Icon.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/icons/Clock_HUD_Icon.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Campaign02_Villains.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Campaign02_Villains.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Campaign02_Villains.swf",
+   "sha256": "2e373861a9ffab512c75e9e855ae1d4cbb19671ced624dc910c0113787d8deee",
+   "md5": "e39308ab6bff9d4e555df9e6e7284e00",
+   "size": 354169,
+   "symbols": 46,
+   "symbol_samples": [
+    "AbandonedSoldier_Pick_90.png",
+    "AbandonedSoldier_Pick_Dark_90.png",
+    "AbandonedSoldierPolaroid_124.png",
+    "ArmsDealer_200x310.png",
+    "ArmsDealer_225.png",
+    "ArmsDealer_Pick_90.png",
+    "ArmsDealer_Pick_Dark_90.png",
+    "ArmsDealerPolaroid_124.png",
+    "BetsyLeChomp_225.png",
+    "BetsyLeChomp_Pick_90.png"
+   ],
+   "tag_kinds": 9,
+   "hash_index_logical_paths": [
+    "assets/game/villains/Campaign02_Villains.swf"
+   ],
+   "identified_as": "assets/game/villains/Campaign02_Villains.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/Campaign02_Villains.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Villains01.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Villains01.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Villains01.swf",
+   "sha256": "feb923a6df1015563dc6c1d969929980f5479e9d64c51c020ce95a39928f9bc4",
+   "md5": "479de0bb4976488cd87e341f030142f4",
+   "size": 1000524,
+   "symbols": 133,
+   "symbol_samples": [
+    "Advisor_Def.png",
+    "Advisor_Happy.png",
+    "Baron_200.png",
+    "Beau_200.png",
+    "BlackAlliancePolaroid.png",
+    "Boss0Pick.png",
+    "Boss10Pick.png",
+    "Boss10Pick_dark.png",
+    "Boss11Pick.png",
+    "Boss11Pick_dark.png"
+   ],
+   "tag_kinds": 13,
+   "hash_index_logical_paths": [
+    "assets/game/villains/Villains01.swf"
+   ],
+   "identified_as": "assets/game/villains/Villains01.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/Villains01.swf",
+    "assets/sol_assets_unknown/Villains01_479de0bb4976488cd87e341f030142f4.swf",
+    "assets/sol_assets_unknown/SAME_Villains01_479de0bb4976488cd87e341f030142f4.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/VBossCPD_03A.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_03A.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_03A.swf",
+   "sha256": "aa186195c853296ba773d022ca2a1edea945a966675d952b68169e1f67d79225",
+   "md5": "e4f387bc0e92b48dcc83e70ed7e44f38",
+   "size": 57498,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 13,
+   "hash_index_logical_paths": [
+    "assets/game/villains/defeats/VBossCPD_03A.swf"
+   ],
+   "identified_as": "assets/game/villains/defeats/VBossCPD_03A.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_03A.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/VBossCPD_05A.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_05A.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_05A.swf",
+   "sha256": "68ca703c54226034bf0ad0465ce210232aa43169cf056cb3d54dcd14f2f84444",
+   "md5": "b5b34b45b773574ca84a57bf3e75cd51",
+   "size": 47252,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 14,
+   "hash_index_logical_paths": [
+    "assets/game/villains/defeats/VBossCPD_05A.swf"
+   ],
+   "identified_as": "assets/game/villains/defeats/VBossCPD_05A.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_05A.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/VBossCPD_07A.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_07A.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_07A.swf",
+   "sha256": "93fb2baaea7ff28cf24d49b18bbb02bdf02faccbca710007c94df6ce6856db32",
+   "md5": "4fda45a7b0df9c206bedd0e5d1befec1",
+   "size": 77660,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 14,
+   "hash_index_logical_paths": [
+    "assets/game/villains/defeats/VBossCPD_07A.swf"
+   ],
+   "identified_as": "assets/game/villains/defeats/VBossCPD_07A.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_07A.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/VBossCPD_08A.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_08A.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_08A.swf",
+   "sha256": "f8bb502292a41167caff994bb18e2dfd20d5ab80d28b04aae990e345e9049329",
+   "md5": "579aae28300cc23db78b0108c7036fa6",
+   "size": 77636,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 14,
+   "hash_index_logical_paths": [
+    "assets/game/villains/defeats/VBossCPD_08A.swf"
+   ],
+   "identified_as": "assets/game/villains/defeats/VBossCPD_08A.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_08A.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/VBossCPD_10A.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_10A.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_10A.swf",
+   "sha256": "0d4e78fcae5b369a7b2a6ff8507198a4f8bbf6c73c227ceb6270061c2c0d9cab",
+   "md5": "632c90ab22aede47c334bd5e5f278d67",
+   "size": 56303,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 13,
+   "hash_index_logical_paths": [
+    "assets/game/villains/defeats/VBossCPD_10A.swf"
+   ],
+   "identified_as": "assets/game/villains/defeats/VBossCPD_10A.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_10A.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/VBossCPD_14A.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_14A.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_14A.swf",
+   "sha256": "5f3fe85ba9184a578df9528a4da309e8d0f491aa2fa93dfaa14c0702f4576a12",
+   "md5": "e641566e43655f71a4aec5bad1857e1b",
+   "size": 49336,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 12,
+   "hash_index_logical_paths": [
+    "assets/game/villains/defeats/VBossCPD_14A.swf"
+   ],
+   "identified_as": "assets/game/villains/defeats/VBossCPD_14A.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_14A.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/VBossCPD_15A.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_15A.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_15A.swf",
+   "sha256": "54e1096a1ddba270e96f41dcc8688cd86b20e0e0df8ceb47c3b3369a629d9680",
+   "md5": "84639beb89dec72acb53ed9c30bb4ace",
+   "size": 53065,
+   "symbols": 0,
+   "symbol_samples": [],
+   "tag_kinds": 13,
+   "hash_index_logical_paths": [
+    "assets/game/villains/defeats/VBossCPD_15A.swf"
+   ],
+   "identified_as": "assets/game/villains/defeats/VBossCPD_15A.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/defeats/VBossCPD_15A.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Boss_03_win.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_03_win.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_03_win.swf",
+   "sha256": "85863ff91949e3eb1c41132ffc1aeb67268071f02808d0cd374fe4a0fd562d2a",
+   "md5": "0d429d4e27010701b7d2b8333f0b714e",
+   "size": 106472,
+   "symbols": 7,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "FleetWindow_mc",
+    "Boss_03_win_fla.deploy_bt_7",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim",
+    "Fleet_HQ_mc",
+    "naval_HQ_itemCard"
+   ],
+   "tag_kinds": 22,
+   "hash_index_logical_paths": [
+    "assets/game/villains/victories/Boss_03_win.swf"
+   ],
+   "identified_as": "assets/game/villains/victories/Boss_03_win.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/victories/Boss_03_win.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Boss_04_win.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_04_win.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_04_win.swf",
+   "sha256": "f9181fcf80ed926d856c391d6cb898a72a689d232b424c469fe3dac258744427",
+   "md5": "7d56bf3fb77a6d8e6c15b72bb006cbf5",
+   "size": 95212,
+   "symbols": 7,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "FleetWindow_mc",
+    "Boss_04_win_fla.deploy_bt_5",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim",
+    "Fleet_HQ_mc",
+    "naval_HQ_itemCard"
+   ],
+   "tag_kinds": 22,
+   "hash_index_logical_paths": [
+    "assets/game/villains/victories/Boss_04_win.swf"
+   ],
+   "identified_as": "assets/game/villains/victories/Boss_04_win.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/victories/Boss_04_win.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Boss_05_win.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_05_win.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_05_win.swf",
+   "sha256": "a860539d3eeb941a25a3a1795ce1d4f542043a697ff5156e5bb11d4189c60a05",
+   "md5": "70268a7f7709fe5076d59262fc8770a7",
+   "size": 79672,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim",
+    "naval_HQ_itemCard"
+   ],
+   "tag_kinds": 21,
+   "hash_index_logical_paths": [
+    "assets/game/villains/victories/Boss_05_win.swf"
+   ],
+   "identified_as": "assets/game/villains/victories/Boss_05_win.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/victories/Boss_05_win.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Boss_07_win.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_07_win.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_07_win.swf",
+   "sha256": "514f0fb524869e83f5e8d34bfebab3526122356f1f8700456012878e6ee4a282",
+   "md5": "5a18c073cd8bc569ca4457d10636f83f",
+   "size": 126003,
+   "symbols": 7,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "FleetWindow_mc",
+    "Boss_07_win_fla.deploy_bt_8",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim",
+    "Fleet_HQ_mc",
+    "naval_HQ_itemCard"
+   ],
+   "tag_kinds": 25,
+   "hash_index_logical_paths": [
+    "assets/game/villains/victories/Boss_07_win.swf"
+   ],
+   "identified_as": "assets/game/villains/victories/Boss_07_win.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/victories/Boss_07_win.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Boss_10_win.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_10_win.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_10_win.swf",
+   "sha256": "578bfda4bd10407541c7b8537c253e324cbaf97f8c0fa2a7d8b9966902b0df69",
+   "md5": "d80a7b16489d5dce77c8a53a47044754",
+   "size": 96739,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim",
+    "naval_HQ_itemCard"
+   ],
+   "tag_kinds": 20,
+   "hash_index_logical_paths": [
+    "assets/game/villains/victories/Boss_10_win.swf"
+   ],
+   "identified_as": "assets/game/villains/victories/Boss_10_win.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/victories/Boss_10_win.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Boss_11_win.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_11_win.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_11_win.swf",
+   "sha256": "6f0781df0b9dddfb5d6ab811215b26cfb6d73fc4dfe65fa7a1736e25864130a5",
+   "md5": "36c91f1736328c4d1a986c2064f1eb08",
+   "size": 38834,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim",
+    "naval_HQ_itemCard"
+   ],
+   "tag_kinds": 21,
+   "hash_index_logical_paths": [
+    "assets/game/villains/victories/Boss_11_win.swf"
+   ],
+   "identified_as": "assets/game/villains/victories/Boss_11_win.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/victories/Boss_11_win.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Boss_14_win.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_14_win.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_14_win.swf",
+   "sha256": "f96db04e698d0c5bff91e6b13ca79d1949aa9f49029bfa203305bc4fb39dad25",
+   "md5": "4111423a8a48d94e3fdde215fdc1dd31",
+   "size": 72879,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim",
+    "naval_HQ_itemCard"
+   ],
+   "tag_kinds": 22,
+   "hash_index_logical_paths": [
+    "assets/game/villains/victories/Boss_14_win.swf"
+   ],
+   "identified_as": "assets/game/villains/victories/Boss_14_win.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/villains/victories/Boss_14_win.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/FriendEnergy.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/visiting/FriendEnergy.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/visiting/FriendEnergy.swf",
+   "sha256": "39d6c2f80522a5f8d51444d2007746678414f3f22224231f17dd86d62a19723a",
+   "md5": "a1e4a51e523beff8a552a9c48c009981",
+   "size": 8498,
+   "symbols": 1,
+   "symbol_samples": [
+    "zgame.assets.ui.FriendEnergy"
+   ],
+   "tag_kinds": 20,
+   "hash_index_logical_paths": [
+    "assets/game/visiting/FriendEnergy.swf"
+   ],
+   "identified_as": "assets/game/visiting/FriendEnergy.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/game/visiting/FriendEnergy.swf",
+    "assets/sol_assets_old/game/visiting/FriendEnergy.swf",
+    "mods/gameRevision_57372/assets/hashed/a1e4a51e523beff8a552a9c48c009981.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Journal.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/images/ui/Episodes/Journal.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/images/ui/Episodes/Journal.swf",
+   "sha256": "1e48766b9cf6ff703de6dc1ca4b4870fc7b0a565efb965b4858abbbfc8bcfb7d",
+   "md5": "a37a48d8004ff7777deaf8ab06d2aea1",
+   "size": 97798,
+   "symbols": 19,
+   "symbol_samples": [
+    "DuchessPointsIsland_small.png",
+    "Episode01_small.png",
+    "Episode02_small.png",
+    "Episode03_small.png",
+    "Episode04_small.png",
+    "Episode05_small.png",
+    "Episode06_small.png",
+    "Episode07_small.png",
+    "Episode08_small.png",
+    "Episode09_small.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/images/ui/Episodes/Journal.swf"
+   ],
+   "identified_as": "assets/images/ui/Episodes/Journal.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/images/ui/Episodes/Journal.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/BattleSounds.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/BattleSounds.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/BattleSounds.swf",
+   "sha256": "a672d7c84c45113fb1efd3de1559ad06f24310c6f9881cf270c61dee8f132809",
+   "md5": "fec6d184ba109b2dcb2e3faf6891b9bb",
+   "size": 628101,
+   "symbols": 79,
+   "symbol_samples": [
+    "aircraft_early_fly_by.mp3",
+    "aircraft_early_fly_by2.mp3",
+    "select_prop_plane.mp3",
+    "select_prop_plane2.mp3",
+    "aircraft_mod_fly_by.mp3",
+    "aircraft_mod_fly_by2.mp3",
+    "aircraft_mod_hit_vehicle.mp3",
+    "select_mod_plane2.mp3",
+    "select_mod_plane.mp3",
+    "ally_roulette_no_chunk.mp3"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/sound/game/BattleSounds.swf"
+   ],
+   "identified_as": "assets/sound/game/BattleSounds.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/sound/game/BattleSounds.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/GameSounds_0.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/GameSounds_0.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/GameSounds_0.swf",
+   "sha256": "01ecd1cfa8dd1c62874aa062ff73d0096a341609e7d2f0c6129e17244649e506",
+   "md5": "7bf799181979d5b4475cceb871104e58",
+   "size": 551901,
+   "symbols": 27,
+   "symbol_samples": [
+    "click_generic_structure1.mp3",
+    "click_generic_structure2.mp3",
+    "click_generic_structure3.mp3",
+    "click_generic_structure4.mp3",
+    "click_generic_structure5.mp3",
+    "click_house.mp3",
+    "click_resource_structure_lumber.mp3",
+    "click_resource_structure_mine.mp3",
+    "click_resource_structure_quarry.mp3",
+    "click_resource_workshop.mp3"
+   ],
+   "tag_kinds": 11,
+   "hash_index_logical_paths": [
+    "assets/sound/game/GameSounds_0.swf"
+   ],
+   "identified_as": "assets/sound/game/GameSounds_0.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/sound/game/GameSounds_0.swf",
+    "assets/sol_assets_old/sound/game/GameSounds_0.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/OLDER_BattleSounds.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/OLDER_BattleSounds.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/OLDER_BattleSounds.swf",
+   "sha256": "136bef508b058aaf8db82738dce903dd463895421e3ddf6ab5ecefabf0c73138",
+   "md5": "3762f55cba30d998b519e18ab0550c28",
+   "size": 614289,
+   "symbols": 77,
+   "symbol_samples": [
+    "aircraft_early_fly_by.mp3",
+    "aircraft_early_fly_by2.mp3",
+    "select_prop_plane.mp3",
+    "select_prop_plane2.mp3",
+    "aircraft_mod_fly_by.mp3",
+    "aircraft_mod_fly_by2.mp3",
+    "aircraft_mod_hit_vehicle.mp3",
+    "select_mod_plane2.mp3",
+    "select_mod_plane.mp3",
+    "ally_roulette_no_chunk.mp3"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/sound/game/BattleSounds.swf"
+   ],
+   "identified_as": "assets/sound/game/BattleSounds.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/sound/game/OLDER_BattleSounds.swf",
+    "assets/sol_assets_unknown/BattleSounds_3762f55cba30d998b519e18ab0550c28.swf",
+    "assets/sol_assets_unknown/OLDER_BattleSounds_3762f55cba30d998b519e18ab0550c28.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Sounds_UI.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI.swf",
+   "sha256": "e472a0eb5f74bdaca207b59faef65e30de3fb1330a015c917b2670ee50e066b9",
+   "md5": "ff88d5f30eee66b24f9a5a8f7262c5a7",
+   "size": 205960,
+   "symbols": 24,
+   "symbol_samples": [
+    "bonus_ramp_01.mp3",
+    "bonus_ramp_02.mp3",
+    "bonus_ramp_03.mp3",
+    "bonus_ramp_04.mp3",
+    "bonus_ramp_05.mp3",
+    "bonus_ramp_06.mp3",
+    "button_click1.mp3",
+    "button_click2.mp3",
+    "button.mp3",
+    "close_window1.mp3"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/sound/ui/Sounds_UI.swf"
+   ],
+   "identified_as": "assets/sound/ui/Sounds_UI.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/sound/ui/Sounds_UI.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Sounds_UI_GPVP.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI_GPVP.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI_GPVP.swf",
+   "sha256": "f0cbb817d216da2604904ca528a19e3de3be76ca6fe5d29c0230e15ac8c466f2",
+   "md5": "ee988cd2f84548e4c0f3dcdf99b36449",
+   "size": 240021,
+   "symbols": 11,
+   "symbol_samples": [
+    "GlobalPvp_SlotMachine_1.mp3",
+    "GlobalPvp_SlotMachine_2.mp3",
+    "GlobalPvp_SlotMachine_3.mp3",
+    "GlobalPvp_SlotMachine_4.mp3",
+    "GlobalPvp_SlotMachine_5.mp3",
+    "GlobalPvp_SlotMachine_6.mp3",
+    "GlobalPvp_SlotMachine_7.mp3",
+    "GlobalPvp_SlotMachine_8.mp3",
+    "GlobalPvp_SlotMachine_9.mp3",
+    "GlobalPvp_StrangerBar_1.mp3"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [
+    "assets/sound/ui/Sounds_UI_GPVP.swf"
+   ],
+   "identified_as": "assets/sound/ui/Sounds_UI_GPVP.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/sound/ui/Sounds_UI_GPVP.swf",
+    "assets/sol_assets_old/sound/ui/Sounds_UI_GPVP.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/DeccoTooltip.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/DeccoTooltip.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/DeccoTooltip.swf",
+   "sha256": "d24acd397de2d91408989519612219483e5b463097e964e5aaebae25eb5f2711",
+   "md5": "d8507fbd258eb6f4b903f253ddee0c0a",
+   "size": 23402,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "bonusTooltip_mc",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim"
+   ],
+   "tag_kinds": 18,
+   "hash_index_logical_paths": [
+    "assets/ui/DeccoTooltip.swf"
+   ],
+   "identified_as": "assets/ui/DeccoTooltip.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/DeccoTooltip.swf",
+    "mods/gameRevision_57372/assets/hashed/d8507fbd258eb6f4b903f253ddee0c0a.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/Hud.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/Hud.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/Hud.swf",
+   "sha256": "7b74ea45dff4109c3a1c5ed9d2473ba74f184801bacd5007c5c63e96a2b4a536",
+   "md5": "c2b8651a7bc3b569e899c050e576ab48",
+   "size": 80299,
+   "symbols": 36,
+   "symbol_samples": [
+    "Bldg_BlackMarket_01_64.png",
+    "BlueBarrage7HudIcon.png",
+    "BlueBarrage8MOTDHudIcon_01.png",
+    "Espionage_01_64.png",
+    "Hud_AssailantAmbush_01.png",
+    "Hud_AssailantAmbush_02.png",
+    "Hud_BlazingInferno_02.png",
+    "Hud_BlazingInferno_3.png",
+    "Hud_BlazingInferno_4.png",
+    "Hud_BlazingInferno_5.png"
+   ],
+   "tag_kinds": 10,
+   "hash_index_logical_paths": [],
+   "identified_as": null,
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/Hud.swf",
+    "assets/sol_assets_unknown/Hud_c2b8651a7bc3b569e899c050e576ab48.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/QuestTooltip.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/QuestTooltip.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/QuestTooltip.swf",
+   "sha256": "fafd7b75f90ccdf237ef79c764158f7a6c7bc61094006d44df92df315a925737",
+   "md5": "e64b1472d1e8e2aef7062ea7ec5f454d",
+   "size": 17584,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "questTooltip_mc",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim"
+   ],
+   "tag_kinds": 19,
+   "hash_index_logical_paths": [
+    "assets/ui/QuestTooltip.swf"
+   ],
+   "identified_as": "assets/ui/QuestTooltip.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/QuestTooltip.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/RecentlyPlayed.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/RecentlyPlayed.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/RecentlyPlayed.swf",
+   "sha256": "129f02a9292bf2eb440d92757f64d3d1d7bafeb72cf86cd80818d00cadb3cbf1",
+   "md5": "b6aab1ec79edcb25d61dce8fc4e1482c",
+   "size": 16348,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "recentlyPlayed_mc",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim"
+   ],
+   "tag_kinds": 17,
+   "hash_index_logical_paths": [
+    "assets/ui/RecentlyPlayed.swf"
+   ],
+   "identified_as": "assets/ui/RecentlyPlayed.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/RecentlyPlayed.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/SaleFlyout.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SaleFlyout.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SaleFlyout.swf",
+   "sha256": "ce62b02e31db1762d772f2257cb518db3f9e614a7aa0df4f11194e1b0b8709a9",
+   "md5": "93a98a4e86ecae5fcdb02d5d939b55aa",
+   "size": 16368,
+   "symbols": 2,
+   "symbol_samples": [
+    "sale_flyout_mc",
+    "SaleFlyout_fla.content_mc_11"
+   ],
+   "tag_kinds": 22,
+   "hash_index_logical_paths": [
+    "assets/ui/SaleFlyout.swf"
+   ],
+   "identified_as": "assets/ui/SaleFlyout.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/SaleFlyout.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/SpeedUpNotice.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SpeedUpNotice.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SpeedUpNotice.swf",
+   "sha256": "6254b7795a13239df79ce9d5468478d983667c73469b527ae7db2299413f9d65",
+   "md5": "af0eb1bf49f2d546140b64a5e2adda3d",
+   "size": 24991,
+   "symbols": 4,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "speedUpBub_mc",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim"
+   ],
+   "tag_kinds": 19,
+   "hash_index_logical_paths": [
+    "assets/ui/SpeedUpNotice.swf"
+   ],
+   "identified_as": "assets/ui/SpeedUpNotice.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/SpeedUpNotice.swf",
+    "assets/sol_assets_old/ui/SpeedUpNotice.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/ViralNotification.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/ViralNotification.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/ViralNotification.swf",
+   "sha256": "5eefa30bc711a58db9e31531beb93b6c744b1b34a0d30b7a250aeeeaeb7fed70",
+   "md5": "3fb7492878ab4b4a84cf54fa91bda8cb",
+   "size": 47862,
+   "symbols": 11,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "viralNotification_mc",
+    "impulseSurfacing_mc",
+    "ViralNotification_fla.unlock_bt_35",
+    "lightningSale_mc",
+    "ViralNotification_fla.confirm_bt_33",
+    "BountyToaster_mc",
+    "EpicFight_mc",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim"
+   ],
+   "tag_kinds": 22,
+   "hash_index_logical_paths": [
+    "assets/ui/ViralNotification.swf"
+   ],
+   "identified_as": "assets/ui/ViralNotification.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/ViralNotification.swf",
+    "assets/sol_assets_unknown/SAME_ViralNotification_3fb7492878ab4b4a84cf54fa91bda8cb.swf",
+    "assets/sol_assets_unknown/ViralNotification_3fb7492878ab4b4a84cf54fa91bda8cb.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/WorldEvent.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/WorldEvent.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/WorldEvent.swf",
+   "sha256": "9ca048a6731117b05b94477309ec705b0530313d314491280ffd1a3538546772",
+   "md5": "c7b2b54aa32b87d353975e2736c7578b",
+   "size": 27746,
+   "symbols": 3,
+   "symbol_samples": [
+    "fl.controls.Button",
+    "fl.containers.UILoader",
+    "fl.core.ComponentShim"
+   ],
+   "tag_kinds": 20,
+   "hash_index_logical_paths": [
+    "assets/ui/WorldEvent.swf"
+   ],
+   "identified_as": "assets/ui/WorldEvent.swf",
+   "local_duplicates": [
+    "assets/sol_assets_octdict/assets/ui/WorldEvent.swf"
+   ],
+   "status": "DUPLICATE"
+  },
+  {
+   "file": "swf/ZGame.109338_tracer2.swf",
+   "source_url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/files/empire-s.assets.zgncdn.com/assets/109338/ZGame.109338_tracer2.swf",
+   "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/files/empire-s.assets.zgncdn.com/assets/109338/ZGame.109338_tracer2.swf",
+   "sha256": "e5b4f8ac384b9a51f604d3df897b14c1699ae190e72e0e3a056aa2f3a1b21ef8",
+   "md5": "57c1908e299ac9d37a601f0f64be6689",
+   "size": 2473778,
+   "symbols": 407,
+   "symbol_samples": [
+    "zgame.assets.ui.PlayerStats.PlayerStats",
+    "TutorialArrow",
+    "scroll_bt_up",
+    "zgame.assets.ui.quest_bar.quest_bar",
+    "scroll_bt_dn",
+    "zgame.assets.ui.quest_bar.QuestButtonMC",
+    "Cursor_Move",
+    "Cursor_Storage",
+    "fl.containers.UILoader",
+    "zgame.assets.ui.OptionMenu.OptionMenu2"
+   ],
+   "tag_kinds": 33,
+   "hash_index_logical_paths": [],
+   "identified_as": null,
+   "local_duplicates": [
+    "assets/ZGame.109338_tracer2.swf"
+   ],
+   "status": "DUPLICATE"
+  }
+ ]
+}

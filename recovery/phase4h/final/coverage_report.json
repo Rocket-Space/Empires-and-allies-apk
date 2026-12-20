@@ -1,0 +1,87 @@
+{
+ "baseline_note": "Las cifras base pertenecen a inventarios distintos y no se suman.",
+ "categories": {
+  "unidades": {
+   "baseline": {
+    "count": 1469,
+    "source": "docs/phase1/01-inventario-recursos.md"
+   },
+   "recovered": 147,
+   "new_symbols": 2,
+   "comparable": false,
+   "note": "147 imagenes de unidad de 2 bibliotecas; solo 2 simbolos son nuevos respecto a las copias locales. Un tipo de unidad puede requerir varios simbolos, asi que no se calcula porcentaje."
+  },
+  "edificios": {
+   "baseline": {
+    "count": 115,
+    "source": "docs/phase1/01-inventario-recursos.md"
+   },
+   "recovered": 0,
+   "comparable": true,
+   "note": "Ningun edificio recuperado en Fase 4H."
+  },
+  "efectos": {
+   "baseline": {
+    "count": 193,
+    "source": "docs/phase4/05-cobertura-visual-final.md"
+   },
+   "recovered": 0,
+   "railgun_missing": 24,
+   "comparable": true,
+   "note": "Ninguna biblioteca de FX recuperada; 24 RailGun siguen sin equivalencia."
+  },
+  "fuentes": {
+   "baseline": {
+    "count": 1356,
+    "source": "docs/phase1/01-inventario-recursos.md"
+   },
+   "recovered": 0,
+   "comparable": true
+  },
+  "sonidos": {
+   "baseline": {
+    "count": 488,
+    "source": "docs/phase1/01-inventario-recursos.md"
+   },
+   "recovered": 0,
+   "comparable": true
+  },
+  "sprites": {
+   "baseline": {
+    "count": 21186,
+    "source": "docs/phase1/01-inventario-recursos.md"
+   },
+   "recovered": 40,
+   "comparable": false,
+   "note": "40 definiciones de sprite de Miniseries011; no se renderizan fotogramas."
+  },
+  "ui": {
+   "baseline": null,
+   "recovered": 164,
+   "comparable": false,
+   "note": "17 clases de Miniseries011 y clases de las bibliotecas de unidades; sin metrica de UI del juego."
+  }
+ },
+ "external_libraries": {
+  "total": 203,
+  "recovered_libraries": 0,
+  "referenced_only": 161
+ },
+ "missing_references": {
+  "swf_2069": {
+   "RECOVERED_LIBRARY": 0,
+   "RECOVERED_RESOURCE": 0,
+   "REFERENCED_ONLY": 0,
+   "DUPLICATE": 0,
+   "STRUCTURAL_CANDIDATE": 0,
+   "UNRESOLVED": 2069
+  },
+  "symbols_77": {
+   "FOUND_EXACT": 0,
+   "FOUND_CASE_INSENSITIVE": 0,
+   "FOUND_STEM": 0,
+   "CLASS_REFERENCE_ONLY": 0,
+   "UNRESOLVED": 77
+  }
+ }
+}

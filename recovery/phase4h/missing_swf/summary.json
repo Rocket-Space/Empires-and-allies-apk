@@ -1,0 +1,16 @@
+{
+ "phase": "4H",
+ "source": "recovery/phase4g/missing_swf/swf_resolution.json",
+ "targets": 2069,
+ "libraries": 161,
+ "recovered_in_4h": 0,
+ "status": {
+  "RECOVERED_LIBRARY": 0,
+  "RECOVERED_RESOURCE": 0,
+  "REFERENCED_ONLY": 0,
+  "DUPLICATE": 0,
+  "STRUCTURAL_CANDIDATE": 0,
+  "UNRESOLVED": 2069
+ },
+ "note": "Las 161 bibliotecas de este conjunto no aparecen en las cadenas del cliente; las 312 referencias que el cliente menciona pertenecen a otro subconjunto."
+}

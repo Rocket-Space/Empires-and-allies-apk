@@ -1,0 +1,485 @@
+[
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/GeneralAssetGroup_UI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/GeneralAssetGroup_UI.swf",
+  "category": "swf",
+  "filename": "GeneralAssetGroup_UI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git c1039f50b1cb7ce8d57743cdbba76620e85339c9; 630842 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OBSOLETE_GeneralAssetGroup_UI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OBSOLETE_GeneralAssetGroup_UI.swf",
+  "category": "swf",
+  "filename": "OBSOLETE_GeneralAssetGroup_UI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 0a77ad28972e4935ae1439c2e03bbdde26088578; 25029 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OLDER_GeneralAssetGroup_UI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/OLDER_GeneralAssetGroup_UI.swf",
+  "category": "swf",
+  "filename": "OLDER_GeneralAssetGroup_UI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 7a2dd1eb01acd7c6d0eee1cbfa4aaf2603720fc3; 625481 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/PvpGeneralAssetGroup_UI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/PvpGeneralAssetGroup_UI.swf",
+  "category": "swf",
+  "filename": "PvpGeneralAssetGroup_UI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git ac92626c73750e65ef45be4f1badc435692721e7; 38799 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundDefault.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundDefault.swf",
+  "category": "swf",
+  "filename": "CombatBackgroundDefault.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git d9c09ca95f8ccaefeace1632d8226e19f67c4930; 118127 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundJungleWar.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundJungleWar.swf",
+  "category": "swf",
+  "filename": "CombatBackgroundJungleWar.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 3c382987f6634ce35821714a626af12d61061d09; 214276 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundLava.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundLava.swf",
+  "category": "swf",
+  "filename": "CombatBackgroundLava.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git cd5fb16080a7b36d13be0c2a9d89d8383df65754; 296598 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundSnow.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatBackgroundSnow.swf",
+  "category": "swf",
+  "filename": "CombatBackgroundSnow.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 11a6ae5ddaabfcb723823794f4235d7901317fa4; 168440 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatUI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/combat/CombatUI.swf",
+  "category": "swf",
+  "filename": "CombatUI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git ec4d3aa86bc71ce3a83eded9698f34754b00acb9; 17727 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/Consumables.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/Consumables.swf",
+  "category": "swf",
+  "filename": "Consumables.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 032735a6b4264f403ccf43363cbe4f4b09d01ce2; 590216 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/ConsumablesUI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/ConsumablesUI.swf",
+  "category": "swf",
+  "filename": "ConsumablesUI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 3705da4278b5c729a3d31866b77bf251b03fe2d1; 406203 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OBSOLETE_ConsumablesUI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OBSOLETE_ConsumablesUI.swf",
+  "category": "swf",
+  "filename": "OBSOLETE_ConsumablesUI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 77abf2d735dd564aa6869207f8aee5802607b4cd; 6820 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_Consumables.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_Consumables.swf",
+  "category": "swf",
+  "filename": "OLDER_Consumables.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 5732daeb7ebc6f4130e693dc9cc290e0b3726637; 560250 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_ConsumablesUI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/consumables/OLDER_ConsumablesUI.swf",
+  "category": "swf",
+  "filename": "OLDER_ConsumablesUI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git ae0427d860d8d00925fe688bfd61771ed92aab95; 343749 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops.swf",
+  "category": "swf",
+  "filename": "Crops.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git c1392bc1745a4a1f81fe159ec00f58855bb56f62; 1275096 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Icons.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Icons.swf",
+  "category": "swf",
+  "filename": "Crops_Icons.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git c66866eb930fd943f0a391dd26f583b2a5139d37; 122472 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Start.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/crops/Crops_Start.swf",
+  "category": "swf",
+  "filename": "Crops_Start.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 737151dedb190f601ec833a3c1be75733bbaaeac; 676093 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations.swf",
+  "category": "swf",
+  "filename": "Decorations.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 4489c3c2eb7d2e2e3e710bf3bf5183fff9ec90b5; 2703113 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_01.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_01.swf",
+  "category": "swf",
+  "filename": "Decorations_01.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 4fa5f756611b45b9555ed6adb9ba81d49830fe08; 1642630 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_02.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_02.swf",
+  "category": "swf",
+  "filename": "Decorations_02.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 91138020a2a70d5a60b3bf7a09a82059dd977f4c; 1111994 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_03.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_03.swf",
+  "category": "swf",
+  "filename": "Decorations_03.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 52a9ba184a82c1d04e8198aa0d55e012787c7b85; 1206734 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_04.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_04.swf",
+  "category": "swf",
+  "filename": "Decorations_04.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 3dfc413324271f5448bd052f43bf1107990845f2; 1544003 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_05.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_05.swf",
+  "category": "swf",
+  "filename": "Decorations_05.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git a7e800db4280e185a6755d118668c0dbb779098e; 1002805 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_06.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_06.swf",
+  "category": "swf",
+  "filename": "Decorations_06.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 0fa0a2d63852f24d3035f01840477d792844549e; 794167 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus.swf",
+  "category": "swf",
+  "filename": "Decorations_Bonus.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 2499a88f0fe59770ce23b4a9599f47a3dbcb7f6b; 2614391 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_01.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_01.swf",
+  "category": "swf",
+  "filename": "Decorations_Bonus_01.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 637d5265a61f4d98781ad1e3936fb64364d608fa; 532492 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_Icons.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Bonus_Icons.swf",
+  "category": "swf",
+  "filename": "Decorations_Bonus_Icons.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git a23b0ded53e3c5eb72a5a72877d47681eaae833f; 51932 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Icons.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Icons.swf",
+  "category": "swf",
+  "filename": "Decorations_Icons.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git fe502d4a092d29f76f6e6cc5550a3f6732596edc; 515366 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park.swf",
+  "category": "swf",
+  "filename": "Decorations_Park.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git c8b30fadf928706ba11cde85da4b524b6ff0fdf1; 722310 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park_Icons.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/Decorations_Park_Icons.swf",
+  "category": "swf",
+  "filename": "Decorations_Park_Icons.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 54bc11095f9e08bd748ff72bece44a2698d96dd6; 62681 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OBSOLETE_Decorations_Icons.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OBSOLETE_Decorations_Icons.swf",
+  "category": "swf",
+  "filename": "OBSOLETE_Decorations_Icons.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git d426c31699b527e5c9e8dc2e5d738e163b0cc124; 247987 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OLDER_Decorations_Icons.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/decorations/OLDER_Decorations_Icons.swf",
+  "category": "swf",
+  "filename": "OLDER_Decorations_Icons.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 18415d8203160bee7022362c03fa6e410223d613; 487269 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/FX.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/FX.swf",
+  "category": "swf",
+  "filename": "FX.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git c1bf5766228c7aa92565773541ac776754101575; 194465 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/IslandMayhemFX.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/IslandMayhemFX.swf",
+  "category": "swf",
+  "filename": "IslandMayhemFX.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 21579d42d79ef14127c40be9160bc0586edcae47; 84032 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/OLDER_Weapon_FX.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/OLDER_Weapon_FX.swf",
+  "category": "swf",
+  "filename": "OLDER_Weapon_FX.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git af14824d224c05b59eae4113583207c7cec9ea1b; 2947807 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/Weapon_FX.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/fx/Weapon_FX.swf",
+  "category": "swf",
+  "filename": "Weapon_FX.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git dddeb8365563ea63bd3f9da81246115c266371e0; 3231611 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/icons/Clock_HUD_Icon.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/icons/Clock_HUD_Icon.swf",
+  "category": "swf",
+  "filename": "Clock_HUD_Icon.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git a992b8266841b24353bd388a8aca5a1cced07821; 6617 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Campaign02_Villains.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Campaign02_Villains.swf",
+  "category": "swf",
+  "filename": "Campaign02_Villains.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git ab2a1c8fcdaea7126bb718fb48e6f5beef2787b6; 354169 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Villains01.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/Villains01.swf",
+  "category": "swf",
+  "filename": "Villains01.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 1b59c58decfba1ec31d4b90aa31788c2264011aa; 1000524 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_03A.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_03A.swf",
+  "category": "swf",
+  "filename": "VBossCPD_03A.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 5bc8a5c58868b3d56e47e5e11a6e5b71cd5ee7ff; 57498 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_05A.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_05A.swf",
+  "category": "swf",
+  "filename": "VBossCPD_05A.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 1d806b6c8cbd9b5d66e2de8ac0c18d52fba984ee; 47252 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_07A.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_07A.swf",
+  "category": "swf",
+  "filename": "VBossCPD_07A.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git ccd3b8ed420ec2a75b3e8f80a228cf109c978fc2; 77660 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_08A.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_08A.swf",
+  "category": "swf",
+  "filename": "VBossCPD_08A.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 423b5fd1131637a7a8956df44cba30fbebd53e60; 77636 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_10A.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_10A.swf",
+  "category": "swf",
+  "filename": "VBossCPD_10A.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 9a76abcb3d7c9aa9d7f8d8c96d5192f0be039630; 56303 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_14A.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_14A.swf",
+  "category": "swf",
+  "filename": "VBossCPD_14A.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 8d2a3d693eeff405d6052248595a8f9c5e33b3c4; 49336 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_15A.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/defeats/VBossCPD_15A.swf",
+  "category": "swf",
+  "filename": "VBossCPD_15A.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git eeeaa248cd48b14918fa890842c421646007d2ba; 53065 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_03_win.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_03_win.swf",
+  "category": "swf",
+  "filename": "Boss_03_win.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 27abc6fd50d75d566d27c82dc4c328973999a733; 106472 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_04_win.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_04_win.swf",
+  "category": "swf",
+  "filename": "Boss_04_win.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git c4979d41070109c5b4385f41341e30507387f195; 95212 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_05_win.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_05_win.swf",
+  "category": "swf",
+  "filename": "Boss_05_win.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git d50a99a60755cebf711ce9620449f288d6ba40ab; 79672 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_07_win.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_07_win.swf",
+  "category": "swf",
+  "filename": "Boss_07_win.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git b667fdbdc48ea246f7e47b12e83df8d09d82a4f8; 126003 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_10_win.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_10_win.swf",
+  "category": "swf",
+  "filename": "Boss_10_win.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 97c5d3aa41378e31d62b9af316b66ec4ab35f727; 96739 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_11_win.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_11_win.swf",
+  "category": "swf",
+  "filename": "Boss_11_win.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git fb87043832889b58472f534e53dc2920b627ec0c; 38834 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_14_win.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/villains/victories/Boss_14_win.swf",
+  "category": "swf",
+  "filename": "Boss_14_win.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 62d4bad03ef01b9b0eb5e89beb510bdc5664fa5d; 72879 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/visiting/FriendEnergy.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/game/visiting/FriendEnergy.swf",
+  "category": "swf",
+  "filename": "FriendEnergy.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 3e6a677446cf595b7ee2c3b5a1cf899a886d25eb; 8498 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/images/ui/Episodes/Journal.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/images/ui/Episodes/Journal.swf",
+  "category": "swf",
+  "filename": "Journal.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 6c0b9548ce2d30e31be57e64f596122e4426ae9f; 97798 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/BattleSounds.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/BattleSounds.swf",
+  "category": "swf",
+  "filename": "BattleSounds.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 3a412e34c6973b5877dc66d0b6712ec2ddd49b86; 628101 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/GameSounds_0.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/GameSounds_0.swf",
+  "category": "swf",
+  "filename": "GameSounds_0.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 7be942c46f8f666d1850262a07fd951a97a301cb; 551901 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/OLDER_BattleSounds.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/game/OLDER_BattleSounds.swf",
+  "category": "swf",
+  "filename": "OLDER_BattleSounds.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 8613195997103e691d5baea57eaf18da4e811172; 614289 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI.swf",
+  "category": "swf",
+  "filename": "Sounds_UI.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 83016c101459b0900422959dcce09e6eadcc91fb; 205960 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI_GPVP.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/sound/ui/Sounds_UI_GPVP.swf",
+  "category": "swf",
+  "filename": "Sounds_UI_GPVP.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 79150b4b2677e80e7a5c6d2b12c6adf58918d7fb; 240021 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/DeccoTooltip.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/DeccoTooltip.swf",
+  "category": "swf",
+  "filename": "DeccoTooltip.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git d3b34e3f271746c20a09e70ee666c4eb7f4094c8; 23402 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/Hud.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/Hud.swf",
+  "category": "swf",
+  "filename": "Hud.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 571930f8bc57b8cfab58d26e69403f7d75ad7084; 80299 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/QuestTooltip.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/QuestTooltip.swf",
+  "category": "swf",
+  "filename": "QuestTooltip.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git dc52b6afe6980f1a895f0dc71f1fc8dbea1e2ebf; 17584 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/RecentlyPlayed.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/RecentlyPlayed.swf",
+  "category": "swf",
+  "filename": "RecentlyPlayed.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 9e745171a69dd2a02a676d2499e0fd0f52a67ac8; 16348 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SaleFlyout.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SaleFlyout.swf",
+  "category": "swf",
+  "filename": "SaleFlyout.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 8beee891f85421ddecaae74d1de59ae9640a2795; 16368 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SpeedUpNotice.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/SpeedUpNotice.swf",
+  "category": "swf",
+  "filename": "SpeedUpNotice.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git fdc3eb4263d20ede81ab03b55f8f094426c39dbc; 24991 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/ViralNotification.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/ViralNotification.swf",
+  "category": "swf",
+  "filename": "ViralNotification.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 521f191f4f78958226d4c98953d98cb2a671d78b; 47862 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/WorldEvent.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/assets/ui/WorldEvent.swf",
+  "category": "swf",
+  "filename": "WorldEvent.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 49d3977876182a21d7da0e4fa6436a4657ee0661; 27746 bytes"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/KNDJK/EAA/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/files/empire-s.assets.zgncdn.com/assets/109338/ZGame.109338_tracer2.swf",
+  "original_url": "https://github.com/KNDJK/EAA/blob/200ab8a66bbf5dd3a932faea97f3fd3d6606098e/files/empire-s.assets.zgncdn.com/assets/109338/ZGame.109338_tracer2.swf",
+  "category": "swf",
+  "filename": "ZGame.109338_tracer2.swf",
+  "evidence": "Arbol recursivo GitHub KNDJK/EAA commit 200ab8a66bbf5dd3a932faea97f3fd3d6606098e; blob git 8d24c7f05ae034aae618ac5cb7c4fd20f8bb1c5b; 2473778 bytes"
+ }
+]

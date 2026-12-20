@@ -1,0 +1,21 @@
+{
+ "phase": "4H",
+ "source": "recovery/phase4g/missing_symbols/symbol_resolution.json",
+ "targets": 77,
+ "resolved_in_4h": 0,
+ "status": {
+  "FOUND_EXACT": 0,
+  "FOUND_CASE_INSENSITIVE": 0,
+  "FOUND_STEM": 0,
+  "CLASS_REFERENCE_ONLY": 0,
+  "UNRESOLVED": 77
+ },
+ "searched": [
+  "12 revisiones ZGame",
+  "3 SWF recuperados del CDN",
+  "873 SWF locales",
+  "67 XML historicos",
+  "manifiestos de recursos"
+ ],
+ "note": "Ningun simbolo de los 77 se encontro en las fuentes nuevas de Fase 4H."
+}
