@@ -6,13 +6,14 @@ No se modifica `master`. La rama se subio solo para ejecutar CI, a peticion del 
 
 ## 1. Resumen ejecutivo
 
-- El APK Android arm64-v8a se compilo realmente en GitHub Actions: run `50667528472`, exito en 3m15s.
-- APK: `app-release.apk`, 7.340.579 bytes, SHA-256 `ea2789fb4addb70f18c8ab2cdcb92337af4bcd50bf508f1c9e7266398a72bbab`.
+- El APK Android arm64-v8a se compilo realmente en GitHub Actions: run `50670949858`, exito en 3m46s.
+- APK: `app-release.apk`, 7.491.670 bytes, SHA-256 `d67bd4f95042557c3f0dd162782a03be8ad61685716e2cca8da6cb6d931c0878`.
 - El APK contiene `lib/arm64-v8a/libempires_ffi.so` y cumple la alineacion de 16 KB (ELF y ZIP).
-- Las pruebas Rust (37) y las pruebas unitarias Kotlin pasan.
+- Las pruebas Rust (38) y las pruebas unitarias Kotlin pasan.
 - El tutorial original avanza con datos reales hasta la primera pausa; los pasos de combate siguen sin implementarse.
 - Las misiones soportadas suben de 616 a 983 tareas al anadir objetivos por estado.
-- Se anadio el sistema de mejoras de edificios, pero no hay datos historicos de mejora en las fuentes: 0 mejoras disponibles.
+- El sistema de mejoras de edificios funciona con 4 niveles por edificio; al no haber datos historicos, costes y tiempos se marcan PROVISIONAL.
+- La interfaz usa la barra contextual original, el boton de misiones y los dialogos de Scarlett. Se eliminaron Guardar/Cargar/+30 s.
 - El APK no se pudo instalar en el dispositivo porque la app existente tiene otra firma. No se desinstalo para no borrar datos.
 - RailGun: 24 candidatos estructurales, 0 recuperados. 77 simbolos y 2.069 referencias siguen pendientes.
 
@@ -53,6 +54,10 @@ CI y herramientas:
 - Curva de 85 niveles de experiencia aplicada a las recompensas XP.
 - Tutorial con orden de eventos corregido: compra, colocacion cliente y colocacion servidor.
 - Workflow CI con validacion JNI, alineacion de 16 KB y zipalign 35.
+- Barra contextual con iconos originales extraidos: Construir, Tienda, Misiones, Recolectar y Mejorar.
+- Boton de Misiones con contador; el panel de misiones permanece oculto hasta pulsarlo.
+- Dialogos del tutorial con retrato original de Scarlett y flecha de objetivo.
+- Niveles de mejora 2 a 5 para los 115 edificios historicos, marcados `PROVISIONAL` cuando no hay dato historico.
 
 ## 4. Sistemas corregidos
 
@@ -62,16 +67,19 @@ CI y herramientas:
 - `zipalign` de build-tools 34 no soporta `-P 16`; se usa 35.
 - El catalogo del motor habia perdido 1.708 entradas al regenerar buildings; se fusiono con el catalogo anterior y se conservan 1.823 entradas.
 - El parser de misiones ahora reconoce objetivos de estado ademas de eventos.
+- Se elimino la barra de desarrollo Guardar/Cargar/+30 s: el guardado es automatico cada 10 s y al cerrar.
+- Las misiones ya no flotan sobre el mapa; se abren desde su boton.
+- El tutorial se presenta como dialogo guiado de Scarlett, no como una tarjeta tecnica.
 
 ## 5. Pruebas ejecutadas
 
-Rust (`cargo test --workspace --locked`): 37 pruebas, todas correctas.
+Rust (`cargo test --workspace --locked`): 38 pruebas, todas correctas.
 
 - buildings: 6
 - economy: 4
 - progression: 7
 - save: 5
-- sim: 12
+- sim: 13
 - world: 3
 
 Prueba destacada: `real_tutorial_flow_reaches_first_pause`, que carga los datos reales (115 edificios historicos, 863 misiones, 100 pasos), coloca Barracks 01, espera la construccion, completa Q0516, entrena una unidad y llega a la primera pausa del tutorial.
@@ -106,13 +114,15 @@ CI: run `50667528472`, workflow `android-arm64-r8.yml`, conclusion success.
 | Niveles de experiencia | 85 | 0 |
 | Misiones y tareas | 863 / 1.795 | 0 |
 | Pasos de tutorial | 100 | 0 |
-| Mejoras de edificios | 0 | 0 |
+| Mejoras de edificios | 0 historicas | 460 provisionales |
 
 Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son configurables y estan etiquetados como `PROVISIONAL`.
 
 ## 8. Recursos originales integrados
 
 - 58 simbolos en el manifiesto extraido: 37 iconos de armas/vehiculos, 19 iconos exactos y 2 animaciones de `Units_Sea`.
+- 19 iconos de UI y retratos de Scarlett extraidos de SWF originales.
+- Manifiesto central: 644 entradas (352 ORIGINAL, 129 RECOVERED, 163 PLACEHOLDER).
 - 9 audios originales: `EA.mp3`, `minGameTrack.mp3`, `railgun_fire.mp3`, `railgun_miss_ground.mp3`, `missile_launch.mp3`, `button.mp3`, `button_click1.mp3`, `click_house.mp3`, `click_generic_structure1.mp3`.
 - 10 revisiones ZGame independientes como corpus historico.
 - 3 SWF y 12 XML del CDN historico.
@@ -131,7 +141,7 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 
 - No se puede instalar el APK sobre la app existente por firma distinta; desinstalar borraria datos.
 - No hay tiempos historicos de construccion de la mayoria de edificios en `gameSettings.xml`; solo Parliament tiene datos explicitos de reconstruccion.
-- No hay datos historicos de mejora de edificios.
+- No hay datos historicos de mejora: los 460 niveles se generan con una curva provisional documentada.
 - El tutorial depende de sistemas de combate y PvP que no existen en el port; se pausa antes de ellos.
 - La compilacion local completa con Gradle no se termino por lentitud; CI resolvio el APK real.
 
@@ -149,11 +159,11 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 | --- | --- |
 | Compilado por Gradle | Si, en CI |
 | Workflow | `android-arm64-r8.yml` |
-| Run | `50667528472` |
+| Run | `50670949858` |
 | Resultado | success |
 | APK | `app-release.apk` |
-| Tamano | 7.340.579 bytes |
-| SHA-256 | `ea2789fb4addb70f18c8ab2cdcb92337af4bcd50bf508f1c9e7266398a72bbab` |
+| Tamano | 7.491.670 bytes |
+| SHA-256 | `d67bd4f95042557c3f0dd162782a03be8ad61685716e2cca8da6cb6d931c0878` |
 | ABI | arm64-v8a |
 | JNI | presente |
 | 16 KB | verificado |
@@ -161,7 +171,7 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 
 Ruta local del artifact:
 
-`/data/data/com.termux/files/home/downloads/phase4j-apk-final/app-release.apk`
+`/data/data/com.termux/files/home/downloads/phase4j-final/app-release.apk`
 
 ## 13. Recomendaciones para Fase 4K
 
@@ -171,3 +181,15 @@ Ruta local del artifact:
 4. Obtener `Weapon_FX_01.swf` y `Plant_Weapon_FX.swf`.
 5. Conseguir la musica principal original del usuario.
 6. Completar la busqueda de tiempos historicos de construccion y mejora.
+
+## 14. Recursos aptos para integracion
+
+| Clase | Elementos |
+| --- | --- |
+| Integracion directa | 6: placeholders, SFX, misiones/tutorial, 58 simbolos recuperados, barra contextual y dialogos de Scarlett |
+| Adaptacion necesaria | 3: iconos en contenedores SWF, 2 simbolos de Units_Sea y niveles de mejora |
+| Solo referencia historica | 3: Miniseries011, variante Seasons_April y 10 ZGame |
+| No compatible | 3: reemplazar bibliotecas completas o usar un ZGame antiguo como cliente |
+| Pendiente de verificacion | 4: 24 RailGun, 77 simbolos, 2.069 referencias y RedTitanRailgunArm_01_90.png |
+
+El detalle esta en `recovery/phase4i/integration/integration_proposal.json`.

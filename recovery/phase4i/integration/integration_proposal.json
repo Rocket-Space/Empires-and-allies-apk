@@ -39,6 +39,26 @@
    "dependencies": "SpriteRepository y extracted/manifest.json",
    "compatibility": "Integrados como recursos sueltos sin sobrescribir; falta el contenedor SWF",
    "completes": "37 PNG de armas, 19 iconos exactos y 2 animaciones de Units_Sea"
+  },
+  {
+   "name": "Barra contextual con iconos originales",
+   "origin": "Quests_Icons_0.swf y GeneralAssetGroup_UI.swf",
+   "revision": "107829",
+   "hash": "ver extracted/manifest.json",
+   "symbol_id": "ConstructHouse_60, Store_60, ClipBoard_60, BagOfCoins_01_96, DefenseForceUpgrade_96",
+   "dependencies": "SpriteRepository",
+   "compatibility": "Integrados como recursos extraidos",
+   "completes": "Botones de construir, tienda, misiones, recolectar y mejorar"
+  },
+  {
+   "name": "Dialogos de Scarlett",
+   "origin": "Quests_Icons_0.swf y DailyQuestAssets.swf",
+   "revision": "107829",
+   "hash": "ver extracted/manifest.json",
+   "symbol_id": "Scarlett01_96.png, ScarlettWithClickMeSign_96.png, ScarlettNative.png",
+   "dependencies": "TutorialState y UI Compose",
+   "compatibility": "Integrados como recursos extraidos",
+   "completes": "Guia visual del tutorial"
   }
  ],
  "adaptation_required": [
@@ -61,6 +81,16 @@
    "dependencies": "Units_Sea.swf; 105/105 imagenes compartidas identicas",
    "compatibility": "Alta; extraer solo los 2 simbolos, no reemplazar el SWF",
    "completes": "2 de las 610 referencias de simbolo"
+  },
+  {
+   "name": "Niveles de mejora 2-5",
+   "origin": "gameplay data generada",
+   "revision": "107829",
+   "hash": "ver buildings.json",
+   "symbol_id": "115 edificios con upgrades",
+   "dependencies": "BuildingDef.upgrades y UpgradeLevel",
+   "compatibility": "Sistema funcional; costes y tiempos PROVISIONAL cuando no hay dato historico",
+   "completes": "Progresion de edificios durante el tutorial"
   }
  ],
  "reference_only": [

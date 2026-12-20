@@ -13,10 +13,11 @@
 | --- | --- |
 | Repositorio | `Rocket-Space/Empires-and-allies-apk` |
 | Rama | `phase4/android-playable-validation` |
+| Commit validado | `ad94a80` |
 | Workflow | `.github/workflows/android-arm64-r8.yml` |
-| Run ID | `50667528472` |
+| Run ID | `50670949858` |
 | Resultado | exito |
-| Duracion | 3m15s |
+| Duracion | 3m46s |
 | JDK | 17 (Temurin) |
 | Android SDK | platform 34, build-tools 34 y 35 |
 | NDK | 26.1.10909125 |
@@ -30,15 +31,15 @@ Pasos correctos: checkout, JDK, SDK/NDK, Rust, `cargo test --workspace --locked`
 | --- | --- |
 | Artifact | `app-arm64-v8a-release` |
 | Nombre | `app-release.apk` |
-| Tamano | 7.340.579 bytes (7,0 MB) |
-| SHA-256 | `ea2789fb4addb70f18c8ab2cdcb92337af4bcd50bf508f1c9e7266398a72bbab` |
+| Tamano | 7.491.670 bytes (7,1 MB) |
+| SHA-256 | `d67bd4f95042557c3f0dd162782a03be8ad61685716e2cca8da6cb6d931c0878` |
 | Entradas ZIP | 617 |
 | JNI | `lib/arm64-v8a/libempires_ffi.so` presente |
 | Paginas 16 KB | verificado con `llvm-readelf` (LOAD 0x4000) y `zipalign -P 16` |
 
 Descargado en:
 
-`/data/data/com.termux/files/home/downloads/phase4j-apk-final/app-release.apk`
+`/data/data/com.termux/files/home/downloads/phase4j-final/app-release.apk`
 
 No se genera AAB.
 
