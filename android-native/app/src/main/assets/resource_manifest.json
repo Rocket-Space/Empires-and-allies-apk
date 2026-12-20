@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T19:35:28+00:00",
+ "generated_at": "2026-12-20T20:02:58+00:00",
  "rule": "Un recurso ORIGINAL o RECOVERED siempre tiene prioridad sobre PLACEHOLDER. GENERATED nunca se presenta como original.",
  "entries": [
   {
@@ -7083,6 +7083,94 @@
    "file": "android-native/app/src/main/assets/extracted/ScarlettNative.png.jpg",
    "provenance": "extraido de DailyQuestAssets.swf: assets/sol_assets_octdict/assets/game/quests/DailyQuestAssets.swf",
    "sha256": "fe76aefd8de29c32a3141a5ff0c7290a4c201a138760635439ceb0f757104a4c",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Coins_96.png",
+   "logical_name": "Coins_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Coins_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "e776ae26f0341fe001db6c4fc3812025b07df3cb24b0e0cc9f63117b67b14f65",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Oil_96.png",
+   "logical_name": "Oil_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Oil_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "0bde392be19e0a6501c10426822185ee3f810cbb117e9ce9e24439b4d6799df5",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "WoodStack_04_96.png",
+   "logical_name": "WoodStack_04_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/WoodStack_04_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "6b077918d7b9634990c8c338b5dd550df1ca7405ce1b2d6ad32a290464893ecc",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Aluminum_96.png",
+   "logical_name": "Aluminum_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Aluminum_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "4a10ac2d9159656244646a68e8ba64990b34d5cfb310d7e24a70bfb49aa3ae52",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Copper_96.png",
+   "logical_name": "Copper_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Copper_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "db03199ec582a9fce70bd25155cde0ea3da13385c454f931627072e3c47f868c",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Gold_96.png",
+   "logical_name": "Gold_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Gold_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "7e256dc48d7e202230c1347821ad160ec89908b707e12ebd0d199ea10236409d",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Iron_96.png",
+   "logical_name": "Iron_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Iron_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "5801b625a3368280095bb83d2a5410ebd90c4e5c2db3d529daddae9d3a3abb5f",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Uranium_96.png",
+   "logical_name": "Uranium_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Uranium_96.png.jpg",
+   "provenance": "extraido de Contracts_Icons_0.swf: assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+   "sha256": "a5dfe9d71e190693c476d70457a7a1402733fe25a7e6858342fad9d49334343d",
    "status": "ORIGINAL",
    "replaces": null,
    "engine_compatibility": "simbolo extraido disponible"

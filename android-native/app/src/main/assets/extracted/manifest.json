@@ -4176,5 +4176,125 @@
    "ScarlettNative.png.alpha.png"
   ],
   "provenance": "4J UI: tutorial: retrato alternativo de Scarlett"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "Coins_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 241,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Coins_96.png.jpg",
+   "Coins_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: monedas"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "Oil_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 106,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Oil_96.png.jpg",
+   "Oil_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: petroleo"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "WoodStack_04_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "WoodStack_04_96.png.jpg",
+   "WoodStack_04_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: madera"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "Aluminum_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 269,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Aluminum_96.png.jpg",
+   "Aluminum_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: aluminio"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "Copper_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 240,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Copper_96.png.jpg",
+   "Copper_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: cobre"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "Gold_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 176,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Gold_96.png.jpg",
+   "Gold_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: oro"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "Iron_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 152,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Iron_96.png.jpg",
+   "Iron_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: hierro"
+ },
+ {
+  "swf": "Contracts_Icons_0.swf",
+  "symbol": "Uranium_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf",
+  "tag_id": 34,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Uranium_96.png.jpg",
+   "Uranium_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: resource: uranio"
  }
 ]

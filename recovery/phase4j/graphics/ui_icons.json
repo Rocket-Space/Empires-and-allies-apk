@@ -2,143 +2,73 @@
  "integrated": [
   {
    "symbol": "Scarlett01_96.png",
-   "status": "extracted",
-   "category": "tutorial",
-   "purpose": "retrato de Scarlett",
-   "files": [
-    "Scarlett01_96.png.jpg",
-    "Scarlett01_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "ScarlettWithClickMeSign_96.png",
-   "status": "extracted",
-   "category": "tutorial",
-   "purpose": "Scarlett con senal de clic",
-   "files": [
-    "ScarlettWithClickMeSign_96.png.jpg",
-    "ScarlettWithClickMeSign_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "ClipBoard_60.png",
-   "status": "extracted",
-   "category": "missions",
-   "purpose": "boton de misiones",
-   "files": [
-    "ClipBoard_60.png.jpg",
-    "ClipBoard_60.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "ComandoQuestIcon_01_96.png",
-   "status": "extracted",
-   "category": "missions",
-   "purpose": "icono de mision",
-   "files": [
-    "ComandoQuestIcon_01_96.png.jpg",
-    "ComandoQuestIcon_01_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "BagOfCoins_01_96.png",
-   "status": "extracted",
-   "category": "collect",
-   "purpose": "boton de recoleccion",
-   "files": [
-    "BagOfCoins_01_96.png.jpg",
-    "BagOfCoins_01_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "CoinsHouse_96.png",
-   "status": "extracted",
-   "category": "production",
-   "purpose": "produccion de monedas",
-   "files": [
-    "CoinsHouse_96.png.jpg",
-    "CoinsHouse_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "ConstructHouse_60.png",
-   "status": "extracted",
-   "category": "build",
-   "purpose": "construir casa",
-   "files": [
-    "ConstructHouse_60.png.jpg",
-    "ConstructHouse_60.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "ConstructMine_60.png",
-   "status": "extracted",
-   "category": "build",
-   "purpose": "construir mina",
-   "files": [
-    "ConstructMine_60.png.jpg",
-    "ConstructMine_60.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "ConstructLumber_60.png",
-   "status": "extracted",
-   "category": "build",
-   "purpose": "construir aserradero",
-   "files": [
-    "ConstructLumber_60.png.jpg",
-    "ConstructLumber_60.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "ConstructStone_60.png",
-   "status": "extracted",
-   "category": "build",
-   "purpose": "construir cantera",
-   "files": [
-    "ConstructStone_60.png.jpg",
-    "ConstructStone_60.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "BuildGroundUnits01_96.png",
-   "status": "extracted",
-   "category": "train",
-   "purpose": "entrenar unidades terrestres",
-   "files": [
-    "BuildGroundUnits01_96.png.jpg",
-    "BuildGroundUnits01_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "BuildSeaUnits01_96.png",
-   "status": "extracted",
-   "category": "train",
-   "purpose": "entrenar unidades navales",
-   "files": [
-    "BuildSeaUnits01_96.png.jpg",
-    "BuildSeaUnits01_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "BuildAirUnits01_96.png",
-   "status": "extracted",
-   "category": "train",
-   "purpose": "entrenar unidades aereas",
-   "files": [
-    "BuildAirUnits01_96.png.jpg",
-    "BuildAirUnits01_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "DefenseForceUpgrade_96.png",
-   "status": "extracted",
-   "category": "upgrade",
-   "purpose": "mejorar edificio",
-   "files": [
-    "DefenseForceUpgrade_96.png.jpg",
-    "DefenseForceUpgrade_96.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "CrateQuestionM_96.png",
@@ -147,42 +77,23 @@
   },
   {
    "symbol": "Store_60.png",
-   "status": "extracted",
-   "category": "store",
-   "purpose": "abrir tienda",
-   "files": [
-    "Store_60.png.jpg",
-    "Store_60.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Arrow_01.png",
-   "status": "extracted",
-   "category": "tutorial",
-   "purpose": "flecha del tutorial",
-   "files": [
-    "Arrow_01.png.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "Market_48.png",
-   "status": "extracted",
-   "category": "store",
-   "purpose": "mercado",
-   "files": [
-    "Market_48.png.jpg",
-    "Market_48.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "icon_level.png",
-   "status": "extracted",
-   "category": "ui",
-   "purpose": "nivel",
-   "files": [
-    "icon_level.png.jpg",
-    "icon_level.png.alpha.png"
-   ]
+   "status": "skipped",
+   "reason": "ya existe"
   },
   {
    "symbol": "icon_energy.png",
@@ -191,14 +102,99 @@
   },
   {
    "symbol": "ScarlettNative.png",
+   "status": "skipped",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Coins_96.png",
    "status": "extracted",
-   "category": "tutorial",
-   "purpose": "retrato alternativo de Scarlett",
+   "category": "resource",
+   "purpose": "monedas",
    "files": [
-    "ScarlettNative.png.jpg",
-    "ScarlettNative.png.alpha.png"
+    "Coins_96.png.jpg",
+    "Coins_96.png.alpha.png"
    ]
+  },
+  {
+   "symbol": "Oil_96.png",
+   "status": "extracted",
+   "category": "resource",
+   "purpose": "petroleo",
+   "files": [
+    "Oil_96.png.jpg",
+    "Oil_96.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "WoodStack_04_96.png",
+   "status": "extracted",
+   "category": "resource",
+   "purpose": "madera",
+   "files": [
+    "WoodStack_04_96.png.jpg",
+    "WoodStack_04_96.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "Energy_96.png",
+   "status": "skipped",
+   "reason": "ya existe"
+  },
+  {
+   "symbol": "Aluminum_96.png",
+   "status": "extracted",
+   "category": "resource",
+   "purpose": "aluminio",
+   "files": [
+    "Aluminum_96.png.jpg",
+    "Aluminum_96.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "Copper_96.png",
+   "status": "extracted",
+   "category": "resource",
+   "purpose": "cobre",
+   "files": [
+    "Copper_96.png.jpg",
+    "Copper_96.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "Gold_96.png",
+   "status": "extracted",
+   "category": "resource",
+   "purpose": "oro",
+   "files": [
+    "Gold_96.png.jpg",
+    "Gold_96.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "Iron_96.png",
+   "status": "extracted",
+   "category": "resource",
+   "purpose": "hierro",
+   "files": [
+    "Iron_96.png.jpg",
+    "Iron_96.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "Uranium_96.png",
+   "status": "extracted",
+   "category": "resource",
+   "purpose": "uranio",
+   "files": [
+    "Uranium_96.png.jpg",
+    "Uranium_96.png.alpha.png"
+   ]
+  },
+  {
+   "symbol": "Star_96.png",
+   "status": "skipped",
+   "reason": "ya existe"
   }
  ],
- "manifest_entries": 305
+ "manifest_entries": 313
 }

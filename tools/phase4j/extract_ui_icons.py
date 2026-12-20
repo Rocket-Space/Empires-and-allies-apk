@@ -38,6 +38,18 @@ UI_SYMBOLS = {
     "assets/sol_assets_octdict/assets/game/quests/DailyQuestAssets.swf": [
         ("ScarlettNative.png", "tutorial", "retrato alternativo de Scarlett"),
     ],
+    "assets/sol_assets_octdict/assets/game/contracts/Contracts_Icons_0.swf": [
+        ("Coins_96.png", "resource", "monedas"),
+        ("Oil_96.png", "resource", "petroleo"),
+        ("WoodStack_04_96.png", "resource", "madera"),
+        ("Energy_96.png", "resource", "energia"),
+        ("Aluminum_96.png", "resource", "aluminio"),
+        ("Copper_96.png", "resource", "cobre"),
+        ("Gold_96.png", "resource", "oro"),
+        ("Iron_96.png", "resource", "hierro"),
+        ("Uranium_96.png", "resource", "uranio"),
+        ("Star_96.png", "resource", "nivel"),
+    ],
 }
 
 
