@@ -25,14 +25,12 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Slider
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -102,8 +100,8 @@ fun GameScreen(context: Context) {
     var showMissions by remember { mutableStateOf(false) }
     var showBuild by remember { mutableStateOf(false) }
     var placement by remember { mutableStateOf<PlacementOverlay?>(null) }
-    var musicVolume by remember { mutableFloatStateOf(audio.musicVolume) }
-    var sfxVolume by remember { mutableFloatStateOf(audio.sfxVolume) }
+    var musicMuted by remember { mutableStateOf(audio.musicMuted) }
+    var sfxMuted by remember { mutableStateOf(audio.sfxMuted) }
     val merged = remember(snapshot.objects) { mergeIslandObjects(initial, snapshot.objects) }
     val scene = remember(merged) { sceneBuilder.build(merged.objects, island.roads) }
     val selected = selectedUid?.let { merged.selectable[it] }
@@ -142,6 +140,7 @@ fun GameScreen(context: Context) {
     }
 
     LaunchedEffect(Unit) {
+        audio.playMainTheme()
         if (data.snapshot(engine.snapshot()).objects.isEmpty()) {
             val placed = engine.seedIsland(data.read("initial-island.json"))
             status = "Isla inicial: $placed objetos"
@@ -295,13 +294,12 @@ fun GameScreen(context: Context) {
             }
         }
 
-        AudioBar(
-            audio = audio,
-            musicVolume = musicVolume,
-            sfxVolume = sfxVolume,
-            onMusicVolume = { musicVolume = it; audio.musicVolume = it },
-            onSfxVolume = { sfxVolume = it; audio.sfxVolume = it },
-            modifier = Modifier.align(Alignment.BottomCenter)
+        AudioSettings(
+            musicMuted = musicMuted,
+            sfxMuted = sfxMuted,
+            onMusic = { audio.toggleMusicMute(); musicMuted = audio.musicMuted },
+            onSfx = { audio.toggleSfxMute(); sfxMuted = audio.sfxMuted },
+            modifier = Modifier.align(Alignment.TopEnd).padding(top = 56.dp, end = 8.dp)
         )
     }
 
@@ -519,26 +517,32 @@ private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () 
 }
 
 @Composable
-private fun AudioBar(audio: GameAudio, musicVolume: Float, sfxVolume: Float, onMusicVolume: (Float) -> Unit, onSfxVolume: (Float) -> Unit, modifier: Modifier = Modifier) {
-    Card(modifier = modifier.padding(bottom = 70.dp), colors = CardDefaults.cardColors(containerColor = Color(0xCC1B2631))) {
-        Column(modifier = Modifier.padding(6.dp), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-            if (audio.mainThemeMissing) {
-                Text("MUSICA PRINCIPAL ORIGINAL NO ENCONTRADA. SE NECESITA EL ARCHIVO DEL USUARIO.", color = Color(0xFFFFA07A), style = MaterialTheme.typography.labelSmall)
-            } else {
-                Button(onClick = { audio.playImportedTheme() }) { Text("Tema importado") }
-            }
+private fun AudioSettings(musicMuted: Boolean, sfxMuted: Boolean, onMusic: () -> Unit, onSfx: () -> Unit, modifier: Modifier = Modifier) {
+    var open by remember { mutableStateOf(false) }
+    Column(modifier = modifier, horizontalAlignment = Alignment.End, verticalArrangement = Arrangement.spacedBy(4.dp)) {
+        Button(
+            onClick = { open = !open },
+            shape = CircleShape,
+            contentPadding = PaddingValues(4.dp),
+            modifier = Modifier.size(40.dp),
+            colors = ButtonDefaults.buttonColors(containerColor = Color(0xCC1B2631))
+        ) { Text("⚙", style = MaterialTheme.typography.titleMedium) }
+        if (open) {
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                audio.musicEntries.forEach { entry ->
-                    Button(onClick = { audio.playMusic(entry) }) { Text(entry.symbol, style = MaterialTheme.typography.labelSmall) }
-                }
-                Button(onClick = { audio.stopMusic() }) { Text("Parar") }
-            }
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp), verticalAlignment = Alignment.CenterVertically) {
-                Text("Musica", color = Color(0xFFB7D5E8), style = MaterialTheme.typography.labelSmall)
-                Slider(value = musicVolume, onValueChange = onMusicVolume, modifier = Modifier.width(80.dp))
-                Text("SFX", color = Color(0xFFB7D5E8), style = MaterialTheme.typography.labelSmall)
-                Slider(value = sfxVolume, onValueChange = onSfxVolume, modifier = Modifier.width(80.dp))
+                MuteIcon("♪", musicMuted, onMusic)
+                MuteIcon(if (sfxMuted) "🔇" else "🔊", sfxMuted, onSfx)
             }
         }
     }
+}
+
+@Composable
+private fun MuteIcon(glyph: String, muted: Boolean, onClick: () -> Unit) {
+    Button(
+        onClick = onClick,
+        shape = CircleShape,
+        contentPadding = PaddingValues(2.dp),
+        modifier = Modifier.size(40.dp),
+        colors = ButtonDefaults.buttonColors(containerColor = if (muted) Color(0xFF7A2E2E) else Color(0xFF2F5D43))
+    ) { Text(glyph, style = MaterialTheme.typography.titleMedium) }
 }

@@ -29,66 +29,53 @@ class GameAudio(private val context: Context) : AutoCloseable {
     private val prefs = context.getSharedPreferences("empires_audio", Context.MODE_PRIVATE)
     private val attributes = AudioAttributes.Builder()
         .setUsage(AudioAttributes.USAGE_GAME)
-        .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+        .setContentType(AudioAttributes.CONTENT_TYPE_MUSIC)
         .build()
     private val soundPool = SoundPool.Builder().setMaxStreams(8).setAudioAttributes(attributes).build()
     private val loaded = HashMap<String, Int>()
     private var music: MediaPlayer? = null
     private var currentMusic: String? = null
 
-    var musicVolume: Float = prefs.getFloat("music_volume", 0.6f)
-        set(value) {
-            field = value.coerceIn(0f, 1f)
-            music?.setVolume(field, field)
-            prefs.edit().putFloat("music_volume", field).apply()
-        }
+    var musicMuted: Boolean = prefs.getBoolean("music_muted", false)
+        private set
 
-    var sfxVolume: Float = prefs.getFloat("sfx_volume", 0.8f)
-        set(value) {
-            field = value.coerceIn(0f, 1f)
-            prefs.edit().putFloat("sfx_volume", field).apply()
-        }
+    var sfxMuted: Boolean = prefs.getBoolean("sfx_muted", false)
+        private set
 
-    val musicEntries: List<AudioEntry> get() = entries.filter { it.category == "music" }
-
-    val mainThemeMissing: Boolean get() = importedTheme() == null
-
-    fun importedTheme(): File? {
-        val external = File(context.filesDir, "audio_import/main_theme.mp3")
-        if (external.exists()) return external
-        val cached = assetFile("audio/import/main_theme.mp3")
-        return if (cached.exists()) cached else null
+    fun playMainTheme() {
+        playLooping("audio/music/main_theme.mp4")
     }
 
-    fun playMusic(entry: AudioEntry) {
-        if (currentMusic == entry.file) return
+    fun playBattleTheme() {
+        playLooping("audio/music/battle.mp4")
+    }
+
+    private fun playLooping(name: String) {
+        if (currentMusic == name) return
         stopMusic()
-        val file = assetFile(entry.file)
+        val file = assetFile(name)
         if (!file.exists()) return
         val player = MediaPlayer()
         player.setAudioAttributes(attributes)
         player.setDataSource(file.absolutePath)
         player.isLooping = true
-        player.setVolume(musicVolume, musicVolume)
+        player.setVolume(if (musicMuted) 0f else 1f, if (musicMuted) 0f else 1f)
         player.prepare()
         player.start()
         music = player
-        currentMusic = entry.file
+        currentMusic = name
     }
 
-    fun playImportedTheme() {
-        val file = importedTheme() ?: return
-        if (currentMusic == file.absolutePath) return
-        stopMusic()
-        val player = MediaPlayer()
-        player.setAudioAttributes(attributes)
-        player.setDataSource(file.absolutePath)
-        player.isLooping = true
-        player.setVolume(musicVolume, musicVolume)
-        player.prepare()
-        player.start()
-        music = player
-        currentMusic = file.absolutePath
+    fun toggleMusicMute() {
+        musicMuted = !musicMuted
+        prefs.edit().putBoolean("music_muted", musicMuted).apply()
+        val volume = if (musicMuted) 0f else 1f
+        music?.setVolume(volume, volume)
+    }
+
+    fun toggleSfxMute() {
+        sfxMuted = !sfxMuted
+        prefs.edit().putBoolean("sfx_muted", sfxMuted).apply()
     }
 
     fun stopMusic() {
@@ -98,12 +85,13 @@ class GameAudio(private val context: Context) : AutoCloseable {
     }
 
     fun playSfx(symbol: String) {
+        if (sfxMuted) return
         val entry = entries.firstOrNull { it.symbol == symbol || it.file.endsWith("/$symbol") } ?: return
         val id = loaded.getOrPut(entry.file) {
             val file = assetFile(entry.file)
             if (!file.exists()) 0 else soundPool.load(file.absolutePath, 1)
         }
-        if (id != 0) soundPool.play(id, sfxVolume, sfxVolume, 1, 0, 1f)
+        if (id != 0) soundPool.play(id, 1f, 1f, 1, 0, 1f)
     }
 
     private fun assetFile(name: String): File {
