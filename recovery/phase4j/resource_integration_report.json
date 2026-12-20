@@ -1,0 +1,51 @@
+{
+ "resource_manifest": {
+  "path": "android-native/app/src/main/assets/resource_manifest.json",
+  "total_entries": 625,
+  "original": 333,
+  "recovered": 129,
+  "placeholder": 163,
+  "generated": 0
+ },
+ "integrated_recovered_symbols": {
+  "total": 58,
+  "breakdown": {
+   "weapon_vehicle_icons": 37,
+   "exact_missing_icons": 19,
+   "units_sea_sparkles": 2
+  },
+  "method": "anadidos a extracted/manifest.json sin sobrescribir ningun simbolo existente"
+ },
+ "placeholders": {
+  "categories": 10,
+  "files": "android-native/app/src/main/assets/placeholders/",
+  "rule": "Un placeholder nunca se presenta como original."
+ },
+ "audio": {
+  "audited_sounds": 488,
+  "extracted": 9,
+  "music_candidates": 2,
+  "sfx": 7,
+  "main_theme": "NOT_FOUND",
+  "main_theme_message": "MUSICA PRINCIPAL ORIGINAL NO ENCONTRADA. SE NECESITA EL ARCHIVO DEL USUARIO."
+ },
+ "galleries": {
+  "path": "recovery/phase4i/galleries/",
+  "unit_images": 147,
+  "weapon_images": 37,
+  "ui_images": 0,
+  "sprite_definitions_listed": 40,
+  "audio_page": true
+ },
+ "external_libraries": {
+  "new_recovered": 0,
+  "github_swf_downloaded": 69,
+  "github_swf_duplicates": 69
+ },
+ "pending": {
+  "railgun": 24,
+  "symbols": 77,
+  "swf_references": 2069,
+  "main_theme": 1
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "buildings": {
+  "historical_definitions": 115,
+  "catalog_entries": 1823,
+  "build_time_historical": 1,
+  "build_time_provisional": 114,
+  "production_historical": 54,
+  "production_unrecovered": 61,
+  "upgrade_entries_historical": 0,
+  "upgrade_system": "implementado y probado; sin datos historicos de mejora en las fuentes"
+ },
+ "units": {
+  "total": 1505,
+  "train_time_historical": 1420,
+  "train_time_provisional": 85,
+  "with_documented_trainer": 1394
+ },
+ "missions": {
+  "total": 863,
+  "tasks": 1795,
+  "supported": 983,
+  "unsupported": 812,
+  "supported_actions": ["place", "build", "harvest", "resourceAdded", "inventoryAdded", "spend", "finishBuilding", "autoComplete", "inventoryCount", "countPlaced", "countState", "countPlacements"]
+ },
+ "tutorial": {
+  "steps": 100,
+  "supported_wait_events": 14,
+  "verified_flow": "hasta la primera pausa con datos reales"
+ },
+ "levels": {
+  "count": 85,
+  "source": "gameSettings/levels"
+ },
+ "provenance": {
+  "buildings": "gameSettings.xml revision 107829",
+  "units": "gameSettings.xml revision 107829",
+  "missions": "questSettings.xml revision 107829",
+  "tutorial": "gameSettings.xml/ tutorial revision 107829",
+  "levels": "gameSettings.xml/ levels revision 107829"
+ },
+ "note": "Los datos historicos y provisionales se mantienen separados en los JSON generados. Un tiempo provisional nunca se presenta como historico."
+}

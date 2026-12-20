@@ -1,0 +1,61 @@
+{
+ "branch": "phase4/android-playable-validation",
+ "base_commit": "9d3806dc50e13dc886495d4dabb1dfa64bb580d5",
+ "rust_tests": {
+  "total": 37,
+  "result": "pass",
+  "by_crate": {
+   "buildings": 6,
+   "economy": 4,
+   "progression": 7,
+   "save": 5,
+   "sim": 12,
+   "world": 3
+  }
+ },
+ "kotlin_tests": {
+  "result": "pass",
+  "environment": "GitHub Actions run 50667528472"
+ },
+ "ci": {
+  "run_id": 50667528472,
+  "workflow": "android-arm64-r8.yml",
+  "conclusion": "success",
+  "duration": "3m15s",
+  "apk": "app-release.apk",
+  "apk_bytes": 7340579,
+  "apk_sha256": "ea2789fb4addb70f18c8ab2cdcb92337af4bcd50bf508f1c9e7266398a72bbab",
+  "jni_library_present": true,
+  "page_size_16kb": true
+ },
+ "status_legend": {
+  "COVERED_BY_TEST": "Escenario ejercitado por una prueba automatizada verificable.",
+  "COVERED_BY_STATIC_VALIDATION": "Comprobado por el validador de recursos, no por ejecucion Android.",
+  "PARTIAL": "Solo una parte del escenario esta cubierta.",
+  "NOT_RUN": "No ejecutado."
+ },
+ "scenarios": [
+  {"id": 1, "name": "Instalacion limpia", "status": "NOT_RUN", "evidence": "El APK se genero, pero la instalacion fallo por firma distinta a la app ya instalada. No se desinstalo para no borrar datos."},
+  {"id": 2, "name": "Inicio de partida nueva", "status": "COVERED_BY_TEST", "evidence": "real_game_data_loads: 1.823 entradas de catalogo, 863 misiones y 100 pasos de tutorial."},
+  {"id": 3, "name": "Tutorial completo", "status": "PARTIAL", "evidence": "real_tutorial_flow_reaches_first_pause recorre los pasos originales hasta la primera pausa; los pasos de combate no estan implementados."},
+  {"id": 4, "name": "Inicio y progreso de mision", "status": "COVERED_BY_TEST", "evidence": "mission_progress_and_claim_once, reconciles_inventory_and_placed_state."},
+  {"id": 5, "name": "Construccion de edificio", "status": "COVERED_BY_TEST", "evidence": "construction_must_finish_before_training, upgrade_requires_data_and_time."},
+  {"id": 6, "name": "Cierre durante construccion", "status": "COVERED_BY_TEST", "evidence": "wall_clock_resumes_production y sync por timestamp persistente."},
+  {"id": 7, "name": "Reapertura y finalizacion", "status": "COVERED_BY_TEST", "evidence": "save_load_roundtrip, wall_clock_resumes_production."},
+  {"id": 8, "name": "Inicio de produccion", "status": "COVERED_BY_TEST", "evidence": "production_accumulates_and_collects_once, production_respects_capacity."},
+  {"id": 9, "name": "Recoleccion de recursos", "status": "COVERED_BY_TEST", "evidence": "production_and_collect."},
+  {"id": 10, "name": "Entrenamiento de unidades", "status": "COVERED_BY_TEST", "evidence": "training_is_not_duplicated."},
+  {"id": 11, "name": "Cierre y reapertura durante entrenamiento", "status": "COVERED_BY_TEST", "evidence": "training_is_not_duplicated + wall clock persistente."},
+  {"id": 12, "name": "Reclamacion de recompensas", "status": "COVERED_BY_TEST", "evidence": "rewards_once, mission_progress_and_claim_once."},
+  {"id": 13, "name": "Guardado y carga", "status": "COVERED_BY_TEST", "evidence": "save_load_roundtrip."},
+  {"id": 14, "name": "Compatibilidad con partidas anteriores", "status": "COVERED_BY_TEST", "evidence": "migrates_older_version_with_defaults."},
+  {"id": 15, "name": "Uso de placeholders", "status": "COVERED_BY_STATIC_VALIDATION", "evidence": "validate_phase4i: 649 comprobaciones, 163 PLACEHOLDER."},
+  {"id": 16, "name": "Reproduccion de efectos de audio", "status": "PARTIAL", "evidence": "9 MP3 extraidos y hashes verificados; no hay prueba instrumentada de reproduccion."},
+  {"id": 17, "name": "Renderizado de recursos originales", "status": "PARTIAL", "evidence": "58 simbolos integrados y archivos validados; no hay prueba instrumentada en Android."}
+ ],
+ "not_executed": [
+  "Pruebas instrumentadas Android",
+  "Instalacion del APK en el dispositivo (firma incompatible)",
+  "Prueba visual en pantalla del APK"
+ ]
+}
