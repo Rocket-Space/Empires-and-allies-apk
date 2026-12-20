@@ -1,0 +1,5262 @@
+{
+ "animations": {
+  "AirStrikeHit1": {
+   "name": "AirStrikeHit1",
+   "url": "assets/game/consumables/Consumables.swf/AirStrikeHit1",
+   "status": "needs_render",
+   "symbol": "AirStrikeHit1",
+   "tag_id": 221,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "AirStrikeHit2": {
+   "name": "AirStrikeHit2",
+   "url": "assets/game/consumables/Consumables.swf/AirStrikeHit2",
+   "status": "needs_render",
+   "symbol": "AirStrikeHit2",
+   "tag_id": 216,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "AirStrikeHit3": {
+   "name": "AirStrikeHit3",
+   "url": "assets/game/consumables/Consumables.swf/AirStrikeHit3",
+   "status": "needs_render",
+   "symbol": "AirStrikeHit3",
+   "tag_id": 226,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "AntiBallisticMissileFire": {
+   "name": "AntiBallisticMissileFire",
+   "url": "assets/game/fx/IslandMayhemFX.swf/AntiBallisticMissileFire",
+   "status": "needs_render",
+   "symbol": "AntiBallisticMissileFire",
+   "tag_id": 15,
+   "source": "assets/sol_assets_octdict/assets/game/fx/IslandMayhemFX.swf"
+  },
+  "AntiBallisticMissileHit": {
+   "name": "AntiBallisticMissileHit",
+   "url": "assets/game/fx/IslandMayhemFX.swf/AntiBallisticMissileHit",
+   "status": "needs_render",
+   "symbol": "AntiBallisticMissileHit",
+   "tag_id": 18,
+   "source": "assets/sol_assets_octdict/assets/game/fx/IslandMayhemFX.swf"
+  },
+  "AreaBarrage": {
+   "name": "AreaBarrage",
+   "url": "assets/game/fx/Weapon_FX.swf/ExocetLevel3Hit",
+   "status": "needs_render",
+   "symbol": "ExocetLevel3Hit",
+   "tag_id": 913,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Fire_NE": {
+   "name": "Bomb_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Fire_NE",
+   "status": "needs_render",
+   "symbol": "Bomb_Fire_NE",
+   "tag_id": 748,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Fire_SW": {
+   "name": "Bomb_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Fire_SW",
+   "status": "needs_render",
+   "symbol": "Bomb_Fire_SW",
+   "tag_id": 749,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Hit_NE": {
+   "name": "Bomb_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Hit_NE",
+   "status": "needs_render",
+   "symbol": "Bomb_Hit_NE",
+   "tag_id": 754,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Hit_SW": {
+   "name": "Bomb_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Hit_SW",
+   "status": "needs_render",
+   "symbol": "Bomb_Hit_SW",
+   "tag_id": 755,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Miss_Land_NE": {
+   "name": "Bomb_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "Bomb_Miss_Land_NE",
+   "tag_id": 752,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Miss_Land_SW": {
+   "name": "Bomb_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "Bomb_Miss_Land_SW",
+   "tag_id": 751,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Miss_Water_NE": {
+   "name": "Bomb_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "Bomb_Miss_Water_NE",
+   "tag_id": 753,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Bomb_Miss_Water_SW": {
+   "name": "Bomb_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Bomb_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "Bomb_Miss_Water_SW",
+   "tag_id": 750,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "BuffAccuracyCast": {
+   "name": "BuffAccuracyCast",
+   "url": "assets/game/consumables/Consumables.swf/BuffAccuracyCast",
+   "status": "needs_render",
+   "symbol": "BuffAccuracyCast",
+   "tag_id": 167,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "BuffEvasiveCast": {
+   "name": "BuffEvasiveCast",
+   "url": "assets/game/consumables/Consumables.swf/BuffEvasiveManueversCast",
+   "status": "needs_render",
+   "symbol": "BuffEvasiveManueversCast",
+   "tag_id": 244,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "BuffExplosiveBulletCast": {
+   "name": "BuffExplosiveBulletCast",
+   "url": "assets/game/consumables/Consumables.swf/BuffExplosiveBulletCast",
+   "status": "needs_render",
+   "symbol": "BuffExplosiveBulletCast",
+   "tag_id": 191,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "BuffHealthCast": {
+   "name": "BuffHealthCast",
+   "url": "assets/game/consumables/Consumables.swf/BuffHealthCast",
+   "status": "needs_render",
+   "symbol": "BuffHealthCast",
+   "tag_id": 175,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "BuffHunkerDownCast": {
+   "name": "BuffHunkerDownCast",
+   "url": "assets/game/consumables/Consumables.swf/BuffHunkerDownCast",
+   "status": "needs_render",
+   "symbol": "BuffHunkerDownCast",
+   "tag_id": 144,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "BuffPowerBurstCast": {
+   "name": "BuffPowerBurstCast",
+   "url": "assets/game/consumables/Consumables.swf/BuffPowerBurstCast",
+   "status": "needs_render",
+   "symbol": "BuffPowerBurstCast",
+   "tag_id": 199,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "Cannon_Fire_Air_NE": {
+   "name": "Cannon_Fire_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Fire_Air_NE",
+   "status": "needs_render",
+   "symbol": "Cannon_Fire_Air_NE",
+   "tag_id": 561,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Fire_Air_SW": {
+   "name": "Cannon_Fire_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Fire_Air_SW",
+   "status": "needs_render",
+   "symbol": "Cannon_Fire_Air_SW",
+   "tag_id": 589,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Fire_NE": {
+   "name": "Cannon_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Fire_NE",
+   "status": "needs_render",
+   "symbol": "Cannon_Fire_NE",
+   "tag_id": 562,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Fire_SW": {
+   "name": "Cannon_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Fire_SW",
+   "status": "needs_render",
+   "symbol": "Cannon_Fire_SW",
+   "tag_id": 594,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Hit_NE": {
+   "name": "Cannon_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Hit_NE",
+   "status": "needs_render",
+   "symbol": "Cannon_Hit_NE",
+   "tag_id": 601,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Hit_SW": {
+   "name": "Cannon_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Hit_SW",
+   "status": "needs_render",
+   "symbol": "Cannon_Hit_SW",
+   "tag_id": 602,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Miss_Air_NE": {
+   "name": "Cannon_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "Cannon_Miss_Air_NE",
+   "tag_id": 598,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Miss_Air_SW": {
+   "name": "Cannon_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "Cannon_Miss_Air_SW",
+   "tag_id": 596,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Miss_Land_NE": {
+   "name": "Cannon_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "Cannon_Miss_Land_NE",
+   "tag_id": 599,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Miss_Land_SW": {
+   "name": "Cannon_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "Cannon_Miss_Land_SW",
+   "tag_id": 595,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Miss_Water_NE": {
+   "name": "Cannon_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "Cannon_Miss_Water_NE",
+   "tag_id": 600,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Cannon_Miss_Water_SW": {
+   "name": "Cannon_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Cannon_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "Cannon_Miss_Water_SW",
+   "tag_id": 597,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Fire_NE": {
+   "name": "CarrierA_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Fire_NE",
+   "status": "needs_render",
+   "symbol": "CarrierA_Fire_NE",
+   "tag_id": 842,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Fire_SW": {
+   "name": "CarrierA_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Fire_SW",
+   "status": "needs_render",
+   "symbol": "CarrierA_Fire_SW",
+   "tag_id": 841,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Hit_NE": {
+   "name": "CarrierA_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Hit_NE",
+   "status": "needs_render",
+   "symbol": "CarrierA_Hit_NE",
+   "tag_id": 851,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Hit_SW": {
+   "name": "CarrierA_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Hit_SW",
+   "status": "needs_render",
+   "symbol": "CarrierA_Hit_SW",
+   "tag_id": 850,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Miss_Air_NE": {
+   "name": "CarrierA_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "CarrierA_Miss_Air_NE",
+   "tag_id": 844,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Miss_Air_SW": {
+   "name": "CarrierA_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "CarrierA_Miss_Air_SW",
+   "tag_id": 845,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Miss_Land_NE": {
+   "name": "CarrierA_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "CarrierA_Miss_Land_NE",
+   "tag_id": 848,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Miss_Land_SW": {
+   "name": "CarrierA_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "CarrierA_Miss_Land_SW",
+   "tag_id": 849,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Miss_Water_NE": {
+   "name": "CarrierA_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "CarrierA_Miss_Water_NE",
+   "tag_id": 846,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierA_Miss_Water_SW": {
+   "name": "CarrierA_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierA_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "CarrierA_Miss_Water_SW",
+   "tag_id": 847,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Fire_NE": {
+   "name": "CarrierB_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Fire_NE",
+   "status": "needs_render",
+   "symbol": "CarrierB_Fire_NE",
+   "tag_id": 823,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Fire_SW": {
+   "name": "CarrierB_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Fire_SW",
+   "status": "needs_render",
+   "symbol": "CarrierB_Fire_SW",
+   "tag_id": 822,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Hit_NE": {
+   "name": "CarrierB_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Hit_NE",
+   "status": "needs_render",
+   "symbol": "CarrierB_Hit_NE",
+   "tag_id": 832,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Hit_SW": {
+   "name": "CarrierB_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Hit_SW",
+   "status": "needs_render",
+   "symbol": "CarrierB_Hit_SW",
+   "tag_id": 831,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Miss_Air_NE": {
+   "name": "CarrierB_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "CarrierB_Miss_Air_NE",
+   "tag_id": 830,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Miss_Air_SW": {
+   "name": "CarrierB_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "CarrierB_Miss_Air_SW",
+   "tag_id": 829,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Miss_Land_NE": {
+   "name": "CarrierB_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "CarrierB_Miss_Land_NE",
+   "tag_id": 828,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Miss_Land_SW": {
+   "name": "CarrierB_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "CarrierB_Miss_Land_SW",
+   "tag_id": 827,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Miss_Water_NE": {
+   "name": "CarrierB_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "CarrierB_Miss_Water_NE",
+   "tag_id": 826,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "CarrierB_Miss_Water_SW": {
+   "name": "CarrierB_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/CarrierB_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "CarrierB_Miss_Water_SW",
+   "tag_id": 825,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Death_Generic": {
+   "name": "Death_Generic",
+   "url": "assets/game/fx/Weapon_FX.swf/Death_Generic",
+   "status": "needs_render",
+   "symbol": "Death_Generic",
+   "tag_id": 813,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "DebuffAccuracyCast": {
+   "name": "DebuffAccuracyCast",
+   "url": "assets/game/consumables/Consumables.swf/DebuffAccuracyCast",
+   "status": "needs_render",
+   "symbol": "DebuffAccuracyCast",
+   "tag_id": 159,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "DebuffIncendiaryRocket": {
+   "name": "DebuffIncendiaryRocket",
+   "url": "assets/game/consumables/Consumables.swf/DebuffIncendiaryRocket",
+   "status": "needs_render",
+   "symbol": "DebuffIncendiaryRocket",
+   "tag_id": 257,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "DebuffPowerDrainCast": {
+   "name": "DebuffPowerDrainCast",
+   "url": "assets/game/consumables/Consumables.swf/DebuffPowerDrainCast",
+   "status": "needs_render",
+   "symbol": "DebuffPowerDrainCast",
+   "tag_id": 207,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "EMPCast": {
+   "name": "EMPCast",
+   "url": "assets/game/consumables/Consumables.swf/EMPCast",
+   "status": "needs_render",
+   "symbol": "EMPCast",
+   "tag_id": 236,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "ElementZ_Cannon_Fire_Land_NE": {
+   "name": "ElementZ_Cannon_Fire_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Fire_Land_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Fire_Land_NE",
+   "tag_id": 71,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Fire_Land_SW": {
+   "name": "ElementZ_Cannon_Fire_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Fire_Land_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Fire_Land_SW",
+   "tag_id": 91,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Hit_NE": {
+   "name": "ElementZ_Cannon_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Hit_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Hit_NE",
+   "tag_id": 257,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Hit_SW": {
+   "name": "ElementZ_Cannon_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Hit_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Hit_SW",
+   "tag_id": 261,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Miss_Air_NE": {
+   "name": "ElementZ_Cannon_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Miss_Air_NE",
+   "tag_id": 93,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Miss_Air_SW": {
+   "name": "ElementZ_Cannon_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Miss_Air_SW",
+   "tag_id": 258,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Miss_Land_NE": {
+   "name": "ElementZ_Cannon_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Miss_Land_NE",
+   "tag_id": 220,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Miss_Land_SW": {
+   "name": "ElementZ_Cannon_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Miss_Land_SW",
+   "tag_id": 260,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Miss_Water_NE": {
+   "name": "ElementZ_Cannon_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Miss_Water_NE",
+   "tag_id": 156,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Cannon_Miss_Water_SW": {
+   "name": "ElementZ_Cannon_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Cannon_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Cannon_Miss_Water_SW",
+   "tag_id": 259,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Generic_Fire": {
+   "name": "ElementZ_Generic_Fire",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Generic_Fire",
+   "status": "needs_render",
+   "symbol": "ElementZ_Generic_Fire",
+   "tag_id": 991,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_MG_Fire_Land_NE": {
+   "name": "ElementZ_MG_Fire_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_MG_Fire_Land_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_MG_Fire_Land_NE",
+   "tag_id": 15,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_MG_Fire_Land_SW": {
+   "name": "ElementZ_MG_Fire_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_MG_Fire_Land_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_MG_Fire_Land_SW",
+   "tag_id": 14,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_MG_Suppression_Hit_NE": {
+   "name": "ElementZ_MG_Suppression_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_MG_Suppression_Hit_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_MG_Suppression_Hit_NE",
+   "tag_id": 993,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_MG_Suppression_Hit_SW": {
+   "name": "ElementZ_MG_Suppression_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_MG_Suppression_Hit_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_MG_Suppression_Hit_SW",
+   "tag_id": 992,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Barrage_Fire_Air_NE": {
+   "name": "ElementZ_Missile_Barrage_Fire_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Barrage_Fire_Air_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Barrage_Fire_Air_NE",
+   "tag_id": 1078,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Barrage_Fire_Air_SW": {
+   "name": "ElementZ_Missile_Barrage_Fire_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Barrage_Fire_Air_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Barrage_Fire_Air_SW",
+   "tag_id": 1074,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Barrage_Fire_Land_NE": {
+   "name": "ElementZ_Missile_Barrage_Fire_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Barrage_Fire_Land_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Barrage_Fire_Land_NE",
+   "tag_id": 1080,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Barrage_Fire_Land_SW": {
+   "name": "ElementZ_Missile_Barrage_Fire_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Barrage_Fire_Land_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Barrage_Fire_Land_SW",
+   "tag_id": 1076,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Barrage_Hit_NE": {
+   "name": "ElementZ_Missile_Barrage_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Barrage_Hit_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Barrage_Hit_NE",
+   "tag_id": 1072,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Barrage_Hit_SW": {
+   "name": "ElementZ_Missile_Barrage_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Barrage_Hit_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Barrage_Hit_SW",
+   "tag_id": 1223,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Fire_Air_NE": {
+   "name": "ElementZ_Missile_Fire_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Fire_Air_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Fire_Air_NE",
+   "tag_id": 1070,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Fire_Air_SW": {
+   "name": "ElementZ_Missile_Fire_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Fire_Air_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Fire_Air_SW",
+   "tag_id": 1069,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Fire_Land_NE": {
+   "name": "ElementZ_Missile_Fire_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Fire_Land_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Fire_Land_NE",
+   "tag_id": 1066,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Fire_Land_SW": {
+   "name": "ElementZ_Missile_Fire_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Fire_Land_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Fire_Land_SW",
+   "tag_id": 1068,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Hit_NE": {
+   "name": "ElementZ_Missile_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Hit_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Hit_NE",
+   "tag_id": 1064,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Hit_SW": {
+   "name": "ElementZ_Missile_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Hit_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Hit_SW",
+   "tag_id": 1062,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Miss_Air_NE": {
+   "name": "ElementZ_Missile_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Miss_Air_NE",
+   "tag_id": 1014,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Miss_Air_SW": {
+   "name": "ElementZ_Missile_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Miss_Air_SW",
+   "tag_id": 1021,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Miss_Land_NE": {
+   "name": "ElementZ_Missile_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Miss_Land_NE",
+   "tag_id": 1020,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Miss_Land_SW": {
+   "name": "ElementZ_Missile_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Miss_Land_SW",
+   "tag_id": 1018,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Miss_Water_NE": {
+   "name": "ElementZ_Missile_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Miss_Water_NE",
+   "tag_id": 1017,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_Missile_Miss_Water_SW": {
+   "name": "ElementZ_Missile_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_Missile_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "ElementZ_Missile_Miss_Water_SW",
+   "tag_id": 1015,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ElementZ_SmokeScreen_Hit": {
+   "name": "ElementZ_SmokeScreen_Hit",
+   "url": "assets/game/fx/Weapon_FX.swf/ElementZ_SmokeScreen_Hit",
+   "status": "needs_render",
+   "symbol": "ElementZ_SmokeScreen_Hit",
+   "tag_id": 1003,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ExocetHit1": {
+   "name": "ExocetHit1",
+   "url": "assets/game/fx/Weapon_FX.swf/ExocetLevel1Hit",
+   "status": "needs_render",
+   "symbol": "ExocetLevel1Hit",
+   "tag_id": 914,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ExocetHit2": {
+   "name": "ExocetHit2",
+   "url": "assets/game/fx/Weapon_FX.swf/ExocetLevel2Hit",
+   "status": "needs_render",
+   "symbol": "ExocetLevel2Hit",
+   "tag_id": 864,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "ExocetHit3": {
+   "name": "ExocetHit3",
+   "url": "assets/game/fx/Weapon_FX.swf/ExocetLevel3Hit",
+   "status": "needs_render",
+   "symbol": "ExocetLevel3Hit",
+   "tag_id": 913,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Fire_NE": {
+   "name": "Fireball_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Fire_NE",
+   "status": "needs_render",
+   "symbol": "Fireball_Fire_NE",
+   "tag_id": 944,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Fire_SW": {
+   "name": "Fireball_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Fire_SW",
+   "status": "needs_render",
+   "symbol": "Fireball_Fire_SW",
+   "tag_id": 940,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Hit_NE": {
+   "name": "Fireball_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Hit_NE",
+   "status": "needs_render",
+   "symbol": "Fireball_Hit_NE",
+   "tag_id": 952,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Hit_SW": {
+   "name": "Fireball_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Hit_SW",
+   "status": "needs_render",
+   "symbol": "Fireball_Hit_SW",
+   "tag_id": 948,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Miss_Air_NE": {
+   "name": "Fireball_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "Fireball_Miss_Air_NE",
+   "tag_id": 949,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Miss_Air_SW": {
+   "name": "Fireball_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "Fireball_Miss_Air_SW",
+   "tag_id": 945,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Miss_Land_NE": {
+   "name": "Fireball_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "Fireball_Miss_Land_NE",
+   "tag_id": 950,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Miss_Land_SW": {
+   "name": "Fireball_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "Fireball_Miss_Land_SW",
+   "tag_id": 946,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Miss_Water_NE": {
+   "name": "Fireball_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "Fireball_Miss_Water_NE",
+   "tag_id": 951,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Fireball_Miss_Water_SW": {
+   "name": "Fireball_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Fireball_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "Fireball_Miss_Water_SW",
+   "tag_id": 947,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "FlackBarrage3Hit": {
+   "name": "FlackBarrage3Hit",
+   "url": "assets/game/fx/Weapon_FX.swf/FlackBarrage3Hit",
+   "status": "needs_render",
+   "symbol": "FlackBarrage3Hit",
+   "tag_id": 912,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Land_Death_Infantry": {
+   "name": "Land_Death_Infantry",
+   "url": "assets/game/fx/Weapon_FX.swf/Land_Death_Infantry",
+   "status": "needs_render",
+   "symbol": "Land_Death_Infantry",
+   "tag_id": 808,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Land_Death_Tank": {
+   "name": "Land_Death_Tank",
+   "url": "assets/game/fx/Weapon_FX.swf/Land_Death_Tank",
+   "status": "needs_render",
+   "symbol": "Land_Death_Tank",
+   "tag_id": 812,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "LunarHit": {
+   "name": "LunarHit",
+   "url": "assets/game/consumables/Consumables.swf/LunarHit",
+   "status": "needs_render",
+   "symbol": "LunarHit",
+   "tag_id": 71,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "MachineGun_Fire_Air_NE": {
+   "name": "MachineGun_Fire_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_MuzzleFlash_Air_NE",
+   "status": "needs_render",
+   "symbol": "MG_MuzzleFlash_Air_NE",
+   "tag_id": 404,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Fire_Air_SW": {
+   "name": "MachineGun_Fire_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_MuzzleFlash_Air_SW",
+   "status": "needs_render",
+   "symbol": "MG_MuzzleFlash_Air_SW",
+   "tag_id": 417,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Fire_Land_NE": {
+   "name": "MachineGun_Fire_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_MuzzleFlash_Land_NE",
+   "status": "needs_render",
+   "symbol": "MG_MuzzleFlash_Land_NE",
+   "tag_id": 403,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Fire_Land_SW": {
+   "name": "MachineGun_Fire_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_MuzzleFlash_Land_SW",
+   "status": "needs_render",
+   "symbol": "MG_MuzzleFlash_Land_SW",
+   "tag_id": 416,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Hit_NE": {
+   "name": "MachineGun_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Hit_NE",
+   "status": "needs_render",
+   "symbol": "MG_Hit_NE",
+   "tag_id": 455,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Hit_SW": {
+   "name": "MachineGun_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Hit_SW",
+   "status": "needs_render",
+   "symbol": "MG_Hit_SW",
+   "tag_id": 456,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Miss_Air_NE": {
+   "name": "MachineGun_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "MG_Miss_Air_NE",
+   "tag_id": 388,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Miss_Air_SW": {
+   "name": "MachineGun_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "MG_Miss_Air_SW",
+   "tag_id": 389,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Miss_Land_NE": {
+   "name": "MachineGun_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "MG_Miss_Land_NE",
+   "tag_id": 321,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Miss_Land_SW": {
+   "name": "MachineGun_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "MG_Miss_Land_SW",
+   "tag_id": 390,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Miss_Water_NE": {
+   "name": "MachineGun_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "MG_Miss_Water_NE",
+   "tag_id": 387,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "MachineGun_Miss_Water_SW": {
+   "name": "MachineGun_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/MG_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "MG_Miss_Water_SW",
+   "tag_id": 391,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Fire_Land_NE": {
+   "name": "Missile_Fire_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Fire_Land_NE",
+   "status": "needs_render",
+   "symbol": "Missile_Fire_Land_NE",
+   "tag_id": 527,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Fire_Land_SW": {
+   "name": "Missile_Fire_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Fire_Land_SW",
+   "status": "needs_render",
+   "symbol": "Missile_Fire_Land_SW",
+   "tag_id": 530,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Fire_NE": {
+   "name": "Missile_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Fire_NE",
+   "status": "needs_render",
+   "symbol": "Missile_Fire_NE",
+   "tag_id": 528,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Fire_SW": {
+   "name": "Missile_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Fire_SW",
+   "status": "needs_render",
+   "symbol": "Missile_Fire_SW",
+   "tag_id": 531,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Hit_NE": {
+   "name": "Missile_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Hit_NE",
+   "status": "needs_render",
+   "symbol": "Missile_Hit_NE",
+   "tag_id": 524,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Hit_SW": {
+   "name": "Missile_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Hit_SW",
+   "status": "needs_render",
+   "symbol": "Missile_Hit_SW",
+   "tag_id": 525,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Miss_Air_NE": {
+   "name": "Missile_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "Missile_Miss_Air_NE",
+   "tag_id": 479,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Miss_Air_SW": {
+   "name": "Missile_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "Missile_Miss_Air_SW",
+   "tag_id": 473,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Miss_Land_NE": {
+   "name": "Missile_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "Missile_Miss_Land_NE",
+   "tag_id": 481,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Miss_Land_SW": {
+   "name": "Missile_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "Missile_Miss_Land_SW",
+   "tag_id": 476,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Miss_Water_NE": {
+   "name": "Missile_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "Missile_Miss_Water_NE",
+   "tag_id": 483,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Missile_Miss_Water_SW": {
+   "name": "Missile_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Missile_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "Missile_Miss_Water_SW",
+   "tag_id": 478,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Plant_RailGun_Fire_Air_NE": {
+   "name": "Plant_RailGun_Fire_Air_NE",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_Air_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Fire_Air_SW": {
+   "name": "Plant_RailGun_Fire_Air_SW",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_Air_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Fire_NE": {
+   "name": "Plant_RailGun_Fire_NE",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Fire_SW": {
+   "name": "Plant_RailGun_Fire_SW",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Fire_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Hit_NE": {
+   "name": "Plant_RailGun_Hit_NE",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Hit_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Hit_SW": {
+   "name": "Plant_RailGun_Hit_SW",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Hit_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Air_NE": {
+   "name": "Plant_RailGun_Miss_Air_NE",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Air_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Air_SW": {
+   "name": "Plant_RailGun_Miss_Air_SW",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Air_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Land_NE": {
+   "name": "Plant_RailGun_Miss_Land_NE",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Land_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Land_SW": {
+   "name": "Plant_RailGun_Miss_Land_SW",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Land_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Water_NE": {
+   "name": "Plant_RailGun_Miss_Water_NE",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Water_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Water_SW": {
+   "name": "Plant_RailGun_Miss_Water_SW",
+   "url": "assets/game/fx/Plant_Weapon_FX.swf/Plant_RailGun_Miss_Water_SW",
+   "status": "missing_swf"
+  },
+  "PoisonGasCast": {
+   "name": "PoisonGasCast",
+   "url": "assets/game/consumables/Consumables.swf/PoisonGasCast",
+   "status": "needs_render",
+   "symbol": "PoisonGasCast",
+   "tag_id": 128,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "RailGun_Fire_Air_NE": {
+   "name": "RailGun_Fire_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Fire_Air_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Fire_Air_NE",
+   "tag_id": 698,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Fire_Air_SW": {
+   "name": "RailGun_Fire_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Fire_Air_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Fire_Air_SW",
+   "tag_id": 743,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Fire_NE": {
+   "name": "RailGun_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Fire_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Fire_NE",
+   "tag_id": 699,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Fire_SW": {
+   "name": "RailGun_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Fire_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Fire_SW",
+   "tag_id": 744,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Hit_NE": {
+   "name": "RailGun_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Hit_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Hit_NE",
+   "tag_id": 654,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Hit_SW": {
+   "name": "RailGun_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Hit_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Hit_SW",
+   "tag_id": 650,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Miss_Air_NE": {
+   "name": "RailGun_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Miss_Air_NE",
+   "tag_id": 651,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Miss_Air_SW": {
+   "name": "RailGun_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Miss_Air_SW",
+   "tag_id": 648,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Miss_Land_NE": {
+   "name": "RailGun_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Miss_Land_NE",
+   "tag_id": 652,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Miss_Land_SW": {
+   "name": "RailGun_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Miss_Land_SW",
+   "tag_id": 647,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Miss_Water_NE": {
+   "name": "RailGun_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Miss_Water_NE",
+   "tag_id": 653,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Miss_Water_SW": {
+   "name": "RailGun_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Miss_Water_SW",
+   "tag_id": 649,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_White_Fire_Air_NE": {
+   "name": "RailGun_White_Fire_Air_NE",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_Air_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Fire_Air_SW": {
+   "name": "RailGun_White_Fire_Air_SW",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_Air_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Fire_NE": {
+   "name": "RailGun_White_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Fire_SW": {
+   "name": "RailGun_White_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Fire_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Hit_NE": {
+   "name": "RailGun_White_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Hit_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Hit_SW": {
+   "name": "RailGun_White_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Hit_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Air_NE": {
+   "name": "RailGun_White_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Air_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Air_SW": {
+   "name": "RailGun_White_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Air_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Land_NE": {
+   "name": "RailGun_White_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Land_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Land_SW": {
+   "name": "RailGun_White_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Land_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Water_NE": {
+   "name": "RailGun_White_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Water_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Water_SW": {
+   "name": "RailGun_White_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX_01.swf/RailGun_White_Miss_Water_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_Yellow_Fire_Air_NE": {
+   "name": "RailGun_Yellow_Fire_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Fire_Air_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Fire_Air_NE",
+   "tag_id": 1176,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Fire_Air_SW": {
+   "name": "RailGun_Yellow_Fire_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Fire_Air_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Fire_Air_SW",
+   "tag_id": 1221,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Fire_NE": {
+   "name": "RailGun_Yellow_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Fire_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Fire_NE",
+   "tag_id": 1177,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Fire_SW": {
+   "name": "RailGun_Yellow_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Fire_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Fire_SW",
+   "tag_id": 1222,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Hit_NE": {
+   "name": "RailGun_Yellow_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Hit_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Hit_NE",
+   "tag_id": 1132,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Hit_SW": {
+   "name": "RailGun_Yellow_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Hit_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Hit_SW",
+   "tag_id": 1128,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Miss_Air_NE": {
+   "name": "RailGun_Yellow_Miss_Air_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Miss_Air_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Miss_Air_NE",
+   "tag_id": 1129,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Miss_Air_SW": {
+   "name": "RailGun_Yellow_Miss_Air_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Miss_Air_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Miss_Air_SW",
+   "tag_id": 1126,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Miss_Land_NE": {
+   "name": "RailGun_Yellow_Miss_Land_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Miss_Land_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Miss_Land_NE",
+   "tag_id": 1130,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Miss_Land_SW": {
+   "name": "RailGun_Yellow_Miss_Land_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Miss_Land_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Miss_Land_SW",
+   "tag_id": 1125,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Miss_Water_NE": {
+   "name": "RailGun_Yellow_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Miss_Water_NE",
+   "tag_id": 1131,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RailGun_Yellow_Miss_Water_SW": {
+   "name": "RailGun_Yellow_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/RailGun_Yellow_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "RailGun_Yellow_Miss_Water_SW",
+   "tag_id": 1127,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "RedNukeCast": {
+   "name": "RedNukeCast",
+   "url": "assets/game/consumables/Consumables.swf/RedNukeCast",
+   "status": "needs_render",
+   "symbol": "RedNukeCast",
+   "tag_id": 107,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "Sea_Death": {
+   "name": "Sea_Death",
+   "url": "assets/game/fx/Weapon_FX.swf/Sea_Death",
+   "status": "needs_render",
+   "symbol": "Sea_Death",
+   "tag_id": 803,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Shield_Break": {
+   "name": "Shield_Break",
+   "url": "assets/game/consumables/Consumables.swf/Shield_Animation_Stop",
+   "status": "needs_render",
+   "symbol": "Shield_Animation_Stop",
+   "tag_id": 94,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "Shield_Glow": {
+   "name": "Shield_Glow",
+   "url": "assets/game/consumables/Consumables.swf/Shield_Animation_Start",
+   "status": "needs_render",
+   "symbol": "Shield_Animation_Start",
+   "tag_id": 93,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "TacticalNukeCast": {
+   "name": "TacticalNukeCast",
+   "url": "assets/game/consumables/Consumables.swf/NukeCast",
+   "status": "needs_render",
+   "symbol": "NukeCast",
+   "tag_id": 110,
+   "source": "assets/sol_assets_octdict/assets/game/consumables/Consumables.swf"
+  },
+  "Torpedo_Fire_NE": {
+   "name": "Torpedo_Fire_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Torpedo_Fire_NE",
+   "status": "needs_render",
+   "symbol": "Torpedo_Fire_NE",
+   "tag_id": 765,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Torpedo_Fire_SW": {
+   "name": "Torpedo_Fire_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Torpedo_Fire_SW",
+   "status": "needs_render",
+   "symbol": "Torpedo_Fire_SW",
+   "tag_id": 766,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Torpedo_Hit_NE": {
+   "name": "Torpedo_Hit_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Torpedo_Hit_NE",
+   "status": "needs_render",
+   "symbol": "Torpedo_Hit_NE",
+   "tag_id": 770,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Torpedo_Hit_SW": {
+   "name": "Torpedo_Hit_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Torpedo_Hit_SW",
+   "status": "needs_render",
+   "symbol": "Torpedo_Hit_SW",
+   "tag_id": 771,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Torpedo_Miss_Water_NE": {
+   "name": "Torpedo_Miss_Water_NE",
+   "url": "assets/game/fx/Weapon_FX.swf/Torpedo_Miss_Water_NE",
+   "status": "needs_render",
+   "symbol": "Torpedo_Miss_Water_NE",
+   "tag_id": 767,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "Torpedo_Miss_Water_SW": {
+   "name": "Torpedo_Miss_Water_SW",
+   "url": "assets/game/fx/Weapon_FX.swf/Torpedo_Miss_Water_SW",
+   "status": "needs_render",
+   "symbol": "Torpedo_Miss_Water_SW",
+   "tag_id": 768,
+   "source": "assets/sol_assets_octdict/assets/game/fx/Weapon_FX.swf"
+  },
+  "VillianBallisticMissileHit": {
+   "name": "VillianBallisticMissileHit",
+   "url": "assets/game/fx/IslandMayhemFX.swf/VillianBallisticMissileHit",
+   "status": "needs_render",
+   "symbol": "VillianBallisticMissileHit",
+   "tag_id": 34,
+   "source": "assets/sol_assets_octdict/assets/game/fx/IslandMayhemFX.swf"
+  }
+ },
+ "fxs": {
+  "Grenade_Fire_NE": {
+   "anim": "Cannon_Fire_NE",
+   "status": "needs_render"
+  },
+  "Grenade_Fire_SW": {
+   "anim": "Cannon_Fire_SW",
+   "status": "needs_render"
+  },
+  "Grenade_Hit_NE": {
+   "anim": "Cannon_Hit_NE",
+   "status": "needs_render"
+  },
+  "Grenade_Hit_SW": {
+   "anim": "Cannon_Hit_SW",
+   "status": "needs_render"
+  },
+  "Grenade_Miss_Land_NE": {
+   "anim": "Cannon_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Grenade_Miss_Land_SW": {
+   "anim": "Cannon_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Fire_NE": {
+   "anim": "Cannon_Fire_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Fire_SW": {
+   "anim": "Cannon_Fire_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Fire_Air_NE": {
+   "anim": "Cannon_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Fire_Air_SW": {
+   "anim": "Cannon_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Hit_NE": {
+   "anim": "Cannon_Hit_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Hit_SW": {
+   "anim": "Cannon_Hit_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Miss_Water_NE": {
+   "anim": "Cannon_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Miss_Water_SW": {
+   "anim": "Cannon_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Miss_Air_NE": {
+   "anim": "Cannon_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Miss_Air_SW": {
+   "anim": "Cannon_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Miss_Land_NE": {
+   "anim": "Cannon_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Miss_Land_SW": {
+   "anim": "Cannon_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Medium_Fire_NE": {
+   "anim": "Cannon_Fire_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Medium_Fire_SW": {
+   "anim": "Cannon_Fire_SW",
+   "status": "needs_render"
+  },
+  "Cannon_Large_Fire_NE": {
+   "anim": "Cannon_Fire_NE",
+   "status": "needs_render"
+  },
+  "Cannon_Large_Fire_SW": {
+   "anim": "Cannon_Fire_SW",
+   "status": "needs_render"
+  },
+  "Fireball_Fire_NE": {
+   "anim": "Fireball_Fire_NE",
+   "status": "needs_render"
+  },
+  "Fireball_Fire_SW": {
+   "anim": "Fireball_Fire_SW",
+   "status": "needs_render"
+  },
+  "Fireball_Hit_NE": {
+   "anim": "Fireball_Hit_NE",
+   "status": "needs_render"
+  },
+  "Fireball_Hit_SW": {
+   "anim": "Fireball_Hit_SW",
+   "status": "needs_render"
+  },
+  "Fireball_Miss_Water_NE": {
+   "anim": "Fireball_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "Fireball_Miss_Water_SW": {
+   "anim": "Fireball_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "Fireball_Miss_Air_NE": {
+   "anim": "Fireball_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "Fireball_Miss_Air_SW": {
+   "anim": "Fireball_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "Fireball_Miss_Land_NE": {
+   "anim": "Fireball_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Fireball_Miss_Land_SW": {
+   "anim": "Fireball_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "MachineGun_Fire_Land_NE": {
+   "anim": "MachineGun_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "MachineGun_Fire_Land_SW": {
+   "anim": "MachineGun_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "MachineGun_Fire_Air_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "MachineGun_Fire_Air_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "MachineGun_Fire_Inf_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "MachineGun_Fire_Inf_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "VMachineGun01_Fire_Air_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "VMachineGun01_Fire_Air_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "VMachineGun02_Fire_Air_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "VMachineGun02_Fire_Air_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "VMachineGun03_Fire_Air_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "VMachineGun03_Fire_Air_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "VMachineGun01_Fire_NE": {
+   "anim": "MachineGun_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "VMachineGun01_Fire_SW": {
+   "anim": "MachineGun_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "VMachineGun02_Fire_NE": {
+   "anim": "MachineGun_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "VMachineGun02_Fire_SW": {
+   "anim": "MachineGun_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "VMachineGun03_Fire_NE": {
+   "anim": "MachineGun_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "VMachineGun03_Fire_SW": {
+   "anim": "MachineGun_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "MachineGun_Hit_NE": {
+   "anim": "MachineGun_Hit_NE",
+   "status": "needs_render"
+  },
+  "MachineGun_Hit_SW": {
+   "anim": "MachineGun_Hit_SW",
+   "status": "needs_render"
+  },
+  "MachineGun_Miss_Air_NE": {
+   "anim": "MachineGun_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "MachineGun_Miss_Air_SW": {
+   "anim": "MachineGun_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "MachineGun_Miss_Water_NE": {
+   "anim": "MachineGun_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "MachineGun_Miss_Water_SW": {
+   "anim": "MachineGun_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "MachineGun_Miss_Land_NE": {
+   "anim": "MachineGun_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "MachineGun_Miss_Land_SW": {
+   "anim": "MachineGun_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "Rifle_Fire_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "Rifle_Fire_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "Rifle_Hit_NE": {
+   "anim": "MachineGun_Hit_NE",
+   "status": "needs_render"
+  },
+  "Rifle_Hit_SW": {
+   "anim": "MachineGun_Hit_SW",
+   "status": "needs_render"
+  },
+  "Rifle_Hit_Inf_NE": {
+   "anim": "MachineGun_Hit_NE",
+   "status": "needs_render"
+  },
+  "Rifle_Hit_Inf_SW": {
+   "anim": "MachineGun_Hit_SW",
+   "status": "needs_render"
+  },
+  "Rifle_Miss_Land_NE": {
+   "anim": "MachineGun_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Rifle_Miss_Land_SW": {
+   "anim": "MachineGun_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "Rifle_Miss_Water_NE": {
+   "anim": "MachineGun_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "Rifle_Miss_Water_SW": {
+   "anim": "MachineGun_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "Assault_Fire_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "Assault_Fire_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "Assault_Miss_Land_NE": {
+   "anim": "MachineGun_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Assault_Miss_Land_SW": {
+   "anim": "MachineGun_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "MiniGun_Fire_Air_NE": {
+   "anim": "MachineGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "MiniGun_Fire_Air_SW": {
+   "anim": "MachineGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "MiniGun_Fire_Land_NE": {
+   "anim": "MachineGun_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "MiniGun_Fire_Land_SW": {
+   "anim": "MachineGun_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "MiniGun_Hit_NE": {
+   "anim": "MachineGun_Hit_NE",
+   "status": "needs_render"
+  },
+  "MiniGun_Hit_SW": {
+   "anim": "MachineGun_Hit_SW",
+   "status": "needs_render"
+  },
+  "Minigun_Miss_Land_NE": {
+   "anim": "MachineGun_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Minigun_Miss_Land_SW": {
+   "anim": "MachineGun_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "Missile_Fire_NE": {
+   "anim": "Missile_Fire_NE",
+   "status": "needs_render"
+  },
+  "Missile_Fire_SW": {
+   "anim": "Missile_Fire_SW",
+   "status": "needs_render"
+  },
+  "Missile_Fire_Land_NE": {
+   "anim": "Missile_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "Missile_Fire_Land_SW": {
+   "anim": "Missile_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "Missile_Hit_NE": {
+   "anim": "Missile_Hit_NE",
+   "status": "needs_render"
+  },
+  "Missile_Hit_SW": {
+   "anim": "Missile_Hit_SW",
+   "status": "needs_render"
+  },
+  "Missile_Miss_Air_NE": {
+   "anim": "Missile_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "Missile_Miss_Air_SW": {
+   "anim": "Missile_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "Missile_Miss_Water_NE": {
+   "anim": "Missile_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "Missile_Miss_Water_SW": {
+   "anim": "Missile_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "Missile_Miss_Land_NE": {
+   "anim": "Missile_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Missile_Miss_Land_SW": {
+   "anim": "Missile_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Fire_NE": {
+   "anim": "RailGun_Fire_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Fire_SW": {
+   "anim": "RailGun_Fire_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Fire_Air_NE": {
+   "anim": "RailGun_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Fire_Air_SW": {
+   "anim": "RailGun_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Hit_NE": {
+   "anim": "RailGun_Hit_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Hit_SW": {
+   "anim": "RailGun_Hit_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Miss_Air_NE": {
+   "anim": "RailGun_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Miss_Air_SW": {
+   "anim": "RailGun_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Miss_Land_NE": {
+   "anim": "RailGun_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Miss_Land_SW": {
+   "anim": "RailGun_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Miss_Water_NE": {
+   "anim": "RailGun_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Miss_Water_SW": {
+   "anim": "RailGun_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "Bomb_Fire_NE": {
+   "anim": "Bomb_Fire_NE",
+   "status": "needs_render"
+  },
+  "Bomb_Fire_SW": {
+   "anim": "Bomb_Fire_SW",
+   "status": "needs_render"
+  },
+  "Bomb_Hit_NE": {
+   "anim": "Bomb_Hit_NE",
+   "status": "needs_render"
+  },
+  "Bomb_Hit_SW": {
+   "anim": "Bomb_Hit_SW",
+   "status": "needs_render"
+  },
+  "Bomb_Miss_Land_NE": {
+   "anim": "Bomb_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "Bomb_Miss_Land_SW": {
+   "anim": "Bomb_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "Bomb_Miss_Water_NE": {
+   "anim": "Bomb_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "Bomb_Miss_Water_SW": {
+   "anim": "Bomb_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "Torpedo_Fire_NE": {
+   "anim": "Torpedo_Fire_NE",
+   "status": "needs_render"
+  },
+  "Torpedo_Fire_SW": {
+   "anim": "Torpedo_Fire_SW",
+   "status": "needs_render"
+  },
+  "Torpedo_Hit_NE": {
+   "anim": "Torpedo_Hit_NE",
+   "status": "needs_render"
+  },
+  "Torpedo_Hit_SW": {
+   "anim": "Torpedo_Hit_SW",
+   "status": "needs_render"
+  },
+  "Torpedo_Miss_Water_NE": {
+   "anim": "Torpedo_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "Torpedo_Miss_Water_SW": {
+   "anim": "Torpedo_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "CarrierA_Fire_NE": {
+   "anim": "CarrierA_Fire_NE",
+   "status": "needs_render"
+  },
+  "CarrierA_Fire_SW": {
+   "anim": "CarrierA_Fire_SW",
+   "status": "needs_render"
+  },
+  "CarrierA_Hit_NE": {
+   "anim": "CarrierA_Hit_NE",
+   "status": "needs_render"
+  },
+  "CarrierA_Hit_SW": {
+   "anim": "CarrierA_Hit_SW",
+   "status": "needs_render"
+  },
+  "CarrierA_Miss_Air_NE": {
+   "anim": "CarrierA_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "CarrierA_Miss_Air_SW": {
+   "anim": "CarrierA_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "CarrierA_Miss_Water_NE": {
+   "anim": "CarrierA_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "CarrierA_Miss_Water_SW": {
+   "anim": "CarrierA_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "CarrierA_Miss_Land_NE": {
+   "anim": "CarrierA_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "CarrierA_Miss_Land_SW": {
+   "anim": "CarrierA_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "CarrierB_Fire_NE": {
+   "anim": "CarrierB_Fire_NE",
+   "status": "needs_render"
+  },
+  "CarrierB_Fire_SW": {
+   "anim": "CarrierB_Fire_SW",
+   "status": "needs_render"
+  },
+  "CarrierB_Hit_NE": {
+   "anim": "CarrierB_Hit_NE",
+   "status": "needs_render"
+  },
+  "CarrierB_Hit_SW": {
+   "anim": "CarrierB_Hit_SW",
+   "status": "needs_render"
+  },
+  "CarrierB_Miss_Air_NE": {
+   "anim": "CarrierB_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "CarrierB_Miss_Air_SW": {
+   "anim": "CarrierB_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "CarrierB_Miss_Water_NE": {
+   "anim": "CarrierB_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "CarrierB_Miss_Water_SW": {
+   "anim": "CarrierB_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "CarrierB_Miss_Land_NE": {
+   "anim": "CarrierB_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "CarrierB_Miss_Land_SW": {
+   "anim": "CarrierB_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Fire_Land_NE": {
+   "anim": "ElementZ_Cannon_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Fire_Land_SW": {
+   "anim": "ElementZ_Cannon_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Hit_NE": {
+   "anim": "ElementZ_Cannon_Hit_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Hit_SW": {
+   "anim": "ElementZ_Cannon_Hit_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Miss_Land_NE": {
+   "anim": "ElementZ_Cannon_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Miss_Land_SW": {
+   "anim": "ElementZ_Cannon_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Miss_Air_NE": {
+   "anim": "ElementZ_Cannon_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Miss_Air_SW": {
+   "anim": "ElementZ_Cannon_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Miss_Water_NE": {
+   "anim": "ElementZ_Cannon_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Cannon_Miss_Water_SW": {
+   "anim": "ElementZ_Cannon_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Fire_Air_NE": {
+   "anim": "ElementZ_Missile_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Fire_Air_SW": {
+   "anim": "ElementZ_Missile_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Fire_Land_NE": {
+   "anim": "ElementZ_Missile_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Fire_Land_SW": {
+   "anim": "ElementZ_Missile_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Barrage_Fire_Land_NE": {
+   "anim": "ElementZ_Missile_Barrage_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Barrage_Fire_Land_SW": {
+   "anim": "ElementZ_Missile_Barrage_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Barrage_Fire_Air_NE": {
+   "anim": "ElementZ_Missile_Barrage_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Barrage_Fire_Air_SW": {
+   "anim": "ElementZ_Missile_Barrage_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Barrage_Hit_NE": {
+   "anim": "ElementZ_Missile_Barrage_Hit_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Barrage_Hit_SW": {
+   "anim": "ElementZ_Missile_Barrage_Hit_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Hit_NE": {
+   "anim": "ElementZ_Missile_Hit_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Hit_SW": {
+   "anim": "ElementZ_Missile_Hit_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Miss_Air_NE": {
+   "anim": "ElementZ_Missile_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Miss_Air_SW": {
+   "anim": "ElementZ_Missile_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Miss_Water_NE": {
+   "anim": "ElementZ_Missile_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Miss_Water_SW": {
+   "anim": "ElementZ_Missile_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Miss_Land_NE": {
+   "anim": "ElementZ_Missile_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_Missile_Miss_Land_SW": {
+   "anim": "ElementZ_Missile_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_Generic_Fire": {
+   "anim": "ElementZ_Generic_Fire",
+   "status": "needs_render"
+  },
+  "ElementZ_MG_Fire_Land_NE": {
+   "anim": "ElementZ_MG_Fire_Land_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_MG_Fire_Land_SW": {
+   "anim": "ElementZ_MG_Fire_Land_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_MG_Suppression_Hit_NE": {
+   "anim": "ElementZ_MG_Suppression_Hit_NE",
+   "status": "needs_render"
+  },
+  "ElementZ_MG_Suppression_Hit_SW": {
+   "anim": "ElementZ_MG_Suppression_Hit_SW",
+   "status": "needs_render"
+  },
+  "ElementZ_SmokeScreen_Hit": {
+   "anim": "ElementZ_SmokeScreen_Hit",
+   "status": "needs_render"
+  },
+  "Death_Generic": {
+   "anim": "Death_Generic",
+   "status": "needs_render"
+  },
+  "Sea_Death": {
+   "anim": "Sea_Death",
+   "status": "needs_render"
+  },
+  "Air_Death": {
+   "anim": "Death_Generic",
+   "status": "needs_render"
+  },
+  "Land_Death_Infantry": {
+   "anim": "Land_Death_Infantry",
+   "status": "needs_render"
+  },
+  "Land_Death_Tank": {
+   "anim": "Land_Death_Tank",
+   "status": "needs_render"
+  },
+  "Sel_Infantry_Light": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_Infantry_Heavy": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_Truck": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_Vehicle": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_Tank": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_Prop": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_Jet": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_HeliSmall": {
+   "anim": null,
+   "status": null
+  },
+  "Sel_HeliLarge": {
+   "anim": null,
+   "status": null
+  },
+  "Shield_Glow": {
+   "anim": "Shield_Glow",
+   "status": "needs_render"
+  },
+  "Shield_Break": {
+   "anim": "Shield_Break",
+   "status": "needs_render"
+  },
+  "PoisonGasCast": {
+   "anim": "PoisonGasCast",
+   "status": "needs_render"
+  },
+  "TacticalNukeCast": {
+   "anim": "TacticalNukeCast",
+   "status": "needs_render"
+  },
+  "RedNukeCast": {
+   "anim": "RedNukeCast",
+   "status": "needs_render"
+  },
+  "EMPCast": {
+   "anim": "EMPCast",
+   "status": "needs_render"
+  },
+  "AirStrikeHit1": {
+   "anim": "AirStrikeHit1",
+   "status": "needs_render"
+  },
+  "AirStrikeHit2": {
+   "anim": "AirStrikeHit2",
+   "status": "needs_render"
+  },
+  "AirStrikeHit3": {
+   "anim": "AirStrikeHit3",
+   "status": "needs_render"
+  },
+  "ExocetHit1": {
+   "anim": "ExocetHit1",
+   "status": "needs_render"
+  },
+  "ExocetHit2": {
+   "anim": "ExocetHit2",
+   "status": "needs_render"
+  },
+  "ExocetHit3": {
+   "anim": "ExocetHit3",
+   "status": "needs_render"
+  },
+  "LunarHit": {
+   "anim": "LunarHit",
+   "status": "needs_render"
+  },
+  "FlackBarrage3Hit": {
+   "anim": "FlackBarrage3Hit",
+   "status": "needs_render"
+  },
+  "AreaBarrage": {
+   "anim": "AreaBarrage",
+   "status": "needs_render"
+  },
+  "DebuffIncendiaryRocket": {
+   "anim": "DebuffIncendiaryRocket",
+   "status": "needs_render"
+  },
+  "BuffHunkerDownCast": {
+   "anim": "BuffHunkerDownCast",
+   "status": "needs_render"
+  },
+  "BuffHealthCast": {
+   "anim": "BuffHealthCast",
+   "status": "needs_render"
+  },
+  "BuffExplosiveBulletCast": {
+   "anim": "BuffExplosiveBulletCast",
+   "status": "needs_render"
+  },
+  "BuffAccuracyCast": {
+   "anim": "BuffAccuracyCast",
+   "status": "needs_render"
+  },
+  "BuffPowerBurstCast": {
+   "anim": "BuffPowerBurstCast",
+   "status": "needs_render"
+  },
+  "BuffEvasiveCast": {
+   "anim": "BuffEvasiveCast",
+   "status": "needs_render"
+  },
+  "DebuffAccuracyCast": {
+   "anim": "DebuffAccuracyCast",
+   "status": "needs_render"
+  },
+  "DebuffPowerDrainCast": {
+   "anim": "DebuffPowerDrainCast",
+   "status": "needs_render"
+  },
+  "GenericDebuffSound": {
+   "anim": null,
+   "status": null
+  },
+  "GenericBuffSound": {
+   "anim": null,
+   "status": null
+  },
+  "HealBuffSound": {
+   "anim": null,
+   "status": null
+  },
+  "AntiBallisticMissileFire": {
+   "anim": "AntiBallisticMissileFire",
+   "status": "needs_render"
+  },
+  "AntiBallisticMissileHit": {
+   "anim": "AntiBallisticMissileHit",
+   "status": "needs_render"
+  },
+  "VillianBallisticMissileHit": {
+   "anim": "VillianBallisticMissileHit",
+   "status": "needs_render"
+  },
+  "RedAlert": {
+   "anim": "AntiBallisticMissileHit",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Fire_NE": {
+   "anim": "RailGun_Yellow_Fire_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Fire_SW": {
+   "anim": "RailGun_Yellow_Fire_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Fire_Air_NE": {
+   "anim": "RailGun_Yellow_Fire_Air_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Fire_Air_SW": {
+   "anim": "RailGun_Yellow_Fire_Air_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Hit_NE": {
+   "anim": "RailGun_Yellow_Hit_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Hit_SW": {
+   "anim": "RailGun_Yellow_Hit_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Miss_Air_NE": {
+   "anim": "RailGun_Yellow_Miss_Air_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Miss_Air_SW": {
+   "anim": "RailGun_Yellow_Miss_Air_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Miss_Land_NE": {
+   "anim": "RailGun_Yellow_Miss_Land_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Miss_Land_SW": {
+   "anim": "RailGun_Yellow_Miss_Land_SW",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Miss_Water_NE": {
+   "anim": "RailGun_Yellow_Miss_Water_NE",
+   "status": "needs_render"
+  },
+  "RailGun_Yellow_Miss_Water_SW": {
+   "anim": "RailGun_Yellow_Miss_Water_SW",
+   "status": "needs_render"
+  },
+  "RailGun_White_Fire_NE": {
+   "anim": "RailGun_White_Fire_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Fire_SW": {
+   "anim": "RailGun_White_Fire_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Fire_Air_NE": {
+   "anim": "RailGun_White_Fire_Air_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Fire_Air_SW": {
+   "anim": "RailGun_White_Fire_Air_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Hit_NE": {
+   "anim": "RailGun_White_Hit_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Hit_SW": {
+   "anim": "RailGun_White_Hit_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Air_NE": {
+   "anim": "RailGun_White_Miss_Air_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Air_SW": {
+   "anim": "RailGun_White_Miss_Air_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Land_NE": {
+   "anim": "RailGun_White_Miss_Land_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Land_SW": {
+   "anim": "RailGun_White_Miss_Land_SW",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Water_NE": {
+   "anim": "RailGun_White_Miss_Water_NE",
+   "status": "missing_swf"
+  },
+  "RailGun_White_Miss_Water_SW": {
+   "anim": "RailGun_White_Miss_Water_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Fire_NE": {
+   "anim": "Plant_RailGun_Fire_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Fire_SW": {
+   "anim": "Plant_RailGun_Fire_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Fire_Air_NE": {
+   "anim": "Plant_RailGun_Fire_Air_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Fire_Air_SW": {
+   "anim": "Plant_RailGun_Fire_Air_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Hit_NE": {
+   "anim": "Plant_RailGun_Hit_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Hit_SW": {
+   "anim": "Plant_RailGun_Hit_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Air_NE": {
+   "anim": "Plant_RailGun_Miss_Air_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Air_SW": {
+   "anim": "Plant_RailGun_Miss_Air_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Land_NE": {
+   "anim": "Plant_RailGun_Miss_Land_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Land_SW": {
+   "anim": "Plant_RailGun_Miss_Land_SW",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Water_NE": {
+   "anim": "Plant_RailGun_Miss_Water_NE",
+   "status": "missing_swf"
+  },
+  "Plant_RailGun_Miss_Water_SW": {
+   "anim": "Plant_RailGun_Miss_Water_SW",
+   "status": "missing_swf"
+  }
+ },
+ "weapons": {
+  "Grenade_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Grenade_Fire_NE",
+    "misswaterfx": "Cannon_Miss_Water_NE",
+    "missairfx": "Cannon_Miss_Air_NE",
+    "misslandfx": "Grenade_Miss_Land_NE",
+    "hitfx": "Grenade_Hit_NE"
+   },
+   "fxs": {
+    "Cannon_Miss_Air_NE": {
+     "anim": "Cannon_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_NE": {
+     "anim": "Cannon_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "Grenade_Fire_NE": {
+     "anim": "Cannon_Fire_NE",
+     "status": "needs_render"
+    },
+    "Grenade_Hit_NE": {
+     "anim": "Cannon_Hit_NE",
+     "status": "needs_render"
+    },
+    "Grenade_Miss_Land_NE": {
+     "anim": "Cannon_Miss_Land_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Grenade_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Grenade_Fire_SW",
+    "misswaterfx": "Cannon_Miss_Water_SW",
+    "missairfx": "Cannon_Miss_Air_SW",
+    "misslandfx": "Grenade_Miss_Land_SW",
+    "hitfx": "Grenade_Hit_SW"
+   },
+   "fxs": {
+    "Cannon_Miss_Air_SW": {
+     "anim": "Cannon_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_SW": {
+     "anim": "Cannon_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "Grenade_Fire_SW": {
+     "anim": "Cannon_Fire_SW",
+     "status": "needs_render"
+    },
+    "Grenade_Hit_SW": {
+     "anim": "Cannon_Hit_SW",
+     "status": "needs_render"
+    },
+    "Grenade_Miss_Land_SW": {
+     "anim": "Cannon_Miss_Land_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Fire_NE",
+    "misswaterfx": "Cannon_Miss_Water_NE",
+    "missairfx": "Cannon_Miss_Air_NE",
+    "misslandfx": "Cannon_Miss_Land_NE",
+    "hitfx": "Cannon_Hit_NE"
+   },
+   "fxs": {
+    "Cannon_Fire_NE": {
+     "anim": "Cannon_Fire_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Hit_NE": {
+     "anim": "Cannon_Hit_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_NE": {
+     "anim": "Cannon_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_NE": {
+     "anim": "Cannon_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_NE": {
+     "anim": "Cannon_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Fire_SW",
+    "misswaterfx": "Cannon_Miss_Water_SW",
+    "missairfx": "Cannon_Miss_Air_SW",
+    "misslandfx": "Cannon_Miss_Land_SW",
+    "hitfx": "Cannon_Hit_SW"
+   },
+   "fxs": {
+    "Cannon_Fire_SW": {
+     "anim": "Cannon_Fire_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Hit_SW": {
+     "anim": "Cannon_Hit_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_SW": {
+     "anim": "Cannon_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_SW": {
+     "anim": "Cannon_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_SW": {
+     "anim": "Cannon_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_Air_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Fire_Air_NE",
+    "misswaterfx": "Cannon_Miss_Water_NE",
+    "missairfx": "Cannon_Miss_Air_NE",
+    "misslandfx": "Cannon_Miss_Land_NE",
+    "hitfx": "Cannon_Hit_NE"
+   },
+   "fxs": {
+    "Cannon_Fire_Air_NE": {
+     "anim": "Cannon_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Hit_NE": {
+     "anim": "Cannon_Hit_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_NE": {
+     "anim": "Cannon_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_NE": {
+     "anim": "Cannon_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_NE": {
+     "anim": "Cannon_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_Air_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Fire_Air_SW",
+    "misswaterfx": "Cannon_Miss_Water_SW",
+    "missairfx": "Cannon_Miss_Air_SW",
+    "misslandfx": "Cannon_Miss_Land_SW",
+    "hitfx": "Cannon_Hit_SW"
+   },
+   "fxs": {
+    "Cannon_Fire_Air_SW": {
+     "anim": "Cannon_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Hit_SW": {
+     "anim": "Cannon_Hit_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_SW": {
+     "anim": "Cannon_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_SW": {
+     "anim": "Cannon_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_SW": {
+     "anim": "Cannon_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_Medium_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Medium_Fire_NE",
+    "misswaterfx": "Cannon_Miss_Water_NE",
+    "missairfx": "Cannon_Miss_Air_NE",
+    "misslandfx": "Cannon_Miss_Land_NE",
+    "hitfx": "Cannon_Hit_NE"
+   },
+   "fxs": {
+    "Cannon_Hit_NE": {
+     "anim": "Cannon_Hit_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Medium_Fire_NE": {
+     "anim": "Cannon_Fire_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_NE": {
+     "anim": "Cannon_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_NE": {
+     "anim": "Cannon_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_NE": {
+     "anim": "Cannon_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_Medium_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Medium_Fire_SW",
+    "misswaterfx": "Cannon_Miss_Water_SW",
+    "missairfx": "Cannon_Miss_Air_SW",
+    "misslandfx": "Cannon_Miss_Land_SW",
+    "hitfx": "Cannon_Hit_SW"
+   },
+   "fxs": {
+    "Cannon_Hit_SW": {
+     "anim": "Cannon_Hit_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Medium_Fire_SW": {
+     "anim": "Cannon_Fire_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_SW": {
+     "anim": "Cannon_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_SW": {
+     "anim": "Cannon_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_SW": {
+     "anim": "Cannon_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_Large_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Large_Fire_NE",
+    "misswaterfx": "Cannon_Miss_Water_NE",
+    "missairfx": "Cannon_Miss_Air_NE",
+    "misslandfx": "Cannon_Miss_Land_NE",
+    "hitfx": "Cannon_Hit_NE"
+   },
+   "fxs": {
+    "Cannon_Hit_NE": {
+     "anim": "Cannon_Hit_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Large_Fire_NE": {
+     "anim": "Cannon_Fire_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_NE": {
+     "anim": "Cannon_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_NE": {
+     "anim": "Cannon_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_NE": {
+     "anim": "Cannon_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Cannon_Large_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Cannon_Large_Fire_SW",
+    "misswaterfx": "Cannon_Miss_Water_SW",
+    "missairfx": "Cannon_Miss_Air_SW",
+    "misslandfx": "Cannon_Miss_Land_SW",
+    "hitfx": "Cannon_Hit_SW"
+   },
+   "fxs": {
+    "Cannon_Hit_SW": {
+     "anim": "Cannon_Hit_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Large_Fire_SW": {
+     "anim": "Cannon_Fire_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Air_SW": {
+     "anim": "Cannon_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Land_SW": {
+     "anim": "Cannon_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Cannon_Miss_Water_SW": {
+     "anim": "Cannon_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MachineGun_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MachineGun_Fire_Land_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Fire_Land_NE": {
+     "anim": "MachineGun_Fire_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MachineGun_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MachineGun_Fire_Land_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Fire_Land_SW": {
+     "anim": "MachineGun_Fire_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Fireball_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Fireball_Fire_NE",
+    "misswaterfx": "Fireball_Miss_Water_NE",
+    "missairfx": "Fireball_Miss_Air_NE",
+    "misslandfx": "Fireball_Miss_Land_NE",
+    "hitfx": "Fireball_Hit_NE"
+   },
+   "fxs": {
+    "Fireball_Fire_NE": {
+     "anim": "Fireball_Fire_NE",
+     "status": "needs_render"
+    },
+    "Fireball_Hit_NE": {
+     "anim": "Fireball_Hit_NE",
+     "status": "needs_render"
+    },
+    "Fireball_Miss_Air_NE": {
+     "anim": "Fireball_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Fireball_Miss_Land_NE": {
+     "anim": "Fireball_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Fireball_Miss_Water_NE": {
+     "anim": "Fireball_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Fireball_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Fireball_Fire_SW",
+    "misswaterfx": "Fireball_Miss_Water_SW",
+    "missairfx": "Fireball_Miss_Air_SW",
+    "misslandfx": "Fireball_Miss_Land_SW",
+    "hitfx": "Fireball_Hit_SW"
+   },
+   "fxs": {
+    "Fireball_Fire_SW": {
+     "anim": "Fireball_Fire_SW",
+     "status": "needs_render"
+    },
+    "Fireball_Hit_SW": {
+     "anim": "Fireball_Hit_SW",
+     "status": "needs_render"
+    },
+    "Fireball_Miss_Air_SW": {
+     "anim": "Fireball_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Fireball_Miss_Land_SW": {
+     "anim": "Fireball_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Fireball_Miss_Water_SW": {
+     "anim": "Fireball_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun01_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun01_Fire_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "VMachineGun01_Fire_NE": {
+     "anim": "MachineGun_Fire_Land_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun01_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun01_Fire_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "VMachineGun01_Fire_SW": {
+     "anim": "MachineGun_Fire_Land_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun02_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun02_Fire_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "VMachineGun02_Fire_NE": {
+     "anim": "MachineGun_Fire_Land_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun02_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun02_Fire_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "VMachineGun02_Fire_SW": {
+     "anim": "MachineGun_Fire_Land_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun03_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun03_Fire_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "VMachineGun03_Fire_NE": {
+     "anim": "MachineGun_Fire_Land_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun03_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun03_Fire_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "VMachineGun03_Fire_SW": {
+     "anim": "MachineGun_Fire_Land_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MachineGun_Air_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MachineGun_Fire_Air_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Fire_Air_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MachineGun_Air_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MachineGun_Fire_Air_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Fire_Air_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun01_Air_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun01_Fire_Air_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "VMachineGun01_Fire_Air_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun01_Air_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun01_Fire_Air_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "VMachineGun01_Fire_Air_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun02_Air_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun02_Fire_Air_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "VMachineGun02_Fire_Air_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun02_Air_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun02_Fire_Air_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "VMachineGun02_Fire_Air_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun03_Air_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun03_Fire_Air_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "VMachineGun03_Fire_Air_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "VMachineGun03_Air_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "VMachineGun03_Fire_Air_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "VMachineGun03_Fire_Air_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Rifle_Inf_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "Rifle_Fire_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "Rifle_Miss_Land_NE",
+    "hitfx": "Rifle_Hit_NE",
+    "hitinffx": "Rifle_Hit_Inf_NE"
+   },
+   "fxs": {
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "Rifle_Fire_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "Rifle_Hit_Inf_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "Rifle_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "Rifle_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Rifle_Inf_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "Rifle_Fire_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "Rifle_Miss_Land_SW",
+    "hitfx": "Rifle_Hit_SW",
+    "hitinffx": "Rifle_Hit_Inf_SW"
+   },
+   "fxs": {
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "Rifle_Fire_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "Rifle_Hit_Inf_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "Rifle_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "Rifle_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Assault_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "Assault_Fire_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "Assault_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "Assault_Fire_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "Assault_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Assault_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "Assault_Fire_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "Assault_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "Assault_Fire_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "Assault_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MiniGun_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MiniGun_Fire_Land_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "Minigun_Miss_Land_NE",
+    "hitfx": "MiniGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "MiniGun_Fire_Land_NE": {
+     "anim": "MachineGun_Fire_Land_NE",
+     "status": "needs_render"
+    },
+    "MiniGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "Minigun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MiniGun_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MiniGun_Fire_Land_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "Minigun_Miss_Land_SW",
+    "hitfx": "MiniGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "MiniGun_Fire_Land_SW": {
+     "anim": "MachineGun_Fire_Land_SW",
+     "status": "needs_render"
+    },
+    "MiniGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "Minigun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MiniGun_Air_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MiniGun_Fire_Air_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "Minigun_Miss_Land_NE",
+    "hitfx": "MiniGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    },
+    "MiniGun_Fire_Air_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "MiniGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "Minigun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MiniGun_Air_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MiniGun_Fire_Air_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "Minigun_Miss_Land_SW",
+    "hitfx": "MiniGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    },
+    "MiniGun_Fire_Air_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "MiniGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "Minigun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MachineGun_Inf_NE": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MachineGun_Fire_Inf_NE",
+    "misswaterfx": "MachineGun_Miss_Water_NE",
+    "missairfx": "MachineGun_Miss_Air_NE",
+    "misslandfx": "MachineGun_Miss_Land_NE",
+    "hitfx": "MachineGun_Hit_NE"
+   },
+   "fxs": {
+    "MachineGun_Fire_Inf_NE": {
+     "anim": "MachineGun_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_NE": {
+     "anim": "MachineGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_NE": {
+     "anim": "MachineGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_NE": {
+     "anim": "MachineGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_NE": {
+     "anim": "MachineGun_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "MachineGun_Inf_SW": {
+   "fields": {
+    "hitDelay": "0.75s",
+    "firingfx": "MachineGun_Fire_Inf_SW",
+    "misswaterfx": "MachineGun_Miss_Water_SW",
+    "missairfx": "MachineGun_Miss_Air_SW",
+    "misslandfx": "MachineGun_Miss_Land_SW",
+    "hitfx": "MachineGun_Hit_SW"
+   },
+   "fxs": {
+    "MachineGun_Fire_Inf_SW": {
+     "anim": "MachineGun_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Hit_SW": {
+     "anim": "MachineGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Air_SW": {
+     "anim": "MachineGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Land_SW": {
+     "anim": "MachineGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "MachineGun_Miss_Water_SW": {
+     "anim": "MachineGun_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Missile_NE": {
+   "fields": {
+    "hitDelay": "2.0s",
+    "firingfx": "Missile_Fire_NE",
+    "misswaterfx": "Missile_Miss_Water_NE",
+    "missairfx": "Missile_Miss_Air_NE",
+    "misslandfx": "Missile_Miss_Land_NE",
+    "hitfx": "Missile_Hit_NE"
+   },
+   "fxs": {
+    "Missile_Fire_NE": {
+     "anim": "Missile_Fire_NE",
+     "status": "needs_render"
+    },
+    "Missile_Hit_NE": {
+     "anim": "Missile_Hit_NE",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Air_NE": {
+     "anim": "Missile_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Land_NE": {
+     "anim": "Missile_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Water_NE": {
+     "anim": "Missile_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Missile_SW": {
+   "fields": {
+    "hitDelay": "2.0s",
+    "firingfx": "Missile_Fire_SW",
+    "misswaterfx": "Missile_Miss_Water_SW",
+    "missairfx": "Missile_Miss_Air_SW",
+    "misslandfx": "Missile_Miss_Land_SW",
+    "hitfx": "Missile_Hit_SW"
+   },
+   "fxs": {
+    "Missile_Fire_SW": {
+     "anim": "Missile_Fire_SW",
+     "status": "needs_render"
+    },
+    "Missile_Hit_SW": {
+     "anim": "Missile_Hit_SW",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Air_SW": {
+     "anim": "Missile_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Land_SW": {
+     "anim": "Missile_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Water_SW": {
+     "anim": "Missile_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Missile_Land_NE": {
+   "fields": {
+    "hitDelay": "2.0s",
+    "firingfx": "Missile_Fire_Land_NE",
+    "misswaterfx": "Missile_Miss_Water_NE",
+    "missairfx": "Missile_Miss_Air_NE",
+    "misslandfx": "Missile_Miss_Land_NE",
+    "hitfx": "Missile_Hit_NE"
+   },
+   "fxs": {
+    "Missile_Fire_Land_NE": {
+     "anim": "Missile_Fire_Land_NE",
+     "status": "needs_render"
+    },
+    "Missile_Hit_NE": {
+     "anim": "Missile_Hit_NE",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Air_NE": {
+     "anim": "Missile_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Land_NE": {
+     "anim": "Missile_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Water_NE": {
+     "anim": "Missile_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Missile_Land_SW": {
+   "fields": {
+    "hitDelay": "2.0s",
+    "firingfx": "Missile_Fire_Land_SW",
+    "misswaterfx": "Missile_Miss_Water_SW",
+    "missairfx": "Missile_Miss_Air_SW",
+    "misslandfx": "Missile_Miss_Land_SW",
+    "hitfx": "Missile_Hit_SW"
+   },
+   "fxs": {
+    "Missile_Fire_Land_SW": {
+     "anim": "Missile_Fire_Land_SW",
+     "status": "needs_render"
+    },
+    "Missile_Hit_SW": {
+     "anim": "Missile_Hit_SW",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Air_SW": {
+     "anim": "Missile_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Land_SW": {
+     "anim": "Missile_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Missile_Miss_Water_SW": {
+     "anim": "Missile_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Fire_NE",
+    "misswaterfx": "RailGun_Miss_Water_NE",
+    "missairfx": "RailGun_Miss_Air_NE",
+    "misslandfx": "RailGun_Miss_Land_NE",
+    "hitfx": "RailGun_Hit_NE"
+   },
+   "fxs": {
+    "RailGun_Fire_NE": {
+     "anim": "RailGun_Fire_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Hit_NE": {
+     "anim": "RailGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Air_NE": {
+     "anim": "RailGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Land_NE": {
+     "anim": "RailGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Water_NE": {
+     "anim": "RailGun_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Fire_SW",
+    "misswaterfx": "RailGun_Miss_Water_SW",
+    "missairfx": "RailGun_Miss_Air_SW",
+    "misslandfx": "RailGun_Miss_Land_SW",
+    "hitfx": "RailGun_Hit_SW"
+   },
+   "fxs": {
+    "RailGun_Fire_SW": {
+     "anim": "RailGun_Fire_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Hit_SW": {
+     "anim": "RailGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Air_SW": {
+     "anim": "RailGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Land_SW": {
+     "anim": "RailGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Water_SW": {
+     "anim": "RailGun_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_Air_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Fire_Air_NE",
+    "misswaterfx": "RailGun_Miss_Water_NE",
+    "missairfx": "RailGun_Miss_Air_NE",
+    "misslandfx": "RailGun_Miss_Land_NE",
+    "hitfx": "RailGun_Hit_NE"
+   },
+   "fxs": {
+    "RailGun_Fire_Air_NE": {
+     "anim": "RailGun_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Hit_NE": {
+     "anim": "RailGun_Hit_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Air_NE": {
+     "anim": "RailGun_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Land_NE": {
+     "anim": "RailGun_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Water_NE": {
+     "anim": "RailGun_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_Air_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Fire_Air_SW",
+    "misswaterfx": "RailGun_Miss_Water_SW",
+    "missairfx": "RailGun_Miss_Air_SW",
+    "misslandfx": "RailGun_Miss_Land_SW",
+    "hitfx": "RailGun_Hit_SW"
+   },
+   "fxs": {
+    "RailGun_Fire_Air_SW": {
+     "anim": "RailGun_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Hit_SW": {
+     "anim": "RailGun_Hit_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Air_SW": {
+     "anim": "RailGun_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Land_SW": {
+     "anim": "RailGun_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Miss_Water_SW": {
+     "anim": "RailGun_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Bomb_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Bomb_Fire_NE",
+    "misswaterfx": "Bomb_Miss_Water_NE",
+    "misslandfx": "Bomb_Miss_Land_NE",
+    "hitfx": "Bomb_Hit_NE"
+   },
+   "fxs": {
+    "Bomb_Fire_NE": {
+     "anim": "Bomb_Fire_NE",
+     "status": "needs_render"
+    },
+    "Bomb_Hit_NE": {
+     "anim": "Bomb_Hit_NE",
+     "status": "needs_render"
+    },
+    "Bomb_Miss_Land_NE": {
+     "anim": "Bomb_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "Bomb_Miss_Water_NE": {
+     "anim": "Bomb_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Bomb_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Bomb_Fire_SW",
+    "misswaterfx": "Bomb_Miss_Water_SW",
+    "misslandfx": "Bomb_Miss_Land_SW",
+    "hitfx": "Bomb_Hit_SW"
+   },
+   "fxs": {
+    "Bomb_Fire_SW": {
+     "anim": "Bomb_Fire_SW",
+     "status": "needs_render"
+    },
+    "Bomb_Hit_SW": {
+     "anim": "Bomb_Hit_SW",
+     "status": "needs_render"
+    },
+    "Bomb_Miss_Land_SW": {
+     "anim": "Bomb_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "Bomb_Miss_Water_SW": {
+     "anim": "Bomb_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Torpedo_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Torpedo_Fire_NE",
+    "misswaterfx": "Torpedo_Miss_Water_NE",
+    "hitfx": "Torpedo_Hit_NE"
+   },
+   "fxs": {
+    "Torpedo_Fire_NE": {
+     "anim": "Torpedo_Fire_NE",
+     "status": "needs_render"
+    },
+    "Torpedo_Hit_NE": {
+     "anim": "Torpedo_Hit_NE",
+     "status": "needs_render"
+    },
+    "Torpedo_Miss_Water_NE": {
+     "anim": "Torpedo_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Torpedo_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Torpedo_Fire_SW",
+    "misswaterfx": "Torpedo_Miss_Water_SW",
+    "hitfx": "Torpedo_Hit_SW"
+   },
+   "fxs": {
+    "Torpedo_Fire_SW": {
+     "anim": "Torpedo_Fire_SW",
+     "status": "needs_render"
+    },
+    "Torpedo_Hit_SW": {
+     "anim": "Torpedo_Hit_SW",
+     "status": "needs_render"
+    },
+    "Torpedo_Miss_Water_SW": {
+     "anim": "Torpedo_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "CarrierA_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "CarrierA_Fire_NE",
+    "misswaterfx": "CarrierA_Miss_Water_NE",
+    "hitfx": "CarrierA_Hit_NE",
+    "missairfx": "CarrierA_Miss_Air_NE",
+    "misslandfx": "CarrierA_Miss_Land_NE"
+   },
+   "fxs": {
+    "CarrierA_Fire_NE": {
+     "anim": "CarrierA_Fire_NE",
+     "status": "needs_render"
+    },
+    "CarrierA_Hit_NE": {
+     "anim": "CarrierA_Hit_NE",
+     "status": "needs_render"
+    },
+    "CarrierA_Miss_Air_NE": {
+     "anim": "CarrierA_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "CarrierA_Miss_Land_NE": {
+     "anim": "CarrierA_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "CarrierA_Miss_Water_NE": {
+     "anim": "CarrierA_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "CarrierA_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "CarrierA_Fire_SW",
+    "misswaterfx": "CarrierA_Miss_Water_SW",
+    "hitfx": "CarrierA_Hit_SW",
+    "missairfx": "CarrierA_Miss_Air_SW",
+    "misslandfx": "CarrierA_Miss_Land_SW"
+   },
+   "fxs": {
+    "CarrierA_Fire_SW": {
+     "anim": "CarrierA_Fire_SW",
+     "status": "needs_render"
+    },
+    "CarrierA_Hit_SW": {
+     "anim": "CarrierA_Hit_SW",
+     "status": "needs_render"
+    },
+    "CarrierA_Miss_Air_SW": {
+     "anim": "CarrierA_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "CarrierA_Miss_Land_SW": {
+     "anim": "CarrierA_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "CarrierA_Miss_Water_SW": {
+     "anim": "CarrierA_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "CarrierB_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "CarrierB_Fire_NE",
+    "misswaterfx": "CarrierB_Miss_Water_NE",
+    "hitfx": "CarrierB_Hit_NE",
+    "missairfx": "CarrierB_Miss_Air_NE",
+    "misslandfx": "CarrierB_Miss_Land_NE"
+   },
+   "fxs": {
+    "CarrierB_Fire_NE": {
+     "anim": "CarrierB_Fire_NE",
+     "status": "needs_render"
+    },
+    "CarrierB_Hit_NE": {
+     "anim": "CarrierB_Hit_NE",
+     "status": "needs_render"
+    },
+    "CarrierB_Miss_Air_NE": {
+     "anim": "CarrierB_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "CarrierB_Miss_Land_NE": {
+     "anim": "CarrierB_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "CarrierB_Miss_Water_NE": {
+     "anim": "CarrierB_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "CarrierB_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "CarrierB_Fire_SW",
+    "misswaterfx": "CarrierB_Miss_Water_SW",
+    "hitfx": "CarrierB_Hit_SW",
+    "missairfx": "CarrierB_Miss_Air_SW",
+    "misslandfx": "CarrierB_Miss_Land_SW"
+   },
+   "fxs": {
+    "CarrierB_Fire_SW": {
+     "anim": "CarrierB_Fire_SW",
+     "status": "needs_render"
+    },
+    "CarrierB_Hit_SW": {
+     "anim": "CarrierB_Hit_SW",
+     "status": "needs_render"
+    },
+    "CarrierB_Miss_Air_SW": {
+     "anim": "CarrierB_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "CarrierB_Miss_Land_SW": {
+     "anim": "CarrierB_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "CarrierB_Miss_Water_SW": {
+     "anim": "CarrierB_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Cannon_Land_NE": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Cannon_Fire_Land_NE",
+    "misswaterfx": "ElementZ_Cannon_Miss_Water_NE",
+    "hitfx": "ElementZ_Cannon_Hit_NE",
+    "missairfx": "ElementZ_Cannon_Miss_Air_NE",
+    "misslandfx": "ElementZ_Cannon_Miss_Land_NE"
+   },
+   "fxs": {
+    "ElementZ_Cannon_Fire_Land_NE": {
+     "anim": "ElementZ_Cannon_Fire_Land_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Hit_NE": {
+     "anim": "ElementZ_Cannon_Hit_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Miss_Air_NE": {
+     "anim": "ElementZ_Cannon_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Miss_Land_NE": {
+     "anim": "ElementZ_Cannon_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Miss_Water_NE": {
+     "anim": "ElementZ_Cannon_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Cannon_Land_SW": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Cannon_Fire_Land_SW",
+    "misswaterfx": "ElementZ_Cannon_Miss_Water_SW",
+    "hitfx": "ElementZ_Cannon_Hit_SW",
+    "missairfx": "ElementZ_Cannon_Miss_Air_SW",
+    "misslandfx": "ElementZ_Cannon_Miss_Land_SW"
+   },
+   "fxs": {
+    "ElementZ_Cannon_Fire_Land_SW": {
+     "anim": "ElementZ_Cannon_Fire_Land_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Hit_SW": {
+     "anim": "ElementZ_Cannon_Hit_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Miss_Air_SW": {
+     "anim": "ElementZ_Cannon_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Miss_Land_SW": {
+     "anim": "ElementZ_Cannon_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Cannon_Miss_Water_SW": {
+     "anim": "ElementZ_Cannon_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_MG_Land_NE": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "firingfx": "ElementZ_MG_Fire_Land_NE",
+    "hitfx": "ElementZ_MG_Suppression_Hit_NE,DebuffAccuracyCast"
+   },
+   "fxs": {
+    "DebuffAccuracyCast": {
+     "anim": "DebuffAccuracyCast",
+     "status": "needs_render"
+    },
+    "ElementZ_MG_Fire_Land_NE": {
+     "anim": "ElementZ_MG_Fire_Land_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_MG_Suppression_Hit_NE": {
+     "anim": "ElementZ_MG_Suppression_Hit_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_MG_Land_SW": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "firingfx": "ElementZ_MG_Fire_Land_SW",
+    "hitfx": "ElementZ_MG_Suppression_Hit_SW,DebuffAccuracyCast"
+   },
+   "fxs": {
+    "DebuffAccuracyCast": {
+     "anim": "DebuffAccuracyCast",
+     "status": "needs_render"
+    },
+    "ElementZ_MG_Fire_Land_SW": {
+     "anim": "ElementZ_MG_Fire_Land_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_MG_Suppression_Hit_SW": {
+     "anim": "ElementZ_MG_Suppression_Hit_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Land_NE": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Missile_Fire_Land_NE",
+    "misswaterfx": "ElementZ_Missile_Miss_Water_NE",
+    "hitfx": "ElementZ_Missile_Hit_NE",
+    "missairfx": "ElementZ_Missile_Miss_Air_NE",
+    "misslandfx": "ElementZ_Missile_Miss_Land_NE"
+   },
+   "fxs": {
+    "ElementZ_Missile_Fire_Land_NE": {
+     "anim": "ElementZ_Missile_Fire_Land_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Hit_NE": {
+     "anim": "ElementZ_Missile_Hit_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Air_NE": {
+     "anim": "ElementZ_Missile_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Land_NE": {
+     "anim": "ElementZ_Missile_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Water_NE": {
+     "anim": "ElementZ_Missile_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Land_SW": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Missile_Fire_Land_SW",
+    "misswaterfx": "ElementZ_Missile_Miss_Water_SW",
+    "hitfx": "ElementZ_Missile_Hit_SW",
+    "missairfx": "ElementZ_Missile_Miss_Air_SW",
+    "misslandfx": "ElementZ_Missile_Miss_Land_SW"
+   },
+   "fxs": {
+    "ElementZ_Missile_Fire_Land_SW": {
+     "anim": "ElementZ_Missile_Fire_Land_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Hit_SW": {
+     "anim": "ElementZ_Missile_Hit_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Air_SW": {
+     "anim": "ElementZ_Missile_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Land_SW": {
+     "anim": "ElementZ_Missile_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Water_SW": {
+     "anim": "ElementZ_Missile_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Air_NE": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Missile_Fire_Air_NE",
+    "misswaterfx": "ElementZ_Missile_Miss_Water_NE",
+    "hitfx": "ElementZ_Missile_Hit_NE",
+    "missairfx": "ElementZ_Missile_Miss_Air_NE",
+    "misslandfx": "ElementZ_Missile_Miss_Land_NE"
+   },
+   "fxs": {
+    "ElementZ_Missile_Fire_Air_NE": {
+     "anim": "ElementZ_Missile_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Hit_NE": {
+     "anim": "ElementZ_Missile_Hit_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Air_NE": {
+     "anim": "ElementZ_Missile_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Land_NE": {
+     "anim": "ElementZ_Missile_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Water_NE": {
+     "anim": "ElementZ_Missile_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Air_SW": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Missile_Fire_Air_SW",
+    "misswaterfx": "ElementZ_Missile_Miss_Water_SW",
+    "hitfx": "ElementZ_Missile_Hit_SW",
+    "missairfx": "ElementZ_Missile_Miss_Air_SW",
+    "misslandfx": "ElementZ_Missile_Miss_Land_SW"
+   },
+   "fxs": {
+    "ElementZ_Missile_Fire_Air_SW": {
+     "anim": "ElementZ_Missile_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Hit_SW": {
+     "anim": "ElementZ_Missile_Hit_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Air_SW": {
+     "anim": "ElementZ_Missile_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Land_SW": {
+     "anim": "ElementZ_Missile_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Miss_Water_SW": {
+     "anim": "ElementZ_Missile_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_IncendiaryRockets_NE": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Missile_Fire_Air_NE",
+    "hitfx": "ElementZ_Missile_Hit_NE,DebuffIncendiaryRocket"
+   },
+   "fxs": {
+    "DebuffIncendiaryRocket": {
+     "anim": "DebuffIncendiaryRocket",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Fire_Air_NE": {
+     "anim": "ElementZ_Missile_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Hit_NE": {
+     "anim": "ElementZ_Missile_Hit_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_IncendiaryRockets_SW": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "randDelay": "1",
+    "firingfx": "ElementZ_Missile_Fire_Air_SW",
+    "hitfx": "ElementZ_Missile_Hit_SW,DebuffIncendiaryRocket"
+   },
+   "fxs": {
+    "DebuffIncendiaryRocket": {
+     "anim": "DebuffIncendiaryRocket",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Fire_Air_SW": {
+     "anim": "ElementZ_Missile_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Hit_SW": {
+     "anim": "ElementZ_Missile_Hit_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Barrage_Land_NE": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "firingfx": "ElementZ_Missile_Barrage_Fire_Land_NE",
+    "hitfx": "ElementZ_Missile_Barrage_Hit_NE"
+   },
+   "fxs": {
+    "ElementZ_Missile_Barrage_Fire_Land_NE": {
+     "anim": "ElementZ_Missile_Barrage_Fire_Land_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Barrage_Hit_NE": {
+     "anim": "ElementZ_Missile_Barrage_Hit_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Barrage_Land_SW": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "firingfx": "ElementZ_Missile_Barrage_Fire_Land_SW",
+    "hitfx": "ElementZ_Missile_Barrage_Hit_SW"
+   },
+   "fxs": {
+    "ElementZ_Missile_Barrage_Fire_Land_SW": {
+     "anim": "ElementZ_Missile_Barrage_Fire_Land_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Barrage_Hit_SW": {
+     "anim": "ElementZ_Missile_Barrage_Hit_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Barrage_Air_NE": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "firingfx": "ElementZ_Missile_Barrage_Fire_Air_NE",
+    "hitfx": "ElementZ_Missile_Barrage_Hit_NE"
+   },
+   "fxs": {
+    "ElementZ_Missile_Barrage_Fire_Air_NE": {
+     "anim": "ElementZ_Missile_Barrage_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Barrage_Hit_NE": {
+     "anim": "ElementZ_Missile_Barrage_Hit_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Missile_Barrage_Air_SW": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "firingfx": "ElementZ_Missile_Barrage_Fire_Air_SW",
+    "hitfx": "ElementZ_Missile_Barrage_Hit_SW"
+   },
+   "fxs": {
+    "ElementZ_Missile_Barrage_Fire_Air_SW": {
+     "anim": "ElementZ_Missile_Barrage_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "ElementZ_Missile_Barrage_Hit_SW": {
+     "anim": "ElementZ_Missile_Barrage_Hit_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_Generic_Fire": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "firingfx": "ElementZ_Generic_Fire"
+   },
+   "fxs": {
+    "ElementZ_Generic_Fire": {
+     "anim": "ElementZ_Generic_Fire",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ElementZ_SmokeScreen": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "hitfx": "ElementZ_SmokeScreen_Hit,BuffEvasiveCast"
+   },
+   "fxs": {
+    "BuffEvasiveCast": {
+     "anim": "BuffEvasiveCast",
+     "status": "needs_render"
+    },
+    "ElementZ_SmokeScreen_Hit": {
+     "anim": "ElementZ_SmokeScreen_Hit",
+     "status": "needs_render"
+    }
+   }
+  },
+  "Shield": {
+   "fields": {
+    "hitDelay": "0.5s",
+    "prehitfx": "Shield_Glow",
+    "onhitfx": "Shield_Break"
+   },
+   "fxs": {
+    "Shield_Break": {
+     "anim": "Shield_Break",
+     "status": "needs_render"
+    },
+    "Shield_Glow": {
+     "anim": "Shield_Glow",
+     "status": "needs_render"
+    }
+   }
+  },
+  "PoisonGas": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "PoisonGasCast"
+   },
+   "fxs": {
+    "PoisonGasCast": {
+     "anim": "PoisonGasCast",
+     "status": "needs_render"
+    }
+   }
+  },
+  "TacticalNuke": {
+   "fields": {
+    "hitDelay": "2.0s",
+    "randDelay": "1",
+    "firingfx": "TacticalNukeCast"
+   },
+   "fxs": {
+    "TacticalNukeCast": {
+     "anim": "TacticalNukeCast",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RedNuke": {
+   "fields": {
+    "hitDelay": "2.0s",
+    "firingfx": "RedNukeCast"
+   },
+   "fxs": {
+    "RedNukeCast": {
+     "anim": "RedNukeCast",
+     "status": "needs_render"
+    }
+   }
+  },
+  "EMPCast": {
+   "fields": {
+    "hitDelay": "2.0s",
+    "hitfx": "EMPCast"
+   },
+   "fxs": {
+    "EMPCast": {
+     "anim": "EMPCast",
+     "status": "needs_render"
+    }
+   }
+  },
+  "AirStrike1": {
+   "fields": {
+    "hitDelay": "1.2s",
+    "firingfx": "AirStrikeHit1"
+   },
+   "fxs": {
+    "AirStrikeHit1": {
+     "anim": "AirStrikeHit1",
+     "status": "needs_render"
+    }
+   }
+  },
+  "AirStrike2": {
+   "fields": {
+    "hitDelay": "1.5s",
+    "firingfx": "AirStrikeHit2"
+   },
+   "fxs": {
+    "AirStrikeHit2": {
+     "anim": "AirStrikeHit2",
+     "status": "needs_render"
+    }
+   }
+  },
+  "AirStrike3": {
+   "fields": {
+    "hitDelay": "1.2s",
+    "firingfx": "AirStrikeHit3"
+   },
+   "fxs": {
+    "AirStrikeHit3": {
+     "anim": "AirStrikeHit3",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ExocetHit1": {
+   "fields": {
+    "hitDelay": "1.75s",
+    "hitfx": "ExocetHit1"
+   },
+   "fxs": {
+    "ExocetHit1": {
+     "anim": "ExocetHit1",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ExocetHit2": {
+   "fields": {
+    "hitDelay": "1.75s",
+    "hitfx": "ExocetHit2"
+   },
+   "fxs": {
+    "ExocetHit2": {
+     "anim": "ExocetHit2",
+     "status": "needs_render"
+    }
+   }
+  },
+  "ExocetHit3": {
+   "fields": {
+    "hitDelay": "1.75s",
+    "hitfx": "ExocetHit3"
+   },
+   "fxs": {
+    "ExocetHit3": {
+     "anim": "ExocetHit3",
+     "status": "needs_render"
+    }
+   }
+  },
+  "LunarHit": {
+   "fields": {
+    "hitDelay": "1.75s",
+    "hitfx": "LunarHit"
+   },
+   "fxs": {
+    "LunarHit": {
+     "anim": "LunarHit",
+     "status": "needs_render"
+    }
+   }
+  },
+  "FlackBarrage3Hit": {
+   "fields": {
+    "hitDelay": "1.75s",
+    "hitfx": "FlackBarrage3Hit"
+   },
+   "fxs": {
+    "FlackBarrage3Hit": {
+     "anim": "FlackBarrage3Hit",
+     "status": "needs_render"
+    }
+   }
+  },
+  "BuffHunkerDown": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "BuffHunkerDownCast",
+    "firingfx": "GenericBuffSound"
+   },
+   "fxs": {
+    "BuffHunkerDownCast": {
+     "anim": "BuffHunkerDownCast",
+     "status": "needs_render"
+    },
+    "GenericBuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "BuffHealth": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "BuffHealthCast",
+    "firingfx": "HealBuffSound"
+   },
+   "fxs": {
+    "BuffHealthCast": {
+     "anim": "BuffHealthCast",
+     "status": "needs_render"
+    },
+    "HealBuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "BuffExplosiveBullet": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "BuffExplosiveBulletCast",
+    "firingfx": "GenericBuffSound"
+   },
+   "fxs": {
+    "BuffExplosiveBulletCast": {
+     "anim": "BuffExplosiveBulletCast",
+     "status": "needs_render"
+    },
+    "GenericBuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "BuffAccuracy": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "BuffAccuracyCast",
+    "firingfx": "GenericBuffSound"
+   },
+   "fxs": {
+    "BuffAccuracyCast": {
+     "anim": "BuffAccuracyCast",
+     "status": "needs_render"
+    },
+    "GenericBuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "BuffPowerBurst": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "BuffPowerBurstCast",
+    "firingfx": "GenericBuffSound"
+   },
+   "fxs": {
+    "BuffPowerBurstCast": {
+     "anim": "BuffPowerBurstCast",
+     "status": "needs_render"
+    },
+    "GenericBuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "BuffEvasive": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "BuffEvasiveCast",
+    "firingfx": "GenericBuffSound"
+   },
+   "fxs": {
+    "BuffEvasiveCast": {
+     "anim": "BuffEvasiveCast",
+     "status": "needs_render"
+    },
+    "GenericBuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "DebuffAccuracy": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "DebuffAccuracyCast",
+    "firingfx": "GenericDebuffSound"
+   },
+   "fxs": {
+    "DebuffAccuracyCast": {
+     "anim": "DebuffAccuracyCast",
+     "status": "needs_render"
+    },
+    "GenericDebuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "DebuffPowerDrain": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "hitfx": "DebuffPowerDrainCast",
+    "firingfx": "GenericDebuffSound"
+   },
+   "fxs": {
+    "DebuffPowerDrainCast": {
+     "anim": "DebuffPowerDrainCast",
+     "status": "needs_render"
+    },
+    "GenericDebuffSound": {
+     "anim": null,
+     "status": null
+    }
+   }
+  },
+  "RailGun_Yellow_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Yellow_Fire_NE",
+    "misswaterfx": "RailGun_Yellow_Miss_Water_NE",
+    "missairfx": "RailGun_Yellow_Miss_Air_NE",
+    "misslandfx": "RailGun_Yellow_Miss_Land_NE",
+    "hitfx": "RailGun_Yellow_Hit_NE"
+   },
+   "fxs": {
+    "RailGun_Yellow_Fire_NE": {
+     "anim": "RailGun_Yellow_Fire_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Hit_NE": {
+     "anim": "RailGun_Yellow_Hit_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Air_NE": {
+     "anim": "RailGun_Yellow_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Land_NE": {
+     "anim": "RailGun_Yellow_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Water_NE": {
+     "anim": "RailGun_Yellow_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_Yellow_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Yellow_Fire_SW",
+    "misswaterfx": "RailGun_Yellow_Miss_Water_SW",
+    "missairfx": "RailGun_Yellow_Miss_Air_SW",
+    "misslandfx": "RailGun_Yellow_Miss_Land_SW",
+    "hitfx": "RailGun_Yellow_Hit_SW"
+   },
+   "fxs": {
+    "RailGun_Yellow_Fire_SW": {
+     "anim": "RailGun_Yellow_Fire_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Hit_SW": {
+     "anim": "RailGun_Yellow_Hit_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Air_SW": {
+     "anim": "RailGun_Yellow_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Land_SW": {
+     "anim": "RailGun_Yellow_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Water_SW": {
+     "anim": "RailGun_Yellow_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_Yellow_Air_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Yellow_Fire_Air_NE",
+    "misswaterfx": "RailGun_Yellow_Miss_Water_NE",
+    "missairfx": "RailGun_Yellow_Miss_Air_NE",
+    "misslandfx": "RailGun_Yellow_Miss_Land_NE",
+    "hitfx": "RailGun_Yellow_Hit_NE"
+   },
+   "fxs": {
+    "RailGun_Yellow_Fire_Air_NE": {
+     "anim": "RailGun_Yellow_Fire_Air_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Hit_NE": {
+     "anim": "RailGun_Yellow_Hit_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Air_NE": {
+     "anim": "RailGun_Yellow_Miss_Air_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Land_NE": {
+     "anim": "RailGun_Yellow_Miss_Land_NE",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Water_NE": {
+     "anim": "RailGun_Yellow_Miss_Water_NE",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_Yellow_Air_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_Yellow_Fire_Air_SW",
+    "misswaterfx": "RailGun_Yellow_Miss_Water_SW",
+    "missairfx": "RailGun_Yellow_Miss_Air_SW",
+    "misslandfx": "RailGun_Yellow_Miss_Land_SW",
+    "hitfx": "RailGun_Yellow_Hit_SW"
+   },
+   "fxs": {
+    "RailGun_Yellow_Fire_Air_SW": {
+     "anim": "RailGun_Yellow_Fire_Air_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Hit_SW": {
+     "anim": "RailGun_Yellow_Hit_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Air_SW": {
+     "anim": "RailGun_Yellow_Miss_Air_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Land_SW": {
+     "anim": "RailGun_Yellow_Miss_Land_SW",
+     "status": "needs_render"
+    },
+    "RailGun_Yellow_Miss_Water_SW": {
+     "anim": "RailGun_Yellow_Miss_Water_SW",
+     "status": "needs_render"
+    }
+   }
+  },
+  "RailGun_White_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_White_Fire_NE",
+    "misswaterfx": "RailGun_White_Miss_Water_NE",
+    "missairfx": "RailGun_White_Miss_Air_NE",
+    "misslandfx": "RailGun_White_Miss_Land_NE",
+    "hitfx": "RailGun_White_Hit_NE"
+   },
+   "fxs": {
+    "RailGun_White_Fire_NE": {
+     "anim": "RailGun_White_Fire_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Hit_NE": {
+     "anim": "RailGun_White_Hit_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Air_NE": {
+     "anim": "RailGun_White_Miss_Air_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Land_NE": {
+     "anim": "RailGun_White_Miss_Land_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Water_NE": {
+     "anim": "RailGun_White_Miss_Water_NE",
+     "status": "missing_swf"
+    }
+   }
+  },
+  "RailGun_White_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_White_Fire_SW",
+    "misswaterfx": "RailGun_White_Miss_Water_SW",
+    "missairfx": "RailGun_White_Miss_Air_SW",
+    "misslandfx": "RailGun_White_Miss_Land_SW",
+    "hitfx": "RailGun_White_Hit_SW"
+   },
+   "fxs": {
+    "RailGun_White_Fire_SW": {
+     "anim": "RailGun_White_Fire_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Hit_SW": {
+     "anim": "RailGun_White_Hit_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Air_SW": {
+     "anim": "RailGun_White_Miss_Air_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Land_SW": {
+     "anim": "RailGun_White_Miss_Land_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Water_SW": {
+     "anim": "RailGun_White_Miss_Water_SW",
+     "status": "missing_swf"
+    }
+   }
+  },
+  "RailGun_White_Air_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_White_Fire_Air_NE",
+    "misswaterfx": "RailGun_White_Miss_Water_NE",
+    "missairfx": "RailGun_White_Miss_Air_NE",
+    "misslandfx": "RailGun_White_Miss_Land_NE",
+    "hitfx": "RailGun_White_Hit_NE"
+   },
+   "fxs": {
+    "RailGun_White_Fire_Air_NE": {
+     "anim": "RailGun_White_Fire_Air_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Hit_NE": {
+     "anim": "RailGun_White_Hit_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Air_NE": {
+     "anim": "RailGun_White_Miss_Air_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Land_NE": {
+     "anim": "RailGun_White_Miss_Land_NE",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Water_NE": {
+     "anim": "RailGun_White_Miss_Water_NE",
+     "status": "missing_swf"
+    }
+   }
+  },
+  "RailGun_White_Air_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "RailGun_White_Fire_Air_SW",
+    "misswaterfx": "RailGun_White_Miss_Water_SW",
+    "missairfx": "RailGun_White_Miss_Air_SW",
+    "misslandfx": "RailGun_White_Miss_Land_SW",
+    "hitfx": "RailGun_White_Hit_SW"
+   },
+   "fxs": {
+    "RailGun_White_Fire_Air_SW": {
+     "anim": "RailGun_White_Fire_Air_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Hit_SW": {
+     "anim": "RailGun_White_Hit_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Air_SW": {
+     "anim": "RailGun_White_Miss_Air_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Land_SW": {
+     "anim": "RailGun_White_Miss_Land_SW",
+     "status": "missing_swf"
+    },
+    "RailGun_White_Miss_Water_SW": {
+     "anim": "RailGun_White_Miss_Water_SW",
+     "status": "missing_swf"
+    }
+   }
+  },
+  "Plant_RailGun_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Plant_RailGun_Fire_NE",
+    "misswaterfx": "Plant_RailGun_Miss_Water_NE",
+    "missairfx": "Plant_RailGun_Miss_Air_NE",
+    "misslandfx": "Plant_RailGun_Miss_Land_NE",
+    "hitfx": "Plant_RailGun_Hit_NE"
+   },
+   "fxs": {
+    "Plant_RailGun_Fire_NE": {
+     "anim": "Plant_RailGun_Fire_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Hit_NE": {
+     "anim": "Plant_RailGun_Hit_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Air_NE": {
+     "anim": "Plant_RailGun_Miss_Air_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Land_NE": {
+     "anim": "Plant_RailGun_Miss_Land_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Water_NE": {
+     "anim": "Plant_RailGun_Miss_Water_NE",
+     "status": "missing_swf"
+    }
+   }
+  },
+  "Plant_RailGun_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Plant_RailGun_Fire_SW",
+    "misswaterfx": "Plant_RailGun_Miss_Water_SW",
+    "missairfx": "Plant_RailGun_Miss_Air_SW",
+    "misslandfx": "Plant_RailGun_Miss_Land_SW",
+    "hitfx": "Plant_RailGun_Hit_SW"
+   },
+   "fxs": {
+    "Plant_RailGun_Fire_SW": {
+     "anim": "Plant_RailGun_Fire_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Hit_SW": {
+     "anim": "Plant_RailGun_Hit_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Air_SW": {
+     "anim": "Plant_RailGun_Miss_Air_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Land_SW": {
+     "anim": "Plant_RailGun_Miss_Land_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Water_SW": {
+     "anim": "Plant_RailGun_Miss_Water_SW",
+     "status": "missing_swf"
+    }
+   }
+  },
+  "Plant_RailGun_Air_NE": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Plant_RailGun_Fire_Air_NE",
+    "misswaterfx": "Plant_RailGun_Miss_Water_NE",
+    "missairfx": "Plant_RailGun_Miss_Air_NE",
+    "misslandfx": "Plant_RailGun_Miss_Land_NE",
+    "hitfx": "Plant_RailGun_Hit_NE"
+   },
+   "fxs": {
+    "Plant_RailGun_Fire_Air_NE": {
+     "anim": "Plant_RailGun_Fire_Air_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Hit_NE": {
+     "anim": "Plant_RailGun_Hit_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Air_NE": {
+     "anim": "Plant_RailGun_Miss_Air_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Land_NE": {
+     "anim": "Plant_RailGun_Miss_Land_NE",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Water_NE": {
+     "anim": "Plant_RailGun_Miss_Water_NE",
+     "status": "missing_swf"
+    }
+   }
+  },
+  "Plant_RailGun_Air_SW": {
+   "fields": {
+    "hitDelay": "1.0s",
+    "firingfx": "Plant_RailGun_Fire_Air_SW",
+    "misswaterfx": "Plant_RailGun_Miss_Water_SW",
+    "missairfx": "Plant_RailGun_Miss_Air_SW",
+    "misslandfx": "Plant_RailGun_Miss_Land_SW",
+    "hitfx": "Plant_RailGun_Hit_SW"
+   },
+   "fxs": {
+    "Plant_RailGun_Fire_Air_SW": {
+     "anim": "Plant_RailGun_Fire_Air_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Hit_SW": {
+     "anim": "Plant_RailGun_Hit_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Air_SW": {
+     "anim": "Plant_RailGun_Miss_Air_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Land_SW": {
+     "anim": "Plant_RailGun_Miss_Land_SW",
+     "status": "missing_swf"
+    },
+    "Plant_RailGun_Miss_Water_SW": {
+     "anim": "Plant_RailGun_Miss_Water_SW",
+     "status": "missing_swf"
+    }
+   }
+  }
+ }
+}

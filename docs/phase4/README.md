@@ -17,7 +17,10 @@ Estado: Fase 4A (auditoría) y Fase 4B (segunda pasada SWF y validación) comple
 - `build/visual-catalog/coverage.json`
 - `build/visual-catalog/unit-reconciliation.json`
 - `build/visual-catalog/tag-kinds.json` (caché de clasificación de tags)
-- `build/visual-catalog/contact-sheets/` (99 páginas e índice HTML)
+- `build/visual-catalog/contact-sheets/` (109 páginas e índice HTML)
+- `docs/phase4/manifests/fx-manifest.json` (catálogo FX reproducible)
+- `docs/phase4/manifests/fx-render-summary.json` (run 50584077421: 169 FX, 8.426 fotogramas)
+- `build/visual-catalog/fx-rendered/` (artefacto de Actions, no versionado)
 - `build/swf-render/validation/report.json`
 
 ## Contact sheets
@@ -32,6 +35,7 @@ python3 tools/visual/build_visual_catalog.py
 python3 tools/visual/reconcile_units.py
 python3 tools/extract/validate_swf_render.py
 python3 tools/visual/build_contact_sheets.py --preview
+python3 tools/visual/verify_fx_manifest.py --manifest docs/phase4/manifests/fx-manifest.json
 ```
 
 ## Reglas

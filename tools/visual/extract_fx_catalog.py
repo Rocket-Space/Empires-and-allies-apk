@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import argparse
 import json
 import sys
 import xml.etree.ElementTree as ET
@@ -15,6 +16,10 @@ OUT = ROOT / "build" / "visual-catalog" / "fx"
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--out", default=str(OUT))
+    args = parser.parse_args()
+    out = Path(args.out)
     root = ET.parse(SETTINGS).getroot()
     animations = {}
     for node in root.findall(".//animations/image"):
@@ -47,7 +52,11 @@ def main() -> int:
         manifest["fxs"][fx_id] = {"anim": anim, "status": manifest["animations"].get(anim, {}).get("status") if anim else None}
     for weapon_id, node in weapons.items():
         fields = {key: value for key, value in node.attrib.items() if key != "id"}
-        fx_ids = sorted(set(fields.values()))
+        fx_ids = sorted({
+            part.strip()
+            for key, value in fields.items() if key.lower().endswith("fx")
+            for part in value.split(",") if part.strip()
+        })
         manifest["weapons"][weapon_id] = {
             "fields": fields,
             "fxs": {
@@ -58,8 +67,8 @@ def main() -> int:
                 for fx_id in fx_ids
             },
         }
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1))
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "manifest.json").write_text(json.dumps(manifest, indent=1))
     print(json.dumps({"animations": len(anim_names), "fxs": len(fxs), "weapons": len(weapons), **counts}, indent=1))
     return 0
 
