@@ -1,6 +1,7 @@
 package org.raisetheempires.nativeport.ui
 
 import android.content.Context
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
@@ -41,7 +42,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
 import org.raisetheempires.nativeport.audio.GameAudio
 import org.raisetheempires.nativeport.data.BuildingDef
@@ -325,12 +329,47 @@ fun GameScreen(context: Context) {
 
 @Composable
 private fun ResourceBar(snapshot: Snapshot, sprites: SpriteRepository) {
-    Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-        ResourcePill(sprites, "Coins_96.png", snapshot.wallet["coins"] ?: 0, Color(0xFFFECB00))
-        ResourcePill(sprites, "WoodStack_04_96.png", snapshot.wallet["wood"] ?: 0, Color(0xFFB56246))
-        ResourcePill(sprites, "Oil_96.png", snapshot.wallet["oil"] ?: 0, Color(0xFFC9BFCE))
-        ResourcePill(sprites, "Energy_96.png", snapshot.wallet["energy"] ?: 0, Color(0xFF7FBCA4))
-        ResourcePill(sprites, "Star_96.png", snapshot.level, Color(0xFF9AC5FF))
+    val bar = remember { sprites.image("PlayerStats.png") }
+    if (bar == null) {
+        Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+            ResourcePill(sprites, "Coins_96.png", snapshot.wallet["coins"] ?: 0, Color(0xFFFECB00))
+            ResourcePill(sprites, "WoodStack_04_96.png", snapshot.wallet["wood"] ?: 0, Color(0xFFB56246))
+            ResourcePill(sprites, "Oil_96.png", snapshot.wallet["oil"] ?: 0, Color(0xFFC9BFCE))
+            ResourcePill(sprites, "Energy_96.png", snapshot.wallet["energy"] ?: 0, Color(0xFF7FBCA4))
+            ResourcePill(sprites, "Star_96.png", snapshot.level, Color(0xFF9AC5FF))
+        }
+        return
+    }
+    BoxWithConstraints(modifier = Modifier.fillMaxWidth().height(40.dp)) {
+        val scale = maxWidth.value / 950f
+        Canvas(modifier = Modifier.fillMaxSize()) {
+            val destinationWidth = size.width.toInt()
+            val destinationHeight = (80f * size.width / 950f).toInt().coerceAtLeast(1)
+            drawImage(
+                image = bar,
+                srcOffset = IntOffset(0, 70),
+                srcSize = IntSize(950, 80),
+                dstOffset = IntOffset(0, 0),
+                dstSize = IntSize(destinationWidth, destinationHeight)
+            )
+        }
+        BarValue(snapshot.wallet["coins"] ?: 0, 196f * scale, 12f * scale)
+        BarValue(snapshot.wallet["wood"] ?: 0, 312f * scale, 12f * scale)
+        BarValue(snapshot.wallet["oil"] ?: 0, 425f * scale, 12f * scale)
+        BarValue(snapshot.wallet["energy"] ?: 0, 600f * scale, 12f * scale)
+        BarValue(snapshot.level, 890f * scale, 12f * scale)
+    }
+}
+
+@Composable
+private fun BarValue(value: Long, x: Float, y: Float) {
+    Box(
+        modifier = Modifier
+            .offset(x = x.dp, y = y.dp)
+            .background(Color(0xFFF4E7C6), RoundedCornerShape(4.dp))
+            .padding(horizontal = 2.dp)
+    ) {
+        Text("$value", color = Color(0xFF2B1A0C), fontSize = 9.sp)
     }
 }
 

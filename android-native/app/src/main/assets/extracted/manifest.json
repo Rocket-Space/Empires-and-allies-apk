@@ -4410,5 +4410,19 @@
    "CombatBarMenu.png"
   ],
   "provenance": "4J UI importada: ui: barra de combate"
+ },
+ {
+  "swf": "ZGame.109338.swf",
+  "symbol": "PlayerStats.png",
+  "source": "ffdec-export",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "png",
+  "width": 941,
+  "height": 334,
+  "files": [
+   "PlayerStats.png"
+  ],
+  "provenance": "4J UI importada: ui: barra superior de recursos"
  }
 ]

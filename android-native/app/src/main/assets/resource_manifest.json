@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T22:19:57+00:00",
+ "generated_at": "2026-12-20T22:27:10+00:00",
  "rule": "Un recurso ORIGINAL o RECOVERED siempre tiene prioridad sobre PLACEHOLDER. GENERATED nunca se presenta como original.",
  "entries": [
   {
@@ -7259,6 +7259,17 @@
    "file": "android-native/app/src/main/assets/extracted/CombatBarMenu.png",
    "provenance": "extraido de ZGame.109338.swf: ffdec-export",
    "sha256": "40b6126387d98aed790583a5e4141921b5524c47053d8d461f4883537a2f3465",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "PlayerStats.png",
+   "logical_name": "PlayerStats.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/PlayerStats.png",
+   "provenance": "extraido de ZGame.109338.swf: ffdec-export",
+   "sha256": "ab4fa6c7a2e1972f540f85ab4c68d03ee84f87a5bcd706c86eab032b0b406064",
    "status": "ORIGINAL",
    "replaces": null,
    "engine_compatibility": "simbolo extraido disponible"

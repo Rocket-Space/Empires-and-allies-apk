@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 IMPORTS = [
+    ("analysis/ffdec-zgame/sprites/DefineSprite_206_zgame.assets.ui.PlayerStats.PlayerStats_zgame.assets.ui.PlayerStats.PlayerStats/1.png", "PlayerStats.png", "ui", "barra superior de recursos"),
     ("analysis/ffdec-zgame/sprites/DefineSprite_751_zgame.assets.ui.TutorialPopup_zgame.assets.ui.TutorialPopup/1.png", "TutorialPopup.png", "tutorial", "marco de dialogo de Scarlett"),
     ("analysis/ffdec-zgame/sprites/DefineSprite_249_zgame.assets.ui.quest_bar.QuestButtonMC_zgame.assets.ui.quest_bar.QuestButtonMC/1.png", "QuestButtonMC.png", "missions", "estrella del boton de misiones"),
     ("analysis/ffdec-zgame/sprites/DefineSprite_455_zgame.assets.ui.OptionMenu.OptionMenu2_zgame.assets.ui.OptionMenu.OptionMenu2/1.png", "OptionMenu2.png", "ui", "menu de opciones"),

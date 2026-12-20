@@ -1,48 +1,38 @@
 {
  "imported": [
   {
+   "symbol": "PlayerStats.png",
+   "category": "ui",
+   "purpose": "barra superior de recursos",
+   "width": 941,
+   "height": 334
+  }
+ ],
+ "skipped": [
+  {
    "symbol": "TutorialPopup.png",
-   "category": "tutorial",
-   "purpose": "marco de dialogo de Scarlett",
-   "width": 417,
-   "height": 239
+   "reason": "ya existe"
   },
   {
    "symbol": "QuestButtonMC.png",
-   "category": "missions",
-   "purpose": "estrella del boton de misiones",
-   "width": 75,
-   "height": 26
+   "reason": "ya existe"
   },
   {
    "symbol": "OptionMenu2.png",
-   "category": "ui",
-   "purpose": "menu de opciones",
-   "width": 363,
-   "height": 348
+   "reason": "ya existe"
   },
   {
    "symbol": "FriendBarMenu.png",
-   "category": "ui",
-   "purpose": "barra de amigos",
-   "width": 770,
-   "height": 252
+   "reason": "ya existe"
   },
   {
    "symbol": "StoreWindow.png",
-   "category": "store",
-   "purpose": "ventana de tienda",
-   "width": 827,
-   "height": 635
+   "reason": "ya existe"
   },
   {
    "symbol": "CombatBarMenu.png",
-   "category": "ui",
-   "purpose": "barra de combate",
-   "width": 916,
-   "height": 396
+   "reason": "ya existe"
   }
  ],
- "skipped": [],
- "manifest_entries": 321
+ "manifest_entries": 322
 }
