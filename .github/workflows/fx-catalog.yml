@@ -1,0 +1,22 @@
+name: FX visual catalog
+
+on:
+  workflow_dispatch:
+
+jobs:
+  fx:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - run: pip install pillow
+      - run: python3 tools/visual/extract_fx_catalog.py
+      - run: python3 tools/visual/render_fx_catalog.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fx-catalog
+          path: |
+            build/visual-catalog/fx/manifest.json
+            build/visual-catalog/fx-rendered
