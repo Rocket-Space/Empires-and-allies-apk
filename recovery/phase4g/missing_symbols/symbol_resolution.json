@@ -1,0 +1,801 @@
+{
+ "targets": 77,
+ "summary": {
+  "FOUND_EXACT": 0,
+  "FOUND_CASE_INSENSITIVE": 0,
+  "FOUND_STEM": 0,
+  "CLASS_REFERENCE_ONLY": 0,
+  "UNRESOLVED": 77
+ },
+ "sources": {
+  "local_swf_symbols": 63081,
+  "recovered_swf_entries": 317,
+  "zgame_entries": 571234,
+  "zgame_revisions": [
+   "ZGame.107829.swf",
+   "ZGame.109338.swf",
+   "ZGame.29603.swf",
+   "ZGame.30308.swf",
+   "ZGame.38706.swf",
+   "ZGame.61388.swf",
+   "ZGame.74261.swf",
+   "ZGame.78038.swf",
+   "ZGame.78846.swf",
+   "ZGame.95596.swf",
+   "ZGame.96081.swf",
+   "ZGame.96723.swf"
+  ]
+ },
+ "results": [
+  {
+   "swf": "Buildables_Icons_1.swf",
+   "symbol": "CleaningBrush_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Buildables_Icons_1.swf",
+   "symbol": "FightingBandits_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Buildings_Civic.swf",
+   "symbol": "Bldg_Civ_BlackMarket_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "DailyQuestAssets.swf",
+   "symbol": "Scarlett_Labcoat.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Decorations_06.swf",
+   "symbol": "Deco_VolcanoReskin6_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "GeneralAssetGroup_UI.swf",
+   "symbol": "Campaign03_BattleMap_62.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "GeneralAssetGroup_UI.swf",
+   "symbol": "Campaign03_Menu_36.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "GeneralAssetGroup_UI.swf",
+   "symbol": "GuitarPic_Volcano_Reskin.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "GeneralAssetGroup_UI.swf",
+   "symbol": "LiveCombat_42.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_0.swf",
+   "symbol": "MiniSeries016_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "BuildUnits01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "Crest_9999_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "ElementZRegenerator_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_Mist_01.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_Mist_02.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_Mist_03.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_TheBomb_01.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_TheBomb_02.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_TheBomb_03.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_TheBomber_01.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_TheBomber_02.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "MGS07_TheBomber_03.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "Quest_Alliance_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_Icons_1.swf",
+   "symbol": "Quest_Map_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_MS_0.swf",
+   "symbol": "MS55QuestIcon_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_MS_0.swf",
+   "symbol": "MS56QuestIcon_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_MS_0.swf",
+   "symbol": "MS57QuestIcon_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_MS_0.swf",
+   "symbol": "MS58QuestIcon_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_MS_0.swf",
+   "symbol": "MS59QuestIcon_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Quests_MS_0.swf",
+   "symbol": "MS60QuestIcon_01_96.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_Armen_Copt_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_Armen_Copt_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_OspreyX200_Copt_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_OspreyX200_Copt_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_Rooivalk_Ahx3_Copt_01_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_Rooivalk_Ahx3_Copt_01_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_SeaKing2_Copt_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Air_T8_SeaKing2_Copt_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Artvin_Art_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Artvin_Art_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_BadgerX02_Tnk_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_BadgerX02_Tnk_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_BarosaurusII_Art_01_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_BarosaurusII_Art_01_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Crompton_Inf_01_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Crompton_Inf_01_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_CryoInfantry_Inf_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_CryoInfantry_Inf_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_EulerArtillery_Art_01_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_EulerArtillery_Art_01_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Kremlin_Art_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Kremlin_Art_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_LavaX23_Inf_01_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_LavaX23_Inf_01_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_PandurB45APC_Tnk_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_PandurB45APC_Tnk_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Roman_Tnk_01_Ylw_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_Roman_Tnk_01_Ylw_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_TanketteB900_Tnk_01_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Seasons_September_2012.swf",
+   "symbol": "Unit_Land_T8_TanketteB900_Tnk_01_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_01.swf",
+   "symbol": "Unit_Air_T8_Armen_Copt_01_Black_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_01.swf",
+   "symbol": "Unit_Air_T8_Armen_Copt_01_Black_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_01.swf",
+   "symbol": "Unit_Air_T8_Racoon_Copt_01_Black_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_01.swf",
+   "symbol": "Unit_Air_T8_Racoon_Copt_01_Black_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_Icons.swf",
+   "symbol": "Unit_Air_LD_Venom_Fgt_Ground_SW_icon_150.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_LD_01.swf",
+   "symbol": "Unit_Air_LD_Crimson_Copt_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_LD_01.swf",
+   "symbol": "Unit_Air_LD_Crimson_Copt_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_LD_01.swf",
+   "symbol": "Unit_Air_LD_Crimson_Copt_Tarmac_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_LD_01.swf",
+   "symbol": "Unit_Air_LD_Criplin_Copt_Tarmac_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_LD_01.swf",
+   "symbol": "Unit_Air_LD_Galaxy_Tarmac_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Air_LD_01.swf",
+   "symbol": "Unit_Air_LD_VectorSol_Bmb_Ground_Tarmac_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Land_01.swf",
+   "symbol": "Unit_Land_10_Black_IDLA_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Land_Campaign.swf",
+   "symbol": "Unit_Land_AntiTank_Infantry_Lvl05_Red_Anim_NE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Sea_LD_01.swf",
+   "symbol": "Unit_Sea_LD_Alligator_AC_Drydock_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Sea_LD_01.swf",
+   "symbol": "Unit_Sea_LD_Kal_GunBoat_Anim_NW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Sea_LD_01.swf",
+   "symbol": "Unit_Sea_LD_Kal_GunBoat_Anim_SE_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  },
+  {
+   "swf": "Units_Sea_LD_01.swf",
+   "symbol": "Unit_Sea_LD_Kal_GunBoat_Drydock_Anim_SW_Anim.png",
+   "status": "UNRESOLVED",
+   "exact_matches": [],
+   "case_insensitive_matches": [],
+   "stem_matches": [],
+   "class_references": [],
+   "content_hash_comparison": "No disponible: no se conoce el contenido original del simbolo ausente."
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "verified_recovered_zgame": [
+  {
+   "revision": "29603",
+   "sha256": "80a2e8badaa7b035754a149ec78c29e7d4890fedb4a275410305860ce54586b9",
+   "md5": "d11e4106270e6722902e1204e8be0019",
+   "size": 1490049,
+   "file": "recovery/phase4g/revisions/originals/ZGame.29603.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/29603/ZGame.29603.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "30308",
+   "sha256": "747b0ce6100493d08de066c36801d87ecb65a304abc4f38cbf0ea54b7db3b3cc",
+   "md5": "ca856655cfa986d9fe00c174eb0cdc7f",
+   "size": 1490420,
+   "file": "recovery/phase4g/revisions/originals/ZGame.30308.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/30308/ZGame.30308.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "38706",
+   "sha256": "53e39b88f189820e848be1af0c253dd06393e5561a6e68e4f1081bd07edef67c",
+   "md5": "0083d6c56881440be9fcbfbc1af53a53",
+   "size": 1715177,
+   "file": "recovery/phase4g/revisions/originals/ZGame.38706.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/38706/ZGame.38706.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "61388",
+   "sha256": "531019333b398236d123ed466fdb76e41ff8b5dd76c0f6808a4a921ebd1d53c5",
+   "md5": "6eee0fe1a99c24994f2cf1f25ae7673b",
+   "size": 2071539,
+   "file": "recovery/phase4g/revisions/originals/ZGame.61388.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/61388/ZGame.61388.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "74261",
+   "sha256": "3d5542253e72f06530fe8c5c29826446a007057a299a58c1aea3f0e816d3c2bc",
+   "md5": "58bd4cf84736f67a0f4a6e3e0d3bb4e7",
+   "size": 2220070,
+   "file": "recovery/phase4g/revisions/originals/ZGame.74261.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/74261/ZGame.74261.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "78038",
+   "sha256": "50b451f8851ad5ec92a9a6004b09514ba18f62eabc7701ceccba84016f3fd343",
+   "md5": "d1b20d33ff8dc2a0ee779a46e0da1348",
+   "size": 2279926,
+   "file": "recovery/phase4g/revisions/originals/ZGame.78038.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/78038/ZGame.78038.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "78846",
+   "sha256": "f98a02df3f721c65dd7eb2acbe642d9748cff0a042fd236c856942dc69d4980b",
+   "md5": "3bb166ae2e45102cf1eca575e0ba49aa",
+   "size": 2280229,
+   "file": "recovery/phase4g/revisions/originals/ZGame.78846.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/78846/ZGame.78846.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "95596",
+   "sha256": "c1bae5a5182616315c8240d3d56732f2fd87c83d0a6b51ef0012f3f437088717",
+   "md5": "dfab9e6d726bbff76ba6fad991641456",
+   "size": 2405526,
+   "file": "recovery/phase4g/revisions/originals/ZGame.95596.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/95596/ZGame.95596.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "96081",
+   "sha256": "2622d4d4038672ea0c2d7dfe33b268d0320972b464b3cf5b8dc29637796dc2ba",
+   "md5": "243dc5ca9a7559fe9e0b27f7a90f2fab",
+   "size": 2405997,
+   "file": "recovery/phase4g/revisions/originals/ZGame.96081.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/96081/ZGame.96081.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  },
+  {
+   "revision": "96723",
+   "sha256": "49d02796af743ac49d28c62fe426d479b0a6a4c337c18544ef34e904cc71699e",
+   "md5": "e332169212da81107c6ce6fc579effad",
+   "size": 2406595,
+   "file": "recovery/phase4g/revisions/originals/ZGame.96723.swf",
+   "source_url": "https://raw.githubusercontent.com/AcidCaos/empires-revision-history/65e3255157d9b24040c1af5f216d05ce994f8890/assets/96723/ZGame.96723.swf",
+   "classification": "VERIFIED_INDEPENDENT"
+  }
+ ],
+ "verified_recovered_swf_4f": [
+  {
+   "sha256": "9c75904bbc3872e4c68540b0740c7fdccf7607e3d341ff95ea23045b86c2ee8c",
+   "size": 1030504,
+   "file": "swf/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "cdn_url": "http://empire.static.zgncdn.com/assets/hashed/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "logical_name_from_index": "assets/game/units/Units_Sea.swf"
+  },
+  {
+   "sha256": "da150a693e5995a096fbb2943a876e8a7cf43057528545b5631ff38678e33f0f",
+   "size": 178875,
+   "file": "swf/416f66daae6dffda502ece1e186e9682.swf",
+   "cdn_url": "http://empire-zc.static.zgncdn.com/assets/hashed/416f66daae6dffda502ece1e186e9682.swf",
+   "logical_name_from_index": null
+  },
+  {
+   "sha256": "95cc4cd56ece62f99624689226976d507b075147c0f3a40a0bc5ddbfecd479ad",
+   "size": 320376,
+   "file": "swf/d8353e1698de6696f9f4baa6a08c2fd9.swf",
+   "cdn_url": "http://empire-zc.static.zgncdn.com/assets/hashed/d8353e1698de6696f9f4baa6a08c2fd9.swf",
+   "logical_name_from_index": null
+  }
+ ],
+ "extracted": {
+  "images": 147,
+  "sprites": 40,
+  "sounds": 0,
+  "fonts": 0,
+  "abc_classes": 164
+ },
+ "recovered_symbols": {
+  "from_4f_png_exact": 19,
+  "from_586c_swf": 2,
+  "total": 21,
+  "remaining_of_610": 589
+ },
+ "recovered_classes": {
+  "note": "Las 10 revisiones ZGame son clientes completos historicos, no parches de clases aisladas. No se declara ninguna clase como 'recuperada' para integrar sin revision.",
+  "classes_in_29603_absent_in_109338": 55,
+  "classes_in_109338_absent_in_29603": 897
+ },
+ "recovered_libraries": [],
+ "structural_candidates": {
+  "railgun": 24,
+  "swf": [
+   {
+    "file": "recovery/cdn/swf/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+    "match": "Units_Sea.swf",
+    "decoded_images_identical": "105/105"
+   },
+   {
+    "file": "recovery/cdn/swf/d8353e1698de6696f9f4baa6a08c2fd9.swf",
+    "match": "Seasons_April.swf",
+    "decoded_images_identical": "24/40"
+   },
+   {
+    "file": "recovery/cdn/swf/416f66daae6dffda502ece1e186e9682.swf",
+    "match": "Miniseries011_Main",
+    "decoded_images_identical": "sin contraparte local"
+   }
+  ]
+ },
+ "still_missing": {
+  "swf_references": 2069,
+  "swf_reference_classification": {
+   "RECOVERED_LIBRARY": 0,
+   "RECOVERED_RESOURCE": 0,
+   "REFERENCED_ONLY": 0,
+   "DUPLICATE": 0,
+   "STRUCTURAL_CANDIDATE": 0,
+   "UNRESOLVED": 2069
+  },
+  "symbols": {
+   "FOUND_EXACT": 0,
+   "FOUND_CASE_INSENSITIVE": 0,
+   "FOUND_STEM": 0,
+   "CLASS_REFERENCE_ONLY": 0,
+   "UNRESOLVED": 77
+  },
+  "railgun": {
+   "EXACT_MATCH": 0,
+   "FUNCTIONAL_EQUIVALENT": 0,
+   "VISUAL_EQUIVALENT": 0,
+   "STRUCTURAL_CANDIDATE": 24,
+   "UNRESOLVED": 0
+  },
+  "unexplained_95": {
+   "UNRESOLVED": 77,
+   "REFERENCED_IN_HISTORICAL_MANIFEST": 13,
+   "FOUND_IN_OTHER_LIBRARY": 3,
+   "FOUND_IN_RECOVERED_SWF": 2
+  },
+  "libraries": 203
+ },
+ "proposals": [
+  {
+   "name": "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png y Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png",
+   "origin": "empire.static.zgncdn.com/assets/hashed/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "revision": "hash index 28396/28513 lo identifica como Units_Sea.swf",
+   "hash": "9c75904bbc3872e4c68540b0740c7fdccf7607e3d341ff95ea23045b86c2ee8c",
+   "symbol_id": "pendiente de mapear con SymbolClass del SWF recuperado",
+   "dependencies": "Units_Sea.swf (misma biblioteca documentada); 105/105 imagenes compartidas identicas",
+   "compatibility": "Alta a nivel de simbolo; requiere verificar ids y no reemplazar el SWF completo",
+   "completes": "2 de las 610 referencias de simbolo ausentes",
+   "decision": "PROPUESTA: extraer solo los 2 simbolos y validar antes de integrar"
+  },
+  {
+   "name": "19 iconos PNG exactos",
+   "origin": "URLs hasheadas de empire-zc/empire.static recuperadas en Fase 4F",
+   "revision": "varias (2012-2014)",
+   "hash": "MD5 verificado contra el nombre de la URL",
+   "symbol_id": "el nombre logico coincide con el simbolo ausente",
+   "dependencies": "bibliotecas declaradas en la reconciliacion de Fase 4E",
+   "compatibility": "Exacta por contenido MD5; requiere insertar en el SWF contenedor correcto",
+   "completes": "19 de las 610 referencias de simbolo ausentes",
+   "decision": "PROPUESTA: integrar solo tras reconstruir el contenedor y comparar"
+  },
+  {
+   "name": "Miniseries011_Main (pantalla UI)",
+   "origin": "empire-zc.static.zgncdn.com/assets/hashed/416f66daae6dffda502ece1e186e9682.swf",
+   "revision": "sin fecha documentada",
+   "hash": "da150a693e5995a096fbb2943a876e8a7cf43057528545b5631ff38678e33f0f",
+   "symbol_id": "17 clases ABC; 40 DefineSprite; paquete Miniseries011_Main_fla",
+   "dependencies": "fl.controls, fl.containers, fl.managers",
+   "compatibility": "Desconocida: no hay Miniseries011 en el repositorio",
+   "completes": "Ninguna referencia ausente del catalogo actual",
+   "decision": "REFERENCIA: conservar, no integrar"
+  },
+  {
+   "name": "10 revisiones ZGame",
+   "origin": "empires-revision-history",
+   "revision": "29603, 30308, 38706, 61388, 74261, 78038, 78846, 95596, 96081, 96723",
+   "hash": "ver SHA-256 en revision_inventory.json",
+   "symbol_id": "no aplica",
+   "dependencies": "cliente completo; no es una biblioteca",
+   "compatibility": "Son versiones anteriores a 109338; no sustituyen al cliente actual",
+   "completes": "Ninguna referencia ausente; sirven para analisis historico",
+   "decision": "REFERENCIA: no integrar"
+  }
+ ]
+}

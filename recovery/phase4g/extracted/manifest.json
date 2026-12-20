@@ -1,0 +1,2559 @@
+{
+ "source_manifest": "recovery/cdn/manifest.json",
+ "swf_count": 3,
+ "entries": [
+  {
+   "source": "recovery/cdn/swf/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "sha256": "9c75904bbc3872e4c68540b0740c7fdccf7607e3d341ff95ea23045b86c2ee8c",
+   "size": 1030504,
+   "frames": 3,
+   "fps": 24.0,
+   "symbols": 107,
+   "images": [
+    {
+     "symbol": "Unit_Sea_04_Map_SW.png",
+     "tag_id": 107,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 144,
+     "height": 95,
+     "files": [
+      "Unit_Sea_04_Map_SW.png.jpg",
+      "Unit_Sea_04_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_04_NW.png",
+     "tag_id": 106,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 102,
+     "height": 66,
+     "files": [
+      "Unit_Sea_04_NW.png.jpg",
+      "Unit_Sea_04_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_04_SE.png",
+     "tag_id": 105,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 103,
+     "height": 65,
+     "files": [
+      "Unit_Sea_04_SE.png.jpg",
+      "Unit_Sea_04_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl01_Map_SW.png",
+     "tag_id": 104,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 152,
+     "height": 108,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl01_Map_SW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl01_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl01_NW.png",
+     "tag_id": 103,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 106,
+     "height": 84,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl01_NW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl01_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl01_SE.png",
+     "tag_id": 102,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 103,
+     "height": 72,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl01_SE.png.jpg",
+      "Unit_Sea_AntiAir_Lvl01_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl02_Map_SW.png",
+     "tag_id": 101,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 149,
+     "height": 120,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl02_Map_SW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl02_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl02_NW.png",
+     "tag_id": 100,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 105,
+     "height": 86,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl02_NW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl02_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl02_SE.png",
+     "tag_id": 99,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 100,
+     "height": 82,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl02_SE.png.jpg",
+      "Unit_Sea_AntiAir_Lvl02_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl03_Map_SW.png",
+     "tag_id": 98,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 148,
+     "height": 113,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl03_Map_SW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl03_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl03_NW.png",
+     "tag_id": 97,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 115,
+     "height": 76,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl03_NW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl03_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl03_SE.png",
+     "tag_id": 96,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 109,
+     "height": 76,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl03_SE.png.jpg",
+      "Unit_Sea_AntiAir_Lvl03_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl04_Map_SW.png",
+     "tag_id": 95,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 162,
+     "height": 143,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl04_Map_SW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl04_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl04_NW.png",
+     "tag_id": 94,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 116,
+     "height": 90,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl04_NW.png.jpg",
+      "Unit_Sea_AntiAir_Lvl04_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Lvl04_SE.png",
+     "tag_id": 93,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 111,
+     "height": 96,
+     "files": [
+      "Unit_Sea_AntiAir_Lvl04_SE.png.jpg",
+      "Unit_Sea_AntiAir_Lvl04_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_lvl05_Map_SW.png",
+     "tag_id": 92,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 172,
+     "height": 115,
+     "files": [
+      "Unit_Sea_AntiAir_lvl05_Map_SW.png.jpg",
+      "Unit_Sea_AntiAir_lvl05_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_lvl05_NW.png",
+     "tag_id": 91,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 115,
+     "height": 79,
+     "files": [
+      "Unit_Sea_AntiAir_lvl05_NW.png.jpg",
+      "Unit_Sea_AntiAir_lvl05_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_lvl05_SE.png",
+     "tag_id": 90,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 113,
+     "height": 77,
+     "files": [
+      "Unit_Sea_AntiAir_lvl05_SE.png.jpg",
+      "Unit_Sea_AntiAir_lvl05_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Pirate_Lvl03_NE.png",
+     "tag_id": 89,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 106,
+     "height": 91,
+     "files": [
+      "Unit_Sea_AntiAir_Pirate_Lvl03_NE.png.jpg",
+      "Unit_Sea_AntiAir_Pirate_Lvl03_NE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Pirate_Lvl03_NW.png",
+     "tag_id": 88,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 115,
+     "height": 90,
+     "files": [
+      "Unit_Sea_AntiAir_Pirate_Lvl03_NW.png.jpg",
+      "Unit_Sea_AntiAir_Pirate_Lvl03_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Pirate_Lvl03_SE.png",
+     "tag_id": 87,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 109,
+     "height": 96,
+     "files": [
+      "Unit_Sea_AntiAir_Pirate_Lvl03_SE.png.jpg",
+      "Unit_Sea_AntiAir_Pirate_Lvl03_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiAir_Pirate_Lvl03_SW.png",
+     "tag_id": 86,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 104,
+     "height": 95,
+     "files": [
+      "Unit_Sea_AntiAir_Pirate_Lvl03_SW.png.jpg",
+      "Unit_Sea_AntiAir_Pirate_Lvl03_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Gold_Map_SW.png",
+     "tag_id": 85,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 162,
+     "height": 92,
+     "files": [
+      "Unit_Sea_AntiShip_Gold_Map_SW.png.jpg",
+      "Unit_Sea_AntiShip_Gold_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Gold_NW.png",
+     "tag_id": 84,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 116,
+     "height": 78,
+     "files": [
+      "Unit_Sea_AntiShip_Gold_NW.png.jpg",
+      "Unit_Sea_AntiShip_Gold_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Gold_SE.png",
+     "tag_id": 83,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 117,
+     "height": 66,
+     "files": [
+      "Unit_Sea_AntiShip_Gold_SE.png.jpg",
+      "Unit_Sea_AntiShip_Gold_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png",
+     "tag_id": 82,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 864,
+     "height": 500,
+     "files": [
+      "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png.jpg",
+      "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png",
+     "tag_id": 81,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 870,
+     "height": 475,
+     "files": [
+      "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png.jpg",
+      "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl01_Map_SW.png",
+     "tag_id": 80,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 135,
+     "height": 85,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl01_Map_SW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl01_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl01_NW.png",
+     "tag_id": 79,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 91,
+     "height": 49,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl01_NW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl01_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl01_SE.png",
+     "tag_id": 78,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 91,
+     "height": 57,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl01_SE.png.jpg",
+      "Unit_Sea_AntiShip_Lvl01_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl02_Map_SW.png",
+     "tag_id": 77,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 122,
+     "height": 75,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl02_Map_SW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl02_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl02_NW.png",
+     "tag_id": 76,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 82,
+     "height": 52,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl02_NW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl02_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl02_SE.png",
+     "tag_id": 75,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 81,
+     "height": 50,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl02_SE.png.jpg",
+      "Unit_Sea_AntiShip_Lvl02_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl03_Map_SW.png",
+     "tag_id": 74,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 152,
+     "height": 88,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl03_Map_SW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl03_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl03_NW.png",
+     "tag_id": 73,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 101,
+     "height": 62,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl03_NW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl03_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl03_SE.png",
+     "tag_id": 72,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 101,
+     "height": 59,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl03_SE.png.jpg",
+      "Unit_Sea_AntiShip_Lvl03_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl04_Map_SW.png",
+     "tag_id": 71,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 174,
+     "height": 99,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl04_Map_SW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl04_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl04_NW.png",
+     "tag_id": 70,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 116,
+     "height": 78,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl04_NW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl04_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl04_SE.png",
+     "tag_id": 69,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 117,
+     "height": 66,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl04_SE.png.jpg",
+      "Unit_Sea_AntiShip_Lvl04_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl05_Map_SW.png",
+     "tag_id": 68,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 170,
+     "height": 104,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl05_Map_SW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl05_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl05_NW.png",
+     "tag_id": 67,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 115,
+     "height": 68,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl05_NW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl05_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl05_SE.png",
+     "tag_id": 66,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 115,
+     "height": 70,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl05_SE.png.jpg",
+      "Unit_Sea_AntiShip_Lvl05_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl06_Map_SW.png",
+     "tag_id": 65,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 190,
+     "height": 117,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl06_Map_SW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl06_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl06_NW.png",
+     "tag_id": 64,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 121,
+     "height": 94,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl06_NW.png.jpg",
+      "Unit_Sea_AntiShip_Lvl06_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_AntiShip_Lvl06_SE.png",
+     "tag_id": 63,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 123,
+     "height": 98,
+     "files": [
+      "Unit_Sea_AntiShip_Lvl06_SE.png.jpg",
+      "Unit_Sea_AntiShip_Lvl06_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl01_Map_SW.png",
+     "tag_id": 62,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 183,
+     "height": 160,
+     "files": [
+      "Unit_Sea_Art_Lvl01_Map_SW.png.jpg",
+      "Unit_Sea_Art_Lvl01_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl01_NW.png",
+     "tag_id": 61,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 121,
+     "height": 104,
+     "files": [
+      "Unit_Sea_Art_Lvl01_NW.png.jpg",
+      "Unit_Sea_Art_Lvl01_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl01_SE.png",
+     "tag_id": 60,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 116,
+     "height": 107,
+     "files": [
+      "Unit_Sea_Art_Lvl01_SE.png.jpg",
+      "Unit_Sea_Art_Lvl01_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl02_Map_SW.png",
+     "tag_id": 59,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 179,
+     "height": 147,
+     "files": [
+      "Unit_Sea_Art_Lvl02_Map_SW.png.jpg",
+      "Unit_Sea_Art_Lvl02_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl02_NW.png",
+     "tag_id": 58,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 124,
+     "height": 105,
+     "files": [
+      "Unit_Sea_Art_Lvl02_NW.png.jpg",
+      "Unit_Sea_Art_Lvl02_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl02_SE.png",
+     "tag_id": 57,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 119,
+     "height": 98,
+     "files": [
+      "Unit_Sea_Art_Lvl02_SE.png.jpg",
+      "Unit_Sea_Art_Lvl02_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl03_Map_SW.png",
+     "tag_id": 56,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 181,
+     "height": 166,
+     "files": [
+      "Unit_Sea_Art_Lvl03_Map_SW.png.jpg",
+      "Unit_Sea_Art_Lvl03_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl03_NW.png",
+     "tag_id": 55,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 141,
+     "height": 105,
+     "files": [
+      "Unit_Sea_Art_Lvl03_NW.png.jpg",
+      "Unit_Sea_Art_Lvl03_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl03_SE.png",
+     "tag_id": 54,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 139,
+     "height": 111,
+     "files": [
+      "Unit_Sea_Art_Lvl03_SE.png.jpg",
+      "Unit_Sea_Art_Lvl03_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl04_Map_SW.png",
+     "tag_id": 53,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 208,
+     "height": 148,
+     "files": [
+      "Unit_Sea_Art_Lvl04_Map_SW.png.jpg",
+      "Unit_Sea_Art_Lvl04_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl04_NW.png",
+     "tag_id": 52,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 147,
+     "height": 106,
+     "files": [
+      "Unit_Sea_Art_Lvl04_NW.png.jpg",
+      "Unit_Sea_Art_Lvl04_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl04_SE.png",
+     "tag_id": 51,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 140,
+     "height": 89,
+     "files": [
+      "Unit_Sea_Art_Lvl04_SE.png.jpg",
+      "Unit_Sea_Art_Lvl04_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl05_Map_SW.png",
+     "tag_id": 50,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 187,
+     "height": 149,
+     "files": [
+      "Unit_Sea_Art_Lvl05_Map_SW.png.jpg",
+      "Unit_Sea_Art_Lvl05_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl05_NW.png",
+     "tag_id": 49,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 142,
+     "height": 94,
+     "files": [
+      "Unit_Sea_Art_Lvl05_NW.png.jpg",
+      "Unit_Sea_Art_Lvl05_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Lvl05_SE.png",
+     "tag_id": 48,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 127,
+     "height": 82,
+     "files": [
+      "Unit_Sea_Art_Lvl05_SE.png.jpg",
+      "Unit_Sea_Art_Lvl05_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_lvl06_Map_SW.png",
+     "tag_id": 47,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 172,
+     "height": 115,
+     "files": [
+      "Unit_Sea_Art_lvl06_Map_SW.png.jpg",
+      "Unit_Sea_Art_lvl06_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_lvl06_NW.png",
+     "tag_id": 46,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 115,
+     "height": 79,
+     "files": [
+      "Unit_Sea_Art_lvl06_NW.png.jpg",
+      "Unit_Sea_Art_lvl06_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_lvl06_SE.png",
+     "tag_id": 45,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 113,
+     "height": 77,
+     "files": [
+      "Unit_Sea_Art_lvl06_SE.png.jpg",
+      "Unit_Sea_Art_lvl06_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl01_NE.png",
+     "tag_id": 44,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 122,
+     "height": 116,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl01_NE.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl01_NE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl01_NW.png",
+     "tag_id": 43,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 121,
+     "height": 116,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl01_NW.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl01_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl01_SE.png",
+     "tag_id": 42,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 120,
+     "height": 108,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl01_SE.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl01_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl01_SW.png",
+     "tag_id": 41,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 122,
+     "height": 108,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl01_SW.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl01_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl03_NE.png",
+     "tag_id": 40,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 132,
+     "height": 135,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl03_NE.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl03_NE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl03_NW.png",
+     "tag_id": 39,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 141,
+     "height": 135,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl03_NW.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl03_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl03_SE.png",
+     "tag_id": 38,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 139,
+     "height": 143,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl03_SE.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl03_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Art_Pirate_Lvl03_SW.png",
+     "tag_id": 37,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 138,
+     "height": 143,
+     "files": [
+      "Unit_Sea_Art_Pirate_Lvl03_SW.png.jpg",
+      "Unit_Sea_Art_Pirate_Lvl03_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl01_Map_SW.png",
+     "tag_id": 36,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 238,
+     "height": 149,
+     "files": [
+      "Unit_Sea_Carrier_Lvl01_Map_SW.png.jpg",
+      "Unit_Sea_Carrier_Lvl01_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl01_NW.png",
+     "tag_id": 35,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 159,
+     "height": 100,
+     "files": [
+      "Unit_Sea_Carrier_Lvl01_NW.png.jpg",
+      "Unit_Sea_Carrier_Lvl01_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl01_SE.png",
+     "tag_id": 34,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 159,
+     "height": 99,
+     "files": [
+      "Unit_Sea_Carrier_Lvl01_SE.png.jpg",
+      "Unit_Sea_Carrier_Lvl01_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl02_Map_SW.png",
+     "tag_id": 33,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 234,
+     "height": 165,
+     "files": [
+      "Unit_Sea_Carrier_Lvl02_Map_SW.png.jpg",
+      "Unit_Sea_Carrier_Lvl02_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl02_NW.png",
+     "tag_id": 32,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 157,
+     "height": 118,
+     "files": [
+      "Unit_Sea_Carrier_Lvl02_NW.png.jpg",
+      "Unit_Sea_Carrier_Lvl02_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl02_SE.png",
+     "tag_id": 31,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 163,
+     "height": 101,
+     "files": [
+      "Unit_Sea_Carrier_Lvl02_SE.png.jpg",
+      "Unit_Sea_Carrier_Lvl02_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl03_Map_SW.png",
+     "tag_id": 30,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 270,
+     "height": 180,
+     "files": [
+      "Unit_Sea_Carrier_Lvl03_Map_SW.png.jpg",
+      "Unit_Sea_Carrier_Lvl03_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl03_NW.png",
+     "tag_id": 29,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 185,
+     "height": 109,
+     "files": [
+      "Unit_Sea_Carrier_Lvl03_NW.png.jpg",
+      "Unit_Sea_Carrier_Lvl03_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl03_SE.png",
+     "tag_id": 28,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 179,
+     "height": 108,
+     "files": [
+      "Unit_Sea_Carrier_Lvl03_SE.png.jpg",
+      "Unit_Sea_Carrier_Lvl03_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl04_Map_SW.png",
+     "tag_id": 27,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 244,
+     "height": 167,
+     "files": [
+      "Unit_Sea_Carrier_Lvl04_Map_SW.png.jpg",
+      "Unit_Sea_Carrier_Lvl04_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl04_NW.png",
+     "tag_id": 26,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 163,
+     "height": 110,
+     "files": [
+      "Unit_Sea_Carrier_Lvl04_NW.png.jpg",
+      "Unit_Sea_Carrier_Lvl04_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl04_SE.png",
+     "tag_id": 25,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 161,
+     "height": 99,
+     "files": [
+      "Unit_Sea_Carrier_Lvl04_SE.png.jpg",
+      "Unit_Sea_Carrier_Lvl04_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl05_Map_SW.png",
+     "tag_id": 24,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 276,
+     "height": 190,
+     "files": [
+      "Unit_Sea_Carrier_Lvl05_Map_SW.png.jpg",
+      "Unit_Sea_Carrier_Lvl05_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl05_NW.png",
+     "tag_id": 23,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 175,
+     "height": 114,
+     "files": [
+      "Unit_Sea_Carrier_Lvl05_NW.png.jpg",
+      "Unit_Sea_Carrier_Lvl05_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl05_SE.png",
+     "tag_id": 22,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 176,
+     "height": 102,
+     "files": [
+      "Unit_Sea_Carrier_Lvl05_SE.png.jpg",
+      "Unit_Sea_Carrier_Lvl05_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl06_Map_SW.png",
+     "tag_id": 21,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 305,
+     "height": 220,
+     "files": [
+      "Unit_Sea_Carrier_Lvl06_Map_SW.png.jpg",
+      "Unit_Sea_Carrier_Lvl06_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl06_NW.png",
+     "tag_id": 20,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 184,
+     "height": 118,
+     "files": [
+      "Unit_Sea_Carrier_Lvl06_NW.png.jpg",
+      "Unit_Sea_Carrier_Lvl06_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Carrier_Lvl06_SE.png",
+     "tag_id": 19,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 181,
+     "height": 122,
+     "files": [
+      "Unit_Sea_Carrier_Lvl06_SE.png.jpg",
+      "Unit_Sea_Carrier_Lvl06_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_HospitalShip_Map_SW.png",
+     "tag_id": 18,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 218,
+     "height": 167,
+     "files": [
+      "Unit_Sea_HospitalShip_Map_SW.png.jpg",
+      "Unit_Sea_HospitalShip_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_HospitalShip_NW.png",
+     "tag_id": 17,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 156,
+     "height": 131,
+     "files": [
+      "Unit_Sea_HospitalShip_NW.png.jpg",
+      "Unit_Sea_HospitalShip_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_HospitalShip_SE.png",
+     "tag_id": 16,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 162,
+     "height": 120,
+     "files": [
+      "Unit_Sea_HospitalShip_SE.png.jpg",
+      "Unit_Sea_HospitalShip_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_01_Map_SW.png",
+     "tag_id": 15,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 165,
+     "height": 123,
+     "files": [
+      "Unit_Sea_Villian_01_Map_SW.png.jpg",
+      "Unit_Sea_Villian_01_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_01_NW.png",
+     "tag_id": 14,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 138,
+     "height": 89,
+     "files": [
+      "Unit_Sea_Villian_01_NW.png.jpg",
+      "Unit_Sea_Villian_01_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_01_SE.png",
+     "tag_id": 13,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 130,
+     "height": 92,
+     "files": [
+      "Unit_Sea_Villian_01_SE.png.jpg",
+      "Unit_Sea_Villian_01_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_02_Map_SW.png",
+     "tag_id": 12,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 179,
+     "height": 125,
+     "files": [
+      "Unit_Sea_Villian_02_Map_SW.png.jpg",
+      "Unit_Sea_Villian_02_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_02_NW.png",
+     "tag_id": 11,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 129,
+     "height": 81,
+     "files": [
+      "Unit_Sea_Villian_02_NW.png.jpg",
+      "Unit_Sea_Villian_02_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_02_SE.png",
+     "tag_id": 10,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 114,
+     "height": 91,
+     "files": [
+      "Unit_Sea_Villian_02_SE.png.jpg",
+      "Unit_Sea_Villian_02_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_03_Map_SW.png",
+     "tag_id": 9,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 195,
+     "height": 131,
+     "files": [
+      "Unit_Sea_Villian_03_Map_SW.png.jpg",
+      "Unit_Sea_Villian_03_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_03_NW.png",
+     "tag_id": 8,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 106,
+     "height": 73,
+     "files": [
+      "Unit_Sea_Villian_03_NW.png.jpg",
+      "Unit_Sea_Villian_03_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_03_SE.png",
+     "tag_id": 7,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 107,
+     "height": 61,
+     "files": [
+      "Unit_Sea_Villian_03_SE.png.jpg",
+      "Unit_Sea_Villian_03_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_04_Map_SW.png",
+     "tag_id": 6,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 196,
+     "height": 164,
+     "files": [
+      "Unit_Sea_Villian_04_Map_SW.png.jpg",
+      "Unit_Sea_Villian_04_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_04_NW.png",
+     "tag_id": 5,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 143,
+     "height": 116,
+     "files": [
+      "Unit_Sea_Villian_04_NW.png.jpg",
+      "Unit_Sea_Villian_04_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_04_SE.png",
+     "tag_id": 4,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 126,
+     "height": 135,
+     "files": [
+      "Unit_Sea_Villian_04_SE.png.jpg",
+      "Unit_Sea_Villian_04_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_05_Map_SW.png",
+     "tag_id": 3,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 218,
+     "height": 134,
+     "files": [
+      "Unit_Sea_Villian_05_Map_SW.png.jpg",
+      "Unit_Sea_Villian_05_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_05_NW.png",
+     "tag_id": 2,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 115,
+     "height": 76,
+     "files": [
+      "Unit_Sea_Villian_05_NW.png.jpg",
+      "Unit_Sea_Villian_05_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_Villian_05_SE.png",
+     "tag_id": 1,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 111,
+     "height": 71,
+     "files": [
+      "Unit_Sea_Villian_05_SE.png.jpg",
+      "Unit_Sea_Villian_05_SE.png.alpha.png"
+     ]
+    }
+   ],
+   "sprites": [],
+   "sounds": [],
+   "fonts": [],
+   "abc_classes": [
+    "Unit_Sea_04_Map_SW::png",
+    "Unit_Sea_04_NW::png",
+    "Unit_Sea_04_SE::png",
+    "Unit_Sea_AntiAir_Lvl01_Map_SW::png",
+    "Unit_Sea_AntiAir_Lvl01_NW::png",
+    "Unit_Sea_AntiAir_Lvl01_SE::png",
+    "Unit_Sea_AntiAir_Lvl02_Map_SW::png",
+    "Unit_Sea_AntiAir_Lvl02_NW::png",
+    "Unit_Sea_AntiAir_Lvl02_SE::png",
+    "Unit_Sea_AntiAir_Lvl03_Map_SW::png",
+    "Unit_Sea_AntiAir_Lvl03_NW::png",
+    "Unit_Sea_AntiAir_Lvl03_SE::png",
+    "Unit_Sea_AntiAir_Lvl04_Map_SW::png",
+    "Unit_Sea_AntiAir_Lvl04_NW::png",
+    "Unit_Sea_AntiAir_Lvl04_SE::png",
+    "Unit_Sea_AntiAir_Pirate_Lvl03_NE::png",
+    "Unit_Sea_AntiAir_Pirate_Lvl03_NW::png",
+    "Unit_Sea_AntiAir_Pirate_Lvl03_SE::png",
+    "Unit_Sea_AntiAir_Pirate_Lvl03_SW::png",
+    "Unit_Sea_AntiAir_lvl05_Map_SW::png",
+    "Unit_Sea_AntiAir_lvl05_NW::png",
+    "Unit_Sea_AntiAir_lvl05_SE::png",
+    "Unit_Sea_AntiShip_Gold_Map_SW::png",
+    "Unit_Sea_AntiShip_Gold_NW::png",
+    "Unit_Sea_AntiShip_Gold_SE::png",
+    "Unit_Sea_AntiShip_Gold_Sparkles_NW_Anim::png",
+    "Unit_Sea_AntiShip_Gold_Sparkles_SE_Anim::png",
+    "Unit_Sea_AntiShip_Lvl01_Map_SW::png",
+    "Unit_Sea_AntiShip_Lvl01_NW::png",
+    "Unit_Sea_AntiShip_Lvl01_SE::png",
+    "Unit_Sea_AntiShip_Lvl02_Map_SW::png",
+    "Unit_Sea_AntiShip_Lvl02_NW::png",
+    "Unit_Sea_AntiShip_Lvl02_SE::png",
+    "Unit_Sea_AntiShip_Lvl03_Map_SW::png",
+    "Unit_Sea_AntiShip_Lvl03_NW::png",
+    "Unit_Sea_AntiShip_Lvl03_SE::png",
+    "Unit_Sea_AntiShip_Lvl04_Map_SW::png",
+    "Unit_Sea_AntiShip_Lvl04_NW::png",
+    "Unit_Sea_AntiShip_Lvl04_SE::png",
+    "Unit_Sea_AntiShip_Lvl05_Map_SW::png",
+    "Unit_Sea_AntiShip_Lvl05_NW::png",
+    "Unit_Sea_AntiShip_Lvl05_SE::png",
+    "Unit_Sea_AntiShip_Lvl06_Map_SW::png",
+    "Unit_Sea_AntiShip_Lvl06_NW::png",
+    "Unit_Sea_AntiShip_Lvl06_SE::png",
+    "Unit_Sea_Art_Lvl01_Map_SW::png",
+    "Unit_Sea_Art_Lvl01_NW::png",
+    "Unit_Sea_Art_Lvl01_SE::png",
+    "Unit_Sea_Art_Lvl02_Map_SW::png",
+    "Unit_Sea_Art_Lvl02_NW::png",
+    "Unit_Sea_Art_Lvl02_SE::png",
+    "Unit_Sea_Art_Lvl03_Map_SW::png",
+    "Unit_Sea_Art_Lvl03_NW::png",
+    "Unit_Sea_Art_Lvl03_SE::png",
+    "Unit_Sea_Art_Lvl04_Map_SW::png",
+    "Unit_Sea_Art_Lvl04_NW::png",
+    "Unit_Sea_Art_Lvl04_SE::png",
+    "Unit_Sea_Art_Lvl05_Map_SW::png",
+    "Unit_Sea_Art_Lvl05_NW::png",
+    "Unit_Sea_Art_Lvl05_SE::png",
+    "Unit_Sea_Art_Pirate_Lvl01_NE::png",
+    "Unit_Sea_Art_Pirate_Lvl01_NW::png",
+    "Unit_Sea_Art_Pirate_Lvl01_SE::png",
+    "Unit_Sea_Art_Pirate_Lvl01_SW::png",
+    "Unit_Sea_Art_Pirate_Lvl03_NE::png",
+    "Unit_Sea_Art_Pirate_Lvl03_NW::png",
+    "Unit_Sea_Art_Pirate_Lvl03_SE::png",
+    "Unit_Sea_Art_Pirate_Lvl03_SW::png",
+    "Unit_Sea_Art_lvl06_Map_SW::png",
+    "Unit_Sea_Art_lvl06_NW::png",
+    "Unit_Sea_Art_lvl06_SE::png",
+    "Unit_Sea_Carrier_Lvl01_Map_SW::png",
+    "Unit_Sea_Carrier_Lvl01_NW::png",
+    "Unit_Sea_Carrier_Lvl01_SE::png",
+    "Unit_Sea_Carrier_Lvl02_Map_SW::png",
+    "Unit_Sea_Carrier_Lvl02_NW::png",
+    "Unit_Sea_Carrier_Lvl02_SE::png",
+    "Unit_Sea_Carrier_Lvl03_Map_SW::png",
+    "Unit_Sea_Carrier_Lvl03_NW::png",
+    "Unit_Sea_Carrier_Lvl03_SE::png",
+    "Unit_Sea_Carrier_Lvl04_Map_SW::png",
+    "Unit_Sea_Carrier_Lvl04_NW::png",
+    "Unit_Sea_Carrier_Lvl04_SE::png",
+    "Unit_Sea_Carrier_Lvl05_Map_SW::png",
+    "Unit_Sea_Carrier_Lvl05_NW::png",
+    "Unit_Sea_Carrier_Lvl05_SE::png",
+    "Unit_Sea_Carrier_Lvl06_Map_SW::png",
+    "Unit_Sea_Carrier_Lvl06_NW::png",
+    "Unit_Sea_Carrier_Lvl06_SE::png",
+    "Unit_Sea_HospitalShip_Map_SW::png",
+    "Unit_Sea_HospitalShip_NW::png",
+    "Unit_Sea_HospitalShip_SE::png",
+    "Unit_Sea_Villian_01_Map_SW::png",
+    "Unit_Sea_Villian_01_NW::png",
+    "Unit_Sea_Villian_01_SE::png",
+    "Unit_Sea_Villian_02_Map_SW::png",
+    "Unit_Sea_Villian_02_NW::png",
+    "Unit_Sea_Villian_02_SE::png",
+    "Unit_Sea_Villian_03_Map_SW::png",
+    "Unit_Sea_Villian_03_NW::png",
+    "Unit_Sea_Villian_03_SE::png",
+    "Unit_Sea_Villian_04_Map_SW::png",
+    "Unit_Sea_Villian_04_NW::png",
+    "Unit_Sea_Villian_04_SE::png",
+    "Unit_Sea_Villian_05_Map_SW::png",
+    "Unit_Sea_Villian_05_NW::png",
+    "Unit_Sea_Villian_05_SE::png"
+   ],
+   "library_references": [],
+   "cdn_url": "http://empire.static.zgncdn.com/assets/hashed/586c2e8bb0c04ffbe9ffa00c94396075.swf",
+   "manifest_sha256": "9c75904bbc3872e4c68540b0740c7fdccf7607e3d341ff95ea23045b86c2ee8c"
+  },
+  {
+   "source": "recovery/cdn/swf/416f66daae6dffda502ece1e186e9682.swf",
+   "sha256": "da150a693e5995a096fbb2943a876e8a7cf43057528545b5631ff38678e33f0f",
+   "size": 178875,
+   "frames": 1,
+   "fps": 30.0,
+   "symbols": 6,
+   "images": [
+    {
+     "symbol": "fl.controls.Button",
+     "tag_id": 135,
+     "status": "needs_render"
+    },
+    {
+     "symbol": "Miniseries011_Main_fla.PlayAgain_btn_39",
+     "tag_id": 133,
+     "status": "needs_render"
+    },
+    {
+     "symbol": "Miniseries011_Main_fla.Buy_btn3_33",
+     "tag_id": 118,
+     "status": "needs_render"
+    },
+    {
+     "symbol": "Miniseries011_Main_fla.Green_bt1_31",
+     "tag_id": 114,
+     "status": "needs_render"
+    },
+    {
+     "symbol": "fl.containers.UILoader",
+     "tag_id": 4,
+     "status": "needs_render"
+    },
+    {
+     "symbol": "fl.core.ComponentShim",
+     "tag_id": 3,
+     "status": "needs_render"
+    }
+   ],
+   "sprites": [
+    {
+     "id": 2,
+     "frames": 1,
+     "children": [
+      "id_1"
+     ],
+     "child_ids": [
+      1
+     ]
+    },
+    {
+     "id": 3,
+     "frames": 1,
+     "children": [],
+     "child_ids": []
+    },
+    {
+     "id": 4,
+     "frames": 2,
+     "children": [
+      "fl.core.ComponentShim",
+      "id_2"
+     ],
+     "child_ids": [
+      2,
+      3
+     ]
+    },
+    {
+     "id": 7,
+     "frames": 1,
+     "children": [
+      "id_6"
+     ],
+     "child_ids": [
+      6
+     ]
+    },
+    {
+     "id": 11,
+     "frames": 1,
+     "children": [
+      "id_10"
+     ],
+     "child_ids": [
+      10
+     ]
+    },
+    {
+     "id": 13,
+     "frames": 1,
+     "children": [
+      "id_12"
+     ],
+     "child_ids": [
+      12
+     ]
+    },
+    {
+     "id": 15,
+     "frames": 1,
+     "children": [
+      "fl.containers.UILoader"
+     ],
+     "child_ids": [
+      4
+     ]
+    },
+    {
+     "id": 18,
+     "frames": 1,
+     "children": [
+      "id_17"
+     ],
+     "child_ids": [
+      17
+     ]
+    },
+    {
+     "id": 19,
+     "frames": 1,
+     "children": [
+      "id_16",
+      "id_18"
+     ],
+     "child_ids": [
+      16,
+      18
+     ]
+    },
+    {
+     "id": 22,
+     "frames": 1,
+     "children": [
+      "id_19",
+      "id_21"
+     ],
+     "child_ids": [
+      19,
+      21
+     ]
+    },
+    {
+     "id": 30,
+     "frames": 1,
+     "children": [
+      "id_29"
+     ],
+     "child_ids": [
+      29
+     ]
+    },
+    {
+     "id": 51,
+     "frames": 1,
+     "children": [
+      "id_28",
+      "id_30",
+      "id_31",
+      "id_32",
+      "id_34",
+      "id_35",
+      "id_36",
+      "id_37",
+      "id_38",
+      "id_39",
+      "id_40",
+      "id_41",
+      "id_42",
+      "id_43",
+      "id_44",
+      "id_45",
+      "id_46",
+      "id_47",
+      "id_48",
+      "id_49",
+      "id_50"
+     ],
+     "child_ids": [
+      28,
+      30,
+      31,
+      32,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50
+     ]
+    },
+    {
+     "id": 54,
+     "frames": 1,
+     "children": [
+      "id_14",
+      "id_15",
+      "id_22",
+      "id_24",
+      "id_26",
+      "id_27",
+      "id_51",
+      "id_53"
+     ],
+     "child_ids": [
+      14,
+      15,
+      22,
+      24,
+      26,
+      27,
+      51,
+      53
+     ]
+    },
+    {
+     "id": 74,
+     "frames": 1,
+     "children": [
+      "id_73"
+     ],
+     "child_ids": [
+      73
+     ]
+    },
+    {
+     "id": 77,
+     "frames": 1,
+     "children": [
+      "id_76"
+     ],
+     "child_ids": [
+      76
+     ]
+    },
+    {
+     "id": 78,
+     "frames": 1,
+     "children": [
+      "id_74",
+      "id_75",
+      "id_77"
+     ],
+     "child_ids": [
+      74,
+      75,
+      77
+     ]
+    },
+    {
+     "id": 87,
+     "frames": 1,
+     "children": [
+      "id_86"
+     ],
+     "child_ids": [
+      86
+     ]
+    },
+    {
+     "id": 89,
+     "frames": 1,
+     "children": [
+      "id_88"
+     ],
+     "child_ids": [
+      88
+     ]
+    },
+    {
+     "id": 91,
+     "frames": 1,
+     "children": [
+      "id_90"
+     ],
+     "child_ids": [
+      90
+     ]
+    },
+    {
+     "id": 93,
+     "frames": 1,
+     "children": [
+      "id_92"
+     ],
+     "child_ids": [
+      92
+     ]
+    },
+    {
+     "id": 95,
+     "frames": 1,
+     "children": [
+      "id_87",
+      "id_89",
+      "id_91",
+      "id_93",
+      "id_94"
+     ],
+     "child_ids": [
+      87,
+      89,
+      91,
+      93,
+      94
+     ]
+    },
+    {
+     "id": 97,
+     "frames": 1,
+     "children": [
+      "id_96"
+     ],
+     "child_ids": [
+      96
+     ]
+    },
+    {
+     "id": 102,
+     "frames": 1,
+     "children": [
+      "fl.containers.UILoader",
+      "id_101"
+     ],
+     "child_ids": [
+      4,
+      101
+     ]
+    },
+    {
+     "id": 103,
+     "frames": 1,
+     "children": [
+      "id_102"
+     ],
+     "child_ids": [
+      102
+     ]
+    },
+    {
+     "id": 104,
+     "frames": 1,
+     "children": [
+      "id_102"
+     ],
+     "child_ids": [
+      102
+     ]
+    },
+    {
+     "id": 105,
+     "frames": 1,
+     "children": [
+      "fl.containers.UILoader",
+      "id_100",
+      "id_103",
+      "id_104",
+      "id_95",
+      "id_97",
+      "id_98",
+      "id_99"
+     ],
+     "child_ids": [
+      4,
+      95,
+      97,
+      98,
+      99,
+      100,
+      103,
+      104
+     ]
+    },
+    {
+     "id": 107,
+     "frames": 1,
+     "children": [
+      "id_106"
+     ],
+     "child_ids": [
+      106
+     ]
+    },
+    {
+     "id": 108,
+     "frames": 1,
+     "children": [
+      "fl.containers.UILoader",
+      "id_107"
+     ],
+     "child_ids": [
+      4,
+      107
+     ]
+    },
+    {
+     "id": 110,
+     "frames": 1,
+     "children": [
+      "id_109"
+     ],
+     "child_ids": [
+      109
+     ]
+    },
+    {
+     "id": 112,
+     "frames": 1,
+     "children": [
+      "id_111"
+     ],
+     "child_ids": [
+      111
+     ]
+    },
+    {
+     "id": 114,
+     "frames": 4,
+     "children": [
+      "id_112",
+      "id_113"
+     ],
+     "child_ids": [
+      112,
+      113
+     ]
+    },
+    {
+     "id": 118,
+     "frames": 4,
+     "children": [
+      "id_112",
+      "id_115",
+      "id_117"
+     ],
+     "child_ids": [
+      112,
+      115,
+      117
+     ]
+    },
+    {
+     "id": 120,
+     "frames": 1,
+     "children": [
+      "Miniseries011_Main_fla.Buy_btn3_33",
+      "Miniseries011_Main_fla.Green_bt1_31",
+      "fl.containers.UILoader",
+      "id_105",
+      "id_108",
+      "id_110",
+      "id_119"
+     ],
+     "child_ids": [
+      4,
+      105,
+      108,
+      110,
+      114,
+      118,
+      119
+     ]
+    },
+    {
+     "id": 123,
+     "frames": 1,
+     "children": [
+      "id_122"
+     ],
+     "child_ids": [
+      122
+     ]
+    },
+    {
+     "id": 124,
+     "frames": 1,
+     "children": [
+      "id_121",
+      "id_123"
+     ],
+     "child_ids": [
+      121,
+      123
+     ]
+    },
+    {
+     "id": 130,
+     "frames": 1,
+     "children": [
+      "id_129"
+     ],
+     "child_ids": [
+      129
+     ]
+    },
+    {
+     "id": 131,
+     "frames": 1,
+     "children": [
+      "id_127",
+      "id_130"
+     ],
+     "child_ids": [
+      127,
+      130
+     ]
+    },
+    {
+     "id": 133,
+     "frames": 4,
+     "children": [
+      "id_112",
+      "id_132"
+     ],
+     "child_ids": [
+      112,
+      132
+     ]
+    },
+    {
+     "id": 134,
+     "frames": 1,
+     "children": [
+      "Miniseries011_Main_fla.PlayAgain_btn_39",
+      "id_11",
+      "id_120",
+      "id_126",
+      "id_13",
+      "id_131",
+      "id_54",
+      "id_7",
+      "id_72",
+      "id_78",
+      "id_79",
+      "id_80",
+      "id_81",
+      "id_82",
+      "id_83",
+      "id_84",
+      "id_85",
+      "id_9"
+     ],
+     "child_ids": [
+      7,
+      9,
+      11,
+      13,
+      54,
+      72,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      120,
+      126,
+      131,
+      133
+     ]
+    },
+    {
+     "id": 135,
+     "frames": 1,
+     "children": [],
+     "child_ids": []
+    }
+   ],
+   "sounds": [],
+   "fonts": [],
+   "abc_classes": [
+    "Miniseries011_Main_fla::Buy_btn3_33",
+    "Miniseries011_Main_fla::Green_bt1_31",
+    "Miniseries011_Main_fla::PlayAgain_btn_39",
+    "fl.containers::UILoader",
+    "fl.controls::BaseButton",
+    "fl.controls::Button",
+    "fl.controls::ButtonLabelPlacement",
+    "fl.controls::LabelButton",
+    "fl.core::ComponentShim",
+    "fl.core::InvalidationType",
+    "fl.core::UIComponent",
+    "fl.events::ComponentEvent",
+    "fl.managers::FocusManager",
+    "fl.managers::IFocusManager",
+    "fl.managers::IFocusManagerComponent",
+    "fl.managers::IFocusManagerGroup",
+    "fl.managers::StyleManager"
+   ],
+   "library_references": [],
+   "cdn_url": "http://empire-zc.static.zgncdn.com/assets/hashed/416f66daae6dffda502ece1e186e9682.swf",
+   "manifest_sha256": "da150a693e5995a096fbb2943a876e8a7cf43057528545b5631ff38678e33f0f"
+  },
+  {
+   "source": "recovery/cdn/swf/d8353e1698de6696f9f4baa6a08c2fd9.swf",
+   "sha256": "95cc4cd56ece62f99624689226976d507b075147c0f3a40a0bc5ddbfecd479ad",
+   "size": 320376,
+   "frames": 1,
+   "fps": 24.0,
+   "symbols": 40,
+   "images": [
+    {
+     "symbol": "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_SW_Anim.png",
+     "tag_id": 40,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 336,
+     "height": 340,
+     "files": [
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_SW_Anim.png.jpg",
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_SW_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_NE_Anim.png",
+     "tag_id": 39,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 340,
+     "height": 348,
+     "files": [
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_NE_Anim.png.jpg",
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_NE_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW.png",
+     "tag_id": 38,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 120,
+     "height": 78,
+     "files": [
+      "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW.png.jpg",
+      "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW_icon.png",
+     "tag_id": 37,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW_icon.png.jpg",
+      "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_FlyingSquirrel_01_Red_NE.png",
+     "tag_id": 36,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 103,
+     "height": 73,
+     "files": [
+      "Unit_Air_SF_FlyingSquirrel_01_Red_NE.png.jpg",
+      "Unit_Air_SF_FlyingSquirrel_01_Red_NE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_FlyingSquirrel_01_Red_SW.png",
+     "tag_id": 35,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 103,
+     "height": 69,
+     "files": [
+      "Unit_Air_SF_FlyingSquirrel_01_Red_SW.png.jpg",
+      "Unit_Air_SF_FlyingSquirrel_01_Red_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_GyrFalcon_02_Ground_SW.png",
+     "tag_id": 34,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 127,
+     "height": 82,
+     "files": [
+      "Unit_Air_SF_GyrFalcon_02_Ground_SW.png.jpg",
+      "Unit_Air_SF_GyrFalcon_02_Ground_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_GyrFalcon_02_Ground_SW_icon.png",
+     "tag_id": 33,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Air_SF_GyrFalcon_02_Ground_SW_icon.png.jpg",
+      "Unit_Air_SF_GyrFalcon_02_Ground_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_GyrFalcon_02_NE.png",
+     "tag_id": 32,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 109,
+     "height": 62,
+     "files": [
+      "Unit_Air_SF_GyrFalcon_02_NE.png.jpg",
+      "Unit_Air_SF_GyrFalcon_02_NE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_GyrFalcon_02_SW.png",
+     "tag_id": 31,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 109,
+     "height": 76,
+     "files": [
+      "Unit_Air_SF_GyrFalcon_02_SW.png.jpg",
+      "Unit_Air_SF_GyrFalcon_02_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_Locust_01_Ground_SW.png",
+     "tag_id": 30,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 188,
+     "height": 118,
+     "files": [
+      "Unit_Air_SF_Locust_01_Ground_SW.png.jpg",
+      "Unit_Air_SF_Locust_01_Ground_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_Locust_01_Ground_SW_icon.png",
+     "tag_id": 29,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Air_SF_Locust_01_Ground_SW_icon.png.jpg",
+      "Unit_Air_SF_Locust_01_Ground_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_Locust_01_NE.png",
+     "tag_id": 28,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 164,
+     "height": 97,
+     "files": [
+      "Unit_Air_SF_Locust_01_NE.png.jpg",
+      "Unit_Air_SF_Locust_01_NE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_Locust_01_SW.png",
+     "tag_id": 27,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 164,
+     "height": 105,
+     "files": [
+      "Unit_Air_SF_Locust_01_SW.png.jpg",
+      "Unit_Air_SF_Locust_01_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_SkyWhale_01_Red_Ground_SW.png",
+     "tag_id": 26,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 144,
+     "height": 86,
+     "files": [
+      "Unit_Air_SF_SkyWhale_01_Red_Ground_SW.png.jpg",
+      "Unit_Air_SF_SkyWhale_01_Red_Ground_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_SkyWhale_01_Red_Ground_SW_icon.png",
+     "tag_id": 25,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Air_SF_SkyWhale_01_Red_Ground_SW_icon.png.jpg",
+      "Unit_Air_SF_SkyWhale_01_Red_Ground_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_SkyWhale_01_Red_NE.png",
+     "tag_id": 24,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 129,
+     "height": 79,
+     "files": [
+      "Unit_Air_SF_SkyWhale_01_Red_NE.png.jpg",
+      "Unit_Air_SF_SkyWhale_01_Red_NE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Air_SF_SkyWhale_01_Red_SW.png",
+     "tag_id": 23,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 129,
+     "height": 80,
+     "files": [
+      "Unit_Air_SF_SkyWhale_01_Red_SW.png.jpg",
+      "Unit_Air_SF_SkyWhale_01_Red_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_FoxTank_Anim_NE_Anim.png",
+     "tag_id": 22,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 381,
+     "height": 222,
+     "files": [
+      "Unit_Land_SF_FoxTank_Anim_NE_Anim.png.jpg",
+      "Unit_Land_SF_FoxTank_Anim_NE_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_FoxTank_Anim_SW_Anim.png",
+     "tag_id": 21,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 363,
+     "height": 210,
+     "files": [
+      "Unit_Land_SF_FoxTank_Anim_SW_Anim.png.jpg",
+      "Unit_Land_SF_FoxTank_Anim_SW_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_FoxTank_SW.png",
+     "tag_id": 20,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 121,
+     "height": 105,
+     "files": [
+      "Unit_Land_SF_FoxTank_SW.png.jpg",
+      "Unit_Land_SF_FoxTank_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_FoxTank_SW_icon.png",
+     "tag_id": 19,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Land_SF_FoxTank_SW_icon.png.jpg",
+      "Unit_Land_SF_FoxTank_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW.png",
+     "tag_id": 18,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 80,
+     "height": 86,
+     "files": [
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW.png.jpg",
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW_icon.png",
+     "tag_id": 17,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW_icon.png.jpg",
+      "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Scorpion_Artillery_Anim_NE_Anim.png",
+     "tag_id": 16,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 234,
+     "height": 148,
+     "files": [
+      "Unit_Land_SF_Scorpion_Artillery_Anim_NE_Anim.png.jpg",
+      "Unit_Land_SF_Scorpion_Artillery_Anim_NE_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Scorpion_Artillery_Anim_SW_Anim.png",
+     "tag_id": 15,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 262,
+     "height": 190,
+     "files": [
+      "Unit_Land_SF_Scorpion_Artillery_Anim_SW_Anim.png.jpg",
+      "Unit_Land_SF_Scorpion_Artillery_Anim_SW_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Scorpion_Artillery_SW.png",
+     "tag_id": 14,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 131,
+     "height": 95,
+     "files": [
+      "Unit_Land_SF_Scorpion_Artillery_SW.png.jpg",
+      "Unit_Land_SF_Scorpion_Artillery_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Scorpion_Artillery_SW_icon.png",
+     "tag_id": 13,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Land_SF_Scorpion_Artillery_SW_icon.png.jpg",
+      "Unit_Land_SF_Scorpion_Artillery_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Toad_Red_Anim_NE_Anim.png",
+     "tag_id": 12,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 182,
+     "height": 130,
+     "files": [
+      "Unit_Land_SF_Toad_Red_Anim_NE_Anim.png.jpg",
+      "Unit_Land_SF_Toad_Red_Anim_NE_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Toad_Red_Anim_SW_Anim.png",
+     "tag_id": 11,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 198,
+     "height": 142,
+     "files": [
+      "Unit_Land_SF_Toad_Red_Anim_SW_Anim.png.jpg",
+      "Unit_Land_SF_Toad_Red_Anim_SW_Anim.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Toad_Red_SW.png",
+     "tag_id": 10,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 97,
+     "height": 71,
+     "files": [
+      "Unit_Land_SF_Toad_Red_SW.png.jpg",
+      "Unit_Land_SF_Toad_Red_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Land_SF_Toad_Red_SW_icon.png",
+     "tag_id": 9,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Land_SF_Toad_Red_SW_icon.png.jpg",
+      "Unit_Land_SF_Toad_Red_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_Moray_01_Map_SW.png",
+     "tag_id": 8,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 151,
+     "height": 90,
+     "files": [
+      "Unit_Sea_SF_Moray_01_Map_SW.png.jpg",
+      "Unit_Sea_SF_Moray_01_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_Moray_01_NW.png",
+     "tag_id": 7,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 102,
+     "height": 68,
+     "files": [
+      "Unit_Sea_SF_Moray_01_NW.png.jpg",
+      "Unit_Sea_SF_Moray_01_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_Moray_01_SE.png",
+     "tag_id": 6,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 102,
+     "height": 73,
+     "files": [
+      "Unit_Sea_SF_Moray_01_SE.png.jpg",
+      "Unit_Sea_SF_Moray_01_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_Moray_01_SW_icon.png",
+     "tag_id": 5,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Sea_SF_Moray_01_SW_icon.png.jpg",
+      "Unit_Sea_SF_Moray_01_SW_icon.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_SeaDragon_Red_Map_SW.png",
+     "tag_id": 4,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 196,
+     "height": 122,
+     "files": [
+      "Unit_Sea_SF_SeaDragon_Red_Map_SW.png.jpg",
+      "Unit_Sea_SF_SeaDragon_Red_Map_SW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_SeaDragon_Red_NW.png",
+     "tag_id": 3,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 140,
+     "height": 89,
+     "files": [
+      "Unit_Sea_SF_SeaDragon_Red_NW.png.jpg",
+      "Unit_Sea_SF_SeaDragon_Red_NW.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_SeaDragon_Red_SE.png",
+     "tag_id": 2,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 136,
+     "height": 89,
+     "files": [
+      "Unit_Sea_SF_SeaDragon_Red_SE.png.jpg",
+      "Unit_Sea_SF_SeaDragon_Red_SE.png.alpha.png"
+     ]
+    },
+    {
+     "symbol": "Unit_Sea_SF_SeaDragon_Red_SW_icon.png",
+     "tag_id": 1,
+     "status": "extracted",
+     "kind": "jpeg3",
+     "width": 96,
+     "height": 96,
+     "files": [
+      "Unit_Sea_SF_SeaDragon_Red_SW_icon.png.jpg",
+      "Unit_Sea_SF_SeaDragon_Red_SW_icon.png.alpha.png"
+     ]
+    }
+   ],
+   "sprites": [],
+   "sounds": [],
+   "fonts": [],
+   "abc_classes": [
+    "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW::png",
+    "Unit_Air_SF_FlyingSquirrel_01_Red_Ground_SW_icon::png",
+    "Unit_Air_SF_FlyingSquirrel_01_Red_NE::png",
+    "Unit_Air_SF_FlyingSquirrel_01_Red_SW::png",
+    "Unit_Air_SF_GyrFalcon_02_Ground_SW::png",
+    "Unit_Air_SF_GyrFalcon_02_Ground_SW_icon::png",
+    "Unit_Air_SF_GyrFalcon_02_NE::png",
+    "Unit_Air_SF_GyrFalcon_02_SW::png",
+    "Unit_Air_SF_Locust_01_Ground_SW::png",
+    "Unit_Air_SF_Locust_01_Ground_SW_icon::png",
+    "Unit_Air_SF_Locust_01_NE::png",
+    "Unit_Air_SF_Locust_01_SW::png",
+    "Unit_Air_SF_SkyWhale_01_Red_Ground_SW::png",
+    "Unit_Air_SF_SkyWhale_01_Red_Ground_SW_icon::png",
+    "Unit_Air_SF_SkyWhale_01_Red_NE::png",
+    "Unit_Air_SF_SkyWhale_01_Red_SW::png",
+    "Unit_Land_SF_FoxTank_Anim_NE_Anim::png",
+    "Unit_Land_SF_FoxTank_Anim_SW_Anim::png",
+    "Unit_Land_SF_FoxTank_SW::png",
+    "Unit_Land_SF_FoxTank_SW_icon::png",
+    "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_NE_Anim::png",
+    "Unit_Land_SF_Infantry_Flea_Lvl01_Red_Anim_SW_Anim::png",
+    "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW::png",
+    "Unit_Land_SF_Infantry_Flea_Lvl01_Red_ground_SW_icon::png",
+    "Unit_Land_SF_Scorpion_Artillery_Anim_NE_Anim::png",
+    "Unit_Land_SF_Scorpion_Artillery_Anim_SW_Anim::png",
+    "Unit_Land_SF_Scorpion_Artillery_SW::png",
+    "Unit_Land_SF_Scorpion_Artillery_SW_icon::png",
+    "Unit_Land_SF_Toad_Red_Anim_NE_Anim::png",
+    "Unit_Land_SF_Toad_Red_Anim_SW_Anim::png",
+    "Unit_Land_SF_Toad_Red_SW::png",
+    "Unit_Land_SF_Toad_Red_SW_icon::png",
+    "Unit_Sea_SF_Moray_01_Map_SW::png",
+    "Unit_Sea_SF_Moray_01_NW::png",
+    "Unit_Sea_SF_Moray_01_SE::png",
+    "Unit_Sea_SF_Moray_01_SW_icon::png",
+    "Unit_Sea_SF_SeaDragon_Red_Map_SW::png",
+    "Unit_Sea_SF_SeaDragon_Red_NW::png",
+    "Unit_Sea_SF_SeaDragon_Red_SE::png",
+    "Unit_Sea_SF_SeaDragon_Red_SW_icon::png"
+   ],
+   "library_references": [],
+   "cdn_url": "http://empire-zc.static.zgncdn.com/assets/hashed/d8353e1698de6696f9f4baa6a08c2fd9.swf",
+   "manifest_sha256": "95cc4cd56ece62f99624689226976d507b075147c0f3a40a0bc5ddbfecd479ad"
+  }
+ ]
+}
