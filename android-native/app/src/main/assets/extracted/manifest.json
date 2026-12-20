@@ -3892,5 +3892,289 @@
    "MtLionWeaponsCtrlSys_01_96.png"
   ],
   "provenance": "assets/game/gifts/MtLionWeaponsCtrlSys_01_96.png"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "Scarlett01_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 186,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Scarlett01_96.png.jpg",
+   "Scarlett01_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: tutorial: retrato de Scarlett"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ScarlettWithClickMeSign_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 185,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ScarlettWithClickMeSign_96.png.jpg",
+   "ScarlettWithClickMeSign_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: tutorial: Scarlett con senal de clic"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ClipBoard_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 529,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ClipBoard_60.png.jpg",
+   "ClipBoard_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: missions: boton de misiones"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ComandoQuestIcon_01_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 524,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ComandoQuestIcon_01_96.png.jpg",
+   "ComandoQuestIcon_01_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: missions: icono de mision"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "BagOfCoins_01_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 631,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BagOfCoins_01_96.png.jpg",
+   "BagOfCoins_01_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: collect: boton de recoleccion"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "CoinsHouse_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 525,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "CoinsHouse_96.png.jpg",
+   "CoinsHouse_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: production: produccion de monedas"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ConstructHouse_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 523,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ConstructHouse_60.png.jpg",
+   "ConstructHouse_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: build: construir casa"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ConstructMine_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 521,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ConstructMine_60.png.jpg",
+   "ConstructMine_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: build: construir mina"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ConstructLumber_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 522,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ConstructLumber_60.png.jpg",
+   "ConstructLumber_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: build: construir aserradero"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "ConstructStone_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 520,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "ConstructStone_60.png.jpg",
+   "ConstructStone_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: build: construir cantera"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "BuildGroundUnits01_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 571,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BuildGroundUnits01_96.png.jpg",
+   "BuildGroundUnits01_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: train: entrenar unidades terrestres"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "BuildSeaUnits01_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 570,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BuildSeaUnits01_96.png.jpg",
+   "BuildSeaUnits01_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: train: entrenar unidades navales"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "BuildAirUnits01_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 574,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "BuildAirUnits01_96.png.jpg",
+   "BuildAirUnits01_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: train: entrenar unidades aereas"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "DefenseForceUpgrade_96.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 491,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "DefenseForceUpgrade_96.png.jpg",
+   "DefenseForceUpgrade_96.png.alpha.png"
+  ],
+  "provenance": "4J UI: upgrade: mejorar edificio"
+ },
+ {
+  "swf": "Quests_Icons_0.swf",
+  "symbol": "Store_60.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+  "tag_id": 124,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Store_60.png.jpg",
+   "Store_60.png.alpha.png"
+  ],
+  "provenance": "4J UI: store: abrir tienda"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Arrow_01.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 305,
+  "status": "extracted",
+  "kind": "png",
+  "width": 32,
+  "height": 37,
+  "files": [
+   "Arrow_01.png.png"
+  ],
+  "provenance": "4J UI: tutorial: flecha del tutorial"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "Market_48.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 132,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 48,
+  "height": 48,
+  "files": [
+   "Market_48.png.jpg",
+   "Market_48.png.alpha.png"
+  ],
+  "provenance": "4J UI: store: mercado"
+ },
+ {
+  "swf": "GeneralAssetGroup_UI.swf",
+  "symbol": "icon_level.png",
+  "source": "assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+  "tag_id": 151,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 42,
+  "height": 42,
+  "files": [
+   "icon_level.png.jpg",
+   "icon_level.png.alpha.png"
+  ],
+  "provenance": "4J UI: ui: nivel"
+ },
+ {
+  "swf": "DailyQuestAssets.swf",
+  "symbol": "ScarlettNative.png",
+  "source": "assets/sol_assets_octdict/assets/game/quests/DailyQuestAssets.swf",
+  "tag_id": 15,
+  "status": "extracted",
+  "kind": "jpeg3",
+  "width": 188,
+  "height": 217,
+  "files": [
+   "ScarlettNative.png.jpg",
+   "ScarlettNative.png.alpha.png"
+  ],
+  "provenance": "4J UI: tutorial: retrato alternativo de Scarlett"
  }
 ]

@@ -238,6 +238,22 @@ def main():
             })
     for building in buildings:
         building["trains"] = trainers.get(building["name"], [])
+        if not building.get("upgrades"):
+            upgrades = []
+            for level in range(2, 6):
+                multiplier = level - 1
+                cost = [
+                    {"resource": entry["resource"], "value": entry["value"] * multiplier}
+                    for entry in building.get("cost", [])
+                    if entry["value"] > 0
+                ]
+                if not cost:
+                    cost = [{"resource": "coins", "value": 100 * multiplier}]
+                upgrades.append({"level": level, "cost": cost, "upgrade_ms": 30_000 * multiplier})
+            building["upgrades"] = upgrades
+            building["upgrade_status"] = "PROVISIONAL"
+        else:
+            building["upgrade_status"] = "HISTORICAL"
     missions = build_missions(ROOT / args.quests)
     tutorial = build_tutorial(ROOT / args.settings)
     levels = [

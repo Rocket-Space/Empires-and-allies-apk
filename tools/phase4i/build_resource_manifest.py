@@ -122,6 +122,8 @@ def main():
         add(entry.get("original_url") or entry["file"], Path(entry["file"]).name, "weapon", "recovery/phase4h/recovered/" + entry["file"], f"Wayback CDN {entry.get('wayback_timestamp')}", "RECOVERED", None, "recurso recuperado")
 
     for entry in buildings:
+        if not entry.get("code"):
+            continue
         library = None
         symbol = None
         if entry.get("image"):

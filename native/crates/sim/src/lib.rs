@@ -710,6 +710,25 @@ mod tests {
     }
 
     #[test]
+    fn real_building_can_upgrade_levels() {
+        let base = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../android-native/app/src/main/assets/game-data");
+        let catalog = Catalog::from_json(&std::fs::read_to_string(base.join("buildings.json")).unwrap()).unwrap();
+        let mut engine = Engine::new(catalog, Bounds::new(200, 200), MissionBook::default(), TutorialState::default());
+        engine.wallet.add(Resource::Coins, 1_000_000).unwrap();
+        engine.wallet.add(Resource::Wood, 1_000_000).unwrap();
+        engine.apply(Command::PlaceBuilding { def_id: "Barracks 01".into(), x: 0, y: 0 });
+        engine.apply(Command::Advance { ms: 60_000 });
+        let started = engine.apply(Command::UpgradeBuilding { uid: 0 });
+        assert!(matches!(started[0], Event::UpgradeStarted { level: 2, .. }));
+        engine.apply(Command::Advance { ms: 30_000 });
+        assert_eq!(engine.snapshot().objects[0].level, 2);
+        let second = engine.apply(Command::UpgradeBuilding { uid: 0 });
+        assert!(matches!(second[0], Event::UpgradeStarted { level: 3, .. }));
+        engine.apply(Command::Advance { ms: 60_000 });
+        assert_eq!(engine.snapshot().objects[0].level, 3);
+    }
+
+    #[test]
     fn save_load_roundtrip() {
         let mut engine = engine();
         engine.apply(Command::PlaceBuilding { def_id: "hut".into(), x: 3, y: 3 });

@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-20T17:32:05+00:00",
+ "generated_at": "2026-12-20T19:35:28+00:00",
  "rule": "Un recurso ORIGINAL o RECOVERED siempre tiene prioridad sobre PLACEHOLDER. GENERATED nunca se presenta como original.",
  "entries": [
   {
@@ -6875,6 +6875,215 @@
    "provenance": "extraido de recovered: recovered:ffbc3347d789f7f21aa4a17cfed0afbc",
    "sha256": "c7851ea8f0b45675b67fa51ba0b7a94ae4fac478386a73022b9e735def626211",
    "status": "RECOVERED",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Scarlett01_96.png",
+   "logical_name": "Scarlett01_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Scarlett01_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "525f59a6f254a486aad3dc2ad4b60ba57d81132eb7861194264ac009ae162ef4",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ScarlettWithClickMeSign_96.png",
+   "logical_name": "ScarlettWithClickMeSign_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ScarlettWithClickMeSign_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "e4fba903928e6f926f78a9b6df008ff441fe3401c3f94b5b4791c3ed6d65b055",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ClipBoard_60.png",
+   "logical_name": "ClipBoard_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ClipBoard_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "c2e66dc5a16a8b5409a770182425a4f88f76dfa1bb0cacfec96f4de2d6392713",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ComandoQuestIcon_01_96.png",
+   "logical_name": "ComandoQuestIcon_01_96.png",
+   "category": "ui",
+   "file": "android-native/app/src/main/assets/extracted/ComandoQuestIcon_01_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "f9144316a6eb5c4cb818aa3d8b3a1e7634145eb4bc8758f71767c8cf9a935b3c",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "BagOfCoins_01_96.png",
+   "logical_name": "BagOfCoins_01_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/BagOfCoins_01_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "5edc4633a8a17b6e01642f6e4f5fc1c3d86ac7143f1d807580a6663a5607063e",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "CoinsHouse_96.png",
+   "logical_name": "CoinsHouse_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/CoinsHouse_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "fef3d3c90e5da277224651d47a7f6073a5af29dbe55a47abb64ef918124db2dd",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ConstructHouse_60.png",
+   "logical_name": "ConstructHouse_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ConstructHouse_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "b596a4d4c7060294ef92493bd2aa66b40a7b4d55793219714d43280c016c3b51",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ConstructMine_60.png",
+   "logical_name": "ConstructMine_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ConstructMine_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "621872521f901dcbe9767e203deab11870a4d00dd0fcb7493ebcfb3b6d00c96f",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ConstructLumber_60.png",
+   "logical_name": "ConstructLumber_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ConstructLumber_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "e4ab49841e4ab2b2299d3ee714fb86671ccfe4458385f29a6d729f7494381bca",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ConstructStone_60.png",
+   "logical_name": "ConstructStone_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ConstructStone_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "4fc38c3df90a4471644d472928b25c78fab9004fffa0d75e4c74cb725aa02bdd",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "BuildGroundUnits01_96.png",
+   "logical_name": "BuildGroundUnits01_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/BuildGroundUnits01_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "5be3582f7b77a36f39b404b41dedb9ff7f731d9b785f588fee9e1e40d0cb41ab",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "BuildSeaUnits01_96.png",
+   "logical_name": "BuildSeaUnits01_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/BuildSeaUnits01_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "6718024e280cfc64b1f41dc19d344df806354373b5612d5cd67960b6098f2009",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "BuildAirUnits01_96.png",
+   "logical_name": "BuildAirUnits01_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/BuildAirUnits01_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "62aafa98726fe24262d5364a8e965f1e61c49a2f7f7f5dd081fb82219a96b8df",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "DefenseForceUpgrade_96.png",
+   "logical_name": "DefenseForceUpgrade_96.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/DefenseForceUpgrade_96.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "2bcc7c30973d92b5796bd3ac442320af58e370e7f07e32c1d42c5fee1483b72a",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Store_60.png",
+   "logical_name": "Store_60.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Store_60.png.jpg",
+   "provenance": "extraido de Quests_Icons_0.swf: assets/sol_assets_octdict/assets/game/quests/Quests_Icons_0.swf",
+   "sha256": "eb2372ba7f43f214057fb974cf08d07bfe273204098818cbb0193d080638604a",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Arrow_01.png",
+   "logical_name": "Arrow_01.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Arrow_01.png.png",
+   "provenance": "extraido de GeneralAssetGroup_UI.swf: assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+   "sha256": "65ee9a25e81e9d9e76f38b6bdce21aaf0ce5c79e0b36a1b7c3dea648eee62636",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "Market_48.png",
+   "logical_name": "Market_48.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/Market_48.png.jpg",
+   "provenance": "extraido de GeneralAssetGroup_UI.swf: assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+   "sha256": "5d7067106f772a3e8f7a4cae058d422139de454f62ff1e5262e45a81e41708e8",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "icon_level.png",
+   "logical_name": "icon_level.png",
+   "category": "ui",
+   "file": "android-native/app/src/main/assets/extracted/icon_level.png.jpg",
+   "provenance": "extraido de GeneralAssetGroup_UI.swf: assets/sol_assets_octdict/assets/game/GeneralAssetGroup_UI.swf",
+   "sha256": "8d1ff5470322cc15cb90dc0995f28d45427b03a56a9be0911822700c362e109e",
+   "status": "ORIGINAL",
+   "replaces": null,
+   "engine_compatibility": "simbolo extraido disponible"
+  },
+  {
+   "id": "ScarlettNative.png",
+   "logical_name": "ScarlettNative.png",
+   "category": "unknown",
+   "file": "android-native/app/src/main/assets/extracted/ScarlettNative.png.jpg",
+   "provenance": "extraido de DailyQuestAssets.swf: assets/sol_assets_octdict/assets/game/quests/DailyQuestAssets.swf",
+   "sha256": "fe76aefd8de29c32a3141a5ff0c7290a4c201a138760635439ceb0f757104a4c",
+   "status": "ORIGINAL",
    "replaces": null,
    "engine_compatibility": "simbolo extraido disponible"
   }

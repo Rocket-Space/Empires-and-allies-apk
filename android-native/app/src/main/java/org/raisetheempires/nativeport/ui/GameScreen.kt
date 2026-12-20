@@ -1,6 +1,7 @@
 package org.raisetheempires.nativeport.ui
 
 import android.content.Context
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -10,6 +11,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -91,6 +93,8 @@ fun GameScreen(context: Context) {
     var buildDef by remember { mutableStateOf<BuildingDef?>(null) }
     var status by remember { mutableStateOf("Iniciando") }
     var showSkipConfirm by remember { mutableStateOf(false) }
+    var showMissions by remember { mutableStateOf(false) }
+    var showBuild by remember { mutableStateOf(false) }
     var musicVolume by remember { mutableFloatStateOf(audio.musicVolume) }
     var sfxVolume by remember { mutableFloatStateOf(audio.sfxVolume) }
     val merged = remember(snapshot.objects) { mergeIslandObjects(initial, snapshot.objects) }
@@ -163,8 +167,9 @@ fun GameScreen(context: Context) {
             Text("Objetos ${snapshot.objects.size}", color = Color.White)
         }
 
-        TutorialCard(
+        ScarlettDialog(
             tutorial = snapshot.tutorial,
+            sprites = sprites,
             localize = ::localize,
             onEvent = { event -> applyResult(engine.tutorialEvent(event, "")) },
             onSkip = { showSkipConfirm = true }
@@ -204,39 +209,44 @@ fun GameScreen(context: Context) {
             )
         }
 
-        MissionPanel(
-            missions = snapshot.missions,
-            localize = ::localize,
-            onTaskClick = { mission -> applyResult(engine.tutorialEvent("task_click", mission.id)) },
-            onClaim = { mission -> applyResult(engine.claimMission(mission.id)) }
-        )
+        if (showMissions) {
+            MissionPanel(
+                missions = snapshot.missions,
+                localize = ::localize,
+                onTaskClick = { mission -> applyResult(engine.tutorialEvent("task_click", mission.id)) },
+                onClaim = { mission -> applyResult(engine.claimMission(mission.id)) }
+            )
+        }
 
-        Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            buildings.filter { it.id in PALETTE }.forEach { def ->
-                Button(
-                    onClick = {
-                        buildDef = def
-                        status = "Colocar ${def.name}"
-                        applyResult(engine.tutorialEvent("store_click", def.code))
-                    },
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = if (buildDef?.id == def.id) Color(0xFFC9A227) else Color(0xFF2F5D43)
-                    )
-                ) {
-                    Text("${def.name} ${def.cost.joinToString { "${it.resource}:${it.value}" }}", style = MaterialTheme.typography.labelSmall)
+        if (showBuild) {
+            Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                buildings.filter { it.id in PALETTE }.forEach { def ->
+                    Button(
+                        onClick = {
+                            buildDef = def
+                            status = "Colocar ${def.name}"
+                            applyResult(engine.tutorialEvent("store_click", def.code))
+                        },
+                        colors = ButtonDefaults.buttonColors(
+                            containerColor = if (buildDef?.id == def.id) Color(0xFFC9A227) else Color(0xFF2F5D43)
+                        )
+                    ) {
+                        Text("${def.name} ${def.cost.joinToString { "${it.resource}:${it.value}" }}", style = MaterialTheme.typography.labelSmall)
+                    }
                 }
             }
         }
 
-        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            Button(onClick = { status = if (engine.save()) "Guardado" else "Error al guardar" }) { Text("Guardar") }
-            Button(onClick = {
-                status = if (engine.load()) "Cargado" else "Sin guardado"
-                refresh()
-            }) { Text("Cargar") }
-            Button(onClick = { selected?.let { applyResult(engine.collect(it.uid)) } ?: run { status = "Selecciona un edificio" } }) { Text("Recolectar") }
-            Button(onClick = { applyResult(engine.advance(30_000)) }) { Text("+30 s") }
-        }
+        CommandBar(
+            sprites = sprites,
+            missions = snapshot.missions.count { it.status == "Completed" },
+            hasSelection = selected != null,
+            onBuild = { showBuild = !showBuild; showMissions = false },
+            onStore = { showBuild = !showBuild; showMissions = false },
+            onMissions = { showMissions = !showMissions; showBuild = false },
+            onCollect = { selected?.let { applyResult(engine.collect(it.uid)) } ?: run { status = "Selecciona un edificio" } },
+            onUpgrade = { selected?.let { applyResult(engine.upgrade(it.uid)) } ?: run { status = "Selecciona un edificio" } }
+        )
 
         AudioBar(
             audio = audio,
@@ -266,25 +276,62 @@ fun GameScreen(context: Context) {
 }
 
 @Composable
-private fun TutorialCard(tutorial: TutorialSnapshot, localize: (String?) -> String, onEvent: (String) -> Unit, onSkip: () -> Unit) {
+private fun ScarlettDialog(tutorial: TutorialSnapshot, sprites: SpriteRepository, localize: (String?) -> String, onEvent: (String) -> Unit, onSkip: () -> Unit) {
     if (tutorial.completed || tutorial.skipped) return
     if (!tutorial.active && tutorial.pausedReason == null) return
+    val portrait = remember { sprites.image("Scarlett01_96.png") }
     Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF233C4A))) {
-        Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text("Tutorial ${tutorial.index + 1}: ${tutorial.stepId}", color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelSmall)
-            if (tutorial.text.isNotEmpty()) Text(localize(tutorial.text), color = Color.White)
-            if (tutorial.highlights.isNotEmpty()) Text("Objetivo: ${tutorial.highlights.joinToString()}", color = Color(0xFFFECB00))
-            tutorial.pausedReason?.let { Text(it, color = Color(0xFFFFA07A)) }
-            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                if (tutorial.waiting.any { it == "episode_continue" || it == "speech_popup_continue" }) {
-                    Button(onClick = { onEvent(if ("episode_continue" in tutorial.waiting) "episode_continue" else "speech_popup_continue") }) { Text("Continuar") }
+        Row(modifier = Modifier.padding(8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+            if (portrait != null) {
+                Image(bitmap = portrait, contentDescription = "Scarlett", modifier = Modifier.size(72.dp))
+            }
+            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text("Scarlett", color = Color(0xFFFFC0A0), style = MaterialTheme.typography.labelLarge)
+                if (tutorial.text.isNotEmpty()) Text(localize(tutorial.text), color = Color.White)
+                if (tutorial.highlights.isNotEmpty()) Text("Objetivo: ${tutorial.highlights.joinToString()}", color = Color(0xFFFECB00))
+                tutorial.pausedReason?.let { Text(it, color = Color(0xFFFFA07A)) }
+                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                    if (tutorial.waiting.any { it == "episode_continue" || it == "speech_popup_continue" }) {
+                        Button(onClick = { onEvent(if ("episode_continue" in tutorial.waiting) "episode_continue" else "speech_popup_continue") }) { Text("Continuar") }
+                    }
+                    if (tutorial.waiting.any { it == "task_click" }) {
+                        Button(onClick = { onEvent("task_click") }) { Text("Ver mision") }
+                    }
+                    TextButton(onClick = onSkip) { Text("Saltar tutorial", color = Color(0xFFB7D5E8)) }
                 }
-                if (tutorial.waiting.any { it == "task_click" }) {
-                    Button(onClick = { onEvent("task_click") }) { Text("Ver mision") }
-                }
-                TextButton(onClick = onSkip) { Text("Saltar tutorial", color = Color(0xFFB7D5E8)) }
             }
         }
+    }
+}
+
+@Composable
+private fun CommandBar(
+    sprites: SpriteRepository,
+    missions: Int,
+    hasSelection: Boolean,
+    onBuild: () -> Unit,
+    onStore: () -> Unit,
+    onMissions: () -> Unit,
+    onCollect: () -> Unit,
+    onUpgrade: () -> Unit
+) {
+    Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        CommandButton(sprites, "ConstructHouse_60.png", "Construir", true, onBuild)
+        CommandButton(sprites, "Store_60.png", "Tienda", true, onStore)
+        CommandButton(sprites, "ClipBoard_60.png", if (missions > 0) "Misiones ($missions)" else "Misiones", true, onMissions)
+        CommandButton(sprites, "BagOfCoins_01_96.png", "Recolectar", hasSelection, onCollect)
+        CommandButton(sprites, "DefenseForceUpgrade_96.png", "Mejorar", hasSelection, onUpgrade)
+    }
+}
+
+@Composable
+private fun CommandButton(sprites: SpriteRepository, symbol: String, label: String, enabled: Boolean, onClick: () -> Unit) {
+    val icon = remember(symbol) { sprites.image(symbol) }
+    Button(onClick = onClick, enabled = enabled, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF2F5D43))) {
+        if (icon != null) {
+            Image(bitmap = icon, contentDescription = label, modifier = Modifier.size(22.dp))
+        }
+        Text(" $label", style = MaterialTheme.typography.labelSmall)
     }
 }
 
