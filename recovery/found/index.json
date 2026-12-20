@@ -1,0 +1,46 @@
+{
+ "purpose": "Indice de recursos historicos recuperados en fases 4F-4H",
+ "generated": "2026-12-20",
+ "collections": [
+  {
+   "phase": "4F",
+   "path": "recovery/cdn",
+   "files": 61,
+   "bytes": 22667806,
+   "manifest_or_report": "recovery/cdn/manifest.json",
+   "sha256sums": "recovery/cdn/SHA256SUMS"
+  },
+  {
+   "phase": "4G",
+   "path": "recovery/phase4g",
+   "files": 321,
+   "bytes": 29696046,
+   "manifest_or_report": "recovery/phase4g/PHASE4G_FINAL_REPORT.md",
+   "sha256sums": "recovery/phase4g/SHA256SUMS"
+  },
+  {
+   "phase": "4H",
+   "path": "recovery/phase4h",
+   "files": 69,
+   "bytes": 10412200,
+   "manifest_or_report": "recovery/phase4h/PHASE4H_FINAL_REPORT.md",
+   "sha256sums": "recovery/phase4h/SHA256SUMS"
+  }
+ ],
+ "highlights": {
+  "cdn_original_files": 34,
+  "cdn_swf": 3,
+  "cdn_xml": 12,
+  "cdn_png": 19,
+  "zgame_independent_revisions": 10,
+  "png_recovered_verified_by_md5": 37,
+  "extracted_image_symbols": 147,
+  "extracted_sprite_definitions": 40,
+  "external_libraries_recovered_new": 0,
+  "railgun_exact_matches": 0,
+  "railgun_structural_candidates": 24,
+  "missing_symbols_unresolved": 77,
+  "missing_swf_references_unresolved": 2069
+ },
+ "integrated_in_apk": false
+}
