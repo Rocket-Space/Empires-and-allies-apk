@@ -180,9 +180,13 @@ class Resolver:
         self.files = files
         self.symbols = symbols
         self.canonical: dict[str, str | None] = {}
-        self.symbol_index: dict[str, dict[str, dict]] = {}
+        self.by_name: dict[str, list[dict]] = defaultdict(list)
         for name, paths in files.items():
             self.canonical[name] = paths[0] if paths else None
+        for swf_name, entries in symbols.items():
+            path = self.canonical.get(swf_name)
+            for entry in entries:
+                self.by_name[entry["name"]].append({"swf": swf_name, "path": path, "tag_id": entry["id"]})
 
     def resolve(self, swf: str, symbol: str) -> dict:
         path = self.canonical.get(swf)
@@ -204,6 +208,12 @@ class Resolver:
         if close:
             entry = next(entry for entry in entries if entry["name"] == close[0])
             return {"status": "alias_candidate", "swf_path": path, "tag_id": entry["id"], "candidate": entry["name"]}
+        elsewhere = [
+            candidate for candidate in self.by_name.get(symbol, [])
+            if candidate["swf"] != swf
+        ]
+        if elsewhere:
+            return {"status": "missing_symbol", "swf_path": path, "cross_swf": elsewhere[:5]}
         return {"status": "missing_symbol", "swf_path": path}
 
 
