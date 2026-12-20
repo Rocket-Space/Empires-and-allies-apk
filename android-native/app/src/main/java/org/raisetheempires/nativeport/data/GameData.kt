@@ -17,7 +17,9 @@ data class BuildingDef(
     @SerialName("build_ms_status") val buildMsStatus: String = "UNRECOVERED",
     val cost: List<ResourceAmount> = emptyList(),
     val production: ProductionDef? = null,
-    @SerialName("production_status") val productionStatus: String = "UNRECOVERED"
+    @SerialName("production_status") val productionStatus: String = "UNRECOVERED",
+    @SerialName("required_level") val requiredLevel: Int = 1,
+    val image: String? = null
 )
 
 @Serializable
