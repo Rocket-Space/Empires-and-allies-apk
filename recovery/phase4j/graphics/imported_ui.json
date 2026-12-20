@@ -1,0 +1,48 @@
+{
+ "imported": [
+  {
+   "symbol": "TutorialPopup.png",
+   "category": "tutorial",
+   "purpose": "marco de dialogo de Scarlett",
+   "width": 417,
+   "height": 239
+  },
+  {
+   "symbol": "QuestButtonMC.png",
+   "category": "missions",
+   "purpose": "estrella del boton de misiones",
+   "width": 75,
+   "height": 26
+  },
+  {
+   "symbol": "OptionMenu2.png",
+   "category": "ui",
+   "purpose": "menu de opciones",
+   "width": 363,
+   "height": 348
+  },
+  {
+   "symbol": "FriendBarMenu.png",
+   "category": "ui",
+   "purpose": "barra de amigos",
+   "width": 770,
+   "height": 252
+  },
+  {
+   "symbol": "StoreWindow.png",
+   "category": "store",
+   "purpose": "ventana de tienda",
+   "width": 827,
+   "height": 635
+  },
+  {
+   "symbol": "CombatBarMenu.png",
+   "category": "ui",
+   "purpose": "barra de combate",
+   "width": 916,
+   "height": 396
+  }
+ ],
+ "skipped": [],
+ "manifest_entries": 321
+}

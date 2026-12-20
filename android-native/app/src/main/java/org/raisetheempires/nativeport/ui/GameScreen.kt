@@ -6,12 +6,15 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -37,6 +40,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 import org.raisetheempires.nativeport.audio.GameAudio
@@ -368,28 +372,49 @@ private fun RoundAction(sprites: SpriteRepository, symbol: String, label: String
 private fun ScarlettDialog(tutorial: TutorialSnapshot, sprites: SpriteRepository, localize: (String?) -> String, onEvent: (String) -> Unit, onSkip: () -> Unit) {
     if (tutorial.completed || tutorial.skipped) return
     if (!tutorial.active && tutorial.pausedReason == null) return
-    val portrait = remember { sprites.image("Scarlett01_96.png") }
-    Card(colors = CardDefaults.cardColors(containerColor = Color(0xEE233C4A))) {
-        Row(modifier = Modifier.padding(8.dp), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-            if (portrait != null) {
-                Image(bitmap = portrait, contentDescription = "Scarlett", modifier = Modifier.size(64.dp))
-            }
-            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+    val popup = remember { sprites.image("TutorialPopup.png") }
+    val message = if (tutorial.text.isNotEmpty()) localize(tutorial.text) else tutorial.pausedReason.orEmpty()
+    if (popup == null) {
+        Card(colors = CardDefaults.cardColors(containerColor = Color(0xEE233C4A))) {
+            Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text("Scarlett", color = Color(0xFFFFC0A0), style = MaterialTheme.typography.labelLarge)
-                if (tutorial.text.isNotEmpty()) Text(localize(tutorial.text), color = Color.White, style = MaterialTheme.typography.bodySmall)
-                if (tutorial.highlights.isNotEmpty()) Text("Objetivo: ${tutorial.highlights.joinToString()}", color = Color(0xFFFECB00), style = MaterialTheme.typography.labelSmall)
-                tutorial.pausedReason?.let { Text(it, color = Color(0xFFFFA07A), style = MaterialTheme.typography.labelSmall) }
-                Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                    if (tutorial.waiting.any { it == "episode_continue" || it == "speech_popup_continue" }) {
-                        Button(onClick = { onEvent(if ("episode_continue" in tutorial.waiting) "episode_continue" else "speech_popup_continue") }) { Text("Continuar") }
-                    }
-                    if (tutorial.waiting.any { it == "task_click" }) {
-                        Button(onClick = { onEvent("task_click") }) { Text("Ver mision") }
-                    }
-                    TextButton(onClick = onSkip) { Text("Saltar", color = Color(0xFFB7D5E8)) }
-                }
+                Text(message, color = Color.White, style = MaterialTheme.typography.bodySmall)
+                TutorialActions(tutorial, onEvent, onSkip)
             }
         }
+        return
+    }
+    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+        val scale = maxWidth.value / 417f
+        Box(modifier = Modifier.fillMaxWidth().height((239f * scale).dp)) {
+            Image(bitmap = popup, contentDescription = "Scarlett", modifier = Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
+            Box(
+                modifier = Modifier
+                    .offset(x = (14f * scale).dp, y = (46f * scale).dp)
+                    .width((210f * scale).dp)
+                    .height((82f * scale).dp)
+                    .background(Color(0xFFF7F0DA), RoundedCornerShape(8.dp))
+                    .padding(6.dp)
+            ) {
+                Text(message, color = Color(0xFF3B2A1A), style = MaterialTheme.typography.labelSmall)
+            }
+            Box(modifier = Modifier.offset(x = (14f * scale).dp, y = (136f * scale).dp)) {
+                TutorialActions(tutorial, onEvent, onSkip)
+            }
+        }
+    }
+}
+
+@Composable
+private fun TutorialActions(tutorial: TutorialSnapshot, onEvent: (String) -> Unit, onSkip: () -> Unit) {
+    Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
+        if (tutorial.waiting.any { it == "episode_continue" || it == "speech_popup_continue" }) {
+            Button(onClick = { onEvent(if ("episode_continue" in tutorial.waiting) "episode_continue" else "speech_popup_continue") }) { Text("Continuar") }
+        }
+        if (tutorial.waiting.any { it == "task_click" }) {
+            Button(onClick = { onEvent("task_click") }) { Text("Ver mision") }
+        }
+        TextButton(onClick = onSkip) { Text("Saltar", color = Color(0xFF3B2A1A)) }
     }
 }
 

@@ -4326,5 +4326,89 @@
    "ClearRock_60.png.alpha.png"
   ],
   "provenance": "4J UI: remove: remover roca"
+ },
+ {
+  "swf": "ZGame.109338.swf",
+  "symbol": "TutorialPopup.png",
+  "source": "ffdec-export",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "png",
+  "width": 417,
+  "height": 239,
+  "files": [
+   "TutorialPopup.png"
+  ],
+  "provenance": "4J UI importada: tutorial: marco de dialogo de Scarlett"
+ },
+ {
+  "swf": "ZGame.109338.swf",
+  "symbol": "QuestButtonMC.png",
+  "source": "ffdec-export",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "png",
+  "width": 75,
+  "height": 26,
+  "files": [
+   "QuestButtonMC.png"
+  ],
+  "provenance": "4J UI importada: missions: estrella del boton de misiones"
+ },
+ {
+  "swf": "ZGame.109338.swf",
+  "symbol": "OptionMenu2.png",
+  "source": "ffdec-export",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "png",
+  "width": 363,
+  "height": 348,
+  "files": [
+   "OptionMenu2.png"
+  ],
+  "provenance": "4J UI importada: ui: menu de opciones"
+ },
+ {
+  "swf": "ZGame.109338.swf",
+  "symbol": "FriendBarMenu.png",
+  "source": "ffdec-export",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "png",
+  "width": 770,
+  "height": 252,
+  "files": [
+   "FriendBarMenu.png"
+  ],
+  "provenance": "4J UI importada: ui: barra de amigos"
+ },
+ {
+  "swf": "ZGame.109338.swf",
+  "symbol": "StoreWindow.png",
+  "source": "ffdec-export",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "png",
+  "width": 827,
+  "height": 635,
+  "files": [
+   "StoreWindow.png"
+  ],
+  "provenance": "4J UI importada: store: ventana de tienda"
+ },
+ {
+  "swf": "ZGame.109338.swf",
+  "symbol": "CombatBarMenu.png",
+  "source": "ffdec-export",
+  "tag_id": null,
+  "status": "extracted",
+  "kind": "png",
+  "width": 916,
+  "height": 396,
+  "files": [
+   "CombatBarMenu.png"
+  ],
+  "provenance": "4J UI importada: ui: barra de combate"
  }
 ]
