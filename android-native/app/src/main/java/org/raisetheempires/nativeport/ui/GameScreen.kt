@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -496,21 +497,22 @@ private fun ClassicBottomBar(
             .associateWith { name -> sprites.asset("recursos", listOf("icon_$name.png")) }
     }
     BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-        val barHeight = maxWidth * (320f / 1344f)
+        val containerWidth = maxWidth
+        val barHeight = containerWidth * (320f / 1344f)
         Box(modifier = Modifier.fillMaxWidth().height(barHeight)) {
             Image(bitmap = bar, contentDescription = null, modifier = Modifier.fillMaxSize(), contentScale = ContentScale.FillBounds)
             val slotY = 0.672f
             val size = barHeight * 0.30f
-            BarIcon(icons["prev"], 0.1176f, slotY, size, maxWidth, barHeight, onPrevious)
-            BarIcon(icons["next"], 0.2106f, slotY, size, maxWidth, barHeight, onNext)
-            BarIcon(icons["search"], 0.3036f, slotY, size, maxWidth, barHeight, onSearch)
-            BarIcon(icons["build"], 0.3966f, slotY, size, maxWidth, barHeight, onBuild)
-            BarIcon(icons["storage"], 0.4896f, slotY, size, maxWidth, barHeight, onStorage)
-            BarIcon(icons["move"], 0.5826f, slotY, size, maxWidth, barHeight, onMove)
-            BarIcon(icons["unknown"], 0.6756f, slotY, size, maxWidth, barHeight, onUnknown)
-            BarIcon(icons["card"], 0.045f, slotY, size * 0.85f, maxWidth, barHeight, onCard)
-            BarIcon(icons["globe"], 0.915f, 0.34f, size * 1.35f, maxWidth, barHeight, onGlobe)
-            BarIcon(icons["flag"], 0.955f, 0.76f, size * 0.75f, maxWidth, barHeight, onFlag)
+            BarIcon(icons["prev"], 0.1176f, slotY, size, containerWidth, barHeight, onPrevious)
+            BarIcon(icons["next"], 0.2106f, slotY, size, containerWidth, barHeight, onNext)
+            BarIcon(icons["search"], 0.3036f, slotY, size, containerWidth, barHeight, onSearch)
+            BarIcon(icons["build"], 0.3966f, slotY, size, containerWidth, barHeight, onBuild)
+            BarIcon(icons["storage"], 0.4896f, slotY, size, containerWidth, barHeight, onStorage)
+            BarIcon(icons["move"], 0.5826f, slotY, size, containerWidth, barHeight, onMove)
+            BarIcon(icons["unknown"], 0.6756f, slotY, size, containerWidth, barHeight, onUnknown)
+            BarIcon(icons["card"], 0.045f, slotY, size * 0.85f, containerWidth, barHeight, onCard)
+            BarIcon(icons["globe"], 0.915f, 0.34f, size * 1.35f, containerWidth, barHeight, onGlobe)
+            BarIcon(icons["flag"], 0.955f, 0.76f, size * 0.75f, containerWidth, barHeight, onFlag)
         }
     }
 }
