@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -29,6 +30,7 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -44,6 +46,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
@@ -69,6 +72,13 @@ import java.io.File
 private fun formatMs(ms: Long): String {
     val seconds = (ms / 1000).coerceAtLeast(0)
     return "%02d:%02d".format(seconds / 60, seconds % 60)
+}
+
+private fun cycleSelection(ids: List<Long>, current: Long?, delta: Int): Long? {
+    if (ids.isEmpty()) return null
+    val index = ids.indexOf(current)
+    val next = if (index < 0) 0 else (index + delta + ids.size) % ids.size
+    return ids[next]
 }
 
 @Composable
@@ -107,6 +117,11 @@ fun GameScreen(context: Context) {
     var showSkipConfirm by remember { mutableStateOf(false) }
     var showMissions by remember { mutableStateOf(false) }
     var showBuild by remember { mutableStateOf(false) }
+    var showStorage by remember { mutableStateOf(false) }
+    var showWorld by remember { mutableStateOf(false) }
+    var showProfile by remember { mutableStateOf(false) }
+    var moveMode by remember { mutableStateOf(false) }
+    var searchQuery by remember { mutableStateOf("") }
     var placement by remember { mutableStateOf<PlacementOverlay?>(null) }
     var musicMuted by remember { mutableStateOf(audio.musicMuted) }
     var sfxMuted by remember { mutableStateOf(audio.sfxMuted) }
@@ -180,7 +195,10 @@ fun GameScreen(context: Context) {
             placement = placement,
             onCellTap = { x, y ->
                 val def = buildDef
-                if (def != null) {
+                if (moveMode && selected != null) {
+                    applyResult(engine.move(selected.uid, x, y))
+                    moveMode = false
+                } else if (def != null) {
                     val events = data.events(engine.preview(def.id, x, y))
                     val preview = events.firstOrNull { it.type == "placement_preview" }
                     placement = PlacementOverlay(
@@ -214,16 +232,8 @@ fun GameScreen(context: Context) {
             )
         }
 
-        Column(modifier = Modifier.align(Alignment.CenterEnd).padding(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            RoundAction(sprites, "Market_48.png", "Tienda") { showBuild = !showBuild; showMissions = false }
-            RoundAction(sprites, "ClipBoard_60.png", "Misiones") { showMissions = !showMissions; showBuild = false }
-            RoundAction(sprites, "DefenseForceUpgrade_96.png", "Mejorar", selected != null) {
-                selected?.let { applyResult(engine.upgrade(it.uid)) } ?: run { status = "Selecciona un edificio" }
-            }
-        }
-
         selected?.let { obj ->
-            Box(modifier = Modifier.align(Alignment.BottomStart).padding(start = 8.dp, bottom = 92.dp)) {
+            Box(modifier = Modifier.align(Alignment.BottomStart).padding(start = 8.dp, bottom = 104.dp)) {
                 SelectedPanel(
                     obj = obj,
                     units = units,
@@ -243,17 +253,31 @@ fun GameScreen(context: Context) {
             }
         }
 
-        Row(modifier = Modifier.align(Alignment.BottomEnd).padding(8.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            RoundAction(sprites, "ConstructHouse_60.png", "Construir") { showBuild = !showBuild; showMissions = false }
-            RoundAction(sprites, "BagOfCoins_01_96.png", "Recolectar", selected != null) {
-                selected?.let { applyResult(engine.collect(it.uid)) } ?: run { status = "Selecciona un edificio" }
-            }
-        }
+        ClassicBottomBar(
+            sprites = sprites,
+            onPrevious = { selectedUid = cycleSelection(merged.objects.map { it.uid }, selectedUid, -1) },
+            onNext = { selectedUid = cycleSelection(merged.objects.map { it.uid }, selectedUid, 1) },
+            onSearch = { showBuild = true; searchQuery = "" },
+            onBuild = { showBuild = true },
+            onStorage = { showStorage = true },
+            onMove = {
+                if (selected != null) {
+                    moveMode = true
+                    status = "Toca el nuevo lugar para mover ${selected?.name}"
+                } else {
+                    status = "Selecciona una estructura para mover"
+                }
+            },
+            onUnknown = { status = "Este icono aun no tiene funcion asignada" },
+            onGlobe = { showWorld = true },
+            onCard = { showProfile = true },
+            onFlag = { showProfile = true }
+        )
 
         Text(
             status,
             color = Color(0xFFB7D5E8),
-            modifier = Modifier.align(Alignment.BottomStart).padding(start = 8.dp, bottom = 8.dp)
+            modifier = Modifier.align(Alignment.TopStart).padding(start = 8.dp, top = 48.dp)
         )
 
         if (showMissions) {
@@ -273,6 +297,8 @@ fun GameScreen(context: Context) {
                 level = snapshot.level.toInt(),
                 sprites = sprites,
                 selected = buildDef,
+                query = searchQuery,
+                onQuery = { searchQuery = it },
                 onSelect = { def ->
                     buildDef = def
                     showBuild = false
@@ -281,6 +307,18 @@ fun GameScreen(context: Context) {
                 },
                 onClose = { showBuild = false }
             )
+        }
+
+        if (showStorage) {
+            StorageOverlay(snapshot, onClose = { showStorage = false })
+        }
+
+        if (showWorld) {
+            WorldOverlay(snapshot, onClose = { showWorld = false })
+        }
+
+        if (showProfile) {
+            ProfileOverlay(snapshot, onClose = { showProfile = false })
         }
 
         if (placement != null && buildDef != null) {
@@ -389,25 +427,6 @@ private fun ResourcePill(sprites: SpriteRepository, symbol: String, value: Long,
 }
 
 @Composable
-private fun RoundAction(sprites: SpriteRepository, symbol: String, label: String, enabled: Boolean = true, onClick: () -> Unit) {
-    val icon = remember(symbol) { sprites.image(symbol) }
-    Button(
-        onClick = onClick,
-        enabled = enabled,
-        shape = CircleShape,
-        contentPadding = PaddingValues(4.dp),
-        modifier = Modifier.size(54.dp),
-        colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF2F5D43))
-    ) {
-        if (icon != null) {
-            Image(bitmap = icon, contentDescription = label, modifier = Modifier.size(30.dp))
-        } else {
-            Text(label.take(2), style = MaterialTheme.typography.labelSmall)
-        }
-    }
-}
-
-@Composable
 private fun ScarlettDialog(tutorial: TutorialSnapshot, sprites: SpriteRepository, localize: (String?) -> String, onEvent: (String) -> Unit, onSkip: () -> Unit) {
     if (tutorial.completed || tutorial.skipped) return
     if (!tutorial.active && tutorial.pausedReason == null) return
@@ -458,6 +477,105 @@ private fun TutorialActions(tutorial: TutorialSnapshot, onEvent: (String) -> Uni
 }
 
 @Composable
+private fun ClassicBottomBar(
+    sprites: SpriteRepository,
+    onPrevious: () -> Unit,
+    onNext: () -> Unit,
+    onSearch: () -> Unit,
+    onBuild: () -> Unit,
+    onStorage: () -> Unit,
+    onMove: () -> Unit,
+    onUnknown: () -> Unit,
+    onGlobe: () -> Unit,
+    onCard: () -> Unit,
+    onFlag: () -> Unit
+) {
+    val bar = remember { sprites.asset("recursos", listOf("bottom_bar.png")) } ?: return
+    val icons = remember {
+        listOf("prev", "next", "search", "build", "storage", "move", "unknown", "globe", "card", "flag")
+            .associateWith { name -> sprites.asset("recursos", listOf("icon_$name.png")) }
+    }
+    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+        val barHeight = maxWidth * (320f / 1344f)
+        Box(modifier = Modifier.fillMaxWidth().height(barHeight)) {
+            Image(bitmap = bar, contentDescription = null, modifier = Modifier.fillMaxSize(), contentScale = ContentScale.FillBounds)
+            val slotY = 0.672f
+            val size = barHeight * 0.30f
+            BarIcon(icons["prev"], 0.1176f, slotY, size, maxWidth, barHeight, onPrevious)
+            BarIcon(icons["next"], 0.2106f, slotY, size, maxWidth, barHeight, onNext)
+            BarIcon(icons["search"], 0.3036f, slotY, size, maxWidth, barHeight, onSearch)
+            BarIcon(icons["build"], 0.3966f, slotY, size, maxWidth, barHeight, onBuild)
+            BarIcon(icons["storage"], 0.4896f, slotY, size, maxWidth, barHeight, onStorage)
+            BarIcon(icons["move"], 0.5826f, slotY, size, maxWidth, barHeight, onMove)
+            BarIcon(icons["unknown"], 0.6756f, slotY, size, maxWidth, barHeight, onUnknown)
+            BarIcon(icons["card"], 0.045f, slotY, size * 0.85f, maxWidth, barHeight, onCard)
+            BarIcon(icons["globe"], 0.915f, 0.34f, size * 1.35f, maxWidth, barHeight, onGlobe)
+            BarIcon(icons["flag"], 0.955f, 0.76f, size * 0.75f, maxWidth, barHeight, onFlag)
+        }
+    }
+}
+
+@Composable
+private fun BarIcon(icon: androidx.compose.ui.graphics.ImageBitmap?, xFraction: Float, yFraction: Float, size: Dp, containerWidth: Dp, containerHeight: Dp, onClick: () -> Unit) {
+    if (icon == null) return
+    Image(
+        bitmap = icon,
+        contentDescription = null,
+        modifier = Modifier
+            .offset(x = containerWidth * xFraction - size * 0.5f, y = containerHeight * yFraction - size * 0.5f)
+            .size(size)
+            .clickable(onClick = onClick)
+    )
+}
+
+@Composable
+private fun OverlayCard(title: String, onClose: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
+    Box(modifier = Modifier.fillMaxSize().background(Color(0x99000000)), contentAlignment = Alignment.Center) {
+        Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1B2631)), modifier = Modifier.fillMaxWidth().padding(16.dp)) {
+            Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
+                    Text(title, color = Color.White, style = MaterialTheme.typography.titleMedium)
+                    TextButton(onClick = onClose) { Text("Cerrar") }
+                }
+                content()
+            }
+        }
+    }
+}
+
+@Composable
+private fun StorageOverlay(snapshot: Snapshot, onClose: () -> Unit) {
+    OverlayCard("Almacen", onClose) {
+        Text("Unidades", color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
+        if (snapshot.units.isEmpty()) Text("Sin unidades", color = Color(0xFFB7D5E8))
+        snapshot.units.forEach { (name, count) -> Text("$name: $count", color = Color(0xFFE8F0F5)) }
+        Text("Inventario", color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
+        if (snapshot.inventory.isEmpty()) Text("Sin objetos", color = Color(0xFFB7D5E8))
+        snapshot.inventory.forEach { (name, count) -> Text("$name: $count", color = Color(0xFFE8F0F5)) }
+    }
+}
+
+@Composable
+private fun WorldOverlay(snapshot: Snapshot, onClose: () -> Unit) {
+    OverlayCard("Mapa", onClose) {
+        Text("Objetos en la isla: ${snapshot.objects.size}", color = Color(0xFFE8F0F5))
+        Text("Nivel: ${snapshot.level}  XP: ${snapshot.xp}", color = Color(0xFFE8F0F5))
+        Text("Misiones activas: ${snapshot.missions.size}", color = Color(0xFFE8F0F5))
+        snapshot.wallet.forEach { (name, value) -> Text("$name: $value", color = Color(0xFFB7D5E8)) }
+    }
+}
+
+@Composable
+private fun ProfileOverlay(snapshot: Snapshot, onClose: () -> Unit) {
+    OverlayCard("Perfil", onClose) {
+        Text("Nivel ${snapshot.level}  XP ${snapshot.xp}", color = Color(0xFFFECB00))
+        Text("Unidades: ${snapshot.units.values.sum()}", color = Color(0xFFE8F0F5))
+        Text("Poblacion militar: ${snapshot.units.values.sum()}", color = Color(0xFFE8F0F5))
+        snapshot.wallet.forEach { (name, value) -> Text("$name: $value", color = Color(0xFFB7D5E8)) }
+    }
+}
+
+@Composable
 private fun MissionOverlay(missions: List<MissionSnapshot>, localize: (String?) -> String, onTaskClick: (MissionSnapshot) -> Unit, onClaim: (MissionSnapshot) -> Unit, onClose: () -> Unit) {
     Box(modifier = Modifier.fillMaxSize().background(Color(0x99000000)), contentAlignment = Alignment.Center) {
         Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1E2E24)), modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(max = 420.dp)) {
@@ -502,6 +620,8 @@ private fun BuildOverlay(
     level: Int,
     sprites: SpriteRepository,
     selected: BuildingDef?,
+    query: String,
+    onQuery: (String) -> Unit,
     onSelect: (BuildingDef) -> Unit,
     onClose: () -> Unit
 ) {
@@ -515,6 +635,13 @@ private fun BuildOverlay(
                     Text("Construir", color = Color.White, style = MaterialTheme.typography.titleMedium)
                     TextButton(onClick = onClose) { Text("Cerrar") }
                 }
+                OutlinedTextField(
+                    value = query,
+                    onValueChange = onQuery,
+                    label = { Text("Buscar") },
+                    singleLine = true,
+                    modifier = Modifier.fillMaxWidth()
+                )
                 Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                     categories.forEach { category ->
                         Button(
@@ -524,7 +651,7 @@ private fun BuildOverlay(
                     }
                 }
                 Column(modifier = Modifier.heightIn(max = 280.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    visible.take(40).forEach { def ->
+                    visible.filter { query.isBlank() || it.name.contains(query, ignoreCase = true) }.take(40).forEach { def ->
                         val locked = level < def.requiredLevel
                         val icon = remember(def.image) { def.image?.substringAfter(".swf/", "")?.let { sprites.image(it, "building") } }
                         Button(

@@ -258,6 +258,19 @@ pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_n
 }
 
 #[no_mangle]
+pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeMove(
+    mut env: JNIEnv,
+    _this: JObject,
+    ptr: jlong,
+    uid: jlong,
+    x: jint,
+    y: jint,
+) -> jstring {
+    let result = with_inner(ptr, "[]".into(), |inner| apply(inner, Command::MoveBuilding { uid: uid.max(0) as u64, x, y }));
+    text(&mut env, result)
+}
+
+#[no_mangle]
 pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeMissionEvent(
     mut env: JNIEnv,
     _this: JObject,

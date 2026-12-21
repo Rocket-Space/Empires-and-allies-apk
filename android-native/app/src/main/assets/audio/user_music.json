@@ -1,16 +1,16 @@
 [
  {
   "key": "main_theme",
-  "file": "audio/music/main_theme.mp4",
-  "bytes": 9986681,
-  "sha256": "e53dd9cb57b9dac2d398af9c4cfcad951ec19978d78eb8272157a4b47cc7187c",
-  "source": "usuario: /storage/emulated/0/Empires and allies/Empires and Allies - Empires and Allies Theme.mp4"
+  "file": "audio/music/main_theme.mp3",
+  "bytes": 1143267,
+  "sha256": "9fe62ecd747f74e2406003b8521be39155865dd2221337833e99e620acb3642d",
+  "source": "usuario: tema proporcionado; audio AAC de MP4 convertido a MP3 96k"
  },
  {
   "key": "battle",
-  "file": "audio/music/battle.mp4",
-  "bytes": 2531033,
-  "sha256": "c4a6e4aa6573fb9da42aaa82123bc94acfead84b6ecf146ab069e3ed5735e7b1",
-  "source": "usuario: /storage/emulated/0/Empires and allies/Empires and Allies - Battle.mp4"
+  "file": "audio/music/battle.mp3",
+  "bytes": 386239,
+  "sha256": "493f2cab0775d662ad8a68fa13676bacdbd07fde6b0f15908dd9d23600677210",
+  "source": "usuario: tema proporcionado; audio AAC de MP4 convertido a MP3 96k"
  }
 ]

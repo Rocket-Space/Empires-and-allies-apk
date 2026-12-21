@@ -32,6 +32,7 @@ pub enum Command {
     PreviewPlacement { def_id: String, x: i32, y: i32 },
     RemoveBuilding { uid: u64 },
     RepairBuilding { uid: u64 },
+    MoveBuilding { uid: u64, x: i32, y: i32 },
     MissionEvent { action: String, targets: Vec<String>, amount: i64 },
     ClaimMission { mission_id: String },
     TutorialEvent { event: String, param: String },
@@ -53,6 +54,7 @@ pub enum Event {
     PlacementPreview { def_id: String, width: u32, height: u32, cells: Vec<PlacementCell> },
     BuildingRemoved { uid: u64, def_id: String },
     RepairStarted { uid: u64, ready_in_ms: u64 },
+    BuildingMoved { uid: u64, x: i32, y: i32 },
     MissionUpdated { mission_id: String, status: MissionStatus },
     MissionClaimed { mission_id: String, rewards: Vec<empires_progression::RewardDef> },
     TutorialAdvanced { index: usize, step_id: String, text: String, paused_reason: Option<String> },
@@ -350,6 +352,7 @@ impl Engine {
             Command::PreviewPlacement { def_id, x, y } => self.preview(&def_id, x, y),
             Command::RemoveBuilding { uid } => self.remove(uid),
             Command::RepairBuilding { uid } => self.repair(uid),
+            Command::MoveBuilding { uid, x, y } => self.move_building(uid, x, y),
             Command::MissionEvent { action, targets, amount } => self.mission_event(&action, targets, amount),
             Command::ClaimMission { mission_id } => self.claim(&mission_id),
             Command::TutorialEvent { event, param } => self.tutorial_event(&event, &param),
@@ -458,6 +461,13 @@ impl Engine {
                 Event::RepairStarted { uid, ready_in_ms: ready_at.saturating_sub(self.clock_ms) },
                 Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
             ],
+            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+        }
+    }
+
+    fn move_building(&mut self, uid: u64, x: i32, y: i32) -> Vec<Event> {
+        match self.buildings.relocate(uid, Pos::new(x, y), &mut self.grid, &self.catalog) {
+            Ok(()) => vec![Event::BuildingMoved { uid, x, y }],
             Err(err) => vec![Event::Rejected { reason: err.to_string() }],
         }
     }
@@ -754,8 +764,22 @@ mod tests {
     }
 
     #[test]
-    fn preview_remove_and_repair() {
+    fn move_building_releases_old_space() {
         let mut engine = engine();
+        engine.apply(Command::PlaceBuilding { def_id: "hut".into(), x: 1, y: 1 });
+        let moved = engine.apply(Command::MoveBuilding { uid: 0, x: 5, y: 5 });
+        assert!(matches!(moved[0], Event::BuildingMoved { uid: 0, .. }));
+        let snapshot = engine.snapshot();
+        assert_eq!(snapshot.objects[0].x, 5);
+        let preview = engine.apply(Command::PreviewPlacement { def_id: "hut".into(), x: 1, y: 1 });
+        let Event::PlacementPreview { cells, .. } = &preview[0] else {
+            panic!("expected preview");
+        };
+        assert!(cells.iter().all(|cell| cell.valid));
+    }
+
+    #[test]
+    fn preview_remove_and_repair() {        let mut engine = engine();
         engine.apply(Command::PlaceBuilding { def_id: "hut".into(), x: 1, y: 1 });
         let preview = engine.apply(Command::PreviewPlacement { def_id: "hut".into(), x: 0, y: 0 });
         let Event::PlacementPreview { cells, .. } = &preview[0] else {

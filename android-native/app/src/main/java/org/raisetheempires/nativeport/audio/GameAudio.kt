@@ -43,11 +43,11 @@ class GameAudio(private val context: Context) : AutoCloseable {
         private set
 
     fun playMainTheme() {
-        playLooping("audio/music/main_theme.mp4")
+        playLooping("audio/music/main_theme.mp3")
     }
 
     fun playBattleTheme() {
-        playLooping("audio/music/battle.mp4")
+        playLooping("audio/music/battle.mp3")
     }
 
     private fun playLooping(name: String) {

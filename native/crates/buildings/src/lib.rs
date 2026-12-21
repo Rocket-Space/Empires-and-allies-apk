@@ -370,6 +370,20 @@ impl Buildings {
         Ok(building)
     }
 
+    pub fn relocate(&mut self, uid: u64, origin: Pos, grid: &mut Grid, catalog: &Catalog) -> Result<(), BuildError> {
+        let building = self.items.get(&uid).cloned().ok_or(BuildError::UnknownUid(uid))?;
+        let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
+        grid.release(building.origin, (def.width, def.height));
+        if !grid.occupy(origin, (def.width, def.height)) {
+            grid.occupy(building.origin, (def.width, def.height));
+            return Err(BuildError::Space);
+        }
+        if let Some(building) = self.items.get_mut(&uid) {
+            building.origin = origin;
+        }
+        Ok(())
+    }
+
     pub fn get(&self, uid: u64) -> Option<&Building> {
         self.items.get(&uid)
     }

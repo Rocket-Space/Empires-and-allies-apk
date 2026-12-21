@@ -28,6 +28,8 @@ class NativeEngine(catalogJson: String, resourcesJson: String, missionsJson: Str
 
     fun repair(uid: Long): String = nativeRepair(handle, uid)
 
+    fun move(uid: Long, x: Int, y: Int): String = nativeMove(handle, uid, x, y)
+
     fun missionEvent(action: String, targets: List<String>, amount: Long): String =
         nativeMissionEvent(handle, action, targets.joinToString("|"), amount)
 
@@ -75,6 +77,8 @@ class NativeEngine(catalogJson: String, resourcesJson: String, missionsJson: Str
     private external fun nativeRemove(handle: Long, uid: Long): String
 
     private external fun nativeRepair(handle: Long, uid: Long): String
+
+    private external fun nativeMove(handle: Long, uid: Long, x: Int, y: Int): String
 
     private external fun nativeMissionEvent(handle: Long, action: String, targets: String, amount: Long): String
 
