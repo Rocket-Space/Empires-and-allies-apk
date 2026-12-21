@@ -1,16 +1,5 @@
 [
  {
-  "symbol": "EA.mp3",
-  "category": "music",
-  "file": "audio/music/EA.mp3",
-  "source_swf": "assets/sol_assets_octdict/assets/displays/dialogs/minigameDialog.swf",
-  "sound_id": 1,
-  "format": "MP3",
-  "duration_s": 99.814,
-  "sha256": "51b45ef5c41ddcabbcddf532cb260655a663f309ac1719a49a8b386358214641",
-  "md5": "e6a3eda6e1c6494a5b7acce1d53ee998"
- },
- {
   "symbol": "button.mp3",
   "category": "sfx",
   "file": "audio/sfx/button.mp3",
@@ -53,17 +42,6 @@
   "duration_s": 0.235,
   "sha256": "c7a8eb60f11946e3479ed56f8a8bb947f236a6dc888a6aeff15d2abaec5ebdd4",
   "md5": "46126d47267e266a8223ea4f78d8a224"
- },
- {
-  "symbol": "minGameTrack",
-  "category": "music",
-  "file": "audio/music/minGameTrack.mp3",
-  "source_swf": "assets/sol_assets_octdict/assets/displays/dialogs/MiniGame_play.swf",
-  "sound_id": 1,
-  "format": "MP3",
-  "duration_s": 99.814,
-  "sha256": "cfebaa675953c067dfa3d5b524647cc8c8bad589c2b67f0b7209a79832cae3e6",
-  "md5": "c6f60bce8b9bc89659db161eecd6f3e8"
  },
  {
   "symbol": "missile_launch.mp3",

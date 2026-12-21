@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-21T02:06:19+00:00",
+ "generated_at": "2026-12-21T02:28:30+00:00",
  "rule": "Un recurso ORIGINAL o RECOVERED siempre tiene prioridad sobre PLACEHOLDER. GENERATED nunca se presenta como original.",
  "entries": [
   {
@@ -7204,61 +7204,6 @@
    "file": "android-native/app/src/main/assets/extracted/TutorialPopup.png",
    "provenance": "extraido de ZGame.109338.swf: ffdec-export",
    "sha256": "d6c565ec37faea71f7c79e2eb89f182887e2b60a059322b58432cd2e2f244586",
-   "status": "ORIGINAL",
-   "replaces": null,
-   "engine_compatibility": "simbolo extraido disponible"
-  },
-  {
-   "id": "QuestButtonMC.png",
-   "logical_name": "QuestButtonMC.png",
-   "category": "unknown",
-   "file": "android-native/app/src/main/assets/extracted/QuestButtonMC.png",
-   "provenance": "extraido de ZGame.109338.swf: ffdec-export",
-   "sha256": "b8729b93da9800c8ce539e7fd6500ce695755d6fab68113b19cb026f6d54d865",
-   "status": "ORIGINAL",
-   "replaces": null,
-   "engine_compatibility": "simbolo extraido disponible"
-  },
-  {
-   "id": "OptionMenu2.png",
-   "logical_name": "OptionMenu2.png",
-   "category": "unknown",
-   "file": "android-native/app/src/main/assets/extracted/OptionMenu2.png",
-   "provenance": "extraido de ZGame.109338.swf: ffdec-export",
-   "sha256": "36b897ca23a107eab65637d0b3268ab991c5994b9a782a43330e9ee155d60f5f",
-   "status": "ORIGINAL",
-   "replaces": null,
-   "engine_compatibility": "simbolo extraido disponible"
-  },
-  {
-   "id": "FriendBarMenu.png",
-   "logical_name": "FriendBarMenu.png",
-   "category": "unknown",
-   "file": "android-native/app/src/main/assets/extracted/FriendBarMenu.png",
-   "provenance": "extraido de ZGame.109338.swf: ffdec-export",
-   "sha256": "553ddccbbf47864cab2e669273593059f4251bf4030597e3301f7d0626d71732",
-   "status": "ORIGINAL",
-   "replaces": null,
-   "engine_compatibility": "simbolo extraido disponible"
-  },
-  {
-   "id": "StoreWindow.png",
-   "logical_name": "StoreWindow.png",
-   "category": "unknown",
-   "file": "android-native/app/src/main/assets/extracted/StoreWindow.png",
-   "provenance": "extraido de ZGame.109338.swf: ffdec-export",
-   "sha256": "55ff0474337765bf73cf19b892624824d4c798ab7c983124f84e56913e63ebda",
-   "status": "ORIGINAL",
-   "replaces": null,
-   "engine_compatibility": "simbolo extraido disponible"
-  },
-  {
-   "id": "CombatBarMenu.png",
-   "logical_name": "CombatBarMenu.png",
-   "category": "unknown",
-   "file": "android-native/app/src/main/assets/extracted/CombatBarMenu.png",
-   "provenance": "extraido de ZGame.109338.swf: ffdec-export",
-   "sha256": "40b6126387d98aed790583a5e4141921b5524c47053d8d461f4883537a2f3465",
    "status": "ORIGINAL",
    "replaces": null,
    "engine_compatibility": "simbolo extraido disponible"
