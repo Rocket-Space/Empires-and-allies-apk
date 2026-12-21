@@ -6,8 +6,8 @@ No se modifica `master`. La rama se subio solo para ejecutar CI, a peticion del 
 
 ## 1. Resumen ejecutivo
 
-- El APK Android arm64-v8a se compilo realmente en GitHub Actions: run `50688556163`, exito en 3m59s.
-- APK: `app-release.apk`, 20.799.234 bytes, SHA-256 `262a8f30d894a305e556184803e91d4284dc578e0d84dd2568cf503d7efbd132`.
+- El APK Android arm64-v8a se compilo realmente en GitHub Actions: run `50714834850`, exito en 3m54s.
+- APK: `app-release.apk`, 9.452.258 bytes, SHA-256 `a4faa53ac24887ad00638020d65f09a99dcdf233e4d0866dccdc86e7b639329a`.
 - El APK contiene `lib/arm64-v8a/libempires_ffi.so` y cumple la alineacion de 16 KB (ELF y ZIP).
 - Las pruebas Rust (38) y las pruebas unitarias Kotlin pasan.
 - El tutorial original avanza con datos reales hasta la primera pausa; los pasos de combate siguen sin implementarse.
@@ -88,7 +88,7 @@ Kotlin: `gradle :app:testReleaseUnitTest` ejecutado en CI, correcto.
 
 Validador de recursos de Fase 4I: 649 comprobaciones correctas.
 
-CI: run `50688556163`, workflow `android-arm64-r8.yml`, conclusion success.
+CI: run `50714834850`, workflow `android-arm64-r8.yml`, conclusion success.
 
 ## 6. Resultados reales
 
@@ -159,11 +159,11 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 | --- | --- |
 | Compilado por Gradle | Si, en CI |
 | Workflow | `android-arm64-r8.yml` |
-| Run | `50688556163` |
+| Run | `50714834850` |
 | Resultado | success |
 | APK | `app-release.apk` |
-| Tamano | 20.799.234 bytes |
-| SHA-256 | `262a8f30d894a305e556184803e91d4284dc578e0d84dd2568cf503d7efbd132` |
+| Tamano | 9.452.258 bytes |
+| SHA-256 | `a4faa53ac24887ad00638020d65f09a99dcdf233e4d0866dccdc86e7b639329a` |
 | ABI | arm64-v8a |
 | JNI | presente |
 | 16 KB | verificado |
@@ -171,7 +171,7 @@ Los tiempos provisionales (60 s de construccion, 30 s de entrenamiento) son conf
 
 Ruta local del artifact:
 
-`/data/data/com.termux/files/home/downloads/apks/phase4j-classic-bar/app-release.apk`
+`/data/data/com.termux/files/home/downloads/apks/phase4j-final-bar/app-release.apk`
 
 ## 13. Recomendaciones para Fase 4K
 
