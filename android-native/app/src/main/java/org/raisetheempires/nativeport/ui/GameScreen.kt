@@ -255,6 +255,7 @@ fun GameScreen(context: Context) {
         }
 
         ClassicBottomBar(
+            modifier = Modifier.align(Alignment.BottomCenter),
             sprites = sprites,
             onPrevious = { selectedUid = cycleSelection(merged.objects.map { it.uid }, selectedUid, -1) },
             onNext = { selectedUid = cycleSelection(merged.objects.map { it.uid }, selectedUid, 1) },
@@ -489,43 +490,48 @@ private fun ClassicBottomBar(
     onUnknown: () -> Unit,
     onGlobe: () -> Unit,
     onCard: () -> Unit,
-    onFlag: () -> Unit
+    onFlag: () -> Unit,
+    modifier: Modifier = Modifier
 ) {
     val bar = remember { sprites.asset("recursos", listOf("bottom_bar.png")) } ?: return
     val icons = remember {
         listOf("prev", "next", "search", "build", "storage", "move", "unknown", "globe", "card", "flag")
             .associateWith { name -> sprites.asset("recursos", listOf("icon_$name.png")) }
     }
-    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+    BoxWithConstraints(modifier = modifier.fillMaxWidth()) {
         val containerWidth = maxWidth
         val barHeight = containerWidth * (320f / 1344f)
         Box(modifier = Modifier.fillMaxWidth().height(barHeight)) {
             Image(bitmap = bar, contentDescription = null, modifier = Modifier.fillMaxSize(), contentScale = ContentScale.FillBounds)
-            val slotY = 0.672f
-            val size = barHeight * 0.30f
-            BarIcon(icons["prev"], 0.1176f, slotY, size, containerWidth, barHeight, onPrevious)
-            BarIcon(icons["next"], 0.2106f, slotY, size, containerWidth, barHeight, onNext)
-            BarIcon(icons["search"], 0.3036f, slotY, size, containerWidth, barHeight, onSearch)
-            BarIcon(icons["build"], 0.3966f, slotY, size, containerWidth, barHeight, onBuild)
-            BarIcon(icons["storage"], 0.4896f, slotY, size, containerWidth, barHeight, onStorage)
-            BarIcon(icons["move"], 0.5826f, slotY, size, containerWidth, barHeight, onMove)
-            BarIcon(icons["unknown"], 0.6756f, slotY, size, containerWidth, barHeight, onUnknown)
-            BarIcon(icons["card"], 0.045f, slotY, size * 0.85f, containerWidth, barHeight, onCard)
-            BarIcon(icons["globe"], 0.915f, 0.34f, size * 1.35f, containerWidth, barHeight, onGlobe)
-            BarIcon(icons["flag"], 0.955f, 0.76f, size * 0.75f, containerWidth, barHeight, onFlag)
+            val slotY = 0.703f
+            val coin = barHeight * 0.30f
+            val square = barHeight * 0.19f
+            BarIcon(icons["prev"], 0.056f, slotY, square, containerWidth, barHeight, onPrevious)
+            BarIcon(icons["card"], 0.134f, slotY, barHeight * 0.44f, containerWidth, barHeight, onCard)
+            BarIcon(icons["search"], 0.290f, slotY, square, containerWidth, barHeight, onSearch)
+            BarIcon(icons["next"], 0.733f, slotY, square, containerWidth, barHeight, onNext)
+            BarIcon(icons["globe"], 0.906f, 0.681f, barHeight * 0.59f, containerWidth, barHeight, onGlobe)
+            BarIcon(icons["storage"], 0.852f, 0.303f, coin, containerWidth, barHeight, onStorage)
+            BarIcon(icons["move"], 0.908f, 0.253f, coin, containerWidth, barHeight, onMove)
+            BarIcon(icons["unknown"], 0.952f, 0.325f, barHeight * 0.23f, containerWidth, barHeight, onUnknown)
+            BarIcon(icons["build"], 0.811f, 0.563f, coin, containerWidth, barHeight, onBuild)
+            BarIcon(
+                icons["flag"], 0.145f, 0.319f, barHeight * 0.42f, containerWidth, barHeight, onFlag,
+                width = containerWidth * 0.26f, height = barHeight * 0.42f
+            )
         }
     }
 }
 
 @Composable
-private fun BarIcon(icon: androidx.compose.ui.graphics.ImageBitmap?, xFraction: Float, yFraction: Float, size: Dp, containerWidth: Dp, containerHeight: Dp, onClick: () -> Unit) {
+private fun BarIcon(icon: androidx.compose.ui.graphics.ImageBitmap?, xFraction: Float, yFraction: Float, size: Dp, containerWidth: Dp, containerHeight: Dp, onClick: () -> Unit, width: Dp = size, height: Dp = size) {
     if (icon == null) return
     Image(
         bitmap = icon,
         contentDescription = null,
         modifier = Modifier
-            .offset(x = containerWidth * xFraction - size * 0.5f, y = containerHeight * yFraction - size * 0.5f)
-            .size(size)
+            .offset(x = containerWidth * xFraction - width * 0.5f, y = containerHeight * yFraction - height * 0.5f)
+            .size(width, height)
             .clickable(onClick = onClick)
     )
 }
