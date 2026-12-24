@@ -76,7 +76,9 @@ def save_optimized(image, symbol):
         image.thumbnail((320, 320), Image.LANCZOS)
     alpha = image.split()[3]
     image.convert("RGB").save(EXTRACTED / f"{symbol}.jpg", quality=88, optimize=True)
-    alpha.save(EXTRACTED / f"{symbol}.alpha.png", optimize=True)
+    rgba_alpha = Image.new("RGBA", alpha.size, (255, 255, 255, 255))
+    rgba_alpha.putalpha(alpha)
+    rgba_alpha.save(EXTRACTED / f"{symbol}.alpha.png", optimize=True)
     return [f"{symbol}.jpg", f"{symbol}.alpha.png"], image.width, image.height
 
 

@@ -296,6 +296,17 @@ def main():
     categories = []
     if build_categories_element is not None:
         catalog_ids = {building["id"] for building in buildings}
+        by_id = {building["id"]: building for building in buildings}
+        xml_index = {item.get("name"): index for index, item in enumerate(items)}
+        dated = {item.get("name"): item.find("requiredDate") is not None for item in items}
+
+        def order_key(item_id, category_id):
+            entry = by_id.get(item_id, {})
+            head = (1 if dated.get(item_id) else 0,)
+            if category_id == "power-ups":
+                return head + (entry.get("required_level") or 1, xml_index.get(item_id, 999999))
+            return head + (xml_index.get(item_id, 999999),)
+
         for category in build_categories_element:
             subtypes = set()
             ids = []
@@ -307,6 +318,8 @@ def main():
                 for item in items:
                     if item.get("type") == entry.get("name") and item.get("subtype") in subs and item.get("name") in catalog_ids and item.get("name") not in ids:
                         ids.append(item.get("name"))
+            category_id = (category.get("label") or "Otros").lower().replace(" ", "_").replace("!", "")
+            ids.sort(key=lambda item_id: order_key(item_id, category_id))
             if ids:
                 label = category.get("label") or "Otros"
                 icon_url = category.get("icon") or ""
