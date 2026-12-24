@@ -16,6 +16,8 @@ class NativeEngine(catalogJson: String, resourcesJson: String, missionsJson: Str
 
     fun collect(uid: Long): String = nativeCollect(handle, uid)
 
+    fun avatarAction(uid: Long, action: String): String = nativeAvatarAction(handle, uid, action)
+
     fun train(uid: Long, unitId: String): String = nativeTrain(handle, uid, unitId)
 
     fun collectUnit(uid: Long): String = nativeCollectUnit(handle, uid)
@@ -65,6 +67,8 @@ class NativeEngine(catalogJson: String, resourcesJson: String, missionsJson: Str
     private external fun nativeSync(handle: Long, nowUnixMs: Long): String
 
     private external fun nativeCollect(handle: Long, uid: Long): String
+
+    private external fun nativeAvatarAction(handle: Long, uid: Long, action: String): String
 
     private external fun nativeTrain(handle: Long, uid: Long, unitId: String): String
 

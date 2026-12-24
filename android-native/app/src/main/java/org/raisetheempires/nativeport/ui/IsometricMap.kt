@@ -39,6 +39,32 @@ data class PlacementOverlay(
     val marker: ImageBitmap? = null
 )
 
+data class FlyReward(
+    val id: Long,
+    val kind: String,
+    val amount: Long,
+    val cellX: Int,
+    val cellY: Int,
+    val bornAt: Long,
+    val collectedAt: Long = 0
+)
+
+private fun flyPosition(reward: FlyReward, nowMs: Long, transform: CameraTransform, canvasWidth: Float): Offset {
+    val start = transform.toScreen(IsoGeometry.project(reward.cellX.toFloat(), reward.cellY.toFloat()))
+    val startPos = Offset(start.x, start.y - 90f * transform.zoom)
+    val flyStart = if (reward.collectedAt > 0) reward.collectedAt else reward.bornAt + 4000L
+    if (nowMs < flyStart) {
+        val bounceT = ((nowMs - reward.bornAt).toFloat() / 750f).coerceIn(0f, 1f)
+        val hop = kotlin.math.sin(bounceT * Math.PI.toFloat()) * 36f * transform.zoom
+        val bob = kotlin.math.sin(nowMs / 280f) * 3f * transform.zoom
+        return Offset(startPos.x, startPos.y - hop + bob)
+    }
+    val t = ((nowMs - flyStart).toFloat() / 400f).coerceIn(0f, 1f)
+    val e = t * t
+    val target = Offset(canvasWidth - 60f, 40f)
+    return Offset(startPos.x + (target.x - startPos.x) * e, startPos.y + (target.y - startPos.y) * e)
+}
+
 @Composable
 fun IsometricMap(
     scene: WorldScene,
@@ -50,6 +76,15 @@ fun IsometricMap(
     avatarFrames: List<ImageBitmap> = emptyList(),
     avatarRootX: Float = 49f,
     avatarRootY: Float = 89f,
+    avatarX: Float = 56f,
+    avatarY: Float = 56f,
+    avatarProgress: Float = -1f,
+    avatarTargetX: Int = -1,
+    avatarTargetY: Int = -1,
+    avatarActionLabel: String = "",
+    flyRewards: List<FlyReward> = emptyList(),
+    flyIcons: Map<String, ImageBitmap> = emptyMap(),
+    onFlyTap: (Long) -> Unit = {},
     onCellTap: (Int, Int) -> Unit,
     onObjectTap: (SceneObject) -> Unit
 ) {
@@ -70,6 +105,7 @@ fun IsometricMap(
     val currentPan by rememberUpdatedState(pan)
     val currentSize by rememberUpdatedState(canvasSize)
     val currentScene by rememberUpdatedState(scene)
+    val currentFlyRewards by rememberUpdatedState(flyRewards)
 
     Canvas(
         modifier = modifier
@@ -88,6 +124,17 @@ fun IsometricMap(
                         currentPan,
                         currentScale
                     )
+                    val nowTap = System.currentTimeMillis()
+                    val flyHit = currentFlyRewards.firstOrNull { reward ->
+                        val pos = flyPosition(reward, nowTap, transform, currentSize.width.toFloat())
+                        val dx = offset.x - pos.x
+                        val dy = offset.y - pos.y
+                        dx * dx + dy * dy < 48f * 48f
+                    }
+                    if (flyHit != null) {
+                        onFlyTap(flyHit.id)
+                        return@detectTapGestures
+                    }
                     val hit = currentScene.hitTest(transform, offset)
                     if (hit != null) {
                         onObjectTap(hit)
@@ -126,7 +173,7 @@ fun IsometricMap(
         }
         if (avatarFrames.isNotEmpty()) {
             val frame = avatarFrames[((timeMs / 66) % avatarFrames.size).toInt()]
-            val anchor = transform.toScreen(IsoGeometry.project(56f, 56f))
+            val anchor = transform.toScreen(IsoGeometry.project(avatarX, avatarY))
             drawImage(
                 image = frame,
                 dstOffset = IntOffset(
@@ -138,6 +185,48 @@ fun IsometricMap(
                     (frame.height * transform.zoom).roundToInt()
                 )
             )
+        }
+        if (avatarProgress >= 0f && avatarTargetX >= 0) {
+            val target = transform.toScreen(IsoGeometry.project(avatarTargetX.toFloat(), avatarTargetY.toFloat()))
+            val barW = 110f * transform.zoom
+            val barH = 16f * transform.zoom
+            val barX = target.x - barW / 2f
+            val barY = target.y - 150f * transform.zoom
+            drawRect(Color(0xFF3E2708), Offset(barX, barY), Size(barW, barH))
+            drawRect(Color(0xFFF7B500), Offset(barX + 2f, barY + 2f), Size((barW - 4f) * avatarProgress.coerceIn(0f, 1f), barH - 4f))
+            if (avatarActionLabel.isNotEmpty()) {
+                val paint = android.graphics.Paint().apply {
+                    color = android.graphics.Color.WHITE
+                    textSize = 26f * transform.zoom
+                    isAntiAlias = true
+                    textAlign = android.graphics.Paint.Align.CENTER
+                }
+                drawContext.canvas.nativeCanvas.drawText(avatarActionLabel, target.x, barY - 8f * transform.zoom, paint)
+            }
+        }
+        val nowDraw = System.currentTimeMillis()
+        flyRewards.forEach { reward ->
+            val pos = flyPosition(reward, nowDraw, transform, size.width)
+            val flyStart = if (reward.collectedAt > 0) reward.collectedAt else reward.bornAt + 4000L
+            val untilFly = flyStart - nowDraw
+            val jiggle = if (untilFly in 0L..1000L) 1.1f else 1f
+            val icon = flyIcons[reward.kind]
+            if (icon != null) {
+                val iconSize = (34f * transform.zoom * jiggle).roundToInt()
+                drawImage(
+                    icon,
+                    dstOffset = IntOffset((pos.x - iconSize / 2f).roundToInt(), (pos.y - iconSize / 2f).roundToInt()),
+                    dstSize = IntSize(iconSize, iconSize)
+                )
+            }
+            val label = if (reward.kind == "xp") "+${reward.amount} XP" else "+${reward.amount}"
+            val paint = android.graphics.Paint().apply {
+                color = android.graphics.Color.WHITE
+                textSize = 24f * transform.zoom
+                isAntiAlias = true
+                textAlign = android.graphics.Paint.Align.CENTER
+            }
+            drawContext.canvas.nativeCanvas.drawText(label, pos.x, pos.y - 26f * transform.zoom, paint)
         }
         placement?.let { overlay ->
             overlay.cells.forEach { cell ->

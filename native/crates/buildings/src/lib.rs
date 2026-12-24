@@ -55,6 +55,22 @@ pub struct BuildingDef {
     pub repair_ms: u64,
     #[serde(default)]
     pub non_removable: bool,
+    #[serde(default)]
+    pub clear_steps: u32,
+    #[serde(default)]
+    pub build_steps: u32,
+    #[serde(default)]
+    pub final_steps: u32,
+    #[serde(default)]
+    pub produces_wood: i64,
+    #[serde(default)]
+    pub produces_oil: i64,
+    #[serde(default)]
+    pub produces_food: i64,
+    #[serde(default)]
+    pub produces_rare: i64,
+    #[serde(default)]
+    pub produces_xp: i64,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -118,6 +134,14 @@ pub struct Building {
     pub level: u32,
     #[serde(default)]
     pub training: Option<TrainingJob>,
+    #[serde(default)]
+    pub build_phase: u8,
+    #[serde(default)]
+    pub build_steps_left: u32,
+}
+
+fn steps_or_one(value: u32) -> u32 {
+    if value == 0 { 1 } else { value }
 }
 
 fn default_level() -> u32 {
@@ -179,6 +203,11 @@ impl Buildings {
         } else {
             BuildingState::Idle
         };
+        let (build_phase, build_steps_left) = if def.clear_steps == 0 && def.build_steps == 0 && def.final_steps == 0 {
+            (3, 0)
+        } else {
+            (0, steps_or_one(def.clear_steps))
+        };
         self.items.insert(
             uid,
             Building {
@@ -191,6 +220,8 @@ impl Buildings {
                 pending: 0,
                 level: 1,
                 training: None,
+                build_phase,
+                build_steps_left,
             },
         );
         Ok(uid)
@@ -214,6 +245,8 @@ impl Buildings {
                 pending: 0,
                 level: 1,
                 training: None,
+                build_phase: 3,
+                build_steps_left: 0,
             },
         );
         Some(uid)
@@ -222,8 +255,11 @@ impl Buildings {
     pub fn advance(&mut self, now_ms: u64, catalog: &Catalog) -> AdvanceReport {
         let mut report = AdvanceReport::default();
         for building in self.items.values_mut() {
+            if building.state == BuildingState::Constructing && building.build_phase < 3 && building.build_steps_left == 0 {
+                building.build_phase = 3;
+            }
             match building.state {
-                BuildingState::Constructing if now_ms >= building.ready_at_ms => {
+                BuildingState::Constructing if building.build_phase >= 3 && now_ms >= building.ready_at_ms => {
                     let producing = catalog.get(&building.def_id).map(|def| def.production.is_some()).unwrap_or(false);
                     building.state = if producing { BuildingState::Producing } else { BuildingState::Idle };
                     building.last_yield_ms = building.ready_at_ms;
@@ -271,6 +307,24 @@ impl Buildings {
             .add(production.resource, amount)
             .map_err(|_| BuildError::Economy(EconomyError::Negative(production.resource)))?;
         Ok((production.resource, amount))
+    }
+
+    pub fn advance_step(&mut self, uid: u64, catalog: &Catalog) -> Result<(), BuildError> {
+        let building = self.items.get_mut(&uid).ok_or(BuildError::UnknownUid(uid))?;
+        if building.state != BuildingState::Constructing || building.build_phase >= 3 {
+            return Err(BuildError::NotProducing(uid));
+        }
+        let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
+        building.build_steps_left = building.build_steps_left.saturating_sub(1);
+        if building.build_steps_left == 0 {
+            building.build_phase += 1;
+            building.build_steps_left = match building.build_phase {
+                1 => steps_or_one(def.build_steps),
+                2 => steps_or_one(def.final_steps),
+                _ => 0,
+            };
+        }
+        Ok(())
     }
 
     pub fn train(&mut self, uid: u64, unit_id: &str, now_ms: u64, catalog: &Catalog, wallet: &mut Wallet) -> Result<TrainingJob, BuildError> {

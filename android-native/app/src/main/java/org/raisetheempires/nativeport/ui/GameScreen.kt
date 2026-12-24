@@ -40,6 +40,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -77,6 +78,7 @@ import org.raisetheempires.nativeport.data.mergeIslandObjects
 import org.raisetheempires.nativeport.engine.NativeEngine
 import org.raisetheempires.nativeport.render.IslandSceneBuilder
 import org.raisetheempires.nativeport.render.IsoGeometry
+import org.raisetheempires.nativeport.render.RoadJunction
 import java.io.File
 import java.util.Locale
 
@@ -100,25 +102,42 @@ fun GameScreen(context: Context) {
     val sprites = remember { SpriteRepository(context, data.sprites(), resources) }
     val islandRepository = remember { IslandRepository(context) }
     val island = remember { islandRepository.loadIsland() }
+    val roadCells = remember(island.roads) { RoadJunction.expandSegments(island.roads) }
+    val flyRewards = remember { mutableStateListOf<FlyReward>() }
+    var pendingFly by remember { mutableStateOf<List<FlyReward>>(emptyList()) }
+    var wasActing by remember { mutableStateOf(false) }
+    val flyIcons = remember(sprites) {
+        mapOf(
+            "xp" to sprites.image("Star_60.png"),
+            "coins" to sprites.image("Coins_96.png"),
+            "wood" to sprites.image("WoodStack_04_96.png"),
+            "oil" to sprites.image("Oil_96.png"),
+            "aluminum" to sprites.image("Aluminum_96.png")
+        ).filterValues { it != null }.mapValues { it.value!! }
+    }
     val initial = remember { islandRepository.loadInitialIsland() }
     val islandItems = remember { data.islandItems().associateBy { it.id } }
     val terrain = remember { data.terrain() }
     val roads = remember { data.roads() }
     val animations = remember { data.animations() }
     val animationAssets = remember { data.animationAssets() }
-    val avatarFrames = remember(animationAssets, animations) {
-        val asset = animationAssets["AvatarBill_Idle_SW"]
-        val definition = animations["AvatarBill_Idle_SW"]
-        if (asset == null || definition == null) {
-            emptyList()
-        } else {
-            sprites.frames(
-                "animations", asset.files,
-                definition.frameWidth.toInt(), definition.frameHeight.toInt()
-            ).take(definition.numFrames)
+    val avatarSheets = remember(animationAssets, animations) {
+        val sheets = mutableMapOf<String, List<androidx.compose.ui.graphics.ImageBitmap>>()
+        for (dir in listOf("N", "NE", "E", "SE", "S", "SW", "W", "NW")) {
+            for (kind in listOf("Idle", "Move")) {
+                val sheetName = "AvatarBill_${kind}_$dir"
+                val asset = animationAssets[sheetName]
+                val definition = animations[sheetName]
+                if (asset != null && definition != null) {
+                    sheets[sheetName] = sprites.frames(
+                        "animations", asset.files,
+                        definition.frameWidth.toInt(), definition.frameHeight.toInt()
+                    ).take(definition.numFrames)
+                }
+            }
         }
+        sheets
     }
-    val avatarRoot = animations["AvatarBill_Idle_SW"]?.let { IsoGeometry.parsePair(it.root) } ?: (49f to 89f)
     val sceneBuilder = remember { IslandSceneBuilder(sprites, terrain, roads, animations, animationAssets, islandItems) }
     val buildings = remember { data.buildings() }
     val categories = remember { data.buildCategories() }
@@ -192,6 +211,11 @@ fun GameScreen(context: Context) {
         while (true) {
             delay(1000)
             applyResult(engine.sync(System.currentTimeMillis()))
+            val nowPrune = System.currentTimeMillis()
+            flyRewards.removeAll { reward ->
+                val start = if (reward.collectedAt > 0) reward.collectedAt else reward.bornAt + 4000L
+                nowPrune - start > 500L
+            }
             ticks += 1
             if (ticks % 10 == 0) engine.save()
         }
@@ -206,6 +230,28 @@ fun GameScreen(context: Context) {
     }
 
     Box(modifier = Modifier.fillMaxSize()) {
+        val avatarSheetName = if (snapshot.avatar.moving) "AvatarBill_Move_${snapshot.avatar.dir}" else "AvatarBill_Idle_${snapshot.avatar.dir}"
+        val avatarFrames = avatarSheets[avatarSheetName].orEmpty()
+        val avatarRoot = animations[avatarSheetName]?.let { IsoGeometry.parsePair(it.root) } ?: (49f to 89f)
+        val avatarLabel = when (snapshot.avatar.actionKind) {
+            "remove" -> stringResource(R.string.clearing_word)
+            "collect" -> stringResource(R.string.collecting_word)
+            "step" -> when (snapshot.avatar.phase) {
+                0 -> stringResource(R.string.clearing_word)
+                1 -> stringResource(R.string.pouring_word)
+                else -> stringResource(R.string.finishing_word)
+            }
+            else -> ""
+        }
+        LaunchedEffect(snapshot.avatar.acting, snapshot.avatar.actionKind) {
+            val nowActing = snapshot.avatar.acting
+            if (wasActing && !nowActing && pendingFly.isNotEmpty()) {
+                val born = System.currentTimeMillis()
+                flyRewards.addAll(pendingFly.map { it.copy(bornAt = born) })
+                pendingFly = emptyList()
+            }
+            wasActing = nowActing
+        }
         IsometricMap(
             scene = scene,
             camera = terrain.camera,
@@ -216,6 +262,20 @@ fun GameScreen(context: Context) {
             avatarFrames = avatarFrames,
             avatarRootX = avatarRoot.first,
             avatarRootY = avatarRoot.second,
+            avatarX = snapshot.avatar.x,
+            avatarY = snapshot.avatar.y,
+            avatarProgress = if (snapshot.avatar.acting) snapshot.avatar.progress else -1f,
+            avatarTargetX = snapshot.avatar.targetX,
+            avatarTargetY = snapshot.avatar.targetY,
+            avatarActionLabel = avatarLabel,
+            flyRewards = flyRewards,
+            flyIcons = flyIcons,
+            onFlyTap = { id ->
+                val index = flyRewards.indexOfFirst { it.id == id }
+                if (index >= 0 && flyRewards[index].collectedAt == 0L) {
+                    flyRewards[index] = flyRewards[index].copy(collectedAt = System.currentTimeMillis())
+                }
+            },
             onCellTap = { x, y ->
                 val def = buildDef
                 if (moveMode && selected != null) {
@@ -225,7 +285,7 @@ fun GameScreen(context: Context) {
                     val events = data.events(engine.preview(def.id, x, y))
                     val preview = events.firstOrNull { it.type == "placement_preview" }
                     placement = PlacementOverlay(
-                        cells = preview?.cells ?: emptyList(),
+                        cells = preview?.cells?.map { cell -> if ((cell.x to cell.y) in roadCells) cell.copy(valid = false) else cell } ?: emptyList(),
                         originX = x,
                         originY = y,
                         marker = sprites.image("McMannBulldozer_96.png")
@@ -260,7 +320,19 @@ fun GameScreen(context: Context) {
                 SelectedPanel(
                     obj = obj,
                     units = units,
-                    onCollect = { applyResult(engine.collect(obj.uid)) },
+                    energy = snapshot.wallet["energy"] ?: 0,
+                    avatarBusy = snapshot.avatar.moving || snapshot.avatar.acting,
+                    onAdvanceStep = {
+                        pendingFly = listOf(FlyReward(System.nanoTime(), "xp", 1, obj.x, obj.y, 0))
+                        applyResult(engine.avatarAction(obj.uid, "step"))
+                    },
+                    onCollect = {
+                        pendingFly = listOfNotNull(
+                            FlyReward(System.nanoTime(), "xp", 1, obj.x, obj.y, 0),
+                            obj.productionResource?.let { FlyReward(System.nanoTime() + 1, it, obj.pending, obj.x, obj.y, 0) }
+                        )
+                        applyResult(engine.avatarAction(obj.uid, "collect"))
+                    },
                     onTrain = { unit ->
                         applyResult(engine.train(obj.uid, unit.id))
                         applyResult(engine.tutorialEvent("contract_market_buy_click", unit.id))
@@ -270,8 +342,18 @@ fun GameScreen(context: Context) {
                     onRemove = {
                         removedKeys = removedKeys + "${obj.defId}@${obj.x},${obj.y}"
                         runCatching { removedFile.writeText(removedKeys.joinToString("\n")) }
-                        applyResult(engine.remove(obj.uid))
-                        selectedUid = null
+                        val def = buildings.firstOrNull { it.id == obj.defId }
+                        val xpAmount = def?.producesXp ?: 0
+                        val woodAmount = def?.producesWood ?: 0
+                        val oilAmount = def?.producesOil ?: 0
+                        val rareAmount = def?.producesRare ?: 0
+                        pendingFly = listOfNotNull(
+                            if (xpAmount > 0) FlyReward(System.nanoTime(), "xp", xpAmount, obj.x, obj.y, 0) else null,
+                            if (woodAmount > 0) FlyReward(System.nanoTime() + 1, "wood", woodAmount, obj.x, obj.y, 0) else null,
+                            if (oilAmount > 0) FlyReward(System.nanoTime() + 2, "oil", oilAmount, obj.x, obj.y, 0) else null,
+                            if (rareAmount > 0) FlyReward(System.nanoTime() + 3, "aluminum", rareAmount, obj.x, obj.y, 0) else null
+                        )
+                        applyResult(engine.avatarAction(obj.uid, "remove"))
                     },
                     onRepair = { applyResult(engine.repair(obj.uid)) }
                 )
@@ -346,7 +428,7 @@ fun GameScreen(context: Context) {
                     placement = null
                     buildDef = null
                     showBuild = false
-                }) { Text(stringResource(R.string.build_here)) }
+                }, enabled = placement?.cells?.all { it.valid } == true) { Text(stringResource(R.string.build_here)) }
                 TextButton(onClick = { placement = null; buildDef = null }) { Text(stringResource(R.string.cancel)) }
             }
         }
@@ -387,7 +469,16 @@ private fun ResourceBar(snapshot: Snapshot, sprites: SpriteRepository) {
         ResourcePill(sprites, "Gold_96.png", snapshot.wallet["gold"] ?: 0, Color(0xFFFFD24A))
         ResourcePill(sprites, "Iron_96.png", snapshot.wallet["iron"] ?: 0, Color(0xFFB9C4CC))
         ResourcePill(sprites, "Uranium_96.png", snapshot.wallet["uranium"] ?: 0, Color(0xFF9BE15D))
-        ResourcePill(sprites, "Energy_96.png", snapshot.wallet["energy"] ?: 0, Color(0xFF7FBCA4))
+        Column {
+            ResourcePill(sprites, "Energy_96.png", snapshot.wallet["energy"] ?: 0, Color(0xFF7FBCA4))
+            if (snapshot.energyReadyInMs > 0) {
+                Text(
+                    stringResource(R.string.more_in, formatMs(snapshot.energyReadyInMs)),
+                    color = Color(0xFF7FBCA4),
+                    style = MaterialTheme.typography.labelSmall
+                )
+            }
+        }
         ResourcePill(sprites, "Star_60.png", snapshot.level, Color(0xFF9AC5FF))
     }
 }
@@ -1116,17 +1207,30 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
 }
 
 @Composable
-private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit, onUpgrade: () -> Unit, onRemove: () -> Unit, onRepair: () -> Unit) {
+private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, energy: Long, avatarBusy: Boolean, onAdvanceStep: () -> Unit, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit, onUpgrade: () -> Unit, onRemove: () -> Unit, onRepair: () -> Unit) {
     val trainable = units.filter { it.trainer == obj.name }
         .sortedWith(compareBy({ it.requiredLevel }, { it.tier }, { it.trainMs }))
         .take(6)
     Card(colors = CardDefaults.cardColors(containerColor = Color(0xEE2A2A2A)), modifier = Modifier.width(320.dp)) {
         Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            if (obj.state == "Constructing" && obj.buildPhase < 3) {
+                Button(
+                    onClick = onAdvanceStep,
+                    enabled = energy >= 1 && !avatarBusy,
+                    modifier = Modifier.fillMaxWidth().height(36.dp),
+                    colors = ButtonDefaults.buttonColors(
+                        containerColor = Color(0xFFF7B500),
+                        contentColor = Color(0xFF3E2708),
+                        disabledContainerColor = Color(0xFF9A8B74),
+                        disabledContentColor = Color(0xFF4A3A28)
+                    )
+                ) { Text(stringResource(R.string.build_title)) }
+            } else {
             Text(stringResource(R.string.selected_title, obj.name, obj.code, obj.state, obj.level), color = Color.White)
             if (obj.readyInMs > 0) Text(stringResource(R.string.ready_in, formatMs(obj.readyInMs)), color = Color(0xFFFECB00))
             if (obj.pending > 0) {
                 Text(stringResource(R.string.production_line, obj.pending, obj.productionResource ?: ""), color = Color(0xFF7FBCA4))
-                Button(onClick = onCollect) { Text(stringResource(R.string.collect)) }
+                Button(onClick = onCollect, enabled = energy >= 1 && !avatarBusy) { Text(stringResource(R.string.collect)) }
             }
             if (obj.trainingUnit != null) {
                 Text(stringResource(R.string.training_line, obj.trainingUnit ?: "", formatMs(obj.trainingReadyInMs ?: 0)), color = Color(0xFF9AC5FF))
@@ -1143,7 +1247,23 @@ private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () 
             Button(onClick = onUpgrade) { Text(stringResource(R.string.upgrade)) }
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                 if (obj.damaged || obj.repairable) Button(onClick = onRepair) { Text(stringResource(R.string.repair)) }
-                if (obj.removable) Button(onClick = onRemove, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7A2E2E))) { Text(stringResource(R.string.remove)) }
+                if (obj.removable) {
+                    if (obj.damaged || (obj.productionResource == null && obj.trainingUnit == null && !obj.repairable)) {
+                        Button(
+                            onClick = onRemove,
+                            enabled = energy >= 1 && !avatarBusy,
+                            colors = ButtonDefaults.buttonColors(
+                                containerColor = Color(0xFFF7B500),
+                                contentColor = Color(0xFF3E2708),
+                                disabledContainerColor = Color(0xFF9A8B74),
+                                disabledContentColor = Color(0xFF4A3A28)
+                            )
+                        ) { Text(stringResource(R.string.clear_button)) }
+                    } else {
+                        Button(onClick = onRemove, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7A2E2E))) { Text(stringResource(R.string.remove)) }
+                    }
+                }
+            }
             }
         }
     }

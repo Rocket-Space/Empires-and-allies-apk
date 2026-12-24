@@ -100,6 +100,9 @@ pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_n
     let mut engine = Engine::new(catalog, Bounds::new(200, 200), mission_book.clone(), tutorial_state.clone());
     engine.set_level_curve(levels.clone());
     engine.wallet = wallet_from_json(&resources_json);
+    if engine.wallet.get(empires_economy::Resource::Energy) == 0 {
+        engine.wallet.set(empires_economy::Resource::Energy, 25);
+    }
     if let Some(store) = &store {
         if let Ok(Some(mut loaded)) = Engine::load(store, SLOT) {
             loaded.install_progression(mission_book.clone(), tutorial_state.clone());
@@ -183,6 +186,19 @@ pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_n
     uid: jlong,
 ) -> jstring {
     let result = with_inner(ptr, "[]".into(), |inner| apply(inner, Command::Collect { uid: uid.max(0) as u64 }));
+    text(&mut env, result)
+}
+
+#[no_mangle]
+pub extern "system" fn Java_org_raisetheempires_nativeport_engine_NativeEngine_nativeAvatarAction(
+    mut env: JNIEnv,
+    _this: JObject,
+    ptr: jlong,
+    uid: jlong,
+    action: JString,
+) -> jstring {
+    let action_string = env.get_string(&action).map(Into::into).unwrap_or_default();
+    let result = with_inner(ptr, "[]".into(), |inner| apply(inner, Command::AvatarAction { action: action_string, uid: uid.max(0) as u64 }));
     text(&mut env, result)
 }
 

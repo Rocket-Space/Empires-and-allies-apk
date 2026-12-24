@@ -24,6 +24,11 @@ data class BuildingDef(
     @SerialName("production_status") val productionStatus: String = "UNRECOVERED",
     @SerialName("required_level") val requiredLevel: Int = 1,
     @SerialName("required_workers") val requiredWorkers: Int = 0,
+    @SerialName("produces_wood") val producesWood: Long = 0,
+    @SerialName("produces_oil") val producesOil: Long = 0,
+    @SerialName("produces_food") val producesFood: Long = 0,
+    @SerialName("produces_rare") val producesRare: Long = 0,
+    @SerialName("produces_xp") val producesXp: Long = 0,
     val image: String? = null
 )
 
@@ -127,7 +132,10 @@ data class WorldObject(
     @SerialName("training_ready_in_ms") val trainingReadyInMs: Long? = null,
     val removable: Boolean = true,
     val repairable: Boolean = false,
-    val damaged: Boolean = false
+    val damaged: Boolean = false,
+    @SerialName("build_phase") val buildPhase: Int = 0,
+    @SerialName("build_steps_left") val buildStepsLeft: Int = 0,
+    @SerialName("build_phase_steps") val buildPhaseSteps: Int = 0
 )
 
 @Serializable
@@ -178,6 +186,20 @@ data class TutorialSnapshot(
 )
 
 @Serializable
+data class AvatarSnapshot(
+    val x: Float = 56f,
+    val y: Float = 56f,
+    val dir: String = "SW",
+    val moving: Boolean = false,
+    val acting: Boolean = false,
+    @SerialName("action_kind") val actionKind: String = "",
+    @SerialName("target_x") val targetX: Int = 0,
+    @SerialName("target_y") val targetY: Int = 0,
+    val progress: Float = 0f,
+    val phase: Int = 0
+)
+
+@Serializable
 data class Snapshot(
     @SerialName("clock_ms") val clockMs: Long = 0,
     val level: Long = 1,
@@ -188,7 +210,9 @@ data class Snapshot(
     val missions: List<MissionSnapshot> = emptyList(),
     val tutorial: TutorialSnapshot = TutorialSnapshot(),
     val objects: List<WorldObject> = emptyList(),
-    val expansions: List<Int> = emptyList()
+    val expansions: List<Int> = emptyList(),
+    val avatar: AvatarSnapshot = AvatarSnapshot(),
+    @SerialName("energy_ready_in_ms") val energyReadyInMs: Long = 0
 )
 
 @Serializable

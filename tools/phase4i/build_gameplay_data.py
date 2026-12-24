@@ -133,6 +133,14 @@ def build(items, wanted=None, wanted_types=frozenset()):
             "production_status": production_status,
             "required_level": to_int(item.findtext("requiredLevel"), 1),
             "required_workers": to_int(item.findtext("requiredWorkers"), 0),
+            "clear_steps": to_int(values.get("$ClearSteps"), 1),
+            "build_steps": to_int(values.get("$BuildSteps"), 1),
+            "final_steps": to_int(values.get("$FinalSteps"), 1),
+            "produces_wood": to_int(values.get("$ProducesWood"), 0),
+            "produces_oil": to_int(values.get("$ProducesOil"), 0),
+            "produces_food": to_int(values.get("$ProducesFood"), 0),
+            "produces_rare": to_int(values.get("$ProducesRare"), 0),
+            "produces_xp": to_int(values.get("$ProducesXp"), 0),
             "store_type": item.get("type") or "",
             "image": store_image(item),
         })
@@ -282,6 +290,7 @@ def main():
                         wanted.add((entry.get("name"), subtype))
                 else:
                     wanted_types.add(entry.get("name"))
+    wanted.add(("Buildable", "prop"))
     buildings = build(items, wanted, wanted_types)
     if args.previous_buildings and Path(args.previous_buildings).exists():
         previous = json.loads(Path(args.previous_buildings).read_text(encoding="utf-8"))

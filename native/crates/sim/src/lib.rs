@@ -26,6 +26,7 @@ pub enum Command {
     Advance { ms: u64 },
     Sync { now_unix_ms: u64 },
     Collect { uid: u64 },
+    AvatarAction { action: String, uid: u64 },
     TrainUnit { uid: u64, unit_id: String },
     CollectUnit { uid: u64 },
     UpgradeBuilding { uid: u64 },
@@ -85,6 +86,9 @@ pub struct ObjectSnapshot {
     pub removable: bool,
     pub repairable: bool,
     pub damaged: bool,
+    pub build_phase: u8,
+    pub build_steps_left: u32,
+    pub build_phase_steps: u32,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -99,6 +103,22 @@ pub struct Snapshot {
     pub tutorial: TutorialSnapshot,
     pub objects: Vec<ObjectSnapshot>,
     pub expansions: Vec<i32>,
+    pub avatar: AvatarSnapshot,
+    pub energy_ready_in_ms: u64,
+}
+
+#[derive(Debug, Clone, Serialize, Deserialize, Default)]
+pub struct AvatarSnapshot {
+    pub x: f32,
+    pub y: f32,
+    pub dir: String,
+    pub moving: bool,
+    pub acting: bool,
+    pub action_kind: String,
+    pub target_x: i32,
+    pub target_y: i32,
+    pub progress: f32,
+    pub phase: u8,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -128,6 +148,26 @@ pub struct Engine {
     pub completed_quest_trees: BTreeSet<String>,
     #[serde(default = "starting_expansions")]
     pub expansions: BTreeSet<i32>,
+    #[serde(default)]
+    pub last_energy_ms: u64,
+    #[serde(default = "default_avatar_coord")]
+    pub avatar_x: f32,
+    #[serde(default = "default_avatar_coord")]
+    pub avatar_y: f32,
+    #[serde(default)]
+    pub avatar_dir: String,
+    #[serde(default)]
+    pub avatar_target_uid: u64,
+    #[serde(default)]
+    pub avatar_target_x: i32,
+    #[serde(default)]
+    pub avatar_target_y: i32,
+    #[serde(default)]
+    pub avatar_action: String,
+    #[serde(default)]
+    pub avatar_action_started_ms: u64,
+    #[serde(default)]
+    pub avatar_phase: u8,
 }
 
 #[derive(Debug, Deserialize)]
@@ -165,6 +205,31 @@ fn is_expansion_def(def_id: &str) -> bool {
     def_id.starts_with("expansion")
 }
 
+const ENERGY_REGEN_MS: u64 = 300_000;
+
+const AVATAR_SPEED_CELLS_PER_SEC: f32 = 4.0;
+
+const AVATAR_ACTION_MS: u64 = 2000;
+
+fn energy_cap(level: i64) -> i64 {
+    (25 + (level - 1).max(0)).min(50)
+}
+
+fn default_avatar_coord() -> f32 {
+    56.0
+}
+
+fn screen_dir(dx: f32, dy: f32) -> String {
+    let sx = dx - dy;
+    let sy = dx + dy;
+    let names = ["E", "SE", "S", "SW", "W", "NW", "N", "NE"];
+    let mut index = (sy.atan2(sx) / std::f32::consts::FRAC_PI_4).round() as i32;
+    if index < 0 {
+        index += 8;
+    }
+    names[index as usize].to_string()
+}
+
 impl Engine {
     pub fn new(catalog: Catalog, bounds: Bounds, missions: MissionBook, tutorial: TutorialState) -> Self {
         let mut engine = Self {
@@ -183,6 +248,16 @@ impl Engine {
             tutorial,
             completed_quest_trees: BTreeSet::new(),
             expansions: starting_expansions(),
+            last_energy_ms: 0,
+            avatar_x: 56.0,
+            avatar_y: 56.0,
+            avatar_dir: "SW".into(),
+            avatar_target_uid: 0,
+            avatar_target_x: 0,
+            avatar_target_y: 0,
+            avatar_action: String::new(),
+            avatar_action_started_ms: 0,
+            avatar_phase: 0,
         };
         engine.missions.refresh(engine.level, &engine.completed_quest_trees);
         engine.missions.activate_available(20);
@@ -270,6 +345,8 @@ impl Engine {
         let report = self.buildings.advance(self.clock_ms, &self.catalog);
         let mut events = Vec::new();
         self.emit_advance(&report, &mut events);
+        self.advance_avatar(ms, &mut events);
+        self.advance_energy(&mut events);
         events
     }
 
@@ -384,6 +461,7 @@ impl Engine {
             Command::Collect { uid } => self.collect(uid),
             Command::TrainUnit { uid, unit_id } => self.train(uid, &unit_id),
             Command::CollectUnit { uid } => self.collect_unit(uid),
+            Command::AvatarAction { action, uid } => self.avatar_action(&action, uid),
             Command::UpgradeBuilding { uid } => self.upgrade(uid),
             Command::PreviewPlacement { def_id, x, y } => self.preview(&def_id, x, y),
             Command::RemoveBuilding { uid } => self.remove(uid),
@@ -471,7 +549,183 @@ impl Engine {
         }
     }
 
+    fn spend_energy(&mut self, amount: i64) -> Result<(), String> {
+        if self.wallet.get(Resource::Energy) < amount {
+            return Err("no_energy".into());
+        }
+        self.wallet
+            .spend(&empires_economy::Cost::new([(Resource::Energy, amount)]))
+            .map_err(|err| err.to_string())
+    }
+
+    fn advance_energy(&mut self, events: &mut Vec<Event>) {
+        let cap = energy_cap(self.level);
+        if self.wallet.get(Resource::Energy) >= cap {
+            self.last_energy_ms = self.clock_ms;
+            return;
+        }
+        if self.last_energy_ms == 0 {
+            self.last_energy_ms = self.clock_ms;
+            return;
+        }
+        let mut gained = false;
+        while self.wallet.get(Resource::Energy) < cap && self.clock_ms.saturating_sub(self.last_energy_ms) >= ENERGY_REGEN_MS {
+            if self.wallet.add(Resource::Energy, 1).is_ok() {
+                gained = true;
+            }
+            self.last_energy_ms += ENERGY_REGEN_MS;
+        }
+        if self.wallet.get(Resource::Energy) >= cap {
+            self.last_energy_ms = self.clock_ms;
+        }
+        if gained {
+            events.push(Event::ResourcesChanged { wallet: wallet_map(&self.wallet) });
+        }
+    }
+
+    fn clear_avatar_order(&mut self) {
+        self.avatar_action.clear();
+        self.avatar_action_started_ms = 0;
+        self.avatar_target_uid = 0;
+    }
+
+    fn avatar_stand_cell(&self, origin: Pos, width: u32, height: u32) -> Option<(i32, i32)> {
+        let w = width as i32;
+        let h = height as i32;
+        let mut candidates = Vec::new();
+        for x in origin.x..origin.x + w {
+            candidates.push((x, origin.y + h));
+        }
+        for x in origin.x..origin.x + w {
+            candidates.push((x, origin.y - 1));
+        }
+        for y in origin.y..origin.y + h {
+            candidates.push((origin.x - 1, y));
+        }
+        for y in origin.y..origin.y + h {
+            candidates.push((origin.x + w, y));
+        }
+        candidates.into_iter().find(|(x, y)| {
+            let pos = Pos::new(*x, *y);
+            self.grid.bounds().contains(pos) && self.cell_unlocked(*x, *y) && !self.grid.is_occupied(pos)
+        })
+    }
+
+    fn grant_remove_yields(&mut self, def: &empires_buildings::BuildingDef) -> bool {
+        let mut changed = false;
+        for (amount, resource) in [
+            (def.produces_wood, Resource::Wood),
+            (def.produces_oil, Resource::Oil),
+            (def.produces_rare, Resource::Aluminum),
+        ] {
+            if amount > 0 && self.wallet.add(resource, amount).is_ok() {
+                changed = true;
+            }
+        }
+        if def.produces_xp > 0 {
+            self.add_xp(def.produces_xp);
+        }
+        changed
+    }
+
+    fn avatar_action(&mut self, action: &str, uid: u64) -> Vec<Event> {
+        if !self.avatar_action.is_empty() {
+            return vec![Event::Rejected { reason: "avatar_busy".into() }];
+        }
+        let Some(building) = self.buildings.get(uid).cloned() else {
+            return vec![Event::Rejected { reason: format!("unknown building {uid}") }];
+        };
+        let valid = match action {
+            "remove" => self
+                .catalog
+                .get(&building.def_id)
+                .map(|def| !def.non_removable || building.state == BuildingState::Damaged)
+                .unwrap_or(true),
+            "collect" => building.pending > 0,
+            "step" => building.state == BuildingState::Constructing && building.build_phase < 3,
+            _ => false,
+        };
+        if !valid {
+            return vec![Event::Rejected { reason: "avatar_invalid_action".into() }];
+        }
+        if self.wallet.get(Resource::Energy) < 1 {
+            return vec![Event::Rejected { reason: "no_energy".into() }];
+        }
+        let (width, height) = self.catalog.get(&building.def_id).map(|def| (def.width, def.height)).unwrap_or((1, 1));
+        let Some((tx, ty)) = self.avatar_stand_cell(building.origin, width, height) else {
+            return vec![Event::Rejected { reason: "no_space".into() }];
+        };
+        self.avatar_target_uid = uid;
+        self.avatar_target_x = tx;
+        self.avatar_target_y = ty;
+        self.avatar_action = action.to_string();
+        self.avatar_action_started_ms = 0;
+        self.avatar_phase = building.build_phase;
+        Vec::new()
+    }
+
+    fn advance_avatar(&mut self, ms: u64, events: &mut Vec<Event>) {
+        if self.avatar_action.is_empty() {
+            return;
+        }
+        if self.avatar_action_started_ms == 0 {
+            let dx = self.avatar_target_x as f32 + 0.5 - self.avatar_x;
+            let dy = self.avatar_target_y as f32 + 0.5 - self.avatar_y;
+            let dist = (dx * dx + dy * dy).sqrt();
+            if dist > 0.02 {
+                let step = (ms as f32 / 1000.0) * AVATAR_SPEED_CELLS_PER_SEC;
+                let t = (step / dist).min(1.0);
+                self.avatar_x += dx * t;
+                self.avatar_y += dy * t;
+                self.avatar_dir = screen_dir(dx, dy);
+                return;
+            }
+            if self.avatar_action != "collect" && self.spend_energy(1).is_err() {
+                self.clear_avatar_order();
+                return;
+            }
+            if let Some(building) = self.buildings.get(self.avatar_target_uid) {
+                let (w, h) = self
+                    .catalog
+                    .get(&building.def_id)
+                    .map(|def| (def.width as i32, def.height as i32))
+                    .unwrap_or((1, 1));
+                let face_dx = building.origin.x as f32 + w as f32 / 2.0 - self.avatar_x;
+                let face_dy = building.origin.y as f32 + h as f32 / 2.0 - self.avatar_y;
+                self.avatar_dir = screen_dir(face_dx, face_dy);
+            }
+            self.avatar_action_started_ms = self.clock_ms;
+            return;
+        }
+        if self.clock_ms.saturating_sub(self.avatar_action_started_ms) >= AVATAR_ACTION_MS {
+            let action = std::mem::take(&mut self.avatar_action);
+            let uid = self.avatar_target_uid;
+            self.avatar_action_started_ms = 0;
+            self.avatar_target_uid = 0;
+            match action.as_str() {
+                "remove" => {
+                    let def = self.buildings.get(uid).and_then(|building| self.catalog.get(&building.def_id).cloned());
+                    let changed = def.as_ref().map(|d| self.grant_remove_yields(d)).unwrap_or(false);
+                    events.extend(self.remove(uid));
+                    if changed {
+                        events.push(Event::ResourcesChanged { wallet: wallet_map(&self.wallet) });
+                    }
+                }
+                "collect" => events.extend(self.collect(uid)),
+                "step" => {
+                    if self.buildings.advance_step(uid, &self.catalog).is_ok() {
+                        self.add_xp(1);
+                    }
+                }
+                _ => {}
+            }
+        }
+    }
+
     fn collect(&mut self, uid: u64) -> Vec<Event> {
+        if let Err(reason) = self.spend_energy(1) {
+            return vec![Event::Rejected { reason }];
+        }
         match self.buildings.collect(uid, &self.catalog, &mut self.wallet) {
             Ok((resource, amount)) => {
                 let mut events = vec![
@@ -482,7 +736,10 @@ impl Engine {
                 events.extend(self.mission_event("resourceAdded", vec![resource_key(resource)], amount));
                 events
             }
-            Err(err) => vec![Event::Rejected { reason: err.to_string() }],
+            Err(err) => {
+                self.wallet.add(Resource::Energy, 1).ok();
+                vec![Event::Rejected { reason: err.to_string() }]
+            }
         }
     }
 
@@ -622,6 +879,14 @@ impl Engine {
                     removable: def.map(|entry| !entry.non_removable || building.state == BuildingState::Damaged).unwrap_or(true),
                     repairable: building.state == BuildingState::Damaged,
                     damaged: building.state == BuildingState::Damaged,
+                    build_phase: building.build_phase,
+                    build_steps_left: building.build_steps_left,
+                    build_phase_steps: def.map(|entry| match building.build_phase {
+                        0 => entry.clear_steps,
+                        1 => entry.build_steps,
+                        2 => entry.final_steps,
+                        _ => 0,
+                    }).unwrap_or(0),
                 }
             })
             .collect();
@@ -636,6 +901,29 @@ impl Engine {
             tutorial: self.tutorial.snapshot(),
             objects,
             expansions: self.expansions.iter().copied().collect(),
+            avatar: AvatarSnapshot {
+                x: self.avatar_x,
+                y: self.avatar_y,
+                dir: if self.avatar_dir.is_empty() { "SW".into() } else { self.avatar_dir.clone() },
+                moving: !self.avatar_action.is_empty() && self.avatar_action_started_ms == 0,
+                acting: !self.avatar_action.is_empty() && self.avatar_action_started_ms > 0,
+                action_kind: self.avatar_action.clone(),
+                target_x: self.avatar_target_x,
+                target_y: self.avatar_target_y,
+                progress: if self.avatar_action_started_ms > 0 {
+                    ((self.clock_ms.saturating_sub(self.avatar_action_started_ms) as f32) / AVATAR_ACTION_MS as f32).clamp(0.0, 1.0)
+                } else {
+                    0.0
+                },
+                phase: self.avatar_phase,
+            },
+            energy_ready_in_ms: if self.wallet.get(Resource::Energy) >= energy_cap(self.level) {
+                0
+            } else if self.last_energy_ms == 0 {
+                ENERGY_REGEN_MS
+            } else {
+                ENERGY_REGEN_MS.saturating_sub(self.clock_ms.saturating_sub(self.last_energy_ms)).min(ENERGY_REGEN_MS)
+            },
         }
     }
 
@@ -725,6 +1013,7 @@ mod tests {
         engine.expansions = (0..196).collect();
         engine.wallet.add(Resource::Wood, 20).unwrap();
         engine.wallet.add(Resource::Coins, 100).unwrap();
+        engine.wallet.add(Resource::Energy, 25).unwrap();
         engine
     }
 
@@ -845,6 +1134,12 @@ mod tests {
                     engine.apply(Command::PlaceBuilding { def_id: "Barracks 01".into(), x: 0, y: 0 });
                     placed = true;
                 }
+                if let Some(building) = engine.snapshot().objects.iter().find(|object| object.def_id == "Barracks 01") {
+                    let uid = building.uid;
+                    for _ in 0..3 {
+                        engine.buildings.advance_step(uid, &engine.catalog).ok();
+                    }
+                }
                 engine.apply(Command::Advance { ms: 120_000 });
             } else if waiting.iter().any(|wait| matches!(wait.as_str(), "market_buy_click" | "object_placed_client" | "object_placed")) {
                 if !placed {
@@ -916,6 +1211,9 @@ mod tests {
         engine.wallet.add(Resource::Coins, 1_000_000).unwrap();
         engine.wallet.add(Resource::Wood, 1_000_000).unwrap();
         engine.apply(Command::PlaceBuilding { def_id: "Barracks 01".into(), x: 0, y: 0 });
+        for _ in 0..3 {
+            engine.buildings.advance_step(0, &engine.catalog).ok();
+        }
         engine.apply(Command::Advance { ms: 60_000 });
         let started = engine.apply(Command::UpgradeBuilding { uid: 0 });
         assert!(matches!(started[0], Event::UpgradeStarted { level: 2, .. }));
