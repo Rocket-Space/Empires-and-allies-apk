@@ -47,6 +47,9 @@ fun IsometricMap(
     modifier: Modifier = Modifier,
     placement: PlacementOverlay? = null,
     unlockedExpansions: Set<Int> = emptySet(),
+    avatarFrames: List<ImageBitmap> = emptyList(),
+    avatarRootX: Float = 49f,
+    avatarRootY: Float = 89f,
     onCellTap: (Int, Int) -> Unit,
     onObjectTap: (SceneObject) -> Unit
 ) {
@@ -54,7 +57,7 @@ fun IsometricMap(
     var pan by remember { mutableStateOf(Offset.Zero) }
     var canvasSize by remember { mutableStateOf(IntSize.Zero) }
     var timeMs by remember { mutableStateOf(0L) }
-    val animated = remember(scene) { scene.objects.any { it.sprite?.overlay != null } }
+    val animated = remember(scene, avatarFrames) { avatarFrames.isNotEmpty() || scene.objects.any { it.sprite?.overlay != null } }
     if (animated) {
         LaunchedEffect(Unit) {
             while (true) {
@@ -120,6 +123,21 @@ fun IsometricMap(
                     drawPath(path, color = Color(0xAA000000), style = Stroke(width = 2f))
                 }
             }
+        }
+        if (avatarFrames.isNotEmpty()) {
+            val frame = avatarFrames[((timeMs / 66) % avatarFrames.size).toInt()]
+            val anchor = transform.toScreen(IsoGeometry.project(56f, 56f))
+            drawImage(
+                image = frame,
+                dstOffset = IntOffset(
+                    (anchor.x - avatarRootX * transform.zoom).roundToInt(),
+                    (anchor.y - avatarRootY * transform.zoom).roundToInt()
+                ),
+                dstSize = IntSize(
+                    (frame.width * transform.zoom).roundToInt(),
+                    (frame.height * transform.zoom).roundToInt()
+                )
+            )
         }
         placement?.let { overlay ->
             overlay.cells.forEach { cell ->

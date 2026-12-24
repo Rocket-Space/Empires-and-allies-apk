@@ -76,6 +76,7 @@ import org.raisetheempires.nativeport.data.WorldObject
 import org.raisetheempires.nativeport.data.mergeIslandObjects
 import org.raisetheempires.nativeport.engine.NativeEngine
 import org.raisetheempires.nativeport.render.IslandSceneBuilder
+import org.raisetheempires.nativeport.render.IsoGeometry
 import java.io.File
 import java.util.Locale
 
@@ -105,6 +106,19 @@ fun GameScreen(context: Context) {
     val roads = remember { data.roads() }
     val animations = remember { data.animations() }
     val animationAssets = remember { data.animationAssets() }
+    val avatarFrames = remember(animationAssets, animations) {
+        val asset = animationAssets["AvatarBill_Idle_SW"]
+        val definition = animations["AvatarBill_Idle_SW"]
+        if (asset == null || definition == null) {
+            emptyList()
+        } else {
+            sprites.frames(
+                "animations", asset.files,
+                definition.frameWidth.toInt(), definition.frameHeight.toInt()
+            ).take(definition.numFrames)
+        }
+    }
+    val avatarRoot = animations["AvatarBill_Idle_SW"]?.let { IsoGeometry.parsePair(it.root) } ?: (49f to 89f)
     val sceneBuilder = remember { IslandSceneBuilder(sprites, terrain, roads, animations, animationAssets, islandItems) }
     val buildings = remember { data.buildings() }
     val categories = remember { data.buildCategories() }
@@ -199,6 +213,9 @@ fun GameScreen(context: Context) {
             modifier = Modifier.fillMaxSize(),
             placement = placement,
             unlockedExpansions = snapshot.expansions.toSet(),
+            avatarFrames = avatarFrames,
+            avatarRootX = avatarRoot.first,
+            avatarRootY = avatarRoot.second,
             onCellTap = { x, y ->
                 val def = buildDef
                 if (moveMode && selected != null) {

@@ -60,7 +60,7 @@ def main():
     targets = {}
     for name, definition in defs.items():
         url = definition.get("url") or ""
-        if name.startswith("Bldg_Bld_3x3") or name.startswith("Bldg_Bld_4") or "_Start.swf" in url:
+        if name.startswith("Bldg_Bld_3x3") or name.startswith("Bldg_Bld_4") or "_Start.swf" in url or name.startswith("AvatarBill"):
             if name not in manifest:
                 targets[name] = definition
     print(f"targets={len(targets)}", flush=True)
