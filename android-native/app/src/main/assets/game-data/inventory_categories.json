@@ -1,0 +1,210 @@
+[
+ {
+  "id": "land",
+  "label": "Land",
+  "display_key": "LandMenuTitle",
+  "icon": "LandAntiTankLvl01_48.png",
+  "types": [
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "army"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": "mega"
+   }
+  ]
+ },
+ {
+  "id": "navy",
+  "label": "Navy",
+  "display_key": "SeaMenuTitle",
+  "icon": "SeaArtLvl01_48.png",
+  "types": [
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "navy"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": "mega"
+   }
+  ]
+ },
+ {
+  "id": "air",
+  "label": "Air",
+  "display_key": "AirMenuTitle",
+  "icon": "AirFighterLvl01_48.png",
+  "types": [
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "air"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": "mega"
+   }
+  ]
+ },
+ {
+  "id": "buildings",
+  "label": "Buildings",
+  "display_key": "BuildingsMenuTitle",
+  "icon": "OrangeIsleHouse_48.png",
+  "types": [
+   {
+    "name": "building",
+    "subtypes": [],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   }
+  ]
+ },
+ {
+  "id": "decorations",
+  "label": "Decorations",
+  "display_key": "DecorationsMenuTitle",
+  "icon": "Decoration_48.png",
+  "types": [
+   {
+    "name": "road",
+    "subtypes": [
+     "road"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   },
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "decoration"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   }
+  ]
+ },
+ {
+  "id": "power-ups",
+  "label": "Power-Ups!",
+  "display_key": "PowerUpsMenuTitle",
+  "icon": "ConsumablesExocet01_48.png",
+  "types": [
+   {
+    "name": "consumable",
+    "subtypes": [
+     "consumable"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   }
+  ]
+ },
+ {
+  "id": "parts",
+  "label": "Parts",
+  "display_key": "PartsMenuTitle",
+  "icon": "BluePrintSet_48.png",
+  "types": [
+   {
+    "name": "buildablepart",
+    "subtypes": [
+     "unitpart",
+     "buildingpart",
+     "supportbuildingpart",
+     "defensepart",
+     "poweruppart",
+     "questpart",
+     "mechpart",
+     "FarmCampPart",
+     "dronepart",
+     "volcanoPowerPart",
+     "VRTrainingSimulatorPart",
+     "AmityLighthousePart",
+     "ElementZRegeneratorPart"
+    ],
+    "unit_types": "mega",
+    "ignore_unit_types": ""
+   }
+  ]
+ },
+ {
+  "id": "energy",
+  "label": "Energy",
+  "display_key": "ResourcesMenuTitle",
+  "icon": "EnergyBattery02_48.png",
+  "types": [
+   {
+    "name": "consumable",
+    "subtypes": [
+     "energy"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   },
+   {
+    "name": "consumable",
+    "subtypes": [
+     "mana"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   },
+   {
+    "name": "consumable",
+    "subtypes": [
+     "ammo"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   }
+  ]
+ },
+ {
+  "id": "expansions",
+  "label": "Expansions",
+  "display_key": "RewardsMenuTitle",
+  "icon": "LibertyBond_48.png",
+  "types": [
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "expansion"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   },
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "reward"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   },
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "gpvpslottoken"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   },
+   {
+    "name": "Buildable",
+    "subtypes": [
+     "villaintoken"
+    ],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   },
+   {
+    "name": "mechpart",
+    "subtypes": [],
+    "unit_types": "",
+    "ignore_unit_types": ""
+   }
+  ]
+ }
+]

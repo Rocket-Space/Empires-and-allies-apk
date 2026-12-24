@@ -51,4 +51,18 @@
     <string name="all_deployed">All units deployed</string>
     <string name="strength_line">Strength %1$d</string>
     <string name="mission_completed">Completed</string>
+    <string name="inventory_buildings">Buildings</string>
+    <string name="inventory_parts">Parts</string>
+    <string name="inventory_energy">Energy</string>
+    <string name="inventory_expansions">Expansions</string>
+    <string name="use_in_combat">Use in combat</string>
+    <string name="use_for_expansions">Use for expansions</string>
+    <string name="use_for_global_pvp">Use for Global PVP expansions</string>
+    <string name="use_in_research">Use in research</string>
+    <string name="use_in_construction">Use in construction</string>
+    <string name="use_in_defense">Use in defense tower</string>
+    <string name="use_in_powerup_factory">Use in power-up factory</string>
+    <string name="use_in_mastery">Use in mastery factory</string>
+    <string name="use_mech_parts">Use mech parts</string>
+    <string name="select_button">Select</string>
 </resources>

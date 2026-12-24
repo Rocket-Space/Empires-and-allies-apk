@@ -76,6 +76,7 @@ import org.raisetheempires.nativeport.data.mergeIslandObjects
 import org.raisetheempires.nativeport.engine.NativeEngine
 import org.raisetheempires.nativeport.render.IslandSceneBuilder
 import java.io.File
+import java.util.Locale
 
 
 private fun formatMs(ms: Long): String {
@@ -106,6 +107,7 @@ fun GameScreen(context: Context) {
     val sceneBuilder = remember { IslandSceneBuilder(sprites, terrain, roads, animations, animationAssets, islandItems) }
     val buildings = remember { data.buildings() }
     val categories = remember { data.buildCategories() }
+    val inventoryCategories = remember { data.inventoryCategories() }
     val units = remember { data.units() }
     val localization = remember { data.localization() }
     val audio = remember { GameAudio(context) }
@@ -300,7 +302,11 @@ fun GameScreen(context: Context) {
         }
 
         if (showStorage) {
-            InventoryOverlay(snapshot, sprites, units, ::localize, onClose = { showStorage = false })
+            InventoryOverlay(
+                snapshot, sprites, units, buildings, inventoryCategories,
+                onSelectItem = { def -> buildDef = def; showStorage = false },
+                onClose = { showStorage = false }
+            )
         }
 
         if (showWorld) {
@@ -495,15 +501,50 @@ private fun OverlayCard(title: String, onClose: () -> Unit, content: @Composable
 }
 
 @Composable
-private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, units: List<UnitDef>, localize: (String?) -> String, onClose: () -> Unit) {
-    var tab by remember { mutableStateOf("army") }
-    val tabs = listOf(
-        Triple("army", R.string.inventory_land, "LandAntiTankLvl01_48.png"),
-        Triple("navy", R.string.inventory_sea, "Bldgs_Blds_Deep_Sea_Drill_ship_SW.png"),
-        Triple("air", R.string.inventory_air, "Unit_Air_SpectreGunShip_Ground_SW.png"),
-        Triple("contracts", R.string.inventory_contracts, null),
-        Triple("rewards", R.string.inventory_rewards, "GoldStar_42.png")
-    )
+private fun inventoryTabLabel(category: InventoryCategory): String {
+    if (Locale.getDefault().language != "es") return category.label
+    return when (category.id) {
+        "land" -> stringResource(R.string.inventory_land)
+        "navy" -> stringResource(R.string.inventory_sea)
+        "air" -> stringResource(R.string.inventory_air)
+        "buildings" -> stringResource(R.string.inventory_buildings)
+        "decorations" -> stringResource(R.string.cat_decorations)
+        "power-ups" -> stringResource(R.string.cat_powerups)
+        "parts" -> stringResource(R.string.inventory_parts)
+        "energy" -> stringResource(R.string.inventory_energy)
+        "expansions" -> stringResource(R.string.inventory_expansions)
+        else -> category.label
+    }
+}
+
+@Composable
+private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, units: List<UnitDef>, buildings: List<BuildingDef>, categories: List<InventoryCategory>, onSelectItem: (BuildingDef) -> Unit, onClose: () -> Unit) {
+    val byId = remember(buildings) { buildings.associateBy { it.id } }
+    fun unitMatches(category: InventoryCategory, unit: UnitDef): Boolean = category.types.any { type ->
+        val tokens = unit.unitType.split(",").map { it.trim() }
+        val subtypeMatch = type.name == "Buildable" && unit.kind in type.subtypes
+        val ignored = type.ignoreUnitTypes.isNotBlank() && tokens.contains(type.ignoreUnitTypes)
+        val unitTypeMatch = type.unitTypes.isNotBlank() && tokens.contains(type.unitTypes)
+        (subtypeMatch && !ignored) || unitTypeMatch
+    }
+    fun itemMatches(category: InventoryCategory, def: BuildingDef): Boolean = category.types.any { type ->
+        if (type.subtypes.isEmpty()) type.name == def.storeType else type.name == def.storeType && def.subtype in type.subtypes
+    }
+    val unitCandidates = remember(categories, units, snapshot) {
+        categories.associate { category ->
+            category.id to units.filter { unit ->
+                unitMatches(category, unit) && ((snapshot.units[unit.id] ?: 0) > 0 || snapshot.objects.any { it.defId == unit.id || it.trainingUnit == unit.id })
+            }
+        }
+    }
+    val itemCandidates = remember(categories, buildings, snapshot) {
+        val owned = snapshot.inventory.mapNotNull { (code, count) -> byId[code]?.let { it to count } }
+        categories.associate { category -> category.id to owned.filter { itemMatches(category, it.first) } }
+    }
+    var tab by remember { mutableStateOf<String?>(null) }
+    val effectiveTab = tab ?: categories.firstOrNull {
+        unitCandidates[it.id]?.isNotEmpty() == true || itemCandidates[it.id]?.isNotEmpty() == true
+    }?.id ?: categories.firstOrNull()?.id ?: ""
     Box(modifier = Modifier.fillMaxSize().background(Color(0xB31A0F08))) {
         Column(
             modifier = Modifier
@@ -539,8 +580,11 @@ private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, unit
                 }
             }
             Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                tabs.forEach { (id, labelRes, iconSymbol) ->
-                    val tabSelected = tab == id
+                categories.forEach { category ->
+                    val id = category.id
+                    val iconSymbol = category.icon
+                    val label = inventoryTabLabel(category)
+                    val tabSelected = effectiveTab == id
                     val tabIcon = remember(iconSymbol) { iconSymbol?.let { sprites.image(it) } }
                     Column(
                         modifier = Modifier
@@ -552,10 +596,10 @@ private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, unit
                         verticalArrangement = Arrangement.spacedBy(2.dp)
                     ) {
                         if (tabIcon != null) {
-                            Image(bitmap = tabIcon, contentDescription = stringResource(labelRes), modifier = Modifier.size(30.dp))
+                            Image(bitmap = tabIcon, contentDescription = label, modifier = Modifier.size(30.dp))
                         } else {
                             Text(
-                                stringResource(labelRes).take(1),
+                                label.take(1),
                                 color = if (tabSelected) Color(0xFF5A3410) else Color(0xFFF3DCA8),
                                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
                                 modifier = Modifier.size(30.dp),
@@ -563,7 +607,7 @@ private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, unit
                             )
                         }
                         Text(
-                            stringResource(labelRes),
+                            label,
                             color = if (tabSelected) Color(0xFF5A3410) else Color(0xFFF3DCA8),
                             style = MaterialTheme.typography.labelSmall.copy(fontWeight = if (tabSelected) FontWeight.Bold else FontWeight.Normal),
                             maxLines = 1
@@ -578,86 +622,53 @@ private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, unit
                     .background(Color(0xFF4E3016), RoundedCornerShape(8.dp))
                     .border(2.dp, Color(0xFF2E1B0C), RoundedCornerShape(8.dp))
             ) {
-                when (tab) {
-                    "contracts" -> {
-                        val entries = snapshot.inventory.entries.toList()
-                        if (entries.isEmpty()) {
-                            Text(
-                                stringResource(R.string.no_items),
-                                color = Color(0xFFFBEEC2),
-                                style = MaterialTheme.typography.bodyMedium,
-                                modifier = Modifier.align(Alignment.Center)
+                val ownedUnits = unitCandidates[effectiveTab].orEmpty()
+                val ownedItems = itemCandidates[effectiveTab].orEmpty()
+                if (ownedUnits.isEmpty() && ownedItems.isEmpty()) {
+                    Text(
+                        stringResource(R.string.no_items),
+                        color = Color(0xFFFBEEC2),
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.align(Alignment.Center)
+                    )
+                } else {
+                    LazyVerticalGrid(
+                        columns = GridCells.Adaptive(118.dp),
+                        contentPadding = PaddingValues(6.dp),
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp),
+                        modifier = Modifier.fillMaxSize()
+                    ) {
+                        items(ownedUnits, key = { "u:" + it.id }) { unit ->
+                            val stored = snapshot.units[unit.id] ?: 0
+                            val deployed = snapshot.objects.count { it.defId == unit.id || it.trainingUnit == unit.id }
+                            InventoryUnitCard(
+                                unit = unit, stored = stored, deployed = deployed, sprites = sprites,
+                                onClick = byId[unit.id]?.let { def -> { onSelectItem(def) } }
                             )
-                        } else {
-                            LazyVerticalGrid(
-                                columns = GridCells.Adaptive(118.dp),
-                                contentPadding = PaddingValues(6.dp),
-                                horizontalArrangement = Arrangement.spacedBy(6.dp),
-                                verticalArrangement = Arrangement.spacedBy(6.dp),
-                                modifier = Modifier.fillMaxSize()
-                            ) {
-                                items(entries, key = { it.key }) { (name, count) ->
-                                    InventoryCard(
-                                        title = name.replace("_", " "),
-                                        subtitle = "×$count",
-                                        footer = null,
-                                        icon = null
-                                    )
-                                }
-                            }
                         }
-                    }
-                    "rewards" -> {
-                        val completed = snapshot.missions.filter { it.status == "Completed" }
-                        if (completed.isEmpty()) {
-                            Text(
-                                stringResource(R.string.no_items),
-                                color = Color(0xFFFBEEC2),
-                                style = MaterialTheme.typography.bodyMedium,
-                                modifier = Modifier.align(Alignment.Center)
-                            )
-                        } else {
-                            LazyVerticalGrid(
-                                columns = GridCells.Adaptive(118.dp),
-                                contentPadding = PaddingValues(6.dp),
-                                horizontalArrangement = Arrangement.spacedBy(6.dp),
-                                verticalArrangement = Arrangement.spacedBy(6.dp),
-                                modifier = Modifier.fillMaxSize()
-                            ) {
-                                items(completed, key = { it.id }) { mission ->
-                                    InventoryCard(
-                                        title = localize(mission.title),
-                                        subtitle = mission.id,
-                                        footer = stringResource(R.string.mission_completed),
-                                        icon = null
-                                    )
-                                }
+                        items(ownedItems, key = { "i:" + it.first.id }) { (def, count) ->
+                            val icon = remember(def.image) { spriteSymbol(def.image)?.let { sprites.image(it, "building") } }
+                            val footerRes = when {
+                                def.subtype == "consumable" -> R.string.use_in_combat
+                                def.subtype == "expansion" -> R.string.use_for_expansions
+                                def.subtype == "gpvpslottoken" -> R.string.use_for_global_pvp
+                                def.subtype == "unitpart" -> R.string.use_in_research
+                                def.subtype == "buildingpart" || def.subtype == "supportbuildingpart" -> R.string.use_in_construction
+                                def.subtype == "defensepart" -> R.string.use_in_defense
+                                def.subtype == "poweruppart" -> R.string.use_in_powerup_factory
+                                def.subtype == "villaintoken" -> R.string.use_in_mastery
+                                def.subtype == "mechpart" || def.storeType == "mechpart" -> R.string.use_mech_parts
+                                def.subtype == "questpart" || def.subtype == "dronepart" || def.subtype == "FarmCampPart" || def.subtype == "volcanoPowerPart" || def.subtype == "AmityLighthousePart" || def.subtype == "VRTrainingSimulatorPart" || def.subtype == "ElementZRegeneratorPart" -> 0
+                                else -> R.string.select_button
                             }
-                        }
-                    }
-                    else -> {
-                        val owned = units.filter { it.kind == tab && (snapshot.units[it.id] ?: 0) > 0 }
-                        if (owned.isEmpty()) {
-                            Text(
-                                stringResource(R.string.no_units),
-                                color = Color(0xFFFBEEC2),
-                                style = MaterialTheme.typography.bodyMedium,
-                                modifier = Modifier.align(Alignment.Center)
+                            InventoryCard(
+                                title = def.displayName.ifBlank { def.name },
+                                subtitle = "×$count",
+                                footer = if (footerRes != 0) stringResource(footerRes) else null,
+                                icon = icon,
+                                onClick = if (footerRes == R.string.select_button) { { onSelectItem(def) } } else null
                             )
-                        } else {
-                            LazyVerticalGrid(
-                                columns = GridCells.Adaptive(118.dp),
-                                contentPadding = PaddingValues(6.dp),
-                                horizontalArrangement = Arrangement.spacedBy(6.dp),
-                                verticalArrangement = Arrangement.spacedBy(6.dp),
-                                modifier = Modifier.fillMaxSize()
-                            ) {
-                                items(owned, key = { it.id }) { unit ->
-                                    val stored = snapshot.units[unit.id] ?: 0
-                                    val deployed = snapshot.objects.count { it.trainingUnit == unit.id }
-                                    InventoryUnitCard(unit = unit, stored = stored, deployed = deployed, sprites = sprites)
-                                }
-                            }
                         }
                     }
                 }
@@ -667,7 +678,7 @@ private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, unit
 }
 
 @Composable
-private fun InventoryUnitCard(unit: UnitDef, stored: Long, deployed: Int, sprites: SpriteRepository) {
+private fun InventoryUnitCard(unit: UnitDef, stored: Long, deployed: Int, sprites: SpriteRepository, onClick: (() -> Unit)? = null) {
     val icon = remember(unit.image) { spriteSymbol(unit.image)?.let { sprites.image(it, "unit") } }
     InventoryCard(
         title = unit.displayName.ifBlank { unit.id },
@@ -677,16 +688,18 @@ private fun InventoryUnitCard(unit: UnitDef, stored: Long, deployed: Int, sprite
         } else {
             "${stringResource(R.string.in_storage, stored)} · ${stringResource(R.string.deployed, deployed)}"
         },
-        icon = icon
+        icon = icon,
+        onClick = onClick
     )
 }
 
 @Composable
-private fun InventoryCard(title: String, subtitle: String, footer: String?, icon: androidx.compose.ui.graphics.ImageBitmap?) {
+private fun InventoryCard(title: String, subtitle: String, footer: String?, icon: androidx.compose.ui.graphics.ImageBitmap?, onClick: (() -> Unit)? = null) {
     Column(
         modifier = Modifier
             .background(Color(0xFFFEF8E7), RoundedCornerShape(8.dp))
             .border(2.dp, Color(0xFF8A5A2B), RoundedCornerShape(8.dp))
+            .clickable(enabled = onClick != null) { onClick?.invoke() }
             .padding(4.dp),
         verticalArrangement = Arrangement.spacedBy(2.dp),
         horizontalAlignment = Alignment.CenterHorizontally

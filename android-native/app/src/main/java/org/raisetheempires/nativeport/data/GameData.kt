@@ -15,6 +15,7 @@ data class BuildingDef(
     val height: Int = 1,
     val code: String = "",
     val subtype: String = "",
+    @SerialName("store_type") val storeType: String = "",
     @SerialName("build_ms") val buildMs: Long = 0,
     @SerialName("build_ms_status") val buildMsStatus: String = "UNRECOVERED",
     val cost: List<ResourceAmount> = emptyList(),
@@ -72,6 +73,23 @@ data class BuildCategory(
     val icon: String? = null,
     val subtypes: List<String> = emptyList(),
     val buildings: List<String> = emptyList()
+)
+
+@Serializable
+data class InventoryType(
+    val name: String = "",
+    val subtypes: List<String> = emptyList(),
+    @SerialName("unit_types") val unitTypes: String = "",
+    @SerialName("ignore_unit_types") val ignoreUnitTypes: String = ""
+)
+
+@Serializable
+data class InventoryCategory(
+    val id: String = "",
+    val label: String = "",
+    @SerialName("display_key") val displayKey: String = "",
+    val icon: String? = null,
+    val types: List<InventoryType> = emptyList()
 )
 
 @Serializable
@@ -234,6 +252,8 @@ class GameData(private val context: Context) {
     fun tutorialJson(): String = read("game-data/tutorial.json")
 
     fun buildCategories(): List<BuildCategory> = json.decodeFromString(read("game-data/build_categories.json"))
+
+    fun inventoryCategories(): List<InventoryCategory> = json.decodeFromString(read("game-data/inventory_categories.json"))
 
     fun localization(): Map<String, LocalizedText> {
         val file = if (Locale.getDefault().language == "es") "game-data/localization_es.json" else "game-data/localization.json"

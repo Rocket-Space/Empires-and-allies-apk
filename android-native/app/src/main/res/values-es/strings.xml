@@ -51,4 +51,18 @@
     <string name="all_deployed">Todas las unidades colocadas</string>
     <string name="strength_line">Fuerza %1$d</string>
     <string name="mission_completed">Completada</string>
+    <string name="inventory_buildings">Edificios</string>
+    <string name="inventory_parts">Contratos</string>
+    <string name="inventory_energy">Recursos</string>
+    <string name="inventory_expansions">Recompensas</string>
+    <string name="use_in_combat">Usar en combate</string>
+    <string name="use_for_expansions">Usar para expansiones</string>
+    <string name="use_for_global_pvp">Usar para expansiones PVP global</string>
+    <string name="use_in_research">Usar en investigación</string>
+    <string name="use_in_construction">Usar en construcción</string>
+    <string name="use_in_defense">Usar en torre de defensa</string>
+    <string name="use_in_powerup_factory">Usar en fábrica de mejoras</string>
+    <string name="use_in_mastery">Usar en fábrica de maestría</string>
+    <string name="use_mech_parts">Usar piezas mecánicas</string>
+    <string name="select_button">Seleccionar</string>
 </resources>

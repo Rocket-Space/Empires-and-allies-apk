@@ -84,7 +84,7 @@ def store_image(item):
     return None
 
 
-def build(items, wanted=None):
+def build(items, wanted=None, wanted_types=frozenset()):
     menu_names = {}
     locale_path = ROOT / "assets/32995/en_US.xml"
     if locale_path.is_file():
@@ -97,7 +97,7 @@ def build(items, wanted=None):
     for item in items:
         if item.get("type") == "buildmenuproxy":
             continue
-        if wanted is not None and item.get("type") != "building" and (item.get("type"), item.get("subtype")) not in wanted:
+        if wanted is not None and item.get("type") != "building" and item.get("type") not in wanted_types and (item.get("type"), item.get("subtype")) not in wanted:
             continue
         if item.get("name") in seen:
             continue
@@ -271,7 +271,18 @@ def main():
                 for subtype in (entry.get("subtypes") or "").split(";"):
                     if subtype:
                         wanted.add((entry.get("name"), subtype))
-    buildings = build(items, wanted)
+    wanted_types = set()
+    inventory_for_wanted = settings.find("inventoryCategories")
+    if inventory_for_wanted is not None:
+        for category in inventory_for_wanted:
+            for entry in category.findall("./types/type"):
+                subtypes = [subtype for subtype in (entry.get("subtypes") or "").split(";") if subtype]
+                if subtypes:
+                    for subtype in subtypes:
+                        wanted.add((entry.get("name"), subtype))
+                else:
+                    wanted_types.add(entry.get("name"))
+    buildings = build(items, wanted, wanted_types)
     if args.previous_buildings and Path(args.previous_buildings).exists():
         previous = json.loads(Path(args.previous_buildings).read_text(encoding="utf-8"))
         current = {entry["id"]: entry for entry in buildings}
@@ -347,6 +358,28 @@ def main():
                     "subtypes": sorted(subtypes),
                     "buildings": ids,
                 })
+    inventory_categories = []
+    inventory_element = settings.find("inventoryCategories")
+    if inventory_element is not None:
+        for category in inventory_element:
+            types = [
+                {
+                    "name": entry.get("name") or "",
+                    "subtypes": [subtype for subtype in (entry.get("subtypes") or "").split(";") if subtype],
+                    "unit_types": entry.get("unitTypes") or "",
+                    "ignore_unit_types": entry.get("ignoreUnitTypes") or "",
+                }
+                for entry in category.findall("./types/type")
+            ]
+            label = category.get("label") or "Otros"
+            icon_url = category.get("icon") or ""
+            inventory_categories.append({
+                "id": label.lower().replace(" ", "_").replace("!", ""),
+                "label": label,
+                "display_key": category.get("displayKey") or "",
+                "icon": icon_url.split(".swf/")[-1] if ".swf/" in icon_url else None,
+                "types": types,
+            })
     levels = [
         {"level": int(element.get("num") or 1), "required_xp": int(element.get("requiredXP") or 0)}
         for element in settings.findall("./levels/level")
@@ -361,6 +394,7 @@ def main():
         "tutorial.json": tutorial,
         "levels.json": levels,
         "build_categories.json": categories,
+        "inventory_categories.json": inventory_categories,
     }
     for name, value in documents.items():
         (output / name).write_text(json.dumps(value, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
