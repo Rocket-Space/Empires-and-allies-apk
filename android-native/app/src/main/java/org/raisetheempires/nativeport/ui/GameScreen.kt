@@ -111,7 +111,6 @@ fun GameScreen(context: Context) {
     var snapshot by remember { mutableStateOf(Snapshot()) }
     var selectedUid by remember { mutableStateOf<Long?>(null) }
     var buildDef by remember { mutableStateOf<BuildingDef?>(null) }
-    var status by remember { mutableStateOf("Iniciando") }
     var showSkipConfirm by remember { mutableStateOf(false) }
     var showMissions by remember { mutableStateOf(false) }
     var showBuild by remember { mutableStateOf(false) }
@@ -153,21 +152,13 @@ fun GameScreen(context: Context) {
     fun applyResult(raw: String) {
         val events = data.events(raw)
         playEvents(events)
-        val rejected = events.firstOrNull { it.type == "rejected" }
-        val tutorial = events.firstOrNull { it.type == "tutorial_advanced" }
-        status = rejected?.reason
-            ?: tutorial?.pausedReason
-            ?: tutorial?.text?.let { localize(it) }
-            ?: events.firstOrNull()?.type
-            ?: status
         refresh()
     }
 
     LaunchedEffect(Unit) {
         audio.playMainTheme()
         if (data.snapshot(engine.snapshot()).objects.isEmpty()) {
-            val placed = engine.seedIsland(data.read("initial-island.json"))
-            status = "Isla inicial: $placed objetos"
+            engine.seedIsland(data.read("initial-island.json"))
         }
         applyResult(engine.sync(System.currentTimeMillis()))
         var ticks = 0
@@ -266,19 +257,10 @@ fun GameScreen(context: Context) {
             onMove = {
                 if (selected != null) {
                     moveMode = true
-                    status = "Toca el nuevo lugar para mover ${selected?.name}"
-                } else {
-                    status = "Selecciona una estructura para mover"
                 }
             },
-            onUnknown = { status = "Este icono aun no tiene funcion asignada" },
+            onUnknown = {},
             onGlobe = { showWorld = true }
-        )
-
-        Text(
-            status,
-            color = Color(0xFFB7D5E8),
-            modifier = Modifier.align(Alignment.TopStart).padding(start = 8.dp, top = 48.dp)
         )
 
         if (showMissions) {
@@ -303,7 +285,6 @@ fun GameScreen(context: Context) {
                 onSelect = { def ->
                     buildDef = def
                     showBuild = false
-                    status = "Colocar ${def.name}"
                     applyResult(engine.tutorialEvent("store_click", def.code))
                 },
                 onClose = { showBuild = false }
