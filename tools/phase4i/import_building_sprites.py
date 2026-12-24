@@ -71,6 +71,35 @@ def export_sprites(swf_path, ids, work, tag):
     return out
 
 
+def save_optimized(image, symbol):
+    if max(image.size) > 320:
+        image.thumbnail((320, 320), Image.LANCZOS)
+    alpha = image.split()[3]
+    image.convert("RGB").save(EXTRACTED / f"{symbol}.jpg", quality=88, optimize=True)
+    alpha.save(EXTRACTED / f"{symbol}.alpha.png", optimize=True)
+    return [f"{symbol}.jpg", f"{symbol}.alpha.png"], image.width, image.height
+
+
+def convert_existing_pngs(manifest):
+    converted = 0
+    for entry in manifest:
+        if entry.get("kind") != "sprite-png":
+            continue
+        path = EXTRACTED / entry["symbol"]
+        if not path.is_file():
+            continue
+        image = Image.open(path).convert("RGBA")
+        files, width, height = save_optimized(image, entry["symbol"])
+        path.unlink()
+        entry["files"] = files
+        entry["width"] = width
+        entry["height"] = height
+        converted += 1
+    if converted:
+        MANIFEST.write_text(json.dumps(manifest, indent=1, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"converted existing PNGs to jpg+alpha: {converted}", flush=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description="Import missing building/unit sprite PNGs from local SWFs")
     parser.add_argument("--prefix", action="append", default=["Buildings_", "Bldg_"], help="SWF basename prefixes to process")
@@ -80,6 +109,7 @@ def main():
     buildings = json.loads(BUILDINGS.read_text(encoding="utf-8"))
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     existing = {entry["symbol"] for entry in manifest if entry.get("status") == "extracted"}
+    convert_existing_pngs(manifest)
     on_disk = {p.name for p in EXTRACTED.glob("*.png") if not p.name.endswith(".alpha.png")}
     orphans = on_disk - existing
     if orphans:
@@ -168,7 +198,7 @@ def main():
         for symbol, source_png in sorted(found.items()):
             image = Image.open(source_png).convert("RGBA")
             if not args.dry_run:
-                image.save(EXTRACTED / symbol)
+                files, width, height = save_optimized(image, symbol)
                 manifest.append({
                     "swf": basename,
                     "symbol": symbol,
@@ -176,9 +206,9 @@ def main():
                     "tag_id": mapping[symbol],
                     "status": "extracted",
                     "kind": "sprite-png",
-                    "width": image.width,
-                    "height": image.height,
-                    "files": [symbol],
+                    "width": width,
+                    "height": height,
+                    "files": files,
                 })
             total_found += 1
             existing.add(symbol)
