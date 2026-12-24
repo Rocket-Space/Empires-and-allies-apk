@@ -52,6 +52,7 @@ pub enum Event {
     UnitCollected { uid: u64, unit_id: String, count: i64 },
     UpgradeStarted { uid: u64, level: u32, ready_in_ms: u64 },
     PlacementPreview { def_id: String, width: u32, height: u32, cells: Vec<PlacementCell> },
+    ExpansionUnlocked { index: i32 },
     BuildingRemoved { uid: u64, def_id: String },
     RepairStarted { uid: u64, ready_in_ms: u64 },
     BuildingMoved { uid: u64, x: i32, y: i32 },
@@ -97,6 +98,7 @@ pub struct Snapshot {
     pub missions: Vec<MissionSnapshot>,
     pub tutorial: TutorialSnapshot,
     pub objects: Vec<ObjectSnapshot>,
+    pub expansions: Vec<i32>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
@@ -124,6 +126,8 @@ pub struct Engine {
     pub tutorial: TutorialState,
     #[serde(default)]
     pub completed_quest_trees: BTreeSet<String>,
+    #[serde(default = "starting_expansions")]
+    pub expansions: BTreeSet<i32>,
 }
 
 #[derive(Debug, Deserialize)]
@@ -147,6 +151,20 @@ fn resource_key(resource: Resource) -> String {
     format!("{resource:?}").to_lowercase()
 }
 
+const STARTING_EXPANSION_INDEXES: [i32; 6] = [90, 91, 104, 105, 118, 119];
+
+fn starting_expansions() -> BTreeSet<i32> {
+    STARTING_EXPANSION_INDEXES.iter().copied().collect()
+}
+
+fn expansion_index(x: i32, y: i32) -> i32 {
+    y.div_euclid(8) * 14 + x.div_euclid(8)
+}
+
+fn is_expansion_def(def_id: &str) -> bool {
+    def_id.starts_with("expansion")
+}
+
 impl Engine {
     pub fn new(catalog: Catalog, bounds: Bounds, missions: MissionBook, tutorial: TutorialState) -> Self {
         let mut engine = Self {
@@ -164,11 +182,29 @@ impl Engine {
             missions,
             tutorial,
             completed_quest_trees: BTreeSet::new(),
+            expansions: starting_expansions(),
         };
         engine.missions.refresh(engine.level, &engine.completed_quest_trees);
         engine.missions.activate_available(20);
         engine.ensure_tutorial_quest();
         engine
+    }
+
+    fn cell_unlocked(&self, x: i32, y: i32) -> bool {
+        self.expansions.contains(&expansion_index(x, y))
+    }
+
+    fn footprint_unlocked(&self, origin: Pos, width: u32, height: u32) -> bool {
+        (0..height as i32).all(|dy| (0..width as i32).all(|dx| self.cell_unlocked(origin.x + dx, origin.y + dy)))
+    }
+
+    fn adjacent_to_unlocked(&self, index: i32) -> bool {
+        let cx = index % 14;
+        let cy = index / 14;
+        [(1, 0), (-1, 0), (0, 1), (0, -1)].iter().any(|(dx, dy)| {
+            let (nx, ny) = (cx + dx, cy + dy);
+            nx >= 0 && ny >= 0 && nx < 14 && ny < 14 && self.expansions.contains(&(ny * 14 + nx))
+        })
     }
 
     pub fn install_progression(&mut self, missions: MissionBook, tutorial: TutorialState) {
@@ -369,8 +405,26 @@ impl Engine {
         let Some(def) = self.catalog.get(def_id).cloned() else {
             return vec![Event::Rejected { reason: format!("unknown building {def_id}") }];
         };
+        if is_expansion_def(def_id) {
+            return self.place_expansion(&def, x, y);
+        }
+        if !self.footprint_unlocked(Pos::new(x, y), def.width, def.height) {
+            return vec![Event::Rejected { reason: "expansion_locked".into() }];
+        }
+        let unit_placement = self.units.get(def_id).copied().unwrap_or(0) > 0;
+        if unit_placement {
+            self.wallet.grant(&def.cost);
+        }
         match self.buildings.place(&def, Pos::new(x, y), &mut self.grid, &mut self.wallet, self.clock_ms) {
             Ok(uid) => {
+                if unit_placement {
+                    if let Some(count) = self.units.get_mut(def_id) {
+                        *count -= 1;
+                        if *count <= 0 {
+                            self.units.remove(def_id);
+                        }
+                    }
+                }
                 let mut events = vec![
                     Event::BuildingPlaced { uid, def_id: def.id.clone(), x, y },
                     Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
@@ -383,6 +437,28 @@ impl Engine {
                     events.extend(self.mission_event("spend", vec![resource_key(entry.resource)], entry.value));
                 }
                 events
+            }
+            Err(err) => {
+                if unit_placement {
+                    let _ = self.wallet.spend(&def.cost);
+                }
+                vec![Event::Rejected { reason: err.to_string() }]
+            }
+        }
+    }
+
+    fn place_expansion(&mut self, def: &empires_buildings::BuildingDef, x: i32, y: i32) -> Vec<Event> {
+        let index = expansion_index(x, y);
+        if self.expansions.contains(&index) || !self.adjacent_to_unlocked(index) {
+            return vec![Event::Rejected { reason: "expansion_locked".into() }];
+        }
+        match self.wallet.spend(&def.cost) {
+            Ok(()) => {
+                self.expansions.insert(index);
+                vec![
+                    Event::ExpansionUnlocked { index },
+                    Event::ResourcesChanged { wallet: wallet_map(&self.wallet) },
+                ]
             }
             Err(err) => vec![Event::Rejected { reason: err.to_string() }],
         }
@@ -444,7 +520,14 @@ impl Engine {
         let Some(def) = self.catalog.get(def_id) else {
             return vec![Event::Rejected { reason: format!("unknown building {def_id}") }];
         };
-        let cells = self.grid.placement_cells(Pos::new(x, y), (def.width, def.height));
+        let mut cells = self.grid.placement_cells(Pos::new(x, y), (def.width, def.height));
+        if is_expansion_def(def_id) {
+            let index = expansion_index(x, y);
+            let valid = !self.expansions.contains(&index) && self.adjacent_to_unlocked(index);
+            cells.iter_mut().for_each(|cell| cell.valid = valid);
+        } else {
+            cells.iter_mut().for_each(|cell| cell.valid = cell.valid && self.cell_unlocked(cell.x, cell.y));
+        }
         vec![Event::PlacementPreview { def_id: def.id.clone(), width: def.width, height: def.height, cells }]
     }
 
@@ -466,6 +549,14 @@ impl Engine {
     }
 
     fn move_building(&mut self, uid: u64, x: i32, y: i32) -> Vec<Event> {
+        let footprint = self.buildings.get(uid).and_then(|building| {
+            self.catalog.get(&building.def_id).map(|def| (def.width, def.height))
+        });
+        if let Some((width, height)) = footprint {
+            if !self.footprint_unlocked(Pos::new(x, y), width, height) {
+                return vec![Event::Rejected { reason: "expansion_locked".into() }];
+            }
+        }
         match self.buildings.relocate(uid, Pos::new(x, y), &mut self.grid, &self.catalog) {
             Ok(()) => vec![Event::BuildingMoved { uid, x, y }],
             Err(err) => vec![Event::Rejected { reason: err.to_string() }],
@@ -532,6 +623,7 @@ impl Engine {
             missions: self.missions.active_snapshots(),
             tutorial: self.tutorial.snapshot(),
             objects,
+            expansions: self.expansions.iter().copied().collect(),
         }
     }
 
@@ -618,6 +710,7 @@ mod tests {
 
     fn engine() -> Engine {
         let mut engine = Engine::new(catalog(), Bounds::new(16, 16), MissionBook::default(), TutorialState::default());
+        engine.expansions = (0..196).collect();
         engine.wallet.add(Resource::Wood, 20).unwrap();
         engine.wallet.add(Resource::Coins, 100).unwrap();
         engine
@@ -688,6 +781,7 @@ mod tests {
             ..Default::default()
         }]);
         let mut engine = Engine::new(catalog(), Bounds::new(16, 16), missions, TutorialState::default());
+        engine.expansions = (0..196).collect();
         engine.wallet.add(Resource::Wood, 20).unwrap();
         engine.wallet.add(Resource::Coins, 100).unwrap();
         engine.missions.refresh(1, &BTreeSet::new());
@@ -707,6 +801,7 @@ mod tests {
             TutorialStepDef { id: "two".into(), funcs: vec![TutorialFunc { name: "waitForObjectSelected".into(), param: "Z11".into() }], ..Default::default() },
         ]);
         let mut engine = Engine::new(catalog(), Bounds::new(16, 16), MissionBook::default(), tutorial);
+        engine.expansions = (0..196).collect();
         engine.wallet.add(Resource::Wood, 20).unwrap();
         engine.apply(Command::PlaceBuilding { def_id: "barracks".into(), x: 0, y: 0 });
         assert_eq!(engine.tutorial.index, 1);
@@ -723,6 +818,7 @@ mod tests {
         let missions = MissionBook::from_json(&std::fs::read_to_string(base.join("missions.json")).unwrap()).unwrap();
         let steps: Vec<TutorialStepDef> = serde_json::from_str(&std::fs::read_to_string(base.join("tutorial.json")).unwrap()).unwrap();
         let mut engine = Engine::new(catalog, Bounds::new(200, 200), missions, TutorialState::new(steps));
+        engine.expansions = (0..196).collect();
         engine.wallet.add(Resource::Coins, 1_000_000_000).unwrap();
         engine.wallet.add(Resource::Wood, 1_000_000).unwrap();
         engine.wallet.add(Resource::Oil, 1_000_000).unwrap();
@@ -804,6 +900,7 @@ mod tests {
     fn real_building_can_upgrade_levels() {        let base = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../../android-native/app/src/main/assets/game-data");
         let catalog = Catalog::from_json(&std::fs::read_to_string(base.join("buildings.json")).unwrap()).unwrap();
         let mut engine = Engine::new(catalog, Bounds::new(200, 200), MissionBook::default(), TutorialState::default());
+        engine.expansions = (0..196).collect();
         engine.wallet.add(Resource::Coins, 1_000_000).unwrap();
         engine.wallet.add(Resource::Wood, 1_000_000).unwrap();
         engine.apply(Command::PlaceBuilding { def_id: "Barracks 01".into(), x: 0, y: 0 });
@@ -834,6 +931,7 @@ mod tests {
     #[test]
     fn seed_island_places_known_and_unknown_items() {
         let mut engine = Engine::new(catalog(), Bounds::new(16, 16), MissionBook::default(), TutorialState::default());
+        engine.expansions = (0..196).collect();
         let raw = r#"{"objects":[{"id":1,"itemName":"hut","position":"1,1,0"},{"id":2,"itemName":"rock","position":"5,5,0"}]}"#;
         assert_eq!(engine.seed_island(raw).unwrap(), 2);
         assert_eq!(engine.snapshot().objects.len(), 2);

@@ -187,7 +187,8 @@ data class Snapshot(
     val inventory: Map<String, Long> = emptyMap(),
     val missions: List<MissionSnapshot> = emptyList(),
     val tutorial: TutorialSnapshot = TutorialSnapshot(),
-    val objects: List<WorldObject> = emptyList()
+    val objects: List<WorldObject> = emptyList(),
+    val expansions: List<Int> = emptyList()
 )
 
 @Serializable

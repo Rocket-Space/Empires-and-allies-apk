@@ -198,6 +198,7 @@ fun GameScreen(context: Context) {
             selectedUid = selectedUid,
             modifier = Modifier.fillMaxSize(),
             placement = placement,
+            unlockedExpansions = snapshot.expansions.toSet(),
             onCellTap = { x, y ->
                 val def = buildDef
                 if (moveMode && selected != null) {
@@ -534,7 +535,7 @@ private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, unit
     val unitCandidates = remember(categories, units, snapshot) {
         categories.associate { category ->
             category.id to units.filter { unit ->
-                unitMatches(category, unit) && ((snapshot.units[unit.id] ?: 0) > 0 || snapshot.objects.any { it.defId == unit.id || it.trainingUnit == unit.id })
+                unitMatches(category, unit) && ((snapshot.units[unit.id] ?: 0) > 0 || snapshot.objects.any { it.defId == unit.id })
             }
         }
     }
@@ -642,7 +643,7 @@ private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, unit
                     ) {
                         items(ownedUnits, key = { "u:" + it.id }) { unit ->
                             val stored = snapshot.units[unit.id] ?: 0
-                            val deployed = snapshot.objects.count { it.defId == unit.id || it.trainingUnit == unit.id }
+                            val deployed = snapshot.objects.count { it.defId == unit.id }
                             InventoryUnitCard(
                                 unit = unit, stored = stored, deployed = deployed, sprites = sprites,
                                 onClick = byId[unit.id]?.let { def -> { onSelectItem(def) } }

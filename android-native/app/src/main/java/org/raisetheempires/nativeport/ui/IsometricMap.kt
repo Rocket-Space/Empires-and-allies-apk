@@ -46,6 +46,7 @@ fun IsometricMap(
     selectedUid: Long?,
     modifier: Modifier = Modifier,
     placement: PlacementOverlay? = null,
+    unlockedExpansions: Set<Int> = emptySet(),
     onCellTap: (Int, Int) -> Unit,
     onObjectTap: (SceneObject) -> Unit
 ) {
@@ -102,6 +103,24 @@ fun IsometricMap(
             scale
         )
         drawWorldScene(scene, transform, timeMs, selectedUid)
+        if (unlockedExpansions.isNotEmpty()) {
+            for (cellY in 0 until 14) {
+                for (cellX in 0 until 14) {
+                    if ((cellY * 14 + cellX) in unlockedExpansions) continue
+                    val x0 = (cellX * 8).toFloat()
+                    val y0 = (cellY * 8).toFloat()
+                    val corners = listOf(x0 to y0, (x0 + 8f) to y0, (x0 + 8f) to (y0 + 8f), x0 to (y0 + 8f))
+                    val path = Path()
+                    corners.forEachIndexed { index, (cx, cy) ->
+                        val screen = transform.toScreen(IsoGeometry.project(cx, cy))
+                        if (index == 0) path.moveTo(screen.x, screen.y) else path.lineTo(screen.x, screen.y)
+                    }
+                    path.close()
+                    drawPath(path, color = Color(0x66000000))
+                    drawPath(path, color = Color(0xAA000000), style = Stroke(width = 2f))
+                }
+            }
+        }
         placement?.let { overlay ->
             overlay.cells.forEach { cell ->
                 val path = Path()
