@@ -104,18 +104,20 @@ fun IsometricMap(
         drawWorldScene(scene, transform, timeMs, selectedUid)
         placement?.let { overlay ->
             overlay.cells.forEach { cell ->
-                val center = transform.toScreen(IsoGeometry.project(cell.x.toFloat(), cell.y.toFloat()))
-                val halfWidth = IsoGeometry.CELL / 2f * transform.zoom
-                val halfHeight = IsoGeometry.CELL / 4f * transform.zoom
-                val path = Path().apply {
-                    moveTo(center.x, center.y - halfHeight)
-                    lineTo(center.x + halfWidth, center.y)
-                    lineTo(center.x, center.y + halfHeight)
-                    lineTo(center.x - halfWidth, center.y)
-                    close()
+                val path = Path()
+                val corners = listOf(
+                    cell.x.toFloat() to cell.y.toFloat(),
+                    (cell.x + 1).toFloat() to cell.y.toFloat(),
+                    (cell.x + 1).toFloat() to (cell.y + 1).toFloat(),
+                    cell.x.toFloat() to (cell.y + 1).toFloat()
+                )
+                corners.forEachIndexed { index, (x, y) ->
+                    val screen = transform.toScreen(IsoGeometry.project(x, y))
+                    if (index == 0) path.moveTo(screen.x, screen.y) else path.lineTo(screen.x, screen.y)
                 }
+                path.close()
                 drawPath(path, color = if (cell.valid) Color(0x5500FF00) else Color(0x55FF0000))
-                drawPath(path, color = if (cell.valid) Color(0xFF00FF00) else Color(0xFFFF0000), style = Stroke(width = 2f))
+                drawPath(path, color = if (cell.valid) Color(0xFF00FF00) else Color(0xFFFF0000), style = Stroke(width = 3f))
             }
             overlay.marker?.let { marker ->
                 val anchor = transform.toScreen(IsoGeometry.project(overlay.originX.toFloat(), overlay.originY.toFloat()))
