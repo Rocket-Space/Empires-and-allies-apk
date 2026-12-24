@@ -169,5 +169,366 @@
   "frame_width": 81.0,
   "frame_height": 61.0,
   "root": "27.0,50.0"
+ },
+ "Bldg_Bld_3x3_lvl1_Anim": {
+  "symbol": "Bldg_Bld_3x3_lvl1_Anim_SW_Anim.png",
+  "tag_id": 15,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 336,
+  "height": 230,
+  "files": [
+   "Bldg_Bld_3x3_lvl1_Anim_SW_Anim.png.jpg",
+   "Bldg_Bld_3x3_lvl1_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_3x3_lvl1_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "fps": 15.0,
+  "num_frames": 26,
+  "frame_width": 56.0,
+  "frame_height": 46.0,
+  "root": "-16.0,64.0"
+ },
+ "Bldg_Bld_3x3_lvl2_Anim": {
+  "symbol": "Bldg_Bld_3x3_lvl2_Anim_SW_Anim.png",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 800,
+  "height": 833,
+  "files": [
+   "Bldg_Bld_3x3_lvl2_Anim_SW_Anim.png.jpg",
+   "Bldg_Bld_3x3_lvl2_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_3x3_lvl2_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "fps": 15.0,
+  "num_frames": 51,
+  "frame_width": 100.0,
+  "frame_height": 119.0,
+  "root": "48.0,119.0"
+ },
+ "Bldg_Bld_3x3_lvl3_Anim": {
+  "symbol": "Bldg_Bld_3x3_lvl3_Anim_SW_Anim.png",
+  "tag_id": 11,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 1302,
+  "height": 864,
+  "files": [
+   "Bldg_Bld_3x3_lvl3_Anim_SW_Anim.png.jpg",
+   "Bldg_Bld_3x3_lvl3_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup.swf/Bldg_Bld_3x3_lvl3_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup.swf",
+  "fps": 12.0,
+  "num_frames": 41,
+  "frame_width": 186.0,
+  "frame_height": 144.0,
+  "root": "105.0,86.0"
+ },
+ "Bldg_Bld_4X4_lvl1_Anim1": {
+  "symbol": "Bldg_Bld_4X4_lvl1_Anim1_SW_Anim.png",
+  "tag_id": 22,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 539,
+  "height": 392,
+  "files": [
+   "Bldg_Bld_4X4_lvl1_Anim1_SW_Anim.png.jpg",
+   "Bldg_Bld_4X4_lvl1_Anim1_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4X4_lvl1_Anim1_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 77.0,
+  "frame_height": 56.0,
+  "root": "-51.0,-2.0"
+ },
+ "Bldg_Bld_4X4_lvl1_Anim2": {
+  "symbol": "Bldg_Bld_4X4_lvl1_Anim2_SW_Anim.png",
+  "tag_id": 21,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 651,
+  "height": 609,
+  "files": [
+   "Bldg_Bld_4X4_lvl1_Anim2_SW_Anim.png.jpg",
+   "Bldg_Bld_4X4_lvl1_Anim2_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4X4_lvl1_Anim2_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 93.0,
+  "frame_height": 87.0,
+  "root": "87.0,136.0"
+ },
+ "Bldg_Bld_4X4_lvl2_Anim1": {
+  "symbol": "Bldg_Bld_4X4_lvl2_Anim1_SW_Anim.png",
+  "tag_id": 19,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 539,
+  "height": 392,
+  "files": [
+   "Bldg_Bld_4X4_lvl2_Anim1_SW_Anim.png.jpg",
+   "Bldg_Bld_4X4_lvl2_Anim1_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4X4_lvl2_Anim1_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 77.0,
+  "frame_height": 56.0,
+  "root": "-51.0,-2.0"
+ },
+ "Bldg_Bld_4X4_lvl2_Anim2": {
+  "symbol": "Bldg_Bld_4X4_lvl2_Anim2_SW_Anim.png",
+  "tag_id": 18,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 609,
+  "height": 602,
+  "files": [
+   "Bldg_Bld_4X4_lvl2_Anim2_SW_Anim.png.jpg",
+   "Bldg_Bld_4X4_lvl2_Anim2_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4X4_lvl2_Anim2_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 87.0,
+  "frame_height": 86.0,
+  "root": "87.0,135.0"
+ },
+ "Bldg_Bld_4X4_lvl2_Anim3": {
+  "symbol": "Bldg_Bld_4X4_lvl2_Anim3_SW_Anim.png",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 707,
+  "height": 819,
+  "files": [
+   "Bldg_Bld_4X4_lvl2_Anim3_SW_Anim.png.jpg",
+   "Bldg_Bld_4X4_lvl2_Anim3_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4X4_lvl2_Anim3_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 101.0,
+  "frame_height": 117.0,
+  "root": "36.0,175.0"
+ },
+ "Bldg_Bld_4X4_lvl2_Anim4": {
+  "symbol": "Bldg_Bld_4X4_lvl2_Anim4_SW_Anim.png",
+  "tag_id": 16,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 434,
+  "height": 385,
+  "files": [
+   "Bldg_Bld_4X4_lvl2_Anim4_SW_Anim.png.jpg",
+   "Bldg_Bld_4X4_lvl2_Anim4_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4X4_lvl2_Anim4_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 62.0,
+  "frame_height": 55.0,
+  "root": "8.0,100.0"
+ },
+ "Bldg_Bld_4x4_lvl3_Anim1": {
+  "symbol": "Bldg_Bld_4x4_lvl3_Anim1_SW_Anim.png",
+  "tag_id": 14,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 546,
+  "height": 392,
+  "files": [
+   "Bldg_Bld_4x4_lvl3_Anim1_SW_Anim.png.jpg",
+   "Bldg_Bld_4x4_lvl3_Anim1_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4x4_lvl3_Anim1_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 78.0,
+  "frame_height": 56.0,
+  "root": "-51.0,-2.0"
+ },
+ "Bldg_Bld_4x4_lvl3_Anim2": {
+  "symbol": "Bldg_Bld_4x4_lvl3_Anim2_SW_Anim.png",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 1204,
+  "height": 1407,
+  "files": [
+   "Bldg_Bld_4x4_lvl3_Anim2_SW_Anim.png.jpg",
+   "Bldg_Bld_4x4_lvl3_Anim2_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4x4_lvl3_Anim2_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 172.0,
+  "frame_height": 201.0,
+  "root": "123.0,249.0"
+ },
+ "Bldg_Bld_4x4_lvl3_Anim3": {
+  "symbol": "Bldg_Bld_4x4_lvl3_Anim3_SW_Anim.png",
+  "tag_id": 12,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 798,
+  "height": 889,
+  "files": [
+   "Bldg_Bld_4x4_lvl3_Anim3_SW_Anim.png.jpg",
+   "Bldg_Bld_4x4_lvl3_Anim3_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4x4_lvl3_Anim3_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 114.0,
+  "frame_height": 127.0,
+  "root": "34.0,175.0"
+ },
+ "Bldg_Bld_4x4_lvl3_Anim4": {
+  "symbol": "Bldg_Bld_4x4_lvl3_Anim4_SW_Anim.png",
+  "tag_id": 11,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 1036,
+  "height": 1365,
+  "files": [
+   "Bldg_Bld_4x4_lvl3_Anim4_SW_Anim.png.jpg",
+   "Bldg_Bld_4x4_lvl3_Anim4_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4x4_lvl3_Anim4_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 148.0,
+  "frame_height": 195.0,
+  "root": "61.0,250.0"
+ },
+ "Bldg_Bld_4x4_lvl3_Anim5": {
+  "symbol": "Bldg_Bld_4x4_lvl3_Anim5_SW_Anim.png",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 798,
+  "height": 1652,
+  "files": [
+   "Bldg_Bld_4x4_lvl3_Anim5_SW_Anim.png.jpg",
+   "Bldg_Bld_4x4_lvl3_Anim5_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4x4_lvl3_Anim5_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 114.0,
+  "frame_height": 236.0,
+  "root": "-85.0,192.0"
+ },
+ "Bldg_Bld_4x4_lvl3_Anim6": {
+  "symbol": "Bldg_Bld_4x4_lvl3_Anim6_SW_Anim.png",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 777,
+  "height": 1575,
+  "files": [
+   "Bldg_Bld_4x4_lvl3_Anim6_SW_Anim.png.jpg",
+   "Bldg_Bld_4x4_lvl3_Anim6_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Bldg_Buildup_4x4.swf/Bldg_Bld_4x4_lvl3_Anim6_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_4x4.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 111.0,
+  "frame_height": 225.0,
+  "root": "-135.0,205.0"
+ },
+ "Bldg_Civ_Flag_SW": {
+  "symbol": "Bldg_Civ_Flag_SW_Anim.png",
+  "tag_id": 14,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 270,
+  "height": 205,
+  "files": [
+   "Bldg_Civ_Flag_SW_Anim.png.jpg",
+   "Bldg_Civ_Flag_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Buildings_Start.swf/Bldg_Civ_Flag_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "fps": 30.0,
+  "num_frames": 30,
+  "frame_width": 45.0,
+  "frame_height": 41.0,
+  "root": "42.0,13.0"
+ },
+ "Bldg_Civ_Townhall_Flag": {
+  "symbol": "Bldg_Civ_Townhall_Flag_SW_Anim.png",
+  "tag_id": 11,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 236,
+  "height": 136,
+  "files": [
+   "Bldg_Civ_Townhall_Flag_SW_Anim.png.jpg",
+   "Bldg_Civ_Townhall_Flag_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Buildings_Start.swf/Bldg_Civ_Townhall_Flag_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "fps": 15.0,
+  "num_frames": 15,
+  "frame_width": 59.0,
+  "frame_height": 34.0,
+  "root": "54.0,16.0"
+ },
+ "Bldg_Pro_ArmyFactory_Lvl01_Anim_SW": {
+  "symbol": "Bldg_Pro_ArmyFactory_Lvl01_Anim_SW_Anim.png",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 623,
+  "height": 539,
+  "files": [
+   "Bldg_Pro_ArmyFactory_Lvl01_Anim_SW_Anim.png.jpg",
+   "Bldg_Pro_ArmyFactory_Lvl01_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Buildings_Start.swf/Bldg_Pro_ArmyFactory_Lvl01_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "fps": 15.0,
+  "num_frames": 45,
+  "frame_width": 89.0,
+  "frame_height": 77.0,
+  "root": "57.0,37.0"
+ },
+ "Deco_Flag_01_Anim": {
+  "symbol": "Deco_Flag_01_Anim_SW_Anim.png",
+  "tag_id": 2,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 216,
+  "height": 192,
+  "files": [
+   "Deco_Flag_01_Anim_SW_Anim.png.jpg",
+   "Deco_Flag_01_Anim_SW_Anim.png.alpha.png"
+  ],
+  "url": "assets/game/buildings/Buildings_Start.swf/Deco_Flag_01_Anim_SW_Anim.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "fps": 15.0,
+  "num_frames": 15,
+  "frame_width": 54.0,
+  "frame_height": 48.0,
+  "root": "51.0,16.0"
  }
 }

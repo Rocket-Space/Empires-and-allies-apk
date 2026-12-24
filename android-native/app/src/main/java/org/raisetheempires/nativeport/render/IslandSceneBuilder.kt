@@ -158,7 +158,7 @@ class IslandSceneBuilder(
     }
 
     private fun buildOverlay(image: ItemImageData?, offsetX: Float, offsetY: Float): SpriteOverlay? {
-        val reference = image?.animations?.firstOrNull() ?: return null
+        val reference = image?.animations?.firstOrNull { it.name.contains("IDLA") } ?: image?.animations?.firstOrNull() ?: return null
         val definition = animations[reference.name] ?: return null
         val asset = animationAssets[reference.name] ?: return null
         if (asset.status != "extracted") return null

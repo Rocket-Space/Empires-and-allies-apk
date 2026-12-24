@@ -452,7 +452,14 @@ impl Engine {
         if self.expansions.contains(&index) || !self.adjacent_to_unlocked(index) {
             return vec![Event::Rejected { reason: "expansion_locked".into() }];
         }
-        match self.wallet.spend(&def.cost) {
+        let bought = self.expansions.len().saturating_sub(STARTING_EXPANSION_INDEXES.len());
+        let multiplier = 1.5f64.powi(bought as i32);
+        let scaled = empires_economy::Cost::new(
+            def.cost.entries().iter().map(|entry| {
+                (entry.resource, (entry.value as f64 * multiplier).round() as i64)
+            }),
+        );
+        match self.wallet.spend(&scaled) {
             Ok(()) => {
                 self.expansions.insert(index);
                 vec![
@@ -520,12 +527,17 @@ impl Engine {
         let Some(def) = self.catalog.get(def_id) else {
             return vec![Event::Rejected { reason: format!("unknown building {def_id}") }];
         };
-        let mut cells = self.grid.placement_cells(Pos::new(x, y), (def.width, def.height));
         if is_expansion_def(def_id) {
             let index = expansion_index(x, y);
             let valid = !self.expansions.contains(&index) && self.adjacent_to_unlocked(index);
+            let block_x = x.div_euclid(8) * 8;
+            let block_y = y.div_euclid(8) * 8;
+            let mut cells = self.grid.placement_cells(Pos::new(block_x, block_y), (8, 8));
             cells.iter_mut().for_each(|cell| cell.valid = valid);
-        } else {
+            return vec![Event::PlacementPreview { def_id: def.id.clone(), width: 8, height: 8, cells }];
+        }
+        let mut cells = self.grid.placement_cells(Pos::new(x, y), (def.width, def.height));
+        {
             cells.iter_mut().for_each(|cell| cell.valid = cell.valid && self.cell_unlocked(cell.x, cell.y));
         }
         vec![Event::PlacementPreview { def_id: def.id.clone(), width: def.width, height: def.height, cells }]
