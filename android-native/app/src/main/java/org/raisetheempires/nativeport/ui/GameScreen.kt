@@ -112,7 +112,12 @@ fun GameScreen(context: Context) {
             "coins" to sprites.image("Coins_96.png"),
             "wood" to sprites.image("WoodStack_04_96.png"),
             "oil" to sprites.image("Oil_96.png"),
-            "aluminum" to sprites.image("Aluminum_96.png")
+            "aluminum" to sprites.image("Aluminum_96.png"),
+            "copper" to sprites.image("Copper_96.png"),
+            "gold" to sprites.image("Gold_96.png"),
+            "iron" to sprites.image("Iron_96.png"),
+            "uranium" to sprites.image("Uranium_96.png"),
+            "energy" to sprites.image("Energy_96.png")
         ).filterValues { it != null }.mapValues { it.value!! }
     }
     val initial = remember { islandRepository.loadInitialIsland() }
