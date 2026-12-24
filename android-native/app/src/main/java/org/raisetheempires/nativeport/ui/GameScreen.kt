@@ -34,8 +34,6 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
-import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -130,7 +128,6 @@ fun GameScreen(context: Context) {
     var showStorage by remember { mutableStateOf(false) }
     var showWorld by remember { mutableStateOf(false) }
     var moveMode by remember { mutableStateOf(false) }
-    var searchQuery by remember { mutableStateOf("") }
     var placement by remember { mutableStateOf<PlacementOverlay?>(null) }
     var musicMuted by remember { mutableStateOf(audio.musicMuted) }
     var sfxMuted by remember { mutableStateOf(audio.sfxMuted) }
@@ -293,8 +290,6 @@ fun GameScreen(context: Context) {
                 level = snapshot.level.toInt(),
                 sprites = sprites,
                 selected = buildDef,
-                query = searchQuery,
-                onQuery = { searchQuery = it },
                 onSelect = { def ->
                     buildDef = def
                     showBuild = false
@@ -566,16 +561,13 @@ private fun BuildOverlay(
     level: Int,
     sprites: SpriteRepository,
     selected: BuildingDef?,
-    query: String,
-    onQuery: (String) -> Unit,
     onSelect: (BuildingDef) -> Unit,
     onClose: () -> Unit
 ) {
     val active = remember(categories) { mutableStateOf(categories.firstOrNull()?.id ?: "") }
     val byId = remember(buildings) { buildings.associateBy { it.id } }
     val visible = categories.firstOrNull { it.id == active.value }?.buildings?.mapNotNull { byId[it] } ?: emptyList()
-    val filtered = visible.filter { query.isBlank() || it.name.contains(query, ignoreCase = true) }
-    val activeCategory = categories.firstOrNull { it.id == active.value }
+    val filtered = visible
     Box(modifier = Modifier.fillMaxSize().background(Color(0xB31A0F08))) {
         Column(
             modifier = Modifier
@@ -590,7 +582,7 @@ private fun BuildOverlay(
                 modifier = Modifier
                     .fillMaxWidth()
                     .background(Brush.verticalGradient(listOf(Color(0xFFFBEEC2), Color(0xFFF0C978))), RoundedCornerShape(8.dp))
-                    .padding(vertical = 10.dp),
+                    .padding(vertical = 6.dp),
                 contentAlignment = Alignment.Center
             ) {
                 Box(
@@ -632,7 +624,7 @@ private fun BuildOverlay(
                     }
                     Column(
                         modifier = Modifier
-                            .width(68.dp)
+                            .width(56.dp)
                             .background(if (tabSelected) Color(0xFFF7E3B0) else Color.Transparent, RoundedCornerShape(8.dp))
                             .clickable { active.value = category.id }
                             .padding(vertical = 4.dp),
@@ -640,13 +632,13 @@ private fun BuildOverlay(
                         verticalArrangement = Arrangement.spacedBy(2.dp)
                     ) {
                         if (tabIcon != null) {
-                            Image(bitmap = tabIcon, contentDescription = buildCategoryLabel(category), modifier = Modifier.size(38.dp))
+                            Image(bitmap = tabIcon, contentDescription = buildCategoryLabel(category), modifier = Modifier.size(30.dp))
                         } else {
                             Text(
                                 buildCategoryLabel(category).take(1),
                                 color = if (tabSelected) Color(0xFF5A3410) else Color(0xFFF3DCA8),
                                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                                modifier = Modifier.size(38.dp),
+                                modifier = Modifier.size(30.dp),
                                 textAlign = TextAlign.Center
                             )
                         }
@@ -659,32 +651,6 @@ private fun BuildOverlay(
                     }
                 }
             }
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Text(
-                    activeCategory?.let { buildCategoryLabel(it) } ?: "",
-                    color = Color(0xFFFBEEC2),
-                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
-                )
-                OutlinedTextField(
-                    value = query,
-                    onValueChange = onQuery,
-                    label = { Text(stringResource(R.string.search)) },
-                    singleLine = true,
-                    modifier = Modifier.width(170.dp),
-                    colors = OutlinedTextFieldDefaults.colors(
-                        focusedTextColor = Color.White,
-                        unfocusedTextColor = Color.White,
-                        focusedLabelColor = Color(0xFFFBEEC2),
-                        unfocusedLabelColor = Color(0xFFFBEEC2),
-                        focusedBorderColor = Color(0xFFF2C96B),
-                        unfocusedBorderColor = Color(0xFFF2C96B)
-                    )
-                )
-            }
             Box(
                 modifier = Modifier
                     .weight(1f)
@@ -694,17 +660,17 @@ private fun BuildOverlay(
             ) {
                 if (filtered.isEmpty()) {
                     Text(
-                        "Sin artículos",
+                        stringResource(R.string.no_build_items),
                         color = Color(0xFFFBEEC2),
                         style = MaterialTheme.typography.bodyMedium,
                         modifier = Modifier.align(Alignment.Center)
                     )
                 } else {
                     LazyVerticalGrid(
-                        columns = GridCells.Adaptive(150.dp),
-                        contentPadding = PaddingValues(8.dp),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalArrangement = Arrangement.spacedBy(8.dp),
+                        columns = GridCells.Adaptive(118.dp),
+                        contentPadding = PaddingValues(6.dp),
+                        horizontalArrangement = Arrangement.spacedBy(6.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp),
                         modifier = Modifier.fillMaxSize()
                     ) {
                         items(filtered, key = { it.id }) { def ->
@@ -785,12 +751,12 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
             style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
             textAlign = TextAlign.Center,
             maxLines = 2,
-            modifier = Modifier.fillMaxWidth().height(30.dp)
+            modifier = Modifier.fillMaxWidth().height(26.dp)
         )
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(78.dp)
+                .height(62.dp)
                 .background(if (locked) Color(0xFFCFC8B4) else Color(0xFFFFFDF4), RoundedCornerShape(6.dp)),
             contentAlignment = Alignment.Center
         ) {
@@ -798,7 +764,7 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
                 Image(
                     bitmap = icon,
                     contentDescription = def.name,
-                    modifier = Modifier.size(92.dp),
+                    modifier = Modifier.size(72.dp),
                     contentScale = ContentScale.Fit,
                     colorFilter = if (locked) ColorFilter.colorMatrix(desaturated) else null,
                     alpha = if (locked) 0.65f else 1f

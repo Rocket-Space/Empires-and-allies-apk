@@ -12,12 +12,12 @@
     <string name="no_units">Sin unidades</string>
     <string name="inventory">Inventario</string>
     <string name="no_items">Sin objetos</string>
+    <string name="no_build_items">Sin artículos</string>
     <string name="objects_on_island">Objetos en la isla: %1$d</string>
     <string name="level_xp">Nivel: %1$d  XP: %2$d</string>
     <string name="active_missions">Misiones activas: %1$d</string>
     <string name="missions">Misiones</string>
     <string name="claim">Cobrar</string>
-    <string name="search">Buscar</string>
     <string name="build_title">Construir</string>
     <string name="map_title">Mapa</string>
     <string name="storage_title">Almacén</string>

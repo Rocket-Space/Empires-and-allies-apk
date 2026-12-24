@@ -12,12 +12,12 @@
     <string name="no_units">No units</string>
     <string name="inventory">Inventory</string>
     <string name="no_items">No items</string>
+    <string name="no_build_items">No items</string>
     <string name="objects_on_island">Objects on the island: %1$d</string>
     <string name="level_xp">Level: %1$d  XP: %2$d</string>
     <string name="active_missions">Active missions: %1$d</string>
     <string name="missions">Missions</string>
     <string name="claim">Claim</string>
-    <string name="search">Search</string>
     <string name="build_title">Build</string>
     <string name="map_title">Map</string>
     <string name="storage_title">Storage</string>
