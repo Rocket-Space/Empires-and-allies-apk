@@ -397,9 +397,9 @@ private fun ResourcePill(sprites: SpriteRepository, symbol: String, value: Long,
 private fun ScarlettDialog(tutorial: TutorialSnapshot, sprites: SpriteRepository, localize: (String?) -> String, onEvent: (String) -> Unit, onSkip: () -> Unit) {
     if (tutorial.completed || tutorial.skipped) return
     if (!tutorial.active && tutorial.pausedReason == null) return
-    val popup = remember { sprites.image("TutorialPopup.png") }
+    val scarlett = remember { sprites.asset("recursos", listOf("scarlett_right.png")) }
     val message = if (tutorial.text.isNotEmpty()) localize(tutorial.text) else tutorial.pausedReason.orEmpty()
-    if (popup == null) {
+    if (scarlett == null) {
         Card(colors = CardDefaults.cardColors(containerColor = Color(0xEE233C4A))) {
             Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text("Scarlett", color = Color(0xFFFFC0A0), style = MaterialTheme.typography.labelLarge)
@@ -409,23 +409,21 @@ private fun ScarlettDialog(tutorial: TutorialSnapshot, sprites: SpriteRepository
         }
         return
     }
-    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-        val scale = maxWidth.value / 417f
-        Box(modifier = Modifier.fillMaxWidth().height((239f * scale).dp)) {
-            Image(bitmap = popup, contentDescription = "Scarlett", modifier = Modifier.fillMaxSize(), contentScale = ContentScale.Fit)
+    Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.Top) {
+        Image(
+            bitmap = scarlett,
+            contentDescription = "Scarlett",
+            modifier = Modifier.width(77.dp).height(104.dp)
+        )
+        Column(modifier = Modifier.weight(1f).padding(start = 2.dp, top = 6.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Box(
                 modifier = Modifier
-                    .offset(x = (14f * scale).dp, y = (46f * scale).dp)
-                    .width((210f * scale).dp)
-                    .height((82f * scale).dp)
-                    .background(Color(0xFFF7F0DA), RoundedCornerShape(8.dp))
-                    .padding(6.dp)
+                    .background(Color(0xFFF7F0DA), RoundedCornerShape(10.dp))
+                    .padding(8.dp)
             ) {
                 Text(message, color = Color(0xFF3B2A1A), style = MaterialTheme.typography.labelSmall)
             }
-            Box(modifier = Modifier.offset(x = (14f * scale).dp, y = (136f * scale).dp)) {
-                TutorialActions(tutorial, onEvent, onSkip)
-            }
+            TutorialActions(tutorial, onEvent, onSkip)
         }
     }
 }
