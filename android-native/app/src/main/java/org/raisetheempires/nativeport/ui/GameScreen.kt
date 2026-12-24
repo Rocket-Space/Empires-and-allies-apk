@@ -1,7 +1,6 @@
 package org.raisetheempires.nativeport.ui
 
 import android.content.Context
-import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -45,8 +44,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.unit.IntOffset
-import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -120,13 +117,16 @@ fun GameScreen(context: Context) {
     var showBuild by remember { mutableStateOf(false) }
     var showStorage by remember { mutableStateOf(false) }
     var showWorld by remember { mutableStateOf(false) }
-    var showProfile by remember { mutableStateOf(false) }
     var moveMode by remember { mutableStateOf(false) }
     var searchQuery by remember { mutableStateOf("") }
     var placement by remember { mutableStateOf<PlacementOverlay?>(null) }
     var musicMuted by remember { mutableStateOf(audio.musicMuted) }
     var sfxMuted by remember { mutableStateOf(audio.sfxMuted) }
-    val merged = remember(snapshot.objects) { mergeIslandObjects(initial, snapshot.objects) }
+    val removedFile = remember { File(context.filesDir, "removed-objects.txt") }
+    var removedKeys by remember {
+        mutableStateOf(runCatching { removedFile.readLines().map { it.trim() }.filter { it.isNotEmpty() }.toSet() }.getOrDefault(emptySet()))
+    }
+    val merged = remember(snapshot.objects, removedKeys) { mergeIslandObjects(initial, snapshot.objects, removedKeys) }
     val scene = remember(merged) { sceneBuilder.build(merged.objects, island.roads) }
     val selected = selectedUid?.let { merged.selectable[it] }
 
@@ -246,6 +246,8 @@ fun GameScreen(context: Context) {
                     onCollectUnit = { applyResult(engine.collectUnit(obj.uid)) },
                     onUpgrade = { applyResult(engine.upgrade(obj.uid)) },
                     onRemove = {
+                        removedKeys = removedKeys + "${obj.defId}@${obj.x},${obj.y}"
+                        runCatching { removedFile.writeText(removedKeys.joinToString("\n")) }
                         applyResult(engine.remove(obj.uid))
                         selectedUid = null
                     },
@@ -259,7 +261,6 @@ fun GameScreen(context: Context) {
             sprites = sprites,
             onPrevious = { selectedUid = cycleSelection(merged.objects.map { it.uid }, selectedUid, -1) },
             onNext = { selectedUid = cycleSelection(merged.objects.map { it.uid }, selectedUid, 1) },
-            onSearch = { showBuild = true; searchQuery = "" },
             onBuild = { showBuild = true },
             onStorage = { showStorage = true },
             onMove = {
@@ -271,9 +272,7 @@ fun GameScreen(context: Context) {
                 }
             },
             onUnknown = { status = "Este icono aun no tiene funcion asignada" },
-            onGlobe = { showWorld = true },
-            onCard = { showProfile = true },
-            onFlag = { showProfile = true }
+            onGlobe = { showWorld = true }
         )
 
         Text(
@@ -317,10 +316,6 @@ fun GameScreen(context: Context) {
 
         if (showWorld) {
             WorldOverlay(snapshot, onClose = { showWorld = false })
-        }
-
-        if (showProfile) {
-            ProfileOverlay(snapshot, onClose = { showProfile = false })
         }
 
         if (placement != null && buildDef != null) {
@@ -369,47 +364,17 @@ fun GameScreen(context: Context) {
 
 @Composable
 private fun ResourceBar(snapshot: Snapshot, sprites: SpriteRepository) {
-    val bar = remember { sprites.image("PlayerStats.png") }
-    if (bar == null) {
-        Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-            ResourcePill(sprites, "Coins_96.png", snapshot.wallet["coins"] ?: 0, Color(0xFFFECB00))
-            ResourcePill(sprites, "WoodStack_04_96.png", snapshot.wallet["wood"] ?: 0, Color(0xFFB56246))
-            ResourcePill(sprites, "Oil_96.png", snapshot.wallet["oil"] ?: 0, Color(0xFFC9BFCE))
-            ResourcePill(sprites, "Energy_96.png", snapshot.wallet["energy"] ?: 0, Color(0xFF7FBCA4))
-            ResourcePill(sprites, "Star_96.png", snapshot.level, Color(0xFF9AC5FF))
-        }
-        return
-    }
-    BoxWithConstraints(modifier = Modifier.fillMaxWidth().height(40.dp)) {
-        val scale = maxWidth.value / 950f
-        Canvas(modifier = Modifier.fillMaxSize()) {
-            val destinationWidth = size.width.toInt()
-            val destinationHeight = (80f * size.width / 950f).toInt().coerceAtLeast(1)
-            drawImage(
-                image = bar,
-                srcOffset = IntOffset(0, 70),
-                srcSize = IntSize(950, 80),
-                dstOffset = IntOffset(0, 0),
-                dstSize = IntSize(destinationWidth, destinationHeight)
-            )
-        }
-        BarValue(snapshot.wallet["coins"] ?: 0, 196f * scale, 12f * scale)
-        BarValue(snapshot.wallet["wood"] ?: 0, 312f * scale, 12f * scale)
-        BarValue(snapshot.wallet["oil"] ?: 0, 425f * scale, 12f * scale)
-        BarValue(snapshot.wallet["energy"] ?: 0, 600f * scale, 12f * scale)
-        BarValue(snapshot.level, 890f * scale, 12f * scale)
-    }
-}
-
-@Composable
-private fun BarValue(value: Long, x: Float, y: Float) {
-    Box(
-        modifier = Modifier
-            .offset(x = x.dp, y = y.dp)
-            .background(Color(0xFFF4E7C6), RoundedCornerShape(4.dp))
-            .padding(horizontal = 2.dp)
-    ) {
-        Text("$value", color = Color(0xFF2B1A0C), fontSize = 9.sp)
+    Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+        ResourcePill(sprites, "Coins_96.png", snapshot.wallet["coins"] ?: 0, Color(0xFFFECB00))
+        ResourcePill(sprites, "WoodStack_04_96.png", snapshot.wallet["wood"] ?: 0, Color(0xFFB56246))
+        ResourcePill(sprites, "Oil_96.png", snapshot.wallet["oil"] ?: 0, Color(0xFFC9BFCE))
+        ResourcePill(sprites, "Aluminum_96.png", snapshot.wallet["aluminum"] ?: 0, Color(0xFFD8DEE6))
+        ResourcePill(sprites, "Copper_96.png", snapshot.wallet["copper"] ?: 0, Color(0xFFDE8A5A))
+        ResourcePill(sprites, "Gold_96.png", snapshot.wallet["gold"] ?: 0, Color(0xFFFFD24A))
+        ResourcePill(sprites, "Iron_96.png", snapshot.wallet["iron"] ?: 0, Color(0xFFB9C4CC))
+        ResourcePill(sprites, "Uranium_96.png", snapshot.wallet["uranium"] ?: 0, Color(0xFF9BE15D))
+        ResourcePill(sprites, "Energy_96.png", snapshot.wallet["energy"] ?: 0, Color(0xFF7FBCA4))
+        ResourcePill(sprites, "Star_60.png", snapshot.level, Color(0xFF9AC5FF))
     }
 }
 
@@ -483,42 +448,33 @@ private fun ClassicBottomBar(
     sprites: SpriteRepository,
     onPrevious: () -> Unit,
     onNext: () -> Unit,
-    onSearch: () -> Unit,
     onBuild: () -> Unit,
     onStorage: () -> Unit,
     onMove: () -> Unit,
     onUnknown: () -> Unit,
     onGlobe: () -> Unit,
-    onCard: () -> Unit,
-    onFlag: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     val bar = remember { sprites.asset("recursos", listOf("bottom_bar.png")) } ?: return
     val icons = remember {
-        listOf("prev", "next", "search", "build", "storage", "move", "unknown", "globe", "card", "flag")
+        listOf("prev", "next", "build", "storage", "move", "unknown", "globe")
             .associateWith { name -> sprites.asset("recursos", listOf("icon_$name.png")) }
     }
     BoxWithConstraints(modifier = modifier.fillMaxWidth()) {
         val containerWidth = maxWidth
-        val barHeight = containerWidth * (320f / 1344f)
+        val barHeight = containerWidth * (320f / 1344f) * 0.60f
         Box(modifier = Modifier.fillMaxWidth().height(barHeight)) {
             Image(bitmap = bar, contentDescription = null, modifier = Modifier.fillMaxSize(), contentScale = ContentScale.FillBounds)
             val slotY = 0.703f
             val coin = barHeight * 0.30f
             val square = barHeight * 0.19f
             BarIcon(icons["prev"], 0.056f, slotY, square, containerWidth, barHeight, onPrevious)
-            BarIcon(icons["card"], 0.134f, slotY, barHeight * 0.44f, containerWidth, barHeight, onCard)
-            BarIcon(icons["search"], 0.290f, slotY, square, containerWidth, barHeight, onSearch)
             BarIcon(icons["next"], 0.733f, slotY, square, containerWidth, barHeight, onNext)
             BarIcon(icons["globe"], 0.906f, 0.681f, barHeight * 0.59f, containerWidth, barHeight, onGlobe)
             BarIcon(icons["storage"], 0.852f, 0.303f, coin, containerWidth, barHeight, onStorage)
             BarIcon(icons["move"], 0.908f, 0.253f, coin, containerWidth, barHeight, onMove)
             BarIcon(icons["unknown"], 0.952f, 0.325f, barHeight * 0.23f, containerWidth, barHeight, onUnknown)
             BarIcon(icons["build"], 0.811f, 0.563f, coin, containerWidth, barHeight, onBuild)
-            BarIcon(
-                icons["flag"], 0.145f, 0.319f, barHeight * 0.42f, containerWidth, barHeight, onFlag,
-                width = containerWidth * 0.26f, height = barHeight * 0.42f
-            )
         }
     }
 }
@@ -539,7 +495,7 @@ private fun BarIcon(icon: androidx.compose.ui.graphics.ImageBitmap?, xFraction: 
 @Composable
 private fun OverlayCard(title: String, onClose: () -> Unit, content: @Composable ColumnScope.() -> Unit) {
     Box(modifier = Modifier.fillMaxSize().background(Color(0x99000000)), contentAlignment = Alignment.Center) {
-        Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1B2631)), modifier = Modifier.fillMaxWidth().padding(16.dp)) {
+        Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1B2631)), modifier = Modifier.fillMaxSize()) {
             Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
                     Text(title, color = Color.White, style = MaterialTheme.typography.titleMedium)
@@ -569,16 +525,6 @@ private fun WorldOverlay(snapshot: Snapshot, onClose: () -> Unit) {
         Text("Objetos en la isla: ${snapshot.objects.size}", color = Color(0xFFE8F0F5))
         Text("Nivel: ${snapshot.level}  XP: ${snapshot.xp}", color = Color(0xFFE8F0F5))
         Text("Misiones activas: ${snapshot.missions.size}", color = Color(0xFFE8F0F5))
-        snapshot.wallet.forEach { (name, value) -> Text("$name: $value", color = Color(0xFFB7D5E8)) }
-    }
-}
-
-@Composable
-private fun ProfileOverlay(snapshot: Snapshot, onClose: () -> Unit) {
-    OverlayCard("Perfil", onClose) {
-        Text("Nivel ${snapshot.level}  XP ${snapshot.xp}", color = Color(0xFFFECB00))
-        Text("Unidades: ${snapshot.units.values.sum()}", color = Color(0xFFE8F0F5))
-        Text("Poblacion militar: ${snapshot.units.values.sum()}", color = Color(0xFFE8F0F5))
         snapshot.wallet.forEach { (name, value) -> Text("$name: $value", color = Color(0xFFB7D5E8)) }
     }
 }
@@ -637,7 +583,7 @@ private fun BuildOverlay(
     val byId = remember(buildings) { buildings.associateBy { it.id } }
     val visible = categories.firstOrNull { it.id == active.value }?.buildings?.mapNotNull { byId[it] } ?: emptyList()
     Box(modifier = Modifier.fillMaxSize().background(Color(0x77000000)), contentAlignment = Alignment.BottomCenter) {
-        Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1B2631)), modifier = Modifier.fillMaxWidth().padding(8.dp)) {
+        Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1B2631)), modifier = Modifier.fillMaxSize()) {
             Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
                     Text("Construir", color = Color.White, style = MaterialTheme.typography.titleMedium)
@@ -658,7 +604,7 @@ private fun BuildOverlay(
                         ) { Text(category.label, style = MaterialTheme.typography.labelSmall) }
                     }
                 }
-                Column(modifier = Modifier.heightIn(max = 280.dp).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Column(modifier = Modifier.weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     visible.filter { query.isBlank() || it.name.contains(query, ignoreCase = true) }.take(40).forEach { def ->
                         val locked = level < def.requiredLevel
                         val icon = remember(def.image) { def.image?.substringAfter(".swf/", "")?.let { sprites.image(it, "building") } }
@@ -668,9 +614,9 @@ private fun BuildOverlay(
                             modifier = Modifier.fillMaxWidth(),
                             colors = ButtonDefaults.buttonColors(containerColor = if (selected?.id == def.id) Color(0xFFC9A227) else Color(0xFF2F5D43))
                         ) {
-                            if (icon != null) Image(bitmap = icon, contentDescription = def.name, modifier = Modifier.size(24.dp))
+                            if (icon != null) Image(bitmap = icon, contentDescription = def.name, modifier = Modifier.size(40.dp))
                             Text(
-                                " ${def.name}  ${def.cost.joinToString { "${it.resource}:${it.value}" }}  ${if (locked) "Nv ${def.requiredLevel}" else "${def.buildMsStatus} ${formatMs(def.buildMs)}"}",
+                                " ${def.name} ${def.width}x${def.height}  ${def.cost.joinToString { "${it.resource}:${it.value}" }}  ${def.production?.let { "+${it.amount} ${it.resource}" } ?: ""}  ${if (locked) "Nv ${def.requiredLevel}" else "${def.buildMsStatus} ${formatMs(def.buildMs)}"}",
                                 style = MaterialTheme.typography.labelSmall
                             )
                         }

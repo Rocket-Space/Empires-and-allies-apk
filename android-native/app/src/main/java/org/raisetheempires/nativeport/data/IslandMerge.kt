@@ -7,7 +7,7 @@ data class MergedIsland(
     val selectable: Map<Long, WorldObject>
 )
 
-fun mergeIslandObjects(initial: List<GridObject>, engine: List<WorldObject>): MergedIsland {
+fun mergeIslandObjects(initial: List<GridObject>, engine: List<WorldObject>, removedKeys: Set<String> = emptySet()): MergedIsland {
     val pending = engine.groupBy { Triple(it.defId, it.x, it.y) }.mapValues { it.value.toMutableList() }
     val used = HashSet<Long>()
     val objects = ArrayList<RenderObject>(initial.size + engine.size)
@@ -20,6 +20,7 @@ fun mergeIslandObjects(initial: List<GridObject>, engine: List<WorldObject>): Me
             objects.add(RenderObject(match.uid, source.itemName, source.x.toFloat(), source.y.toFloat(), source.z.toFloat(), match.state))
             selectable[match.uid] = match
         } else {
+            if ("${source.itemName}@${source.x},${source.y}" in removedKeys) continue
             val uid = -source.id
             val visual = WorldObject(
                 uid = uid,

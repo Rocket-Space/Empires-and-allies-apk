@@ -516,7 +516,7 @@ impl Engine {
                     production_amount: production.map(|entry| entry.amount),
                     training_unit: building.training.as_ref().map(|job| job.unit_id.clone()),
                     training_ready_in_ms: building.training.as_ref().map(|job| job.finish_at_ms.saturating_sub(self.clock_ms)),
-                    removable: def.map(|entry| !entry.non_removable).unwrap_or(true),
+                    removable: def.map(|entry| !entry.non_removable || building.state == BuildingState::Damaged).unwrap_or(true),
                     repairable: building.state == BuildingState::Damaged,
                     damaged: building.state == BuildingState::Damaged,
                 }

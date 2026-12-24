@@ -362,7 +362,7 @@ impl Buildings {
     pub fn remove(&mut self, uid: u64, grid: &mut Grid, catalog: &Catalog) -> Result<Building, BuildError> {
         let building = self.items.get(&uid).cloned().ok_or(BuildError::UnknownUid(uid))?;
         let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
-        if def.non_removable {
+        if def.non_removable && building.state != BuildingState::Damaged {
             return Err(BuildError::NotRemovable(uid));
         }
         grid.release(building.origin, (def.width, def.height));
