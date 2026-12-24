@@ -737,48 +737,49 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
     val icon = remember(def.image) { spriteSymbol(def.image)?.let { sprites.image(it, "building") } }
     val badge = remember("EmpirePoints_60.png") { sprites.image("EmpirePoints_60.png") }
     val desaturated = remember { ColorMatrix().apply { setToSaturation(0f) } }
+    val title = def.displayName.ifBlank { def.name }
     Column(
         modifier = Modifier
             .background(if (locked) Color(0xFFD9D2C0) else Color(0xFFFEF8E7), RoundedCornerShape(8.dp))
             .border(if (selected) 3.dp else 2.dp, if (selected) Color(0xFFF7B500) else Color(0xFF8A5A2B), RoundedCornerShape(8.dp))
-            .padding(6.dp),
-        verticalArrangement = Arrangement.spacedBy(4.dp),
+            .padding(4.dp),
+        verticalArrangement = Arrangement.spacedBy(2.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text(
-            def.name,
+            title,
             color = Color(0xFF4A2E18),
-            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
             textAlign = TextAlign.Center,
             maxLines = 2,
-            modifier = Modifier.fillMaxWidth().height(26.dp)
+            modifier = Modifier.fillMaxWidth().height(28.dp)
         )
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(62.dp)
+                .height(48.dp)
                 .background(if (locked) Color(0xFFCFC8B4) else Color(0xFFFFFDF4), RoundedCornerShape(6.dp)),
             contentAlignment = Alignment.Center
         ) {
             if (icon != null) {
                 Image(
                     bitmap = icon,
-                    contentDescription = def.name,
-                    modifier = Modifier.size(72.dp),
+                    contentDescription = title,
+                    modifier = Modifier.size(56.dp),
                     contentScale = ContentScale.Fit,
                     colorFilter = if (locked) ColorFilter.colorMatrix(desaturated) else null,
                     alpha = if (locked) 0.65f else 1f
                 )
             } else {
                 Text(
-                    def.name.firstOrNull()?.toString() ?: "?",
+                    title.firstOrNull()?.toString() ?: "?",
                     color = Color(0xFF8A6A3A),
                     style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.Bold)
                 )
             }
         }
         Row(
-            modifier = Modifier.fillMaxWidth().height(20.dp),
+            modifier = Modifier.fillMaxWidth().height(16.dp),
             horizontalArrangement = Arrangement.Center,
             verticalAlignment = Alignment.CenterVertically
         ) {
@@ -788,7 +789,7 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
                     if (symbol != null) {
                         val costIcon = remember(symbol) { sprites.image(symbol) }
                         if (costIcon != null) {
-                            Image(bitmap = costIcon, contentDescription = amount.resource, modifier = Modifier.size(16.dp))
+                            Image(bitmap = costIcon, contentDescription = amount.resource, modifier = Modifier.size(13.dp))
                             Text(" ${amount.value}", color = Color(0xFF4A2E18), style = MaterialTheme.typography.labelSmall)
                         } else {
                             Text("${amount.resource} ${amount.value}", color = Color(0xFF4A2E18), style = MaterialTheme.typography.labelSmall)
@@ -802,36 +803,39 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
                 }
             }
         }
-        Button(
-            onClick = { onSelect(def) },
-            enabled = !locked,
-            modifier = Modifier.fillMaxWidth(),
-            contentPadding = PaddingValues(horizontal = 4.dp, vertical = 2.dp),
-            shape = RoundedCornerShape(6.dp),
-            colors = ButtonDefaults.buttonColors(
-                containerColor = if (cash > 0L) Color(0xFF7CB342) else Color(0xFFF7B500),
-                contentColor = Color(0xFF3E2708),
-                disabledContainerColor = Color(0xFF9A8B74),
-                disabledContentColor = Color(0xFF4A3A28)
-            )
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(25.dp)
+                .background(
+                    if (locked) Color(0xFF9A8B74) else if (cash > 0L) Color(0xFF7CB342) else Color(0xFFF7B500),
+                    RoundedCornerShape(6.dp)
+                )
+                .clickable(enabled = !locked) { onSelect(def) },
+            contentAlignment = Alignment.Center
         ) {
             if (locked) {
                 Text(
                     requirement,
-                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                    color = Color(0xFF4A3A28),
+                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
                 )
             } else if (cash > 0L) {
-                Text(
-                    stringResource(R.string.buy_for_cash, cash),
-                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
-                )
-                if (badge != null) {
-                    Image(bitmap = badge, contentDescription = null, modifier = Modifier.size(16.dp).padding(start = 2.dp))
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        stringResource(R.string.buy_for_cash, cash),
+                        color = Color(0xFF3E2708),
+                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                    )
+                    if (badge != null) {
+                        Image(bitmap = badge, contentDescription = null, modifier = Modifier.size(14.dp).padding(start = 2.dp))
+                    }
                 }
             } else {
                 Text(
                     stringResource(R.string.build_title),
-                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                    color = Color(0xFF3E2708),
+                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
                 )
             }
         }

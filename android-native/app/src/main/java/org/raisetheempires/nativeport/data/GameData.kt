@@ -10,6 +10,7 @@ import java.util.Locale
 data class BuildingDef(
     val id: String,
     val name: String = "",
+    @SerialName("display_name") val displayName: String = "",
     val width: Int = 1,
     val height: Int = 1,
     val code: String = "",

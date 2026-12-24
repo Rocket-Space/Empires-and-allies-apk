@@ -85,6 +85,13 @@ def store_image(item):
 
 
 def build(items, wanted=None):
+    menu_names = {}
+    locale_path = ROOT / "assets/32995/en_US.xml"
+    if locale_path.is_file():
+        for string in ET.parse(locale_path).getroot().iter("string"):
+            original = string.find("original")
+            if original is not None and original.text:
+                menu_names[string.get("key")] = original.text.strip()
     buildings = []
     seen = set()
     for item in items:
@@ -113,6 +120,7 @@ def build(items, wanted=None):
         buildings.append({
             "id": item.get("name"),
             "name": item.get("name"),
+            "display_name": menu_names.get(f"{item.get('name')}_menuName") or (item.get("name") or "").replace("_", " "),
             "code": item.get("code") or "",
             "subtype": item.get("subtype") or "",
             "width": to_int(item.findtext("sizeX"), 1),
