@@ -67,6 +67,7 @@ import org.raisetheempires.nativeport.data.GameData
 import org.raisetheempires.nativeport.data.GameEvent
 import org.raisetheempires.nativeport.data.InventoryCategory
 import org.raisetheempires.nativeport.data.IslandRepository
+import org.raisetheempires.nativeport.data.LevelDef
 import org.raisetheempires.nativeport.data.MissionSnapshot
 import org.raisetheempires.nativeport.data.ResourceManifest
 import org.raisetheempires.nativeport.data.Snapshot
@@ -147,6 +148,7 @@ fun GameScreen(context: Context) {
     val buildings = remember { data.buildings() }
     val categories = remember { data.buildCategories() }
     val inventoryCategories = remember { data.inventoryCategories() }
+    val levels = remember { data.levels() }
     val units = remember { data.units() }
     val localization = remember { data.localization() }
     val audio = remember { GameAudio(context) }
@@ -248,11 +250,62 @@ fun GameScreen(context: Context) {
             }
             else -> ""
         }
+        val selectionKind = when {
+            selected == null -> ""
+            selected.state == "Constructing" && selected.buildPhase < 3 -> "step"
+            selected.trainingUnit != null && (selected.trainingReadyInMs ?: 1) == 0L -> "claimUnit"
+            selected.pending > 0 -> "collect"
+            selected.removable -> "remove"
+            else -> ""
+        }
+        val selectionLabel = when (selectionKind) {
+            "step" -> stringResource(R.string.build_title)
+            "claimUnit" -> stringResource(R.string.claim_unit)
+            "collect" -> stringResource(R.string.collect)
+            "remove" -> stringResource(R.string.clear_button)
+            else -> ""
+        }
+        val selectionEnabled = selectionKind == "claimUnit" || ((snapshot.wallet["energy"] ?: 0) >= 1 && !(snapshot.avatar.moving || snapshot.avatar.acting))
+        val onSelectionAction: () -> Unit = {
+            val obj = selected
+            if (obj != null) {
+                when (selectionKind) {
+                    "step" -> {
+                        pendingFly = listOf(FlyReward(System.nanoTime(), "xp", 1, obj.x, obj.y, 0))
+                        applyResult(engine.avatarAction(obj.uid, "step"))
+                    }
+                    "claimUnit" -> applyResult(engine.collectUnit(obj.uid))
+                    "collect" -> {
+                        pendingFly = listOfNotNull(
+                            FlyReward(System.nanoTime(), "xp", 1, obj.x, obj.y, 0),
+                            obj.productionResource?.let { FlyReward(System.nanoTime() + 1, it, obj.pending, obj.x, obj.y, 0) }
+                        )
+                        applyResult(engine.avatarAction(obj.uid, "collect"))
+                    }
+                    "remove" -> {
+                        removedKeys = removedKeys + "${obj.defId}@${obj.x},${obj.y}"
+                        runCatching { removedFile.writeText(removedKeys.joinToString("\n")) }
+                        val def = buildings.firstOrNull { it.id == obj.defId }
+                        val xpAmount = def?.producesXp ?: 0
+                        val woodAmount = def?.producesWood ?: 0
+                        val oilAmount = def?.producesOil ?: 0
+                        val rareAmount = def?.producesRare ?: 0
+                        pendingFly = listOfNotNull(
+                            if (xpAmount > 0) FlyReward(System.nanoTime(), "xp", xpAmount, obj.x, obj.y, 0) else null,
+                            if (woodAmount > 0) FlyReward(System.nanoTime() + 1, "wood", woodAmount, obj.x, obj.y, 0) else null,
+                            if (oilAmount > 0) FlyReward(System.nanoTime() + 2, "oil", oilAmount, obj.x, obj.y, 0) else null,
+                            if (rareAmount > 0) FlyReward(System.nanoTime() + 3, "aluminum", rareAmount, obj.x, obj.y, 0) else null
+                        )
+                        applyResult(engine.avatarAction(obj.uid, "remove"))
+                    }
+                }
+            }
+        }
         LaunchedEffect(snapshot.avatar.acting, snapshot.avatar.actionKind) {
             val nowActing = snapshot.avatar.acting
             if (wasActing && !nowActing && pendingFly.isNotEmpty()) {
                 val born = System.currentTimeMillis()
-                flyRewards.addAll(pendingFly.map { it.copy(bornAt = born) })
+                flyRewards.addAll(pendingFly.mapIndexed { index, reward -> reward.copy(bornAt = born + index * 180L, slot = index) })
                 pendingFly = emptyList()
             }
             wasActing = nowActing
@@ -281,6 +334,9 @@ fun GameScreen(context: Context) {
                     flyRewards[index] = flyRewards[index].copy(collectedAt = System.currentTimeMillis())
                 }
             },
+            selectionActionLabel = selectionLabel,
+            selectionActionEnabled = selectionEnabled,
+            onSelectionAction = onSelectionAction,
             onCellTap = { x, y ->
                 val def = buildDef
                 if (moveMode && selected != null) {
@@ -310,7 +366,7 @@ fun GameScreen(context: Context) {
         )
 
         Column(modifier = Modifier.align(Alignment.TopCenter).fillMaxWidth().padding(8.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-            ResourceBar(snapshot = snapshot, sprites = sprites)
+            ResourceBar(snapshot = snapshot, sprites = sprites, levels = levels)
             ScarlettDialog(
                 tutorial = snapshot.tutorial,
                 sprites = sprites,
@@ -318,51 +374,6 @@ fun GameScreen(context: Context) {
                 onEvent = { event -> applyResult(engine.tutorialEvent(event, "")) },
                 onSkip = { showSkipConfirm = true }
             )
-        }
-
-        selected?.let { obj ->
-            Box(modifier = Modifier.align(Alignment.BottomStart).padding(start = 8.dp, bottom = 104.dp)) {
-                SelectedPanel(
-                    obj = obj,
-                    units = units,
-                    energy = snapshot.wallet["energy"] ?: 0,
-                    avatarBusy = snapshot.avatar.moving || snapshot.avatar.acting,
-                    onAdvanceStep = {
-                        pendingFly = listOf(FlyReward(System.nanoTime(), "xp", 1, obj.x, obj.y, 0))
-                        applyResult(engine.avatarAction(obj.uid, "step"))
-                    },
-                    onCollect = {
-                        pendingFly = listOfNotNull(
-                            FlyReward(System.nanoTime(), "xp", 1, obj.x, obj.y, 0),
-                            obj.productionResource?.let { FlyReward(System.nanoTime() + 1, it, obj.pending, obj.x, obj.y, 0) }
-                        )
-                        applyResult(engine.avatarAction(obj.uid, "collect"))
-                    },
-                    onTrain = { unit ->
-                        applyResult(engine.train(obj.uid, unit.id))
-                        applyResult(engine.tutorialEvent("contract_market_buy_click", unit.id))
-                    },
-                    onCollectUnit = { applyResult(engine.collectUnit(obj.uid)) },
-                    onUpgrade = { applyResult(engine.upgrade(obj.uid)) },
-                    onRemove = {
-                        removedKeys = removedKeys + "${obj.defId}@${obj.x},${obj.y}"
-                        runCatching { removedFile.writeText(removedKeys.joinToString("\n")) }
-                        val def = buildings.firstOrNull { it.id == obj.defId }
-                        val xpAmount = def?.producesXp ?: 0
-                        val woodAmount = def?.producesWood ?: 0
-                        val oilAmount = def?.producesOil ?: 0
-                        val rareAmount = def?.producesRare ?: 0
-                        pendingFly = listOfNotNull(
-                            if (xpAmount > 0) FlyReward(System.nanoTime(), "xp", xpAmount, obj.x, obj.y, 0) else null,
-                            if (woodAmount > 0) FlyReward(System.nanoTime() + 1, "wood", woodAmount, obj.x, obj.y, 0) else null,
-                            if (oilAmount > 0) FlyReward(System.nanoTime() + 2, "oil", oilAmount, obj.x, obj.y, 0) else null,
-                            if (rareAmount > 0) FlyReward(System.nanoTime() + 3, "aluminum", rareAmount, obj.x, obj.y, 0) else null
-                        )
-                        applyResult(engine.avatarAction(obj.uid, "remove"))
-                    },
-                    onRepair = { applyResult(engine.repair(obj.uid)) }
-                )
-            }
         }
 
         ClassicBottomBar(
@@ -464,7 +475,7 @@ fun GameScreen(context: Context) {
 }
 
 @Composable
-private fun ResourceBar(snapshot: Snapshot, sprites: SpriteRepository) {
+private fun ResourceBar(snapshot: Snapshot, sprites: SpriteRepository, levels: List<LevelDef>) {
     Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
         ResourcePill(sprites, "Coins_96.png", snapshot.wallet["coins"] ?: 0, Color(0xFFFECB00))
         ResourcePill(sprites, "WoodStack_04_96.png", snapshot.wallet["wood"] ?: 0, Color(0xFFB56246))
@@ -484,7 +495,69 @@ private fun ResourceBar(snapshot: Snapshot, sprites: SpriteRepository) {
                 )
             }
         }
-        ResourcePill(sprites, "Star_60.png", snapshot.level, Color(0xFF9AC5FF))
+        LevelProgress(snapshot = snapshot, sprites = sprites, levels = levels)
+    }
+}
+
+@Composable
+private fun LevelProgress(snapshot: Snapshot, sprites: SpriteRepository, levels: List<LevelDef>) {
+    val star = remember { sprites.image("Star_60.png") }
+    val level = snapshot.level.toInt()
+    val currentRequired = levels.firstOrNull { it.level == level }?.requiredXp
+    val next = levels.firstOrNull { it.level == level + 1 }
+    val nextRequired = next?.requiredXp
+    val span = if (currentRequired != null && nextRequired != null) nextRequired - currentRequired else 0L
+    val withinLevel = if (currentRequired != null) (snapshot.xp - currentRequired).coerceAtLeast(0L) else 0L
+    val fraction = when {
+        span > 0L -> (withinLevel.toFloat() / span.toFloat()).coerceIn(0f, 1f)
+        currentRequired != null && nextRequired == null -> 1f
+        else -> 0f
+    }
+    val remaining = nextRequired?.let { (it - snapshot.xp).coerceAtLeast(0L) }
+    val barWidth = 104.dp
+    Row(
+        modifier = Modifier
+            .background(Color(0xCC101820), RoundedCornerShape(50))
+            .padding(horizontal = 6.dp, vertical = 4.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Box(modifier = Modifier.size(28.dp), contentAlignment = Alignment.Center) {
+            if (star != null) Image(bitmap = star, contentDescription = "Star_60.png", modifier = Modifier.fillMaxSize())
+            Text(
+                "${snapshot.level}",
+                color = if (star != null) Color(0xFF10243E) else Color(0xFF9AC5FF),
+                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold)
+            )
+        }
+        Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+            Box(
+                modifier = Modifier
+                    .width(barWidth)
+                    .height(16.dp)
+                    .background(Color(0xFF4A3B2A), RoundedCornerShape(50)),
+                contentAlignment = Alignment.Center
+            ) {
+                if (fraction > 0f) {
+                    Box(
+                        modifier = Modifier
+                            .align(Alignment.CenterStart)
+                            .width(barWidth * fraction)
+                            .height(16.dp)
+                            .background(Color(0xFF5B9BD5), RoundedCornerShape(50))
+                    )
+                }
+                Text("${snapshot.xp}", color = Color.White, style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold))
+            }
+            if (remaining != null && next != null) {
+                Text(
+                    stringResource(R.string.xp_to_next_level, remaining, next.level),
+                    color = Color(0xFF9AC5FF),
+                    style = MaterialTheme.typography.labelSmall,
+                    maxLines = 1
+                )
+            }
+        }
     }
 }
 
@@ -1206,69 +1279,6 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
                     color = Color(0xFF3E2708),
                     style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
                 )
-            }
-        }
-    }
-}
-
-@Composable
-private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, energy: Long, avatarBusy: Boolean, onAdvanceStep: () -> Unit, onCollect: () -> Unit, onTrain: (UnitDef) -> Unit, onCollectUnit: () -> Unit, onUpgrade: () -> Unit, onRemove: () -> Unit, onRepair: () -> Unit) {
-    val trainable = units.filter { it.trainer == obj.name }
-        .sortedWith(compareBy({ it.requiredLevel }, { it.tier }, { it.trainMs }))
-        .take(6)
-    Card(colors = CardDefaults.cardColors(containerColor = Color(0xEE2A2A2A)), modifier = Modifier.width(320.dp)) {
-        Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            if (obj.state == "Constructing" && obj.buildPhase < 3) {
-                Button(
-                    onClick = onAdvanceStep,
-                    enabled = energy >= 1 && !avatarBusy,
-                    modifier = Modifier.fillMaxWidth().height(36.dp),
-                    colors = ButtonDefaults.buttonColors(
-                        containerColor = Color(0xFFF7B500),
-                        contentColor = Color(0xFF3E2708),
-                        disabledContainerColor = Color(0xFF9A8B74),
-                        disabledContentColor = Color(0xFF4A3A28)
-                    )
-                ) { Text(stringResource(R.string.build_title)) }
-            } else {
-            Text(stringResource(R.string.selected_title, obj.name, obj.code, obj.state, obj.level), color = Color.White)
-            if (obj.readyInMs > 0) Text(stringResource(R.string.ready_in, formatMs(obj.readyInMs)), color = Color(0xFFFECB00))
-            if (obj.pending > 0) {
-                Text(stringResource(R.string.production_line, obj.pending, obj.productionResource ?: ""), color = Color(0xFF7FBCA4))
-                Button(onClick = onCollect, enabled = energy >= 1 && !avatarBusy) { Text(stringResource(R.string.collect)) }
-            }
-            if (obj.trainingUnit != null) {
-                Text(stringResource(R.string.training_line, obj.trainingUnit ?: "", formatMs(obj.trainingReadyInMs ?: 0)), color = Color(0xFF9AC5FF))
-                if ((obj.trainingReadyInMs ?: 1) == 0L) Button(onClick = onCollectUnit) { Text(stringResource(R.string.claim_unit)) }
-            } else if (trainable.isNotEmpty()) {
-                Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    trainable.forEach { unit ->
-                        Button(onClick = { onTrain(unit) }) {
-                            Text("${unit.id}\n${unit.trainMsStatus} ${formatMs(unit.trainMs)}", style = MaterialTheme.typography.labelSmall)
-                        }
-                    }
-                }
-            }
-            Button(onClick = onUpgrade) { Text(stringResource(R.string.upgrade)) }
-            Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                if (obj.damaged || obj.repairable) Button(onClick = onRepair) { Text(stringResource(R.string.repair)) }
-                if (obj.removable) {
-                    if (obj.damaged || (obj.productionResource == null && obj.trainingUnit == null && !obj.repairable)) {
-                        Button(
-                            onClick = onRemove,
-                            enabled = energy >= 1 && !avatarBusy,
-                            colors = ButtonDefaults.buttonColors(
-                                containerColor = Color(0xFFF7B500),
-                                contentColor = Color(0xFF3E2708),
-                                disabledContainerColor = Color(0xFF9A8B74),
-                                disabledContentColor = Color(0xFF4A3A28)
-                            )
-                        ) { Text(stringResource(R.string.clear_button)) }
-                    } else {
-                        Button(onClick = onRemove, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7A2E2E))) { Text(stringResource(R.string.remove)) }
-                    }
-                }
-            }
             }
         }
     }

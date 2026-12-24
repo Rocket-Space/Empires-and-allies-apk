@@ -71,4 +71,5 @@
     <string name="pouring_word">Vertiendo</string>
     <string name="finishing_word">Terminando</string>
     <string name="more_in">+1 en %1$s</string>
+    <string name="xp_to_next_level">+%1$d XP para Nv %2$d</string>
 </resources>

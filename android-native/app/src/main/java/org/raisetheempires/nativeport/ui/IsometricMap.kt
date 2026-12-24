@@ -11,7 +11,9 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.nativeCanvas
@@ -47,12 +49,28 @@ data class FlyReward(
     val cellX: Int,
     val cellY: Int,
     val bornAt: Long,
-    val collectedAt: Long = 0
+    val collectedAt: Long = 0,
+    val slot: Int = 0
 )
+
+private fun flyTargetX(kind: String, canvasWidth: Float): Float = canvasWidth * when (kind) {
+    "coins" -> 0.06f
+    "wood" -> 0.15f
+    "oil" -> 0.24f
+    "aluminum" -> 0.33f
+    "copper" -> 0.42f
+    "gold" -> 0.51f
+    "iron" -> 0.60f
+    "uranium" -> 0.69f
+    "energy" -> 0.78f
+    else -> 0.97f
+}
 
 private fun flyPosition(reward: FlyReward, nowMs: Long, transform: CameraTransform, canvasWidth: Float): Offset {
     val start = transform.toScreen(IsoGeometry.project(reward.cellX.toFloat(), reward.cellY.toFloat()))
-    val startPos = Offset(start.x, start.y - 90f * transform.zoom)
+    val slotSign = if (reward.slot % 2 == 0) 1f else -1f
+    val slotOffset = slotSign * (34f + (reward.slot / 2) * 30f) * transform.zoom
+    val startPos = Offset(start.x + slotOffset, start.y - 90f * transform.zoom)
     val flyStart = if (reward.collectedAt > 0) reward.collectedAt else reward.bornAt + 4000L
     if (nowMs < flyStart) {
         val bounceT = ((nowMs - reward.bornAt).toFloat() / 750f).coerceIn(0f, 1f)
@@ -62,8 +80,17 @@ private fun flyPosition(reward: FlyReward, nowMs: Long, transform: CameraTransfo
     }
     val t = ((nowMs - flyStart).toFloat() / 400f).coerceIn(0f, 1f)
     val e = t * t
-    val target = Offset(canvasWidth - 60f, 40f)
+    val target = Offset(flyTargetX(reward.kind, canvasWidth), 40f)
     return Offset(startPos.x + (target.x - startPos.x) * e, startPos.y + (target.y - startPos.y) * e)
+}
+
+private fun selectionButtonRect(transform: CameraTransform, obj: SceneObject): Rect {
+    val bottom = transform.toScreen(IsoGeometry.project(obj.cellX + obj.footprintW, obj.cellY + obj.footprintH))
+    val w = 360f
+    val h = 84f
+    val cx = bottom.x
+    val cy = bottom.y + 70f
+    return Rect(cx - w / 2f, cy - h / 2f, cx + w / 2f, cy + h / 2f)
 }
 
 @Composable
@@ -86,6 +113,9 @@ fun IsometricMap(
     flyRewards: List<FlyReward> = emptyList(),
     flyIcons: Map<String, ImageBitmap> = emptyMap(),
     onFlyTap: (Long) -> Unit = {},
+    selectionActionLabel: String = "",
+    selectionActionEnabled: Boolean = false,
+    onSelectionAction: () -> Unit = {},
     onCellTap: (Int, Int) -> Unit,
     onObjectTap: (SceneObject) -> Unit
 ) {
@@ -107,6 +137,8 @@ fun IsometricMap(
     val currentSize by rememberUpdatedState(canvasSize)
     val currentScene by rememberUpdatedState(scene)
     val currentFlyRewards by rememberUpdatedState(flyRewards)
+    val currentSelectedUid by rememberUpdatedState(selectedUid)
+    val currentSelectionLabel by rememberUpdatedState(selectionActionLabel)
 
     Canvas(
         modifier = modifier
@@ -126,15 +158,23 @@ fun IsometricMap(
                         currentScale
                     )
                     val nowTap = System.currentTimeMillis()
+                    val tapRadius = (56f * currentSize.width.toFloat() / 1600f).coerceAtLeast(40f)
                     val flyHit = currentFlyRewards.firstOrNull { reward ->
                         val pos = flyPosition(reward, nowTap, transform, currentSize.width.toFloat())
                         val dx = offset.x - pos.x
                         val dy = offset.y - pos.y
-                        dx * dx + dy * dy < 48f * 48f
+                        dx * dx + dy * dy < tapRadius * tapRadius
                     }
                     if (flyHit != null) {
                         onFlyTap(flyHit.id)
                         return@detectTapGestures
+                    }
+                    if (currentSelectionLabel.isNotEmpty()) {
+                        val selectedObj = currentScene.objects.firstOrNull { it.uid == currentSelectedUid }
+                        if (selectedObj != null && selectionButtonRect(transform, selectedObj).contains(offset)) {
+                            onSelectionAction()
+                            return@detectTapGestures
+                        }
                     }
                     val hit = currentScene.hitTest(transform, offset)
                     if (hit != null) {
@@ -211,23 +251,55 @@ fun IsometricMap(
             val flyStart = if (reward.collectedAt > 0) reward.collectedAt else reward.bornAt + 4000L
             val untilFly = flyStart - nowDraw
             val jiggle = if (untilFly in 0L..1000L) 1.1f else 1f
+            val flyT = if (untilFly <= 0L) ((nowDraw - flyStart).toFloat() / 400f).coerceIn(0f, 1f) else 0f
             val icon = flyIcons[reward.kind]
+            val uiScale = size.width / 1600f
             if (icon != null) {
-                val iconSize = (34f * transform.zoom * jiggle).roundToInt()
+                val iconSize = ((56f - 22f * flyT) * uiScale * jiggle).roundToInt().coerceAtLeast(8)
                 drawImage(
                     icon,
                     dstOffset = IntOffset((pos.x - iconSize / 2f).roundToInt(), (pos.y - iconSize / 2f).roundToInt()),
                     dstSize = IntSize(iconSize, iconSize)
                 )
             }
-            val label = if (reward.kind == "xp") "+${reward.amount} XP" else "+${reward.amount}"
-            val paint = android.graphics.Paint().apply {
-                color = android.graphics.Color.WHITE
-                textSize = 24f * transform.zoom
-                isAntiAlias = true
-                textAlign = android.graphics.Paint.Align.CENTER
+            if (flyT > 0f) {
+                val label = if (reward.kind == "xp") "+${reward.amount} XP" else "+${reward.amount}"
+                val paint = android.graphics.Paint().apply {
+                    color = android.graphics.Color.WHITE
+                    textSize = 26f * uiScale
+                    isAntiAlias = true
+                    isFakeBoldText = true
+                    textAlign = android.graphics.Paint.Align.CENTER
+                }
+                drawContext.canvas.nativeCanvas.drawText(label, pos.x, pos.y - 30f * uiScale, paint)
             }
-            drawContext.canvas.nativeCanvas.drawText(label, pos.x, pos.y - 26f * transform.zoom, paint)
+        }
+        if (selectionActionLabel.isNotEmpty()) {
+            val selectedObj = scene.objects.firstOrNull { it.uid == selectedUid }
+            if (selectedObj != null) {
+                val rect = selectionButtonRect(transform, selectedObj)
+                drawRoundRect(
+                    color = if (selectionActionEnabled) Color(0xFFF7B500) else Color(0xFF9A8B74),
+                    topLeft = rect.topLeft,
+                    size = rect.size,
+                    cornerRadius = CornerRadius(18f, 18f)
+                )
+                drawRoundRect(
+                    color = Color(0xFF3E2708),
+                    topLeft = rect.topLeft,
+                    size = rect.size,
+                    cornerRadius = CornerRadius(18f, 18f),
+                    style = Stroke(width = 4f)
+                )
+                val paint = android.graphics.Paint().apply {
+                    color = if (selectionActionEnabled) android.graphics.Color.rgb(0x3E, 0x27, 0x08) else android.graphics.Color.rgb(0x4A, 0x3A, 0x28)
+                    textSize = 34f
+                    isAntiAlias = true
+                    isFakeBoldText = true
+                    textAlign = android.graphics.Paint.Align.CENTER
+                }
+                drawContext.canvas.nativeCanvas.drawText(selectionActionLabel, rect.center.x, rect.center.y + 12f, paint)
+            }
         }
         placement?.let { overlay ->
             overlay.cells.forEach { cell ->

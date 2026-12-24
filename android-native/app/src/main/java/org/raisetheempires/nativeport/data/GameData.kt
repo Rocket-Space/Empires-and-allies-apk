@@ -239,6 +239,12 @@ data class GameEvent(
 )
 
 @Serializable
+data class LevelDef(
+    val level: Int = 0,
+    @SerialName("required_xp") val requiredXp: Long = 0
+)
+
+@Serializable
 data class SpriteEntry(
     val swf: String = "",
     val symbol: String = "",
@@ -279,6 +285,8 @@ class GameData(private val context: Context) {
     fun buildCategories(): List<BuildCategory> = json.decodeFromString(read("game-data/build_categories.json"))
 
     fun inventoryCategories(): List<InventoryCategory> = json.decodeFromString(read("game-data/inventory_categories.json"))
+
+    fun levels(): List<LevelDef> = json.decodeFromString(read("game-data/levels.json"))
 
     fun localization(): Map<String, LocalizedText> {
         val file = if (Locale.getDefault().language == "es") "game-data/localization_es.json" else "game-data/localization.json"
