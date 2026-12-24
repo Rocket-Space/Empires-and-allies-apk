@@ -549,6 +549,20 @@ impl Engine {
         }
     }
 
+    fn is_clearable(&self, building: &empires_buildings::Building) -> bool {
+        if building.state == BuildingState::Damaged {
+            return true;
+        }
+        self.catalog
+            .get(&building.def_id)
+            .map(|def| {
+                !def.non_removable
+                    && (def.store_type.is_empty()
+                        || (def.store_type == "Buildable" && def.subtype == "prop"))
+            })
+            .unwrap_or(true)
+    }
+
     fn spend_energy(&mut self, amount: i64) -> Result<(), String> {
         if self.wallet.get(Resource::Energy) < amount {
             return Err("no_energy".into());
@@ -636,11 +650,7 @@ impl Engine {
             return vec![Event::Rejected { reason: format!("unknown building {uid}") }];
         };
         let valid = match action {
-            "remove" => self
-                .catalog
-                .get(&building.def_id)
-                .map(|def| !def.non_removable || building.state == BuildingState::Damaged)
-                .unwrap_or(true),
+            "remove" => self.is_clearable(&building),
             "collect" => building.pending > 0,
             "step" => building.state == BuildingState::Constructing && building.build_phase < 3,
             _ => false,
@@ -876,7 +886,7 @@ impl Engine {
                     production_amount: production.map(|entry| entry.amount),
                     training_unit: building.training.as_ref().map(|job| job.unit_id.clone()),
                     training_ready_in_ms: building.training.as_ref().map(|job| job.finish_at_ms.saturating_sub(self.clock_ms)),
-                    removable: def.map(|entry| !entry.non_removable || building.state == BuildingState::Damaged).unwrap_or(true),
+                    removable: self.is_clearable(building),
                     repairable: building.state == BuildingState::Damaged,
                     damaged: building.state == BuildingState::Damaged,
                     build_phase: building.build_phase,

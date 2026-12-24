@@ -71,6 +71,10 @@ pub struct BuildingDef {
     pub produces_rare: i64,
     #[serde(default)]
     pub produces_xp: i64,
+    #[serde(default)]
+    pub store_type: String,
+    #[serde(default)]
+    pub subtype: String,
 }
 
 #[derive(Debug, Clone, Default, Serialize, Deserialize)]
@@ -416,7 +420,10 @@ impl Buildings {
     pub fn remove(&mut self, uid: u64, grid: &mut Grid, catalog: &Catalog) -> Result<Building, BuildError> {
         let building = self.items.get(&uid).cloned().ok_or(BuildError::UnknownUid(uid))?;
         let def = catalog.get(&building.def_id).ok_or_else(|| BuildError::Unknown(building.def_id.clone()))?;
-        if def.non_removable && building.state != BuildingState::Damaged {
+        let clearable = building.state == BuildingState::Damaged
+            || def.store_type.is_empty()
+            || (def.store_type == "Buildable" && def.subtype == "prop");
+        if !clearable || (def.non_removable && building.state != BuildingState::Damaged) {
             return Err(BuildError::NotRemovable(uid));
         }
         grid.release(building.origin, (def.width, def.height));
