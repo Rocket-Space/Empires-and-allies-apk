@@ -68,18 +68,40 @@ def primary_image(item):
     return None
 
 
-def build(items):
+def store_image(item):
+    if item.get("type") in ("building", "Buildable"):
+        return primary_image(item)
+    images = item.findall("image")
+    for preferred in ("icon", "sw", "Active", "Placing"):
+        for image in images:
+            url = image.get("url")
+            if image.get("name") == preferred and url and ".swf/" in url:
+                return url
+    for image in images:
+        url = image.get("url")
+        if url and ".swf/" in url:
+            return url
+    return None
+
+
+def build(items, wanted=None):
     buildings = []
+    seen = set()
     for item in items:
-        if item.get("type") != "building":
+        if item.get("type") == "buildmenuproxy":
             continue
+        if wanted is not None and item.get("type") != "building" and (item.get("type"), item.get("subtype")) not in wanted:
+            continue
+        if item.get("name") in seen:
+            continue
+        seen.add(item.get("name"))
         values = defines_of(item)
         cost, other = cost_of(item.find("cost"))
         maturing = duration_ms(values.get("$MaturingDuration"))
         coins = values.get("$CollectingTaxesCoins")
         production = None
         production_status = "UNRECOVERED"
-        if coins and maturing:
+        if item.get("type") == "building" and coins and maturing:
             try:
                 amount = int(coins)
             except ValueError:
@@ -102,7 +124,9 @@ def build(items):
             "production": production,
             "production_status": production_status,
             "required_level": to_int(item.findtext("requiredLevel"), 1),
-            "image": primary_image(item),
+            "required_workers": to_int(item.findtext("requiredWorkers"), 0),
+            "store_type": item.get("type") or "",
+            "image": store_image(item),
         })
     return buildings
 
@@ -221,7 +245,17 @@ def main():
 
     settings = ET.parse(ROOT / args.settings).getroot()
     items = list(settings.find("items"))
-    buildings = build(items)
+    build_categories_element = settings.find("buildCategories")
+    wanted = set()
+    if build_categories_element is not None:
+        for category in build_categories_element:
+            for entry in category.findall("./types/type"):
+                if entry.get("name") == "buildmenuproxy":
+                    continue
+                for subtype in (entry.get("subtypes") or "").split(";"):
+                    if subtype:
+                        wanted.add((entry.get("name"), subtype))
+    buildings = build(items, wanted)
     if args.previous_buildings and Path(args.previous_buildings).exists():
         previous = json.loads(Path(args.previous_buildings).read_text(encoding="utf-8"))
         current = {entry["id"]: entry for entry in buildings}
@@ -238,7 +272,10 @@ def main():
             })
     for building in buildings:
         building["trains"] = trainers.get(building["name"], [])
-        if not building.get("upgrades"):
+        if not building.get("upgrades") and building.get("store_type") not in ("building",) and building.get("subtype") not in ("decoration", "road"):
+            building["upgrades"] = []
+            building["upgrade_status"] = "PROVISIONAL"
+        elif not building.get("upgrades"):
             upgrades = []
             for level in range(2, 6):
                 multiplier = level - 1
@@ -257,20 +294,27 @@ def main():
     missions = build_missions(ROOT / args.quests)
     tutorial = build_tutorial(ROOT / args.settings)
     categories = []
-    build_categories = settings.find("buildCategories")
-    if build_categories is not None:
-        for category in build_categories:
+    if build_categories_element is not None:
+        catalog_ids = {building["id"] for building in buildings}
+        for category in build_categories_element:
             subtypes = set()
+            ids = []
             for entry in category.findall("./types/type"):
-                if entry.get("name") == "building":
-                    subtypes.update((entry.get("subtypes") or "").split(";"))
-            ids = [building["id"] for building in buildings if building.get("subtype") in subtypes]
+                if entry.get("name") == "buildmenuproxy":
+                    continue
+                subs = [subtype for subtype in (entry.get("subtypes") or "").split(";") if subtype]
+                subtypes.update(subs)
+                for item in items:
+                    if item.get("type") == entry.get("name") and item.get("subtype") in subs and item.get("name") in catalog_ids and item.get("name") not in ids:
+                        ids.append(item.get("name"))
             if ids:
                 label = category.get("label") or "Otros"
+                icon_url = category.get("icon") or ""
                 categories.append({
                     "id": label.lower().replace(" ", "_").replace("!", ""),
                     "label": label,
                     "display_key": category.get("displayKey") or "",
+                    "icon": icon_url.split(".swf/")[-1] if ".swf/" in icon_url else None,
                     "subtypes": sorted(subtypes),
                     "buildings": ids,
                 })

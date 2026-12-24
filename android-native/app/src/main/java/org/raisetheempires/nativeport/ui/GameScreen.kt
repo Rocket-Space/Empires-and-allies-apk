@@ -3,8 +3,12 @@ package org.raisetheempires.nativeport.ui
 import android.content.Context
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.lazy.grid.GridCells
+import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
+import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -31,6 +35,7 @@ import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
@@ -42,8 +47,14 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.ColorFilter
+import androidx.compose.ui.graphics.ColorMatrix
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
@@ -561,46 +572,298 @@ private fun BuildOverlay(
     val active = remember(categories) { mutableStateOf(categories.firstOrNull()?.id ?: "") }
     val byId = remember(buildings) { buildings.associateBy { it.id } }
     val visible = categories.firstOrNull { it.id == active.value }?.buildings?.mapNotNull { byId[it] } ?: emptyList()
-    Box(modifier = Modifier.fillMaxSize().background(Color(0x77000000)), contentAlignment = Alignment.BottomCenter) {
-        Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1B2631)), modifier = Modifier.fillMaxSize()) {
-            Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
-                    Text("Construir", color = Color.White, style = MaterialTheme.typography.titleMedium)
-                    TextButton(onClick = onClose) { Text("Cerrar") }
+    val filtered = visible.filter { query.isBlank() || it.name.contains(query, ignoreCase = true) }
+    val activeCategory = categories.firstOrNull { it.id == active.value }
+    Box(modifier = Modifier.fillMaxSize().background(Color(0xB31A0F08))) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(6.dp)
+                .background(Color(0xFF7C4A1E), RoundedCornerShape(10.dp))
+                .border(3.dp, Color(0xFFF2C96B), RoundedCornerShape(10.dp))
+                .padding(8.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Brush.verticalGradient(listOf(Color(0xFFFBEEC2), Color(0xFFF0C978))), RoundedCornerShape(8.dp))
+                    .padding(vertical = 10.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                Box(
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .padding(start = 6.dp, top = 2.dp)
+                        .size(7.dp)
+                        .background(Color(0xFF8A6A3A), CircleShape)
+                )
+                Box(
+                    modifier = Modifier
+                        .align(Alignment.BottomStart)
+                        .padding(start = 6.dp, bottom = 2.dp)
+                        .size(7.dp)
+                        .background(Color(0xFF8A6A3A), CircleShape)
+                )
+                Text(
+                    "Construir",
+                    color = Color(0xFF7A4A21),
+                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                )
+                Box(
+                    modifier = Modifier
+                        .align(Alignment.CenterEnd)
+                        .padding(end = 8.dp)
+                        .size(36.dp)
+                        .background(Color(0xFFC0392B), RoundedCornerShape(6.dp))
+                        .clickable(onClick = onClose),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text("×", color = Color.White, style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold))
                 }
+            }
+            Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                categories.forEach { category ->
+                    val tabSelected = category.id == active.value
+                    val tabIcon = remember(category.id, category.icon) {
+                        sprites.image(category.icon ?: if (category.id == "new") "GoldStar_42.png" else null)
+                    }
+                    Column(
+                        modifier = Modifier
+                            .width(68.dp)
+                            .background(if (tabSelected) Color(0xFFF7E3B0) else Color.Transparent, RoundedCornerShape(8.dp))
+                            .clickable { active.value = category.id }
+                            .padding(vertical = 4.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(2.dp)
+                    ) {
+                        if (tabIcon != null) {
+                            Image(bitmap = tabIcon, contentDescription = buildCategoryLabel(category), modifier = Modifier.size(38.dp))
+                        } else {
+                            Text(
+                                buildCategoryLabel(category).take(1),
+                                color = if (tabSelected) Color(0xFF5A3410) else Color(0xFFF3DCA8),
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                                modifier = Modifier.size(38.dp),
+                                textAlign = TextAlign.Center
+                            )
+                        }
+                        Text(
+                            buildCategoryLabel(category),
+                            color = if (tabSelected) Color(0xFF5A3410) else Color(0xFFF3DCA8),
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = if (tabSelected) FontWeight.Bold else FontWeight.Normal),
+                            maxLines = 1
+                        )
+                    }
+                }
+            }
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    activeCategory?.let { buildCategoryLabel(it) } ?: "",
+                    color = Color(0xFFFBEEC2),
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                )
                 OutlinedTextField(
                     value = query,
                     onValueChange = onQuery,
                     label = { Text("Buscar") },
                     singleLine = true,
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier.width(170.dp),
+                    colors = OutlinedTextFieldDefaults.colors(
+                        focusedTextColor = Color.White,
+                        unfocusedTextColor = Color.White,
+                        focusedLabelColor = Color(0xFFFBEEC2),
+                        unfocusedLabelColor = Color(0xFFFBEEC2),
+                        focusedBorderColor = Color(0xFFF2C96B),
+                        unfocusedBorderColor = Color(0xFFF2C96B)
+                    )
                 )
-                Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                    categories.forEach { category ->
-                        Button(
-                            onClick = { active.value = category.id },
-                            colors = ButtonDefaults.buttonColors(containerColor = if (category.id == active.value) Color(0xFFC9A227) else Color(0xFF2F5D43))
-                        ) { Text(category.label, style = MaterialTheme.typography.labelSmall) }
-                    }
-                }
-                Column(modifier = Modifier.weight(1f).verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    visible.filter { query.isBlank() || it.name.contains(query, ignoreCase = true) }.take(40).forEach { def ->
-                        val locked = level < def.requiredLevel
-                        val icon = remember(def.image) { def.image?.substringAfter(".swf/", "")?.let { sprites.image(it, "building") } }
-                        Button(
-                            onClick = { onSelect(def) },
-                            enabled = !locked,
-                            modifier = Modifier.fillMaxWidth(),
-                            colors = ButtonDefaults.buttonColors(containerColor = if (selected?.id == def.id) Color(0xFFC9A227) else Color(0xFF2F5D43))
-                        ) {
-                            if (icon != null) Image(bitmap = icon, contentDescription = def.name, modifier = Modifier.size(40.dp))
-                            Text(
-                                " ${def.name} ${def.width}x${def.height}  ${def.cost.joinToString { "${it.resource}:${it.value}" }}  ${def.production?.let { "+${it.amount} ${it.resource}" } ?: ""}  ${if (locked) "Nv ${def.requiredLevel}" else "${def.buildMsStatus} ${formatMs(def.buildMs)}"}",
-                                style = MaterialTheme.typography.labelSmall
+            }
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .background(Color(0xFF4E3016), RoundedCornerShape(8.dp))
+                    .border(2.dp, Color(0xFF2E1B0C), RoundedCornerShape(8.dp))
+            ) {
+                if (filtered.isEmpty()) {
+                    Text(
+                        "Sin artículos",
+                        color = Color(0xFFFBEEC2),
+                        style = MaterialTheme.typography.bodyMedium,
+                        modifier = Modifier.align(Alignment.Center)
+                    )
+                } else {
+                    LazyVerticalGrid(
+                        columns = GridCells.Adaptive(150.dp),
+                        contentPadding = PaddingValues(8.dp),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp),
+                        modifier = Modifier.fillMaxSize()
+                    ) {
+                        items(filtered, key = { it.id }) { def ->
+                            BuildCard(
+                                def = def,
+                                sprites = sprites,
+                                level = level,
+                                selected = selected?.id == def.id,
+                                onSelect = onSelect
                             )
                         }
                     }
                 }
+            }
+        }
+    }
+}
+
+private fun spriteSymbol(image: String?): String? {
+    if (image.isNullOrBlank()) return null
+    return if (image.contains(".swf/")) image.substringAfter(".swf/") else image.substringAfterLast("/")
+}
+
+private fun costIconSymbol(resource: String): String? = when (resource) {
+    "coins" -> "Coins_96.png"
+    "wood" -> "WoodStack_04_96.png"
+    "oil" -> "Oil_96.png"
+    "energy" -> "Energy_96.png"
+    "aluminum" -> "Aluminum_96.png"
+    "copper" -> "Copper_96.png"
+    "gold" -> "Gold_96.png"
+    "iron" -> "Iron_96.png"
+    "uranium" -> "Uranium_96.png"
+    "cash" -> "EmpirePoints_60.png"
+    else -> null
+}
+
+private fun buildCategoryLabel(category: BuildCategory): String = when (category.id) {
+    "new" -> "Nuevos Artículos"
+    "houses" -> "Viviendas"
+    "military" -> "Militar"
+    "industry" -> "Industria"
+    "government" -> "Gobierno"
+    "units" -> "Unidades"
+    "resources" -> "Recursos"
+    "power-ups" -> "Potenciadores"
+    "decorations" -> "Decoraciones"
+    "expansions" -> "Expansión"
+    else -> category.label
+}
+
+@Composable
+private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, selected: Boolean, onSelect: (BuildingDef) -> Unit) {
+    val cash = def.otherCost["cash"] ?: 0L
+    val levelLocked = level < def.requiredLevel
+    val populationLocked = def.requiredWorkers > 0
+    val locked = levelLocked || populationLocked
+    val requirement = when {
+        levelLocked -> "Nv ${def.requiredLevel}"
+        populationLocked -> "Población ${def.requiredWorkers}"
+        else -> ""
+    }
+    val icon = remember(def.image) { spriteSymbol(def.image)?.let { sprites.image(it, "building") } }
+    val badge = remember("EmpirePoints_60.png") { sprites.image("EmpirePoints_60.png") }
+    val desaturated = remember { ColorMatrix().apply { setToSaturation(0f) } }
+    Column(
+        modifier = Modifier
+            .background(if (locked) Color(0xFFD9D2C0) else Color(0xFFFEF8E7), RoundedCornerShape(8.dp))
+            .border(if (selected) 3.dp else 2.dp, if (selected) Color(0xFFF7B500) else Color(0xFF8A5A2B), RoundedCornerShape(8.dp))
+            .padding(6.dp),
+        verticalArrangement = Arrangement.spacedBy(4.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(
+            def.name,
+            color = Color(0xFF4A2E18),
+            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+            textAlign = TextAlign.Center,
+            maxLines = 2,
+            modifier = Modifier.fillMaxWidth().height(30.dp)
+        )
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(78.dp)
+                .background(if (locked) Color(0xFFCFC8B4) else Color(0xFFFFFDF4), RoundedCornerShape(6.dp)),
+            contentAlignment = Alignment.Center
+        ) {
+            if (icon != null) {
+                Image(
+                    bitmap = icon,
+                    contentDescription = def.name,
+                    modifier = Modifier.size(92.dp),
+                    contentScale = ContentScale.Fit,
+                    colorFilter = if (locked) ColorFilter.colorMatrix(desaturated) else null,
+                    alpha = if (locked) 0.65f else 1f
+                )
+            } else {
+                Text(
+                    def.name.firstOrNull()?.toString() ?: "?",
+                    color = Color(0xFF8A6A3A),
+                    style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.Bold)
+                )
+            }
+        }
+        Row(
+            modifier = Modifier.fillMaxWidth().height(20.dp),
+            horizontalArrangement = Arrangement.Center,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            if (!locked) {
+                def.cost.filter { it.value > 0 }.forEach { amount ->
+                    val symbol = costIconSymbol(amount.resource)
+                    if (symbol != null) {
+                        val costIcon = remember(symbol) { sprites.image(symbol) }
+                        if (costIcon != null) {
+                            Image(bitmap = costIcon, contentDescription = amount.resource, modifier = Modifier.size(16.dp))
+                            Text(" ${amount.value}", color = Color(0xFF4A2E18), style = MaterialTheme.typography.labelSmall)
+                        } else {
+                            Text("${amount.resource} ${amount.value}", color = Color(0xFF4A2E18), style = MaterialTheme.typography.labelSmall)
+                        }
+                    } else {
+                        Text("${amount.resource} ${amount.value}", color = Color(0xFF4A2E18), style = MaterialTheme.typography.labelSmall)
+                    }
+                }
+                if (def.cost.none { it.value > 0 } && cash == 0L) {
+                    Text("—", color = Color(0xFF8A6A3A), style = MaterialTheme.typography.labelSmall)
+                }
+            }
+        }
+        Button(
+            onClick = { onSelect(def) },
+            enabled = !locked,
+            modifier = Modifier.fillMaxWidth(),
+            contentPadding = PaddingValues(horizontal = 4.dp, vertical = 2.dp),
+            shape = RoundedCornerShape(6.dp),
+            colors = ButtonDefaults.buttonColors(
+                containerColor = if (cash > 0L) Color(0xFF7CB342) else Color(0xFFF7B500),
+                contentColor = Color(0xFF3E2708),
+                disabledContainerColor = Color(0xFF9A8B74),
+                disabledContentColor = Color(0xFF4A3A28)
+            )
+        ) {
+            if (locked) {
+                Text(
+                    requirement,
+                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                )
+            } else if (cash > 0L) {
+                Text(
+                    "Comprar por $cash",
+                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                )
+                if (badge != null) {
+                    Image(bitmap = badge, contentDescription = null, modifier = Modifier.size(16.dp).padding(start = 2.dp))
+                }
+            } else {
+                Text(
+                    "Construir",
+                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                )
             }
         }
     }

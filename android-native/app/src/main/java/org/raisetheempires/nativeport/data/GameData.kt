@@ -16,9 +16,11 @@ data class BuildingDef(
     @SerialName("build_ms") val buildMs: Long = 0,
     @SerialName("build_ms_status") val buildMsStatus: String = "UNRECOVERED",
     val cost: List<ResourceAmount> = emptyList(),
+    @SerialName("other_cost") val otherCost: Map<String, Long> = emptyMap(),
     val production: ProductionDef? = null,
     @SerialName("production_status") val productionStatus: String = "UNRECOVERED",
     @SerialName("required_level") val requiredLevel: Int = 1,
+    @SerialName("required_workers") val requiredWorkers: Int = 0,
     val image: String? = null
 )
 
@@ -64,6 +66,7 @@ data class BuildCategory(
     val id: String = "",
     val label: String = "",
     @SerialName("display_key") val displayKey: String = "",
+    val icon: String? = null,
     val subtypes: List<String> = emptyList(),
     val buildings: List<String> = emptyList()
 )
