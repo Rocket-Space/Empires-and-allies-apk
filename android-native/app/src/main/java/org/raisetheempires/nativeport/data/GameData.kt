@@ -43,6 +43,7 @@ data class ProductionDef(
 @Serializable
 data class UnitDef(
     val id: String = "",
+    @SerialName("display_name") val displayName: String = "",
     val code: String = "",
     val kind: String = "",
     @SerialName("unit_type") val unitType: String = "",

@@ -300,7 +300,7 @@ fun GameScreen(context: Context) {
         }
 
         if (showStorage) {
-            StorageOverlay(snapshot, onClose = { showStorage = false })
+            InventoryOverlay(snapshot, sprites, units, ::localize, onClose = { showStorage = false })
         }
 
         if (showWorld) {
@@ -495,14 +495,255 @@ private fun OverlayCard(title: String, onClose: () -> Unit, content: @Composable
 }
 
 @Composable
-private fun StorageOverlay(snapshot: Snapshot, onClose: () -> Unit) {
-    OverlayCard(stringResource(R.string.storage_title), onClose) {
-        Text(stringResource(R.string.units), color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
-        if (snapshot.units.isEmpty()) Text(stringResource(R.string.no_units), color = Color(0xFFB7D5E8))
-        snapshot.units.forEach { (name, count) -> Text("$name: $count", color = Color(0xFFE8F0F5)) }
-        Text(stringResource(R.string.inventory), color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
-        if (snapshot.inventory.isEmpty()) Text(stringResource(R.string.no_items), color = Color(0xFFB7D5E8))
-        snapshot.inventory.forEach { (name, count) -> Text("$name: $count", color = Color(0xFFE8F0F5)) }
+private fun InventoryOverlay(snapshot: Snapshot, sprites: SpriteRepository, units: List<UnitDef>, localize: (String?) -> String, onClose: () -> Unit) {
+    var tab by remember { mutableStateOf("army") }
+    val tabs = listOf(
+        Triple("army", R.string.inventory_land, "LandAntiTankLvl01_48.png"),
+        Triple("navy", R.string.inventory_sea, "Bldgs_Blds_Deep_Sea_Drill_ship_SW.png"),
+        Triple("air", R.string.inventory_air, "Unit_Air_SpectreGunShip_Ground_SW.png"),
+        Triple("contracts", R.string.inventory_contracts, null),
+        Triple("rewards", R.string.inventory_rewards, "GoldStar_42.png")
+    )
+    Box(modifier = Modifier.fillMaxSize().background(Color(0xB31A0F08))) {
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(6.dp)
+                .background(Color(0xFF7C4A1E), RoundedCornerShape(10.dp))
+                .border(3.dp, Color(0xFFF2C96B), RoundedCornerShape(10.dp))
+                .padding(8.dp),
+            verticalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(Brush.verticalGradient(listOf(Color(0xFFFBEEC2), Color(0xFFF0C978))), RoundedCornerShape(8.dp))
+                    .padding(vertical = 6.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    stringResource(R.string.inventory),
+                    color = Color(0xFF7A4A21),
+                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
+                )
+                Box(
+                    modifier = Modifier
+                        .align(Alignment.CenterEnd)
+                        .padding(end = 8.dp)
+                        .size(30.dp)
+                        .background(Color(0xFFC0392B), RoundedCornerShape(6.dp))
+                        .clickable(onClick = onClose),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text("×", color = Color.White, style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold))
+                }
+            }
+            Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                tabs.forEach { (id, labelRes, iconSymbol) ->
+                    val tabSelected = tab == id
+                    val tabIcon = remember(iconSymbol) { iconSymbol?.let { sprites.image(it) } }
+                    Column(
+                        modifier = Modifier
+                            .width(56.dp)
+                            .background(if (tabSelected) Color(0xFFF7E3B0) else Color.Transparent, RoundedCornerShape(8.dp))
+                            .clickable { tab = id }
+                            .padding(vertical = 4.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(2.dp)
+                    ) {
+                        if (tabIcon != null) {
+                            Image(bitmap = tabIcon, contentDescription = stringResource(labelRes), modifier = Modifier.size(30.dp))
+                        } else {
+                            Text(
+                                stringResource(labelRes).take(1),
+                                color = if (tabSelected) Color(0xFF5A3410) else Color(0xFFF3DCA8),
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                                modifier = Modifier.size(30.dp),
+                                textAlign = TextAlign.Center
+                            )
+                        }
+                        Text(
+                            stringResource(labelRes),
+                            color = if (tabSelected) Color(0xFF5A3410) else Color(0xFFF3DCA8),
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = if (tabSelected) FontWeight.Bold else FontWeight.Normal),
+                            maxLines = 1
+                        )
+                    }
+                }
+            }
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .background(Color(0xFF4E3016), RoundedCornerShape(8.dp))
+                    .border(2.dp, Color(0xFF2E1B0C), RoundedCornerShape(8.dp))
+            ) {
+                when (tab) {
+                    "contracts" -> {
+                        val entries = snapshot.inventory.entries.toList()
+                        if (entries.isEmpty()) {
+                            Text(
+                                stringResource(R.string.no_items),
+                                color = Color(0xFFFBEEC2),
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.align(Alignment.Center)
+                            )
+                        } else {
+                            LazyVerticalGrid(
+                                columns = GridCells.Adaptive(118.dp),
+                                contentPadding = PaddingValues(6.dp),
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                verticalArrangement = Arrangement.spacedBy(6.dp),
+                                modifier = Modifier.fillMaxSize()
+                            ) {
+                                items(entries, key = { it.key }) { (name, count) ->
+                                    InventoryCard(
+                                        title = name.replace("_", " "),
+                                        subtitle = "×$count",
+                                        footer = null,
+                                        icon = null
+                                    )
+                                }
+                            }
+                        }
+                    }
+                    "rewards" -> {
+                        val completed = snapshot.missions.filter { it.status == "Completed" }
+                        if (completed.isEmpty()) {
+                            Text(
+                                stringResource(R.string.no_items),
+                                color = Color(0xFFFBEEC2),
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.align(Alignment.Center)
+                            )
+                        } else {
+                            LazyVerticalGrid(
+                                columns = GridCells.Adaptive(118.dp),
+                                contentPadding = PaddingValues(6.dp),
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                verticalArrangement = Arrangement.spacedBy(6.dp),
+                                modifier = Modifier.fillMaxSize()
+                            ) {
+                                items(completed, key = { it.id }) { mission ->
+                                    InventoryCard(
+                                        title = localize(mission.title),
+                                        subtitle = mission.id,
+                                        footer = stringResource(R.string.mission_completed),
+                                        icon = null
+                                    )
+                                }
+                            }
+                        }
+                    }
+                    else -> {
+                        val owned = units.filter { it.kind == tab && (snapshot.units[it.id] ?: 0) > 0 }
+                        if (owned.isEmpty()) {
+                            Text(
+                                stringResource(R.string.no_units),
+                                color = Color(0xFFFBEEC2),
+                                style = MaterialTheme.typography.bodyMedium,
+                                modifier = Modifier.align(Alignment.Center)
+                            )
+                        } else {
+                            LazyVerticalGrid(
+                                columns = GridCells.Adaptive(118.dp),
+                                contentPadding = PaddingValues(6.dp),
+                                horizontalArrangement = Arrangement.spacedBy(6.dp),
+                                verticalArrangement = Arrangement.spacedBy(6.dp),
+                                modifier = Modifier.fillMaxSize()
+                            ) {
+                                items(owned, key = { it.id }) { unit ->
+                                    val stored = snapshot.units[unit.id] ?: 0
+                                    val deployed = snapshot.objects.count { it.trainingUnit == unit.id }
+                                    InventoryUnitCard(unit = unit, stored = stored, deployed = deployed, sprites = sprites)
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun InventoryUnitCard(unit: UnitDef, stored: Long, deployed: Int, sprites: SpriteRepository) {
+    val icon = remember(unit.image) { spriteSymbol(unit.image)?.let { sprites.image(it, "unit") } }
+    InventoryCard(
+        title = unit.displayName.ifBlank { unit.id },
+        subtitle = stringResource(R.string.strength_line, unit.strength),
+        footer = if (stored == 0L && deployed > 0) {
+            stringResource(R.string.all_deployed)
+        } else {
+            "${stringResource(R.string.in_storage, stored)} · ${stringResource(R.string.deployed, deployed)}"
+        },
+        icon = icon
+    )
+}
+
+@Composable
+private fun InventoryCard(title: String, subtitle: String, footer: String?, icon: androidx.compose.ui.graphics.ImageBitmap?) {
+    Column(
+        modifier = Modifier
+            .background(Color(0xFFFEF8E7), RoundedCornerShape(8.dp))
+            .border(2.dp, Color(0xFF8A5A2B), RoundedCornerShape(8.dp))
+            .padding(4.dp),
+        verticalArrangement = Arrangement.spacedBy(2.dp),
+        horizontalAlignment = Alignment.CenterHorizontally
+    ) {
+        Text(
+            title,
+            color = Color(0xFF4A2E18),
+            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+            textAlign = TextAlign.Center,
+            maxLines = 2,
+            modifier = Modifier.fillMaxWidth().height(28.dp)
+        )
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(48.dp)
+                .background(Color(0xFFFFFDF4), RoundedCornerShape(6.dp)),
+            contentAlignment = Alignment.Center
+        ) {
+            if (icon != null) {
+                Image(
+                    bitmap = icon,
+                    contentDescription = title,
+                    modifier = Modifier.size(56.dp),
+                    contentScale = ContentScale.Fit
+                )
+            } else {
+                Text(
+                    title.firstOrNull()?.toString() ?: "?",
+                    color = Color(0xFF8A6A3A),
+                    style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.Bold)
+                )
+            }
+        }
+        Text(
+            subtitle,
+            color = Color(0xFF4A2E18),
+            style = MaterialTheme.typography.labelSmall,
+            maxLines = 1,
+            modifier = Modifier.height(16.dp)
+        )
+        if (footer != null) {
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(25.dp)
+                    .background(Color(0xFF7C4A1E), RoundedCornerShape(6.dp)),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    footer,
+                    color = Color(0xFFFBEEC2),
+                    style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                    maxLines = 1
+                )
+            }
+        }
     }
 }
 

@@ -20,7 +20,6 @@
     <string name="claim">Cobrar</string>
     <string name="build_title">Construir</string>
     <string name="map_title">Mapa</string>
-    <string name="storage_title">Almacén</string>
     <string name="selected_title">%1$s (%2$s) - %3$s nivel %4$d</string>
     <string name="ready_in">Listo en %1$s</string>
     <string name="production_line">Producción: %1$d %2$s</string>
@@ -42,4 +41,14 @@
     <string name="cat_powerups">Potenciadores</string>
     <string name="cat_decorations">Decoraciones</string>
     <string name="cat_expansions">Expansión</string>
+    <string name="inventory_land">Tierra</string>
+    <string name="inventory_sea">Mar</string>
+    <string name="inventory_air">Aire</string>
+    <string name="inventory_contracts">Contratos</string>
+    <string name="inventory_rewards">Recompensas</string>
+    <string name="in_storage">Almacén: %1$d</string>
+    <string name="deployed">Desplegadas: %1$d</string>
+    <string name="all_deployed">Todas las unidades colocadas</string>
+    <string name="strength_line">Fuerza %1$d</string>
+    <string name="mission_completed">Completada</string>
 </resources>

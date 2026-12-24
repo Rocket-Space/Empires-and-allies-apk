@@ -140,6 +140,13 @@ def build(items, wanted=None):
 
 
 def build_units(items):
+    menu_names = {}
+    locale_path = ROOT / "assets/32995/en_US.xml"
+    if locale_path.is_file():
+        for string in ET.parse(locale_path).getroot().iter("string"):
+            original = string.find("original")
+            if original is not None and original.text:
+                menu_names[string.get("key")] = original.text.strip()
     units = {}
     duplicates = 0
     for item in items:
@@ -156,6 +163,7 @@ def build_units(items):
         unit_info = item.find("unit")
         units[name] = {
             "id": name,
+            "display_name": menu_names.get(f"{name}_menuName") or name.replace("_", " "),
             "code": item.get("code") or "",
             "kind": item.get("subtype"),
             "unit_type": unit_info.get("type") if unit_info is not None else "",

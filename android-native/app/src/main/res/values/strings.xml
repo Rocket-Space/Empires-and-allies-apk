@@ -20,7 +20,6 @@
     <string name="claim">Claim</string>
     <string name="build_title">Build</string>
     <string name="map_title">Map</string>
-    <string name="storage_title">Storage</string>
     <string name="selected_title">%1$s (%2$s) - %3$s level %4$d</string>
     <string name="ready_in">Ready in %1$s</string>
     <string name="production_line">Production: %1$d %2$s</string>
@@ -42,4 +41,14 @@
     <string name="cat_powerups">Power-Ups!</string>
     <string name="cat_decorations">Decorations</string>
     <string name="cat_expansions">Expansions</string>
+    <string name="inventory_land">Land</string>
+    <string name="inventory_sea">Sea</string>
+    <string name="inventory_air">Air</string>
+    <string name="inventory_contracts">Contracts</string>
+    <string name="inventory_rewards">Rewards</string>
+    <string name="in_storage">Storage: %1$d</string>
+    <string name="deployed">Deployed: %1$d</string>
+    <string name="all_deployed">All units deployed</string>
+    <string name="strength_line">Strength %1$d</string>
+    <string name="mission_completed">Completed</string>
 </resources>
