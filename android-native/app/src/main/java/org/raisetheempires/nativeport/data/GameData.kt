@@ -4,6 +4,7 @@ import android.content.Context
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
+import java.util.Locale
 
 @Serializable
 data class BuildingDef(
@@ -232,5 +233,8 @@ class GameData(private val context: Context) {
 
     fun buildCategories(): List<BuildCategory> = json.decodeFromString(read("game-data/build_categories.json"))
 
-    fun localization(): Map<String, LocalizedText> = json.decodeFromString(read("game-data/localization.json"))
+    fun localization(): Map<String, LocalizedText> {
+        val file = if (Locale.getDefault().language == "es") "game-data/localization_es.json" else "game-data/localization.json"
+        return json.decodeFromString(read(file))
+    }
 }

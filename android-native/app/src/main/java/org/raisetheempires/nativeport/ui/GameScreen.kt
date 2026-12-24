@@ -52,6 +52,7 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.ColorFilter
 import androidx.compose.ui.graphics.ColorMatrix
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -59,6 +60,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
+import org.raisetheempires.nativeport.R
 import org.raisetheempires.nativeport.audio.GameAudio
 import org.raisetheempires.nativeport.data.BuildingDef
 import org.raisetheempires.nativeport.data.BuildCategory
@@ -324,8 +326,8 @@ fun GameScreen(context: Context) {
                     placement = null
                     buildDef = null
                     showBuild = false
-                }) { Text("Construir aqui") }
-                TextButton(onClick = { placement = null; buildDef = null }) { Text("Cancelar") }
+                }) { Text(stringResource(R.string.build_here)) }
+                TextButton(onClick = { placement = null; buildDef = null }) { Text(stringResource(R.string.cancel)) }
             }
         }
 
@@ -341,15 +343,15 @@ fun GameScreen(context: Context) {
     if (showSkipConfirm) {
         AlertDialog(
             onDismissRequest = { showSkipConfirm = false },
-            title = { Text("Saltar tutorial") },
-            text = { Text("El tutorial guarda el progreso. Saltarlo lo marca como omitido de forma permanente en esta partida.") },
+            title = { Text(stringResource(R.string.skip_tutorial_title)) },
+            text = { Text(stringResource(R.string.skip_tutorial_body)) },
             confirmButton = {
                 TextButton(onClick = {
                     showSkipConfirm = false
                     applyResult(engine.skipTutorial())
-                }) { Text("Saltar") }
+                }) { Text(stringResource(R.string.skip)) }
             },
-            dismissButton = { TextButton(onClick = { showSkipConfirm = false }) { Text("Cancelar") } }
+            dismissButton = { TextButton(onClick = { showSkipConfirm = false }) { Text(stringResource(R.string.cancel)) } }
         )
     }
 }
@@ -424,12 +426,12 @@ private fun ScarlettDialog(tutorial: TutorialSnapshot, sprites: SpriteRepository
 private fun TutorialActions(tutorial: TutorialSnapshot, onEvent: (String) -> Unit, onSkip: () -> Unit) {
     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
         if (tutorial.waiting.any { it == "episode_continue" || it == "speech_popup_continue" }) {
-            Button(onClick = { onEvent(if ("episode_continue" in tutorial.waiting) "episode_continue" else "speech_popup_continue") }) { Text("Continuar") }
+            Button(onClick = { onEvent(if ("episode_continue" in tutorial.waiting) "episode_continue" else "speech_popup_continue") }) { Text(stringResource(R.string.continue_button)) }
         }
         if (tutorial.waiting.any { it == "task_click" }) {
-            Button(onClick = { onEvent("task_click") }) { Text("Ver mision") }
+            Button(onClick = { onEvent("task_click") }) { Text(stringResource(R.string.view_mission)) }
         }
-        TextButton(onClick = onSkip) { Text("Saltar", color = Color(0xFF3B2A1A)) }
+        TextButton(onClick = onSkip) { Text(stringResource(R.string.skip), color = Color(0xFF3B2A1A)) }
     }
 }
 
@@ -489,7 +491,7 @@ private fun OverlayCard(title: String, onClose: () -> Unit, content: @Composable
             Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
                     Text(title, color = Color.White, style = MaterialTheme.typography.titleMedium)
-                    TextButton(onClick = onClose) { Text("Cerrar") }
+                    TextButton(onClick = onClose) { Text(stringResource(R.string.close)) }
                 }
                 content()
             }
@@ -499,22 +501,22 @@ private fun OverlayCard(title: String, onClose: () -> Unit, content: @Composable
 
 @Composable
 private fun StorageOverlay(snapshot: Snapshot, onClose: () -> Unit) {
-    OverlayCard("Almacen", onClose) {
-        Text("Unidades", color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
-        if (snapshot.units.isEmpty()) Text("Sin unidades", color = Color(0xFFB7D5E8))
+    OverlayCard(stringResource(R.string.storage_title), onClose) {
+        Text(stringResource(R.string.units), color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
+        if (snapshot.units.isEmpty()) Text(stringResource(R.string.no_units), color = Color(0xFFB7D5E8))
         snapshot.units.forEach { (name, count) -> Text("$name: $count", color = Color(0xFFE8F0F5)) }
-        Text("Inventario", color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
-        if (snapshot.inventory.isEmpty()) Text("Sin objetos", color = Color(0xFFB7D5E8))
+        Text(stringResource(R.string.inventory), color = Color(0xFF9AC5FF), style = MaterialTheme.typography.labelLarge)
+        if (snapshot.inventory.isEmpty()) Text(stringResource(R.string.no_items), color = Color(0xFFB7D5E8))
         snapshot.inventory.forEach { (name, count) -> Text("$name: $count", color = Color(0xFFE8F0F5)) }
     }
 }
 
 @Composable
 private fun WorldOverlay(snapshot: Snapshot, onClose: () -> Unit) {
-    OverlayCard("Mapa", onClose) {
-        Text("Objetos en la isla: ${snapshot.objects.size}", color = Color(0xFFE8F0F5))
-        Text("Nivel: ${snapshot.level}  XP: ${snapshot.xp}", color = Color(0xFFE8F0F5))
-        Text("Misiones activas: ${snapshot.missions.size}", color = Color(0xFFE8F0F5))
+    OverlayCard(stringResource(R.string.map_title), onClose) {
+        Text(stringResource(R.string.objects_on_island, snapshot.objects.size), color = Color(0xFFE8F0F5))
+        Text(stringResource(R.string.level_xp, snapshot.level, snapshot.xp), color = Color(0xFFE8F0F5))
+        Text(stringResource(R.string.active_missions, snapshot.missions.size), color = Color(0xFFE8F0F5))
         snapshot.wallet.forEach { (name, value) -> Text("$name: $value", color = Color(0xFFB7D5E8)) }
     }
 }
@@ -525,8 +527,8 @@ private fun MissionOverlay(missions: List<MissionSnapshot>, localize: (String?) 
         Card(colors = CardDefaults.cardColors(containerColor = Color(0xFF1E2E24)), modifier = Modifier.fillMaxWidth().padding(16.dp).heightIn(max = 420.dp)) {
             Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Row(horizontalArrangement = Arrangement.SpaceBetween, modifier = Modifier.fillMaxWidth()) {
-                    Text("Misiones", color = Color.White, style = MaterialTheme.typography.titleMedium)
-                    TextButton(onClick = onClose) { Text("Cerrar") }
+                    Text(stringResource(R.string.missions), color = Color.White, style = MaterialTheme.typography.titleMedium)
+                    TextButton(onClick = onClose) { Text(stringResource(R.string.close)) }
                 }
                 Column(modifier = Modifier.verticalScroll(rememberScrollState()), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     missions.take(20).forEach { mission ->
@@ -536,7 +538,7 @@ private fun MissionOverlay(missions: List<MissionSnapshot>, localize: (String?) 
                                     Text(localize(mission.title), color = Color(0xFFF3F7FA), style = MaterialTheme.typography.labelMedium)
                                     Text(mission.status, color = Color(0xFF7FBCA4), style = MaterialTheme.typography.labelSmall)
                                     if (mission.status == "Completed") {
-                                        Button(onClick = { onClaim(mission) }) { Text("Cobrar") }
+                                        Button(onClick = { onClaim(mission) }) { Text(stringResource(R.string.claim)) }
                                     }
                                 }
                                 mission.tasks.take(4).forEach { task ->
@@ -606,7 +608,7 @@ private fun BuildOverlay(
                         .background(Color(0xFF8A6A3A), CircleShape)
                 )
                 Text(
-                    "Construir",
+                    stringResource(R.string.build_title),
                     color = Color(0xFF7A4A21),
                     style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
                 )
@@ -670,7 +672,7 @@ private fun BuildOverlay(
                 OutlinedTextField(
                     value = query,
                     onValueChange = onQuery,
-                    label = { Text("Buscar") },
+                    label = { Text(stringResource(R.string.search)) },
                     singleLine = true,
                     modifier = Modifier.width(170.dp),
                     colors = OutlinedTextFieldDefaults.colors(
@@ -740,17 +742,18 @@ private fun costIconSymbol(resource: String): String? = when (resource) {
     else -> null
 }
 
+@Composable
 private fun buildCategoryLabel(category: BuildCategory): String = when (category.id) {
-    "new" -> "Nuevos Artículos"
-    "houses" -> "Viviendas"
-    "military" -> "Militar"
-    "industry" -> "Industria"
-    "government" -> "Gobierno"
-    "units" -> "Unidades"
-    "resources" -> "Recursos"
-    "power-ups" -> "Potenciadores"
-    "decorations" -> "Decoraciones"
-    "expansions" -> "Expansión"
+    "new" -> stringResource(R.string.cat_new)
+    "houses" -> stringResource(R.string.cat_houses)
+    "military" -> stringResource(R.string.cat_military)
+    "industry" -> stringResource(R.string.cat_industry)
+    "government" -> stringResource(R.string.cat_government)
+    "units" -> stringResource(R.string.units)
+    "resources" -> stringResource(R.string.cat_resources)
+    "power-ups" -> stringResource(R.string.cat_powerups)
+    "decorations" -> stringResource(R.string.cat_decorations)
+    "expansions" -> stringResource(R.string.cat_expansions)
     else -> category.label
 }
 
@@ -761,8 +764,8 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
     val populationLocked = def.requiredWorkers > 0
     val locked = levelLocked || populationLocked
     val requirement = when {
-        levelLocked -> "Nv ${def.requiredLevel}"
-        populationLocked -> "Población ${def.requiredWorkers}"
+        levelLocked -> stringResource(R.string.level_requirement, def.requiredLevel)
+        populationLocked -> stringResource(R.string.population_requirement, def.requiredWorkers)
         else -> ""
     }
     val icon = remember(def.image) { spriteSymbol(def.image)?.let { sprites.image(it, "building") } }
@@ -853,7 +856,7 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
                 )
             } else if (cash > 0L) {
                 Text(
-                    "Comprar por $cash",
+                    stringResource(R.string.buy_for_cash, cash),
                     style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
                 )
                 if (badge != null) {
@@ -861,7 +864,7 @@ private fun BuildCard(def: BuildingDef, sprites: SpriteRepository, level: Int, s
                 }
             } else {
                 Text(
-                    "Construir",
+                    stringResource(R.string.build_title),
                     style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold, fontStyle = FontStyle.Italic)
                 )
             }
@@ -876,15 +879,15 @@ private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () 
         .take(6)
     Card(colors = CardDefaults.cardColors(containerColor = Color(0xEE2A2A2A)), modifier = Modifier.width(320.dp)) {
         Column(modifier = Modifier.padding(8.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-            Text("${obj.name} (${obj.code}) - ${obj.state} nivel ${obj.level}", color = Color.White)
-            if (obj.readyInMs > 0) Text("Listo en ${formatMs(obj.readyInMs)}", color = Color(0xFFFECB00))
+            Text(stringResource(R.string.selected_title, obj.name, obj.code, obj.state, obj.level), color = Color.White)
+            if (obj.readyInMs > 0) Text(stringResource(R.string.ready_in, formatMs(obj.readyInMs)), color = Color(0xFFFECB00))
             if (obj.pending > 0) {
-                Text("Produccion: ${obj.pending} ${obj.productionResource ?: ""}", color = Color(0xFF7FBCA4))
-                Button(onClick = onCollect) { Text("Recolectar") }
+                Text(stringResource(R.string.production_line, obj.pending, obj.productionResource ?: ""), color = Color(0xFF7FBCA4))
+                Button(onClick = onCollect) { Text(stringResource(R.string.collect)) }
             }
             if (obj.trainingUnit != null) {
-                Text("Entrenando ${obj.trainingUnit}: ${formatMs(obj.trainingReadyInMs ?: 0)}", color = Color(0xFF9AC5FF))
-                if ((obj.trainingReadyInMs ?: 1) == 0L) Button(onClick = onCollectUnit) { Text("Reclamar unidad") }
+                Text(stringResource(R.string.training_line, obj.trainingUnit ?: "", formatMs(obj.trainingReadyInMs ?: 0)), color = Color(0xFF9AC5FF))
+                if ((obj.trainingReadyInMs ?: 1) == 0L) Button(onClick = onCollectUnit) { Text(stringResource(R.string.claim_unit)) }
             } else if (trainable.isNotEmpty()) {
                 Row(modifier = Modifier.horizontalScroll(rememberScrollState()), horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                     trainable.forEach { unit ->
@@ -894,10 +897,10 @@ private fun SelectedPanel(obj: WorldObject, units: List<UnitDef>, onCollect: () 
                     }
                 }
             }
-            Button(onClick = onUpgrade) { Text("Mejorar") }
+            Button(onClick = onUpgrade) { Text(stringResource(R.string.upgrade)) }
             Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                if (obj.damaged || obj.repairable) Button(onClick = onRepair) { Text("Reparar") }
-                if (obj.removable) Button(onClick = onRemove, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7A2E2E))) { Text("Remover") }
+                if (obj.damaged || obj.repairable) Button(onClick = onRepair) { Text(stringResource(R.string.repair)) }
+                if (obj.removable) Button(onClick = onRemove, colors = ButtonDefaults.buttonColors(containerColor = Color(0xFF7A2E2E))) { Text(stringResource(R.string.remove)) }
             }
         }
     }

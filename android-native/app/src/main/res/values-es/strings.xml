@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="build_here">Construir aquí</string>
+    <string name="cancel">Cancelar</string>
+    <string name="skip_tutorial_title">Saltar tutorial</string>
+    <string name="skip_tutorial_body">El tutorial guarda el progreso. Saltarlo lo marca como omitido de forma permanente en esta partida.</string>
+    <string name="skip">Saltar</string>
+    <string name="continue_button">Continuar</string>
+    <string name="view_mission">Ver misión</string>
+    <string name="close">Cerrar</string>
+    <string name="units">Unidades</string>
+    <string name="no_units">Sin unidades</string>
+    <string name="inventory">Inventario</string>
+    <string name="no_items">Sin objetos</string>
+    <string name="objects_on_island">Objetos en la isla: %1$d</string>
+    <string name="level_xp">Nivel: %1$d  XP: %2$d</string>
+    <string name="active_missions">Misiones activas: %1$d</string>
+    <string name="missions">Misiones</string>
+    <string name="claim">Cobrar</string>
+    <string name="search">Buscar</string>
+    <string name="build_title">Construir</string>
+    <string name="map_title">Mapa</string>
+    <string name="storage_title">Almacén</string>
+    <string name="selected_title">%1$s (%2$s) - %3$s nivel %4$d</string>
+    <string name="ready_in">Listo en %1$s</string>
+    <string name="production_line">Producción: %1$d %2$s</string>
+    <string name="collect">Recolectar</string>
+    <string name="training_line">Entrenando %1$s: %2$s</string>
+    <string name="claim_unit">Reclamar unidad</string>
+    <string name="upgrade">Mejorar</string>
+    <string name="repair">Reparar</string>
+    <string name="remove">Remover</string>
+    <string name="buy_for_cash">Comprar por %1$d</string>
+    <string name="level_requirement">Nv %1$d</string>
+    <string name="population_requirement">Población %1$d</string>
+    <string name="cat_new">Nuevos artículos</string>
+    <string name="cat_houses">Viviendas</string>
+    <string name="cat_military">Militar</string>
+    <string name="cat_industry">Industria</string>
+    <string name="cat_government">Gobierno</string>
+    <string name="cat_resources">Recursos</string>
+    <string name="cat_powerups">Potenciadores</string>
+    <string name="cat_decorations">Decoraciones</string>
+    <string name="cat_expansions">Expansión</string>
+</resources>

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="build_here">Build here</string>
+    <string name="cancel">Cancel</string>
+    <string name="skip_tutorial_title">Skip tutorial</string>
+    <string name="skip_tutorial_body">The tutorial saves your progress. Skipping it will permanently mark it as skipped in this save.</string>
+    <string name="skip">Skip</string>
+    <string name="continue_button">Continue</string>
+    <string name="view_mission">View mission</string>
+    <string name="close">Close</string>
+    <string name="units">Units</string>
+    <string name="no_units">No units</string>
+    <string name="inventory">Inventory</string>
+    <string name="no_items">No items</string>
+    <string name="objects_on_island">Objects on the island: %1$d</string>
+    <string name="level_xp">Level: %1$d  XP: %2$d</string>
+    <string name="active_missions">Active missions: %1$d</string>
+    <string name="missions">Missions</string>
+    <string name="claim">Claim</string>
+    <string name="search">Search</string>
+    <string name="build_title">Build</string>
+    <string name="map_title">Map</string>
+    <string name="storage_title">Storage</string>
+    <string name="selected_title">%1$s (%2$s) - %3$s level %4$d</string>
+    <string name="ready_in">Ready in %1$s</string>
+    <string name="production_line">Production: %1$d %2$s</string>
+    <string name="collect">Collect</string>
+    <string name="training_line">Training %1$s: %2$s</string>
+    <string name="claim_unit">Claim unit</string>
+    <string name="upgrade">Upgrade</string>
+    <string name="repair">Repair</string>
+    <string name="remove">Remove</string>
+    <string name="buy_for_cash">Buy for %1$d</string>
+    <string name="level_requirement">Lv %1$d</string>
+    <string name="population_requirement">Population %1$d</string>
+    <string name="cat_new">New items</string>
+    <string name="cat_houses">Houses</string>
+    <string name="cat_military">Military</string>
+    <string name="cat_industry">Industry</string>
+    <string name="cat_government">Government</string>
+    <string name="cat_resources">Resources</string>
+    <string name="cat_powerups">Power-Ups!</string>
+    <string name="cat_decorations">Decorations</string>
+    <string name="cat_expansions">Expansions</string>
+</resources>
