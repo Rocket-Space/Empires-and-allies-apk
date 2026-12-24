@@ -64,6 +64,7 @@ import org.raisetheempires.nativeport.data.BuildingDef
 import org.raisetheempires.nativeport.data.BuildCategory
 import org.raisetheempires.nativeport.data.GameData
 import org.raisetheempires.nativeport.data.GameEvent
+import org.raisetheempires.nativeport.data.InventoryCategory
 import org.raisetheempires.nativeport.data.IslandRepository
 import org.raisetheempires.nativeport.data.MissionSnapshot
 import org.raisetheempires.nativeport.data.ResourceManifest
