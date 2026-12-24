@@ -4354,5 +4354,1552 @@
    "PlayerStats.png"
   ],
   "provenance": "4J UI importada: ui: barra superior de recursos"
+ },
+ {
+  "swf": "Bldg_Buildup_Buildables.swf",
+  "symbol": "Bldg_Blds_SF_Prison_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Bldg_Buildup_Buildables.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 577,
+  "height": 444,
+  "files": [
+   "Bldg_Blds_SF_Prison_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Pre_WindFarm_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 276,
+  "height": 174,
+  "files": [
+   "Bldg_Bonus_Pre_WindFarm_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Pre_PetProPlant_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 276,
+  "height": 286,
+  "files": [
+   "Bldg_Bonus_Pre_PetProPlant_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Res_Library_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 295,
+  "height": 211,
+  "files": [
+   "Bldg_Bonus_Res_Library_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Pre_RecyclingCenter_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 307,
+  "height": 197,
+  "files": [
+   "Bldg_Bonus_Pre_RecyclingCenter_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Mil_TireFactory_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 12,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 299,
+  "height": 271,
+  "files": [
+   "Bldg_Bonus_Mil_TireFactory_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Mil_PropellerShop_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 280,
+  "height": 238,
+  "files": [
+   "Bldg_Bonus_Mil_PropellerShop_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Ind_SwitchingStation_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 14,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 297,
+  "height": 207,
+  "files": [
+   "Bldg_Bonus_Ind_SwitchingStation_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldgs_Blds_FarmCamp_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 281,
+  "height": 165,
+  "files": [
+   "Bldgs_Blds_FarmCamp_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Pre_DogPark_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 295,
+  "height": 176,
+  "files": [
+   "Bldg_Bonus_Pre_DogPark_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Bonus.swf",
+  "symbol": "Bldg_Bonus_Gov_CrystalPalace_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Bonus.swf",
+  "tag_id": 16,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 438,
+  "height": 351,
+  "files": [
+   "Bldg_Bonus_Gov_CrystalPalace_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_SurveillanceTower_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 499,
+  "height": 466,
+  "files": [
+   "Bldg_Blds_SurveillanceTower_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_Palace_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 575,
+  "height": 453,
+  "files": [
+   "Bldg_Blds_Palace_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_CentCom_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 446,
+  "height": 313,
+  "files": [
+   "Bldg_Blds_CentCom_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_ArmyResearch_01_Still_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 26,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 404,
+  "height": 364,
+  "files": [
+   "Bldg_Blds_ArmyResearch_01_Still_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldgs_Blds_Pro_MechResearch_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 465,
+  "height": 339,
+  "files": [
+   "Bldgs_Blds_Pro_MechResearch_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_AirforceResearch_01_Still_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 36,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 426,
+  "height": 414,
+  "files": [
+   "Bldg_Blds_AirforceResearch_01_Still_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_NavyResearch_01_Still_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 11,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 450,
+  "height": 297,
+  "files": [
+   "Bldg_Blds_NavyResearch_01_Still_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_AirforceStorage_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 34,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 398,
+  "height": 294,
+  "files": [
+   "Bldg_Blds_AirforceStorage_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_NavalDepot_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 430,
+  "height": 289,
+  "files": [
+   "Bldg_Blds_NavalDepot_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_ArmyDepot_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 32,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 294,
+  "height": 229,
+  "files": [
+   "Bldg_Blds_ArmyDepot_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_SpecialForcesResearch_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 454,
+  "height": 404,
+  "files": [
+   "Bldg_Blds_SpecialForcesResearch_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_TreasureVault_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 424,
+  "height": 312,
+  "files": [
+   "Bldg_Blds_TreasureVault_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_AntiBallisticStation_01.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 33,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 389,
+  "height": 271,
+  "files": [
+   "Bldg_Blds_AntiBallisticStation_01.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables.swf",
+  "symbol": "Bldg_Blds_BountyCenter_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables.swf",
+  "tag_id": 23,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 416,
+  "height": 292,
+  "files": [
+   "Bldg_Blds_BountyCenter_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_01.swf",
+  "symbol": "Bldg_Blds_WeaponsNaval_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_01.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 284,
+  "height": 187,
+  "files": [
+   "Bldg_Blds_WeaponsNaval_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_01.swf",
+  "symbol": "Bldg_Blds_WeaponsLand_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_01.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 262,
+  "height": 191,
+  "files": [
+   "Bldg_Blds_WeaponsLand_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_01.swf",
+  "symbol": "Bldg_Blds_WeaponsAir_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_01.swf",
+  "tag_id": 12,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 266,
+  "height": 221,
+  "files": [
+   "Bldg_Blds_WeaponsAir_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_01.swf",
+  "symbol": "Bldg_Blds_AccelerationCenter_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_01.swf",
+  "tag_id": 22,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 518,
+  "height": 500,
+  "files": [
+   "Bldg_Blds_AccelerationCenter_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_01.swf",
+  "symbol": "Bldg_Blds_Energiser_Base_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_01.swf",
+  "tag_id": 19,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 321,
+  "height": 220,
+  "files": [
+   "Bldg_Blds_Energiser_Base_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_01.swf",
+  "symbol": "Bldgs_Blds_Zcollider_01_ActiveBase_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_01.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 267,
+  "height": 198,
+  "files": [
+   "Bldgs_Blds_Zcollider_01_ActiveBase_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_02.swf",
+  "symbol": "Bldgs_Blds_NeighbourhoodStructure_Lvl_03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_02.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 560,
+  "height": 470,
+  "files": [
+   "Bldgs_Blds_NeighbourhoodStructure_Lvl_03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_02.swf",
+  "symbol": "Bldgs_Blds_AmityNavalStation_Base_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_02.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 317,
+  "height": 268,
+  "files": [
+   "Bldgs_Blds_AmityNavalStation_Base_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Buildables_02.swf",
+  "symbol": "Bldgs_Blds_Deep_Sea_Drill_ship_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Buildables_02.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 305,
+  "height": 159,
+  "files": [
+   "Bldgs_Blds_Deep_Sea_Drill_ship_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_Market_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 14,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 282,
+  "height": 215,
+  "files": [
+   "Bldg_Civ_Market_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_Townhall_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 2,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 409,
+  "height": 383,
+  "files": [
+   "Bldg_Civ_Townhall_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_Courthouse_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 35,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 411,
+  "height": 372,
+  "files": [
+   "Bldg_Civ_Courthouse_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_Library_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 16,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 410,
+  "height": 270,
+  "files": [
+   "Bldg_Civ_Library_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_NavalHQ_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 493,
+  "height": 405,
+  "files": [
+   "Bldg_Civ_NavalHQ_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_NationalArchives_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 426,
+  "height": 292,
+  "files": [
+   "Bldg_Civ_NationalArchives_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_Prison_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 434,
+  "height": 280,
+  "files": [
+   "Bldg_Civ_Prison_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_State_Media_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 388,
+  "height": 535,
+  "files": [
+   "Bldg_Civ_State_Media_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_OperaHouse_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 401,
+  "height": 299,
+  "files": [
+   "Bldg_Civ_OperaHouse_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_IntelligenceHQ_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 444,
+  "height": 301,
+  "files": [
+   "Bldg_Civ_IntelligenceHQ_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_Mint_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 408,
+  "height": 301,
+  "files": [
+   "Bldg_Civ_Mint_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_SpaceAgency_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 479,
+  "height": 354,
+  "files": [
+   "Bldg_Civ_SpaceAgency_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_SF_SatelliteTrackingCenter_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 415,
+  "height": 331,
+  "files": [
+   "Bldg_Civ_SF_SatelliteTrackingCenter_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Civic.swf",
+  "symbol": "Bldg_Civ_EngineeringOffice_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Civic.swf",
+  "tag_id": 18,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 445,
+  "height": 406,
+  "files": [
+   "Bldg_Civ_EngineeringOffice_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Diplomatic.swf",
+  "symbol": "Bldg_Dip_Embassy_Deactivated_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Diplomatic.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 394,
+  "height": 300,
+  "files": [
+   "Bldg_Dip_Embassy_Deactivated_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl01.swf",
+  "symbol": "Bldg_Dwe_StoneHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+  "tag_id": 2,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 235,
+  "height": 201,
+  "files": [
+   "Bldg_Dwe_StoneHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl01.swf",
+  "symbol": "Bldg_Dwe_Brickhouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 236,
+  "height": 198,
+  "files": [
+   "Bldg_Dwe_Brickhouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl01.swf",
+  "symbol": "Bldg_Dwe_GreekHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 267,
+  "height": 188,
+  "files": [
+   "Bldg_Dwe_GreekHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl01.swf",
+  "symbol": "Bldg_Dwe_BlueIsleHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 278,
+  "height": 168,
+  "files": [
+   "Bldg_Dwe_BlueIsleHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl01.swf",
+  "symbol": "Bldg_Dwe_WhiteIsleHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 278,
+  "height": 168,
+  "files": [
+   "Bldg_Dwe_WhiteIsleHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl01.swf",
+  "symbol": "Bldg_Dwe_CraftsmanHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 274,
+  "height": 186,
+  "files": [
+   "Bldg_Dwe_CraftsmanHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl01.swf",
+  "symbol": "Bldg_Dwe_ModernHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl01.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 265,
+  "height": 199,
+  "files": [
+   "Bldg_Dwe_ModernHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_OrangeIsleHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 274,
+  "height": 181,
+  "files": [
+   "Bldg_Dwe_OrangeIsleHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_StiltHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 313,
+  "height": 196,
+  "files": [
+   "Bldg_Dwe_StiltHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_TileHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 2,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 287,
+  "height": 197,
+  "files": [
+   "Bldg_Dwe_TileHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_StoneHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 311,
+  "height": 206,
+  "files": [
+   "Bldg_Dwe_StoneHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_BrickHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 281,
+  "height": 217,
+  "files": [
+   "Bldg_Dwe_BrickHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_GreekHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 281,
+  "height": 214,
+  "files": [
+   "Bldg_Dwe_GreekHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_BlueIsleHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 303,
+  "height": 181,
+  "files": [
+   "Bldg_Dwe_BlueIsleHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_WhiteIsleHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 303,
+  "height": 181,
+  "files": [
+   "Bldg_Dwe_WhiteIsleHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_CraftsmanHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 275,
+  "height": 208,
+  "files": [
+   "Bldg_Dwe_CraftsmanHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl02.swf",
+  "symbol": "Bldg_Dwe_ModernHouse_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl02.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 305,
+  "height": 242,
+  "files": [
+   "Bldg_Dwe_ModernHouse_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_OrangeIsleHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 324,
+  "height": 201,
+  "files": [
+   "Bldg_Dwe_OrangeIsleHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_StiltHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 323,
+  "height": 245,
+  "files": [
+   "Bldg_Dwe_StiltHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_TileHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 2,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 351,
+  "height": 239,
+  "files": [
+   "Bldg_Dwe_TileHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_StoneHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 334,
+  "height": 220,
+  "files": [
+   "Bldg_Dwe_StoneHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_Brickhouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 303,
+  "height": 230,
+  "files": [
+   "Bldg_Dwe_Brickhouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_GreekHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 7,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 270,
+  "height": 244,
+  "files": [
+   "Bldg_Dwe_GreekHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_CraftsmanHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 318,
+  "height": 216,
+  "files": [
+   "Bldg_Dwe_CraftsmanHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_BlueIsleHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 324,
+  "height": 201,
+  "files": [
+   "Bldg_Dwe_BlueIsleHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_ModernHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 332,
+  "height": 293,
+  "files": [
+   "Bldg_Dwe_ModernHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Dwellings_Lvl03.swf",
+  "symbol": "Bldg_Dwe_WhiteIsleHouse_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Dwellings_Lvl03.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 324,
+  "height": 201,
+  "files": [
+   "Bldg_Dwe_WhiteIsleHouse_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Icons.swf",
+  "symbol": "Bldg_Civ_DefensiveTower_Lvl01_Activated_SW_icon.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Icons.swf",
+  "tag_id": 125,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Bldg_Civ_DefensiveTower_Lvl01_Activated_SW_icon.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Icons.swf",
+  "symbol": "Bldg_Civ_DefensiveTower_Lvl02_Activated_SW_icon.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Icons.swf",
+  "tag_id": 123,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Bldg_Civ_DefensiveTower_Lvl02_Activated_SW_icon.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Icons.swf",
+  "symbol": "Bldgs_Blds_NeighbourhoodStructure_Lvl_03_SW_icon.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Icons.swf",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Bldgs_Blds_NeighbourhoodStructure_Lvl_03_SW_icon.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Icons.swf",
+  "symbol": "Bldgs_Blds_NeighbourhoodStructure_Lvl_03_SW_icon.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Icons.swf",
+  "tag_id": 8,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 96,
+  "height": 96,
+  "files": [
+   "Bldgs_Blds_NeighbourhoodStructure_Lvl_03_SW_icon.png"
+  ]
+ },
+ {
+  "swf": "Buildings_MegaSeries001_Entry_Point.swf",
+  "symbol": "Bldg_Blds_MGS_NinjaLair_Pristine_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries001_Entry_Point.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 542,
+  "height": 425,
+  "files": [
+   "Bldg_Blds_MGS_NinjaLair_Pristine_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Civ_Townhall_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 409,
+  "height": 383,
+  "files": [
+   "Bldg_Civ_Townhall_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_MegaSeries002_Entry_Point.swf",
+  "symbol": "Bldg_Blds_MGS_AlienTech_Base_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries002_Entry_Point.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 637,
+  "height": 315,
+  "files": [
+   "Bldg_Blds_MGS_AlienTech_Base_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_MegaSeries003_Entry_Point.swf",
+  "symbol": "Bldg_Blds_MGS_Extraterrestrial_Encounters_Base_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries003_Entry_Point.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 505,
+  "height": 252,
+  "files": [
+   "Bldg_Blds_MGS_Extraterrestrial_Encounters_Base_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_MegaSeries004_Entry_Point.swf",
+  "symbol": "Bldg_Blds_MegaSeries4_Stage_One_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_MegaSeries004_Entry_Point.swf",
+  "tag_id": 4,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 493,
+  "height": 493,
+  "files": [
+   "Bldg_Blds_MegaSeries4_Stage_One_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl01.swf",
+  "symbol": "Bldg_Pro_AirForceFactory_lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl01.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 282,
+  "height": 191,
+  "files": [
+   "Bldg_Pro_AirForceFactory_lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl01.swf",
+  "symbol": "Bldg_Pro_MechLab_01_Off_RED_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl01.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 423,
+  "height": 362,
+  "files": [
+   "Bldg_Pro_MechLab_01_Off_RED_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl01.swf",
+  "symbol": "Bldg_Pro_NavalFactory_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl01.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 405,
+  "height": 227,
+  "files": [
+   "Bldg_Pro_NavalFactory_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl02.swf",
+  "symbol": "Bldg_Pro_AirForceFactory_lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl02.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 299,
+  "height": 219,
+  "files": [
+   "Bldg_Pro_AirForceFactory_lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl02.swf",
+  "symbol": "Bldg_Pro_ArmyFactory_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl02.swf",
+  "tag_id": 15,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 289,
+  "height": 189,
+  "files": [
+   "Bldg_Pro_ArmyFactory_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl02.swf",
+  "symbol": "Bldg_Pro_LEUnitFactory_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl02.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 404,
+  "height": 315,
+  "files": [
+   "Bldg_Pro_LEUnitFactory_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl02.swf",
+  "symbol": "Bldg_Pro_NavalFactory_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl02.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 403,
+  "height": 252,
+  "files": [
+   "Bldg_Pro_NavalFactory_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl03.swf",
+  "symbol": "Bldg_Pro_AirForceFactory_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl03.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 310,
+  "height": 228,
+  "files": [
+   "Bldg_Pro_AirForceFactory_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl03.swf",
+  "symbol": "Bldg_Pro_ArmyFactory_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl03.swf",
+  "tag_id": 15,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 291,
+  "height": 210,
+  "files": [
+   "Bldg_Pro_ArmyFactory_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl03.swf",
+  "symbol": "Bldg_Pro_MasteryFactory_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl03.swf",
+  "tag_id": 11,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 280,
+  "height": 218,
+  "files": [
+   "Bldg_Pro_MasteryFactory_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl03.swf",
+  "symbol": "Bldg_Pro_NavalFactory_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl03.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 403,
+  "height": 362,
+  "files": [
+   "Bldg_Pro_NavalFactory_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl03.swf",
+  "symbol": "Bldg_Pro_PowerUpFactory_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl03.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 373,
+  "height": 331,
+  "files": [
+   "Bldg_Pro_PowerUpFactory_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl04.swf",
+  "symbol": "Bldg_Pro_AirforceFactory_Lvl04_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl04.swf",
+  "tag_id": 20,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 309,
+  "height": 253,
+  "files": [
+   "Bldg_Pro_AirforceFactory_Lvl04_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl04.swf",
+  "symbol": "Bldg_Pro_ArmyFactory_Lvl04_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl04.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 311,
+  "height": 257,
+  "files": [
+   "Bldg_Pro_ArmyFactory_Lvl04_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl04.swf",
+  "symbol": "Bldg_Pro_NavalFactory_Lvl04_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl04.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 416,
+  "height": 326,
+  "files": [
+   "Bldg_Pro_NavalFactory_Lvl04_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl05.swf",
+  "symbol": "Bldg_Pro_AirForceFactory_Lvl05_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl05.swf",
+  "tag_id": 11,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 290,
+  "height": 237,
+  "files": [
+   "Bldg_Pro_AirForceFactory_Lvl05_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl05.swf",
+  "symbol": "Bldg_Pro_ArmyFactory_Lvl05_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl05.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 285,
+  "height": 246,
+  "files": [
+   "Bldg_Pro_ArmyFactory_Lvl05_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Production_Lvl05.swf",
+  "symbol": "Bldg_Pro_NavalFactory_Lvl05_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Production_Lvl05.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 396,
+  "height": 266,
+  "files": [
+   "Bldg_Pro_NavalFactory_Lvl05_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl01.swf",
+  "symbol": "Bldg_Res_LumberMill_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl01.swf",
+  "tag_id": 12,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 257,
+  "height": 160,
+  "files": [
+   "Bldg_Res_LumberMill_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl01.swf",
+  "symbol": "Bldg_Res_OilDerrick_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl01.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 258,
+  "height": 167,
+  "files": [
+   "Bldg_Res_OilDerrick_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl01.swf",
+  "symbol": "Bldg_Res_OreMine_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl01.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 242,
+  "height": 189,
+  "files": [
+   "Bldg_Res_OreMine_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl02.swf",
+  "symbol": "Bldg_Res_LumberMill_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl02.swf",
+  "tag_id": 13,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 282,
+  "height": 234,
+  "files": [
+   "Bldg_Res_LumberMill_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl02.swf",
+  "symbol": "Bldg_Res_OilDerrick_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl02.swf",
+  "tag_id": 10,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 261,
+  "height": 167,
+  "files": [
+   "Bldg_Res_OilDerrick_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl02.swf",
+  "symbol": "Bldg_Res_OreMine_Lvl02_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl02.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 256,
+  "height": 243,
+  "files": [
+   "Bldg_Res_OreMine_Lvl02_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl03.swf",
+  "symbol": "Bldg_Res_ElementZRig_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl03.swf",
+  "tag_id": 17,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 357,
+  "height": 373,
+  "files": [
+   "Bldg_Res_ElementZRig_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl03.swf",
+  "symbol": "Bldg_Res_LumberMill_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl03.swf",
+  "tag_id": 15,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 292,
+  "height": 288,
+  "files": [
+   "Bldg_Res_LumberMill_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl03.swf",
+  "symbol": "Bldg_Res_OilDerrick_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl03.swf",
+  "tag_id": 9,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 263,
+  "height": 266,
+  "files": [
+   "Bldg_Res_OilDerrick_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl03.swf",
+  "symbol": "Bldg_Res_OreMine_Lvl03_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl03.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 253,
+  "height": 257,
+  "files": [
+   "Bldg_Res_OreMine_Lvl03_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Resource_Lvl04.swf",
+  "symbol": "Bldg_Res_SuperOreMine_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Resource_Lvl04.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 387,
+  "height": 377,
+  "files": [
+   "Bldg_Res_SuperOreMine_01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Civ_Museum_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "tag_id": 12,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 417,
+  "height": 322,
+  "files": [
+   "Bldg_Civ_Museum_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Dwe_StiltHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "tag_id": 6,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 262,
+  "height": 179,
+  "files": [
+   "Bldg_Dwe_StiltHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Dwe_TileHouse_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "tag_id": 5,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 236,
+  "height": 160,
+  "files": [
+   "Bldg_Dwe_TileHouse_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Bldg_Pro_ArmyFactory_Lvl01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "tag_id": 3,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 278,
+  "height": 186,
+  "files": [
+   "Bldg_Pro_ArmyFactory_Lvl01_SW.png"
+  ]
+ },
+ {
+  "swf": "Buildings_Start.swf",
+  "symbol": "Deco_Flag_01_SW.png",
+  "source": "assets/sol_assets_octdict/assets/game/buildings/Buildings_Start.swf",
+  "tag_id": 1,
+  "status": "extracted",
+  "kind": "sprite-png",
+  "width": 91,
+  "height": 166,
+  "files": [
+   "Deco_Flag_01_SW.png"
+  ]
  }
 ]
